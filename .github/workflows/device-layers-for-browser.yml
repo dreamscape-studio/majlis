@@ -1,0 +1,261 @@
+# Majlis device-testing layer: GitHub Actions (always-on).
+# Public repo (Nero approved 2026-12-30, A43). AGPL-3.0 + commercial dual licence.
+# Zero spend: Linux jobs on push/PR; macOS iOS job gated weekly/manual/label.
+# Android/iOS/Web platform folders generated ephemerally in CI (org com.dreamscape)
+# until the app ID is committed to the tree.
+
+name: device-layers
+
+on:
+  push:
+    branches: [main, master]
+    paths:
+      - "tree/app/**"
+      - ".github/workflows/device-layers.yml"
+  pull_request:
+    paths:
+      - "tree/app/**"
+      - ".github/workflows/device-layers.yml"
+  schedule:
+    # Weekly, Monday 03:17 UTC. Full matrix incl. iOS simulator.
+    - cron: "17 3 * * 1"
+  workflow_dispatch:
+    inputs:
+      ios:
+        description: "Also run the iOS simulator job (macOS minutes)"
+        type: boolean
+        default: true
+
+permissions:
+  contents: read
+
+concurrency:
+  group: device-layers-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  # Pinned to the toolchain measured locally 2026-12-28.
+  FLUTTER_VERSION: "3.50.4"
+  APP_DIR: tree/app
+
+jobs:
+  analyze-test:
+    name: Analyze + unit/widget tests (Linux)
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    defaults:
+      run:
+        working-directory: tree/app
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - uses: subosito/flutter-action@v2.24.0
+        with:
+          flutter-version: ${{ env.FLUTTER_VERSION }}
+          channel: stable
+          cache: true
+
+      - name: Dependencies
+        run: flutter pub get
+
+      # 16 info-level issues measured 2026-12-28; infos must not fail CI,
+      # warnings/errors still do.
+      - name: Analyze
+        run: flutter analyze --no-fatal-infos 2>&1 | tee analyze.log
+
+      - name: Test
+        run: flutter test 2>&1 | tee test.log
+
+      - name: Upload logs
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: analyze-test-logs
+          path: |
+            tree/app/analyze.log
+            tree/app/test.log
+          retention-days: 14
+          if-no-files-found: warn
+
+  web-build:
+    name: Web build + screenshot (Linux)
+    runs-on: ubuntu-24.04
+    needs: analyze-test
+    timeout-minutes: 20
+    defaults:
+      run:
+        working-directory: tree/app
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: subosito/flutter-action@v2.24.0
+        with:
+          flutter-version: ${{ env.FLUTTER_VERSION }}
+          channel: stable
+          cache: true
+      - name: Build web
+        run: |
+          if [ ! -f web/favicon.png ]; then flutter create --platforms=web --project-name majlis_app --org com.dreamscape .; fi
+          flutter pub get
+          flutter build web --release 2>&1 | tee web-build.log
+          ls -l build/web/index.html
+      - name: Screenshot with headless Chrome
+        run: |
+          mkdir -p ../../device-artifacts
+          python3 -m http.server 8765 --directory build/web >/dev/null 2>&1 &
+          sleep 3
+          google-chrome --headless=new --no-sandbox --disable-gpu --window-size=1280,900 --virtual-time-budget=15000 --screenshot=../../device-artifacts/web-home.png http://127.0.0.1:8765/
+          ls -l ../../device-artifacts/web-home.png
+      - name: Upload web artifacts
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: web-build
+          path: |
+            device-artifacts/
+            tree/app/web-build.log
+          retention-days: 14
+          if-no-files-found: warn
+
+  android-emulator:
+    name: Android emulator install/launch/screenshot (Linux)
+    runs-on: ubuntu-24.04
+    needs: analyze-test
+    timeout-minutes: 30
+    defaults:
+      run:
+        working-directory: tree/app
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Prepare artifacts dir
+        run: mkdir -p ../../device-artifacts
+
+      - uses: actions/setup-java@d1374f8ac74474200d16ef8ecee22c7ae7a51880 # v6.3.0
+        with:
+          distribution: temurin
+          java-version: "17"
+          cache: gradle
+          cache-dependency-path: |
+            tree/app/android/*.gradle.kts
+            tree/app/android/gradle/wrapper/gradle-wrapper.properties
+
+      - uses: subosito/flutter-action@v2.24.0
+        with:
+          flutter-version: ${{ env.FLUTTER_VERSION }}
+          channel: stable
+          cache: true
+
+      - name: Build debug APK
+        run: |
+          if [ ! -d android ]; then flutter create --platforms=android --project-name majlis_app --org com.dreamscape .; fi
+          APP_ID="$(grep -oE 'applicationId = "[^"]+"' android/app/build.gradle.kts | head -1 | cut -d'"' -f2)"
+          echo "APP_ID=$APP_ID" >> "$GITHUB_ENV"
+          echo "applicationId: $APP_ID"
+          flutter pub get
+          flutter build apk --debug 2>&1 | tee ../../device-artifacts/android-build.log
+          ls -l build/app/outputs/flutter-apk/app-debug.apk
+          sha256sum build/app/outputs/flutter-apk/app-debug.apk | tee ../../device-artifacts/android-apk.sha256
+
+      - name: Enable KVM
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules
+          sudo udevadm trigger --name-match=kvm
+
+      # Each script line runs as its own command; no line continuations.
+      - name: Emulator smoke test
+        uses: reactivecircus/android-emulator-runner@v2.38.0
+        with:
+          api-level: 35
+          target: google_apis
+          arch: x86_64
+          profile: pixel_6
+          disable-animations: true
+          emulator-options: -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -camera-back none
+          working-directory: tree/app
+          script: |
+            adb wait-for-device
+            adb install -r build/app/outputs/flutter-apk/app-debug.apk
+            adb shell am start -n ${{ env.APP_ID }}/.MainActivity
+            sleep 10
+            adb exec-out screencap -p > ../../device-artifacts/android-home.png
+            adb logcat -d > ../../device-artifacts/android-logcat.txt
+            if [ -d integration_test ]; then flutter test integration_test -d emulator-5554; fi
+            adb shell pidof ${{ env.APP_ID }}
+
+      - name: Upload Android artifacts
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: android-emulator
+          path: |
+            device-artifacts/
+            tree/app/build/app/outputs/flutter-apk/app-debug.apk
+          retention-days: 14
+          if-no-files-found: warn
+
+  ios-simulator:
+    name: iOS simulator install/launch/screenshot (macOS, gated)
+    # macOS minutes reserved for iOS and rationed for zero spend:
+    # weekly schedule, manual dispatch, or PR labelled "ios" only.
+    if: >-
+      github.event_name == 'schedule' ||
+      (github.event_name == 'workflow_dispatch' && inputs.ios) ||
+      contains(github.event.pull_request.labels.*.name, 'ios')
+    runs-on: macos-latest
+    needs: analyze-test
+    timeout-minutes: 30
+    defaults:
+      run:
+        working-directory: tree/app
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Prepare artifacts dir
+        run: mkdir -p ../../device-artifacts
+
+      - uses: subosito/flutter-action@v2.24.0
+        with:
+          flutter-version: ${{ env.FLUTTER_VERSION }}
+          channel: stable
+          cache: true
+
+      - name: Build iOS simulator app (no codesign)
+        run: |
+          if [ ! -d ios ]; then flutter create --platforms=ios --project-name majlis_app --org com.dreamscape .; fi
+          BUNDLE_ID="$(grep -oE 'PRODUCT_BUNDLE_IDENTIFIER = [^;]+;' ios/Runner.xcodeproj/project.pbxproj | grep -v RunnerTests | head -1 | sed 's/.*= //; s/;//')"
+          echo "BUNDLE_ID=$BUNDLE_ID" >> "$GITHUB_ENV"
+          echo "bundle id: $BUNDLE_ID"
+          flutter pub get
+          flutter build ios --simulator --debug --no-codesign 2>&1 | tee ../../device-artifacts/ios-build.log
+          ls -ld build/ios/iphonesimulator/Runner.app
+
+      - name: Boot simulator, install, launch, screenshot
+        run: |
+          UDID="$(xcrun simctl list devices available -j | python3 -c 'import json,sys; d=json.load(sys.stdin)["devices"]; print(next(dev["udid"] for runtime in d.values() for dev in runtime if dev["name"].startswith("iPhone")))')"
+          echo "Simulator UDID: $UDID"
+          xcrun simctl boot "$UDID" || true
+          xcrun simctl bootstatus "$UDID" -b
+          xcrun simctl install booted build/ios/iphonesimulator/Runner.app
+          xcrun simctl launch booted "$BUNDLE_ID" | tee ../../device-artifacts/ios-launch.txt
+          sleep 10
+          xcrun simctl io booted screenshot ../../device-artifacts/ios-home.png
+          xcrun simctl spawn booted log show --last 2m --style compact > ../../device-artifacts/ios-log.txt || true
+          xcrun simctl spawn booted launchctl list | grep -F "$BUNDLE_ID"
+
+      - name: Upload iOS artifacts
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: ios-simulator
+          path: device-artifacts/
+          retention-days: 14
+          if-no-files-found: warn
