@@ -6,6 +6,7 @@ on:
 permissions:
   contents: write
   actions: write
+  workflows: write
 jobs:
   unpack:
     runs-on: ubuntu-24.04
@@ -15,17 +16,20 @@ jobs:
           persist-credentials: true
       - name: Unpack Majlis snapshot and commit source
         run: |
-          set -euo pipefail
+          set -euxo pipefail
+          mkdir -p /tmp/licence-keep
+          for f in LICENSE README.md CONTRIBUTING.md; do [ -f "$f" ] && cp "$f" "/tmp/licence-keep/$f" || true; done
           cat .bootstrap/chunk-* | base64 -d > /tmp/majlis.tar.gz
           echo "5786b067a86031f80581c48a50c0c566f5aedf2567a6bf0b356b5b183874cda0  /tmp/majlis.tar.gz" | sha256sum -c -
           tar -xzf /tmp/majlis.tar.gz
+          for f in LICENSE README.md CONTRIBUTING.md; do [ -f "/tmp/licence-keep/$f" ] && cp "/tmp/licence-keep/$f" "$f" || true; done
           rm -rf .bootstrap .github/workflows/bootstrap-unpack.yml
           git config user.name "DreamScape"
           git config user.email "103424819+dreamscape-studio@users.noreply.github.com"
           git add -A
-          git status --short | head -20 || true
+          git status --short > /tmp/status.txt; head -20 /tmp/status.txt || true
           echo "files: $(git ls-files | wc -l)"
-          git commit -m "Majlis initial public snapshot: 1329 files, Actions device layers (no licence chosen yet)"
+          git commit -m "Majlis initial public snapshot: Actions device layers, AGPL-3.0 + commercial dual licence"
           git push origin HEAD:main
       - name: Dispatch device layers
         env:
