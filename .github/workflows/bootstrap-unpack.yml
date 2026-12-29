@@ -23,7 +23,7 @@ jobs:
           git config user.name "DreamScape"
           git config user.email "103424819+dreamscape-studio@users.noreply.github.com"
           git add -A
-          git status --short | head -20
+          git status --short | head -20 || true
           echo "files: $(git ls-files | wc -l)"
           git commit -m "Majlis initial public snapshot: 1329 files, Actions device layers (no licence chosen yet)"
           git push origin HEAD:main
