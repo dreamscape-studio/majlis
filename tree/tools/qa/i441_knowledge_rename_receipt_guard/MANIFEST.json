@@ -1,0 +1,26 @@
+{
+  "task": "I-441",
+  "path": "tools/qa/i441_knowledge_rename_receipt_guard/",
+  "files": {
+    "tools/qa/i441_knowledge_rename_receipt_guard/knowledge_rename_receipt_guard.py": {
+      "bytes": 5014,
+      "sha256": "29f988b77cd1ae1e52a15c9276eaf43dd8f08b5f3e80f77356541862ab4cee36"
+    },
+    "tools/qa/i441_knowledge_rename_receipt_guard/test_knowledge_rename_receipt_guard.py": {
+      "bytes": 3855,
+      "sha256": "2e3705338f80cf330b8f327cf1924c2447735ab545b898057adb4d08cd5e577d"
+    },
+    "tools/qa/i441_knowledge_rename_receipt_guard/README.md": {
+      "bytes": 1059,
+      "sha256": "b6e59455836ef1525a3e22f8899164455a25716543447fc4af191dec782cef79"
+    },
+    "tools/qa/i441_knowledge_rename_receipt_guard/samples/clean.json": {
+      "bytes": 200,
+      "sha256": "46992ed09808247b26acee6693dfabcca436235f790d26698e396b828d505a3d"
+    },
+    "tools/qa/i441_knowledge_rename_receipt_guard/samples/planted.json": {
+      "bytes": 127,
+      "sha256": "4ad51d81dba152feb1bf103d04ecdc09ac0bbf61b0d350c654e10cf860aa415c"
+    }
+  }
+}

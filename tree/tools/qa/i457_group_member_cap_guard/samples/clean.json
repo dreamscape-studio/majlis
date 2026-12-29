@@ -1,0 +1,12 @@
+{
+  "group_id": "g1",
+  "member_cap": 3,
+  "members": [
+    "a",
+    "b"
+  ],
+  "pending_invites": [
+    "c"
+  ],
+  "proposed_additions": []
+}

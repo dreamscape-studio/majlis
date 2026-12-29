@@ -1,0 +1,5 @@
+I-421 task_closure_evidence_guard result
+tests: 13/13 local
+clean sample: exit 0
+planted sample: exit 1 CLOSURE_WITHOUT_EVIDENCE+CLOSURE_WITHOUT_NON_EXECUTOR_REVIEW+NOT_TESTED_NOT_SPLIT+DOUBLE_CLOSURE+SECRET_LITERAL
+missing: exit 2

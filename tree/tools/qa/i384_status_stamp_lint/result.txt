@@ -1,0 +1,8 @@
+I-384 status_stamp_lint — 2026-12-28 (Muse 15)
+python3 -m unittest test_status_stamp_lint: Ran 16 tests, OK
+clean ZIP extract in sandbox: Ran 16 tests, OK
+ISO Z / space+EET / offset stamps with labelled unread: PASS, exit 0
+missing stamp, date alone, missing unread: FAIL exit 1, field named
+impossible month/day/hour: FAIL MALFORMED_TIMESTAMP, exit 1
+unread label without number / negative: FAIL MALFORMED_UNREAD_COUNT, exit 1
+empty/binary/non-UTF-8/missing file: ERROR, exit 2 (fail-closed)

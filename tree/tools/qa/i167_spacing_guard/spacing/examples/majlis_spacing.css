@@ -1,0 +1,17 @@
+/* Example CSS spacing declarations checked by spacing_guard.py. */
+:root {
+  --space-4: 4px;
+  --space-8: 8px;
+  --space-12: 12px;
+  --space-16: 16px;
+  --space-24: 24px;
+  --space-32: 32px;
+  --space-48: 48px;
+  --card-padding: 16px;
+  --section-gap: 24px;
+  --radius-small: 8px;
+  --radius-card: 12px;
+  --radius-dialog: 16px;
+  --touch-target-min: 44px;
+  --adjacent-gap-min: 8px;
+}

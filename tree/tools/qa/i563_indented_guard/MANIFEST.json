@@ -1,0 +1,30 @@
+{
+  "task": "I-563",
+  "files": [
+    {
+      "path": "tools/qa/i563_muse16_indented_guard/indented_guard.py",
+      "bytes": 8879,
+      "sha256": "53e135614738b6a67272b9b837397caeed99571b27b2909e176bc6d52900961e"
+    },
+    {
+      "path": "tools/qa/i563_muse16_indented_guard/test_indented_guard.py",
+      "bytes": 4102,
+      "sha256": "bc9cc717efc1db38d2a19fae8546fc3e4553f9f48f1c179c954c1496ab5b48de"
+    },
+    {
+      "path": "tools/qa/i563_muse16_indented_guard/README.md",
+      "bytes": 1620,
+      "sha256": "e96ede9e31c91ddda33bc5f3d10f3ca8ba1ac11cf266b31cc7b7b6c9c6a482bd"
+    },
+    {
+      "path": "tools/qa/i563_muse16_indented_guard/samples/clean.md",
+      "bytes": 69,
+      "sha256": "4b2c40160cafd5c6fa4aa762ea5038ea70cfe1125aa57ab8cfb6c4b949421c72"
+    },
+    {
+      "path": "tools/qa/i563_muse16_indented_guard/samples/planted.md",
+      "bytes": 52,
+      "sha256": "93b6a795eab38fc0d638c6f053ce562e84f4342c6f437517d68d47752e4b4a2b"
+    }
+  ]
+}

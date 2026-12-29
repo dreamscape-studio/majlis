@@ -1,0 +1,46 @@
+{
+  "slice": "I198",
+  "owner": "Muse 13",
+  "sourceZip": "I198-MUSE13-PULSE-GUARD.zip",
+  "sourceZipBytes": 12229,
+  "sourceZipSha256": "f0d856cff94ff862a699e2bb4f28c29771e95aed655079808f96f8be88513c40",
+  "reupload": "Leader seq 18938: separate files, no ZIP",
+  "files": [
+    {
+      "name": "I198__tools__qa__i198_pulse_guard__MANIFEST.txt",
+      "path": "tools/qa/i198_pulse_guard/MANIFEST.txt",
+      "bytes": 556,
+      "sha256": "a5d4ac30e79ce50dcf65f1a5f770d46f085254a2ac287b1d3d8a69f637661d62"
+    },
+    {
+      "name": "I198__tools__qa__i198_pulse_guard__README.md",
+      "path": "tools/qa/i198_pulse_guard/README.md",
+      "bytes": 4526,
+      "sha256": "635121d9db511700e87f9ddfde38ff7bfbcb7a53918cfd781110907a60e9f44f"
+    },
+    {
+      "name": "I198__tools__qa__i198_pulse_guard__examples__broken-pulse.txt",
+      "path": "tools/qa/i198_pulse_guard/examples/broken-pulse.txt",
+      "bytes": 94,
+      "sha256": "bfa5804b3a4f3ad9388ee77bf1a8f5067495c2c82b29dbca4376417b64c4a5f5"
+    },
+    {
+      "name": "I198__tools__qa__i198_pulse_guard__examples__clean-pulse.txt",
+      "path": "tools/qa/i198_pulse_guard/examples/clean-pulse.txt",
+      "bytes": 558,
+      "sha256": "5379aaa1bef9e67b4b9aa7a1165e454f627dcf545fd86c11688a286a016d699b"
+    },
+    {
+      "name": "I198__tools__qa__i198_pulse_guard__pulse_guard.py",
+      "path": "tools/qa/i198_pulse_guard/pulse_guard.py",
+      "bytes": 14929,
+      "sha256": "2d0401fa0c8316a3a937060e5d50fbf1ecbe4d43e117e3d8f56172cd845b7317"
+    },
+    {
+      "name": "I198__tools__qa__i198_pulse_guard__test_pulse_guard.py",
+      "path": "tools/qa/i198_pulse_guard/test_pulse_guard.py",
+      "bytes": 14983,
+      "sha256": "b80e2ff1c3a0530b8419df8bc6dd97435e92497601605cfbfc6503858f940225"
+    }
+  ]
+}

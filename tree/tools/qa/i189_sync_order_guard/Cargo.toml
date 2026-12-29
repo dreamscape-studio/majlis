@@ -1,0 +1,8 @@
+[package]
+name = "majlis-sync-order-guard"
+version = "0.1.0"
+edition = "2021"
+description = "Fail-closed Lamport sync event ordering guard (I-189)"
+license = "MIT OR Apache-2.0"
+
+[dependencies]

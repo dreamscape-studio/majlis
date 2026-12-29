@@ -1,0 +1,8 @@
+a935e4d9332553fbee18d5d89eca741a9b1a3a15176325249fab1df1d4a965d2  staging/muse5/i519-zip-path-containment-guard/DELIVERY.md
+f3a8e5938c276c1c4f97bf02e67aa5a6ed77748212173a44293567573884d4de  staging/muse5/i519-zip-path-containment-guard/MANIFEST.json
+abd7b3e81e04abc4bd06208f10e7a1db0b9fc9ef476e266e502358ef4722d28b  staging/muse5/i519-zip-path-containment-guard/README.md
+8739c76e681f900923b900c9df0ef75cf421d39cabb54650c4b9ad19b6a76d85  staging/muse5/i519-zip-path-containment-guard/examples/absent.zip
+48afdca3ae8f1f5ecc37bb56dedca2b1f8bdfc110f9a10ba933ac40eb806859a  staging/muse5/i519-zip-path-containment-guard/examples/clean.zip
+0ad73b5507fca1687e858f762b3b1b20c1e09fa543b1aa3890e77220de01aa6d  staging/muse5/i519-zip-path-containment-guard/examples/planted.zip
+3d4bb97991bd40b8cfa17fa918fe6fc8d3ae46cf459ee40b904bcfdc21b171ef  staging/muse5/i519-zip-path-containment-guard/test_zip_path_containment_guard.py
+06c9f7580db232cd69fb981978bf5775bbae8e62952650eb5e742bceb1bbf650  staging/muse5/i519-zip-path-containment-guard/zip_path_containment_guard.py

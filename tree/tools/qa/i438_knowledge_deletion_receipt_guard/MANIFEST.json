@@ -1,0 +1,35 @@
+{
+  "task": "I-438",
+  "files": [
+    {
+      "path": "knowledge_deletion_receipt_guard.py",
+      "bytes": 6055,
+      "sha256": "eb1c6cd1035012a442a42c60c0102bf3a2e374ee0a874064ea0c65d2ddbe7b39"
+    },
+    {
+      "path": "test_knowledge_deletion_receipt_guard.py",
+      "bytes": 4525,
+      "sha256": "a159d991035b2e8f6873b389018728a395298a3a734de264dda58556e8b95d89"
+    },
+    {
+      "path": "README.md",
+      "bytes": 3006,
+      "sha256": "1d564dfbb1243a121c792aed5b390665ab069258c332be740365738890f0aca0"
+    },
+    {
+      "path": "samples/clean.json",
+      "bytes": 185,
+      "sha256": "cabf0e81519885eb7f0d0d47541ed25faa37f3622207b0557910a243a195a363"
+    },
+    {
+      "path": "samples/planted.json",
+      "bytes": 146,
+      "sha256": "c42a2f08abae43c3acfc9aaa25a3b2724c0b0bc22aedb93a2616c1dadc920914"
+    },
+    {
+      "path": "MANIFEST.sha256",
+      "bytes": 457,
+      "sha256": "28859b3b47c324e0083674909aeef82d53d4da5801bae25ceaf4c2aea9b96cc0"
+    }
+  ]
+}

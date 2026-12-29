@@ -1,0 +1,36 @@
+{
+  "task": "I-409",
+  "root": "tools/qa/i409_peer_pairing_guard/",
+  "files": [
+    {
+      "path": "peer_pairing_guard.py",
+      "bytes": 3049,
+      "sha256": "2466f52c15a1781947b868da83db922a2af56dd90e6efb8330f9031acc5fc446"
+    },
+    {
+      "path": "test_peer_pairing_guard.py",
+      "bytes": 4666,
+      "sha256": "68c3a81a8739118e7096846a503d6583e1febe1001f21b2dc8cf6365d1c70efd"
+    },
+    {
+      "path": "README.md",
+      "bytes": 1055,
+      "sha256": "66b042610da19deaff84725b943079a4e8add4d995a64edc8930be6bdd772231"
+    },
+    {
+      "path": "result.txt",
+      "bytes": 253,
+      "sha256": "21d01825a6acbcf9aaf86339cd7dcf792c412f0771793b84bebf6c824a0f6a3d"
+    },
+    {
+      "path": "samples/clean.txt",
+      "bytes": 150,
+      "sha256": "073765841e0d49efb1c88552fb2047e5a89dd24025a0955e51cb3c2f81b456bd"
+    },
+    {
+      "path": "samples/planted.txt",
+      "bytes": 91,
+      "sha256": "aaab861390da2651c5992d0542bb9968a345d001ea7dedbd0c87e03554ece85e"
+    }
+  ]
+}

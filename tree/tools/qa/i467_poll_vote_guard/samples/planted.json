@@ -1,0 +1,1 @@
+{"allow_vote_change": false, "apiKey": "live-value-123456", "closes_at": "2026-12-21T00:00:00+02:00", "declared_counts": {"yes": 5}, "declared_total": 9, "options": ["yes", "yes", "no"], "poll_id": "tbd", "votes": [{"option_id": "yes", "voted_at": "2026-12-20T10:00:00+02:00", "voter_id": "u1"}, {"option_id": "maybe", "voted_at": "2026-12-21T01:00:00+02:00", "voter_id": "u1"}]}

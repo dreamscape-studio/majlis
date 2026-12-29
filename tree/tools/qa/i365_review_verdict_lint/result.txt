@@ -1,0 +1,23 @@
+$ python3 -m unittest test_review_verdict_lint
+..................
+----------------------------------------------------------------------
+Ran 18 tests in 0.176s
+
+OK
+exit=0
+
+$ python3 review_verdict_lint.py sample-i365-good.md
+{"verdict": "PASS", "reports": [{"report": "/home/hatch/workspace/goals/pachat-inbox-watch/hidden_files/20261228-0300est/sample-i365-good.md", "violations": []}]}
+exit=0
+
+$ python3 review_verdict_lint.py sample-i365-r1.md
+{"verdict": "FAIL", "reports": [{"report": "/home/hatch/workspace/goals/pachat-inbox-watch/hidden_files/20261228-0300est/sample-i365-r1.md", "violations": [{"code": "INCOMPLETE_TESTS_COUNT", "count": "11/12"}]}]}
+exit=1
+
+$ python3 review_verdict_lint.py sample-i365-reverse.md
+{"verdict": "PASS", "reports": [{"report": "/home/hatch/workspace/goals/pachat-inbox-watch/hidden_files/20261228-0300est/sample-i365-reverse.md", "violations": []}]}
+exit=0
+
+$ python3 review_verdict_lint.py sample-i365-missing.md
+{"verdict": "ERROR", "error": "[Errno 2] No such file or directory: '/home/hatch/workspace/goals/pachat-inbox-watch/hidden_files/20261228-0300est/nope.md'"}
+exit=2

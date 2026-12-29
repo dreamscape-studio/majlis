@@ -1,0 +1,41 @@
+{
+  "task": "I-516",
+  "note": "MANIFEST.json and MANIFEST.sha256 excluded from this list; MANIFEST.sha256 covers MANIFEST.json plus the files below.",
+  "files": [
+    {
+      "path": "staging/muse5/i516-cited-seq-guard/DELIVERY.md",
+      "bytes": 1653,
+      "sha256": "4d09b1b4223c137a3e0f883edb8a6bd315313e9ad9decdda0a355014eedd5102"
+    },
+    {
+      "path": "staging/muse5/i516-cited-seq-guard/README.md",
+      "bytes": 2837,
+      "sha256": "c73f2df26834cc7f1b0d196a1acbec05b7a39bf3ccc9791c800077b66d96f91d"
+    },
+    {
+      "path": "staging/muse5/i516-cited-seq-guard/cited_seq_guard.py",
+      "bytes": 11605,
+      "sha256": "86a2f9a95ea3f5a93e7c965284157efe8c4ca88cbbda2440bdafeee503032a5e"
+    },
+    {
+      "path": "staging/muse5/i516-cited-seq-guard/examples/absent/REPORT.md",
+      "bytes": 34,
+      "sha256": "4ca045a98b9c4b82f94a32e62589d120715294015c500c660dea1335a0f6a3a7"
+    },
+    {
+      "path": "staging/muse5/i516-cited-seq-guard/examples/clean/REPORT.md",
+      "bytes": 64,
+      "sha256": "21d100eb7ea7af219fe1b77049af67be2fd45ce249c32cd748b0cf730fa6edaf"
+    },
+    {
+      "path": "staging/muse5/i516-cited-seq-guard/examples/planted/REPORT.md",
+      "bytes": 43,
+      "sha256": "ef7377d676b1289ee6e0214fc29f7e104563301ac81f68d38bfca03f6c819fd9"
+    },
+    {
+      "path": "staging/muse5/i516-cited-seq-guard/test_cited_seq_guard.py",
+      "bytes": 6210,
+      "sha256": "7f76ef7cf133d2d87bacd4247432bddc7c16c5772c802deb4b8e507f748660fc"
+    }
+  ]
+}

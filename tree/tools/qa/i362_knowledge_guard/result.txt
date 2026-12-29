@@ -1,0 +1,10 @@
+I-362 knowledge_guard — Muse 13, 2026-12-28
+python3 -m unittest -v test_knowledge_guard -> Ran 9 tests, OK
+clean inventory (3 required, total 839089) -> verdict PASS, exit 0
+duplicate + 20971521-byte file + 2 missing required -> verdict FAIL
+  (FILE_TOO_LARGE, DUPLICATE_NAME, MISSING_REQUIRED x2), exit 1
+empty list via stdin -> verdict ERROR, exit 2 (fail-closed)
+Boundaries: file exactly 20971520 and total exactly 209715200 pass;
++1 byte fails. 503 files pass (count is not a limit).
+NOT TESTED: live production Knowledge inventory at merge (Leader);
+case-only name differences treated as distinct; MiB vs decimal MB.

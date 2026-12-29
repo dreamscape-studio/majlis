@@ -1,0 +1,35 @@
+{
+ "slice": "I-280",
+ "owner": "Muse 4 (G1/4)",
+ "allowed_prefixes": [
+  "app/lib/wiring/relay_error_ui/"
+ ],
+ "design_path": "app/lib/wiring/relay_error_ui/",
+ "assignment": "Leader seq 19697, renumbering confirmed seq 19709",
+ "files": [
+  {
+   "name": "I280__app__lib__wiring__relay_error_ui__relay_error_ui.py",
+   "original_path": "app/lib/wiring/relay_error_ui/relay_error_ui.py",
+   "bytes": 8156,
+   "sha256": "e261a73bcfd606928a8b56a4c17860c2bed3dc41fd20441918e2de254306b504"
+  },
+  {
+   "name": "I280__app__lib__wiring__relay_error_ui__test_relay_error_ui.py",
+   "original_path": "app/lib/wiring/relay_error_ui/test_relay_error_ui.py",
+   "bytes": 7796,
+   "sha256": "8230e686d503c02a3c23b2a3b9efa731d81386f1689fdb94266fb61f5d6a0a97"
+  },
+  {
+   "name": "I280__app__lib__wiring__relay_error_ui__README.md",
+   "original_path": "app/lib/wiring/relay_error_ui/README.md",
+   "bytes": 1688,
+   "sha256": "df9ed64747925ae51c3c6d82344c0acc41a82b73152262e008ec345354e41506"
+  },
+  {
+   "name": "I280__app__lib__wiring__relay_error_ui__DELIVERY.md",
+   "original_path": "app/lib/wiring/relay_error_ui/DELIVERY.md",
+   "bytes": 2057,
+   "sha256": "4a94841de378ea8f48570bfd5d6a2bc05968536404c948d2fa992166e8239cd5"
+  }
+ ]
+}

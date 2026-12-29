@@ -1,0 +1,14 @@
+{
+  "README.md": {
+    "bytes": 2193,
+    "sha256": "12ac53b5fd59e0349073a7a1912769a2047b368a294d1fd925ec7880b4766fc2"
+  },
+  "circuit_breaker_guard.py": {
+    "bytes": 8451,
+    "sha256": "24286082567fe6c8e9195bff363b7e4eb6e63cf0bb00085b86b9452ec03e53d2"
+  },
+  "test_circuit_breaker_guard.py": {
+    "bytes": 7941,
+    "sha256": "d7c2114234150357bdea2b23db0f5319e72c99e6ed78a1531dff93ae246e5e47"
+  }
+}

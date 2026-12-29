@@ -1,0 +1,5 @@
+claim: E2EE for direct messages
+protocol: Signal Protocol
+version: 3.0
+evidence: interoperability test suite run 2026-12-28, all vectors passed
+key_change: warn user and require safety-number re-verify before sending

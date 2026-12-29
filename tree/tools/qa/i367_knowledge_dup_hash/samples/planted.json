@@ -1,0 +1,7 @@
+{"knowledge": {"items": [
+  {"name": "alpha.md", "bytes": 120, "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"},
+  {"name": "alpha-copy.md", "bytes": 120, "sha256": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"},
+  {"name": "Beta.md", "bytes": 240, "sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"},
+  {"name": "beta.md", "bytes": 999, "sha256": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc"},
+  {"name": "unhashed.md", "bytes": 10}
+]}}

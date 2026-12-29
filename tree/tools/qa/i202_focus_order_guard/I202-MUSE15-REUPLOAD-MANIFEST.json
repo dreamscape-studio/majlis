@@ -1,0 +1,46 @@
+{
+  "slice": "I-202",
+  "owner": "Muse 15 (G1/15)",
+  "source_zip": "I202-MUSE15-FOCUS-ORDER-GUARD-FIX.zip",
+  "source_zip_bytes": 7565,
+  "source_zip_sha256": "2ed78b38d72fe1925343d1747a6d8dc59e946c81c3f8413de14a65cc2df6eff8",
+  "note": "Same accepted content, re-uploaded as separate files per Leader seq 18938; no content change. MANIFEST.sha256 renamed with .txt suffix only.",
+  "files": [
+    {
+      "name": "I202-README.md",
+      "bytes": 3233,
+      "sha256": "799a1358eaebaf35a4a876ce84997962602226994aad2d4199658a6cb8c811d9",
+      "original_path": "app/lib/features/client_ui/focus_order_guard/README.md"
+    },
+    {
+      "name": "I202-broken-duplicate.json",
+      "bytes": 62,
+      "sha256": "51894bf111e37e5065406a8a99dd3731880647ea16f022e26229ce9d9064ad28",
+      "original_path": "app/lib/features/client_ui/focus_order_guard/examples/broken-duplicate.json"
+    },
+    {
+      "name": "I202-ok.json",
+      "bytes": 125,
+      "sha256": "b570d69d1eaa98ff1e461e498fe606e3ca2af8799fe78026a1f61ba63347636c",
+      "original_path": "app/lib/features/client_ui/focus_order_guard/examples/ok.json"
+    },
+    {
+      "name": "I202-focus_order_guard.py",
+      "bytes": 7472,
+      "sha256": "abf56c2387d981e9c9799e801a4f1744621f44416043e789ba4960feb6732aec",
+      "original_path": "app/lib/features/client_ui/focus_order_guard/focus_order_guard.py"
+    },
+    {
+      "name": "I202-test_focus_order_guard.py",
+      "bytes": 7886,
+      "sha256": "ac8abf0a757cff72b8d5629b191bf03582b90f1e3c56c6d07ec37b0b743c7efb",
+      "original_path": "app/lib/features/client_ui/focus_order_guard/tests/test_focus_order_guard.py"
+    },
+    {
+      "name": "I202-MANIFEST.sha256.txt",
+      "bytes": 666,
+      "sha256": "e3afc926ccb70bc85a7d70aca500b831dd6e7211f3b5f8165a065ed022016576",
+      "original_path": "app/lib/features/client_ui/focus_order_guard/MANIFEST.sha256"
+    }
+  ]
+}

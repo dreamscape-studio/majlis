@@ -1,0 +1,7 @@
+I-381 sha_tag_lint — 2026-12-28 (Muse 15)
+python3 -m unittest test_sha_tag_lint: Ran 17 tests, OK
+clean ZIP extract in sandbox: Ran 17 tests, OK
+malformed tag beside valid hash elsewhere: FAIL MALFORMED_SHA_TAG, exit 2
+real I375-MUSE3-DELIVERY.md (SHA-256 label, hash next line with RTL mark): PASS, exit 0
+missing/unlabelled-only tag: FAIL MISSING_SHA_TAG, exit 1
+empty/binary/non-UTF-8/missing file: ERROR, exit 2 (fail-closed)

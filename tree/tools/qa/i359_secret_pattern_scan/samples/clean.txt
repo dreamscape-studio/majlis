@@ -1,0 +1,3 @@
+مجلس delivery notes
+api_key = 'your-example-key'
+no secrets here

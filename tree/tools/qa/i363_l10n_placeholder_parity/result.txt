@@ -1,0 +1,67 @@
+I-363 placeholder parity — result 2026-12-28 EET (Muse 11)
+
+test_broken_json_rejected (test_placeholder_parity.ParityTests.test_broken_json_rejected) ... ok
+test_clean_locale_passes (test_placeholder_parity.ParityTests.test_clean_locale_passes) ... ok
+test_cli_exit_codes (test_placeholder_parity.ParityTests.test_cli_exit_codes) ... ok
+test_duplicate_key_in_reference_rejected (test_placeholder_parity.ParityTests.test_duplicate_key_in_reference_rejected) ... ok
+test_duplicate_key_in_target_rejected (test_placeholder_parity.ParityTests.test_duplicate_key_in_target_rejected) ... ok
+test_escaped_braces_are_literals (test_placeholder_parity.ParityTests.test_escaped_braces_are_literals) ... ok
+test_extra_placeholder (test_placeholder_parity.ParityTests.test_extra_placeholder) ... ok
+test_malformed_braces_reported (test_placeholder_parity.ParityTests.test_malformed_braces_reported) ... ok
+test_missing_and_extra_key (test_placeholder_parity.ParityTests.test_missing_and_extra_key) ... ok
+test_missing_file_rejected (test_placeholder_parity.ParityTests.test_missing_file_rejected) ... ok
+test_missing_placeholder (test_placeholder_parity.ParityTests.test_missing_placeholder) ... ok
+test_multiple_targets_one_bad_fails_closed (test_placeholder_parity.ParityTests.test_multiple_targets_one_bad_fails_closed) ... ok
+test_nested_missing_placeholder_path (test_placeholder_parity.ParityTests.test_nested_missing_placeholder_path) ... ok
+test_repeated_placeholder_count_matters (test_placeholder_parity.ParityTests.test_repeated_placeholder_count_matters) ... ok
+test_top_level_array_rejected (test_placeholder_parity.ParityTests.test_top_level_array_rejected) ... ok
+test_type_mismatch_reported (test_placeholder_parity.ParityTests.test_type_mismatch_reported) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.110s
+
+OK
+
+$ python3 placeholder_parity.py samples/reference_en.json samples/clean_ar.json
+{
+  "files_checked": 1,
+  "issue_count": 0,
+  "issues": [],
+  "ok": true,
+  "reference": "samples/reference_en.json",
+  "reference_keys": 3
+}
+exit=0
+
+$ python3 placeholder_parity.py samples/reference_en.json samples/broken_ar.json
+{
+  "files_checked": 1,
+  "issue_count": 3,
+  "issues": [
+    {
+      "file": "samples/broken_ar.json",
+      "kind": "missing_placeholder",
+      "path": "greeting",
+      "placeholder": "name",
+      "reference_count": 1,
+      "target_count": 0
+    },
+    {
+      "file": "samples/broken_ar.json",
+      "kind": "extra_placeholder",
+      "path": "inbox",
+      "placeholder": "extra",
+      "reference_count": 0,
+      "target_count": 1
+    },
+    {
+      "file": "samples/broken_ar.json",
+      "kind": "extra_key",
+      "path": "surprise"
+    }
+  ],
+  "ok": false,
+  "reference": "samples/reference_en.json",
+  "reference_keys": 3
+}
+exit=1

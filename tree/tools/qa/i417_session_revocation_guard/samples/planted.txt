@@ -1,0 +1,4 @@
+Session revocation: a revoked session is accepted during grace.
+Revoking one device revokes all other devices.
+session_token = "planted-literal-token"
+If the revocation service unavailable, allow the session.

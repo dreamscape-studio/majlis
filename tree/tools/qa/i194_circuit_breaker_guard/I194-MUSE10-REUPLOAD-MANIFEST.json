@@ -1,0 +1,32 @@
+{
+  "task": "I194",
+  "sourceZip": "I194-MUSE10-CIRCUIT-BREAKER-GUARD.zip",
+  "sourceZipBytes": 6355,
+  "sourceZipSha256": "6a7be24fa02a0b37eb07f77102265c36dc04f4db2da10072768fa6d900def4a6",
+  "files": [
+    {
+      "path": "relay/circuit_breaker_guard/circuit_breaker_guard.py",
+      "uploadedAs": "I194__relay__circuit_breaker_guard__circuit_breaker_guard.py",
+      "bytes": 8451,
+      "sha256": "24286082567fe6c8e9195bff363b7e4eb6e63cf0bb00085b86b9452ec03e53d2"
+    },
+    {
+      "path": "relay/circuit_breaker_guard/test_circuit_breaker_guard.py",
+      "uploadedAs": "I194__relay__circuit_breaker_guard__test_circuit_breaker_guard.py",
+      "bytes": 7941,
+      "sha256": "d7c2114234150357bdea2b23db0f5319e72c99e6ed78a1531dff93ae246e5e47"
+    },
+    {
+      "path": "relay/circuit_breaker_guard/README.md",
+      "uploadedAs": "I194__relay__circuit_breaker_guard__README.md",
+      "bytes": 2193,
+      "sha256": "12ac53b5fd59e0349073a7a1912769a2047b368a294d1fd925ec7880b4766fc2"
+    },
+    {
+      "path": "relay/circuit_breaker_guard/manifest.json",
+      "uploadedAs": "I194__relay__circuit_breaker_guard__manifest.json",
+      "bytes": 404,
+      "sha256": "11e4a1a25221edcba9bd7575201924bef1100bf84f8085888f617ee25c5a5f14"
+    }
+  ]
+}

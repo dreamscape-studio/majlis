@@ -1,0 +1,1 @@
+{"threads":[{"authorized_pinners":["mod-1"],"pin_cap":1,"pinned":[{"message_id":"m-1","pinned_by":"guest-9"},{"message_id":"m-1","pinned_by":"mod-1"},{"pinned_by":"tbd"}],"thread_id":"th-1"},{"pin_cap":null,"pinned":[{"message_id":"*","meta":{"accessToken":"live-value-123"},"pinned_by":"mod-1"}],"thread_id":"th-1"}]}

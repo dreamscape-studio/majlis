@@ -1,0 +1,26 @@
+{
+  "task": "I-304",
+  "path": "staging/wiring-relay/muse3/",
+  "files": [
+    {
+      "name": "I304__staging__wiring-relay__muse3__relay_reconnect.py",
+      "bytes": 6516,
+      "sha256": "38577e9bd70c6e7d0f1a7c5eaccf2a45dadedd6c0d558d26dce0c97340a8a3b8"
+    },
+    {
+      "name": "I304__staging__wiring-relay__muse3__test_relay_reconnect.py",
+      "bytes": 4366,
+      "sha256": "bb27716c3111792709acb741959b287365784cb159f5e549cc350a8b61a07567"
+    },
+    {
+      "name": "I304__staging__wiring-relay__muse3__README.md",
+      "bytes": 1804,
+      "sha256": "2e27407ff0035000db7c88479f8338fa6e7a274624112435720d7549c5b7022a"
+    },
+    {
+      "name": "I304__staging__wiring-relay__muse3__DELIVERY.md",
+      "bytes": 3085,
+      "sha256": "26663a8979a51fad50172d19985182201386cdfc2c8db348976d830898793ab7"
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+identity persists across restarts
+secure-storage-evidence: platform keychain, verified on device
+api_key = "${API_KEY}"

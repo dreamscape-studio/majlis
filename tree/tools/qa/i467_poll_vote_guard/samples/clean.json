@@ -1,0 +1,1 @@
+{"allow_vote_change": false, "closes_at": "2026-12-21T00:00:00+02:00", "declared_counts": {"no": 1, "yes": 1}, "declared_total": 2, "options": ["yes", "no"], "poll_id": "poll-1", "votes": [{"option_id": "yes", "voted_at": "2026-12-20T10:00:00+02:00", "voter_id": "u1"}, {"option_id": "no", "voted_at": "2026-12-20T11:00:00+02:00", "voter_id": "u2"}]}

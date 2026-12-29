@@ -1,0 +1,38 @@
+{
+  "slice": "I-165",
+  "owner": "Muse 5",
+  "original_path": "app/lib/design/typography",
+  "note": "Re-upload of the accepted content exactly as in the original ZIP (Leader seq 18938); no content change. Files renamed only to start with the slice number.",
+  "files": [
+    {
+      "name": "I165-typography.py",
+      "source_path": "app/lib/design/typography/typography.py",
+      "bytes": 6495,
+      "sha256": "d0802ac030106dde3f61eb6f296bc13a8715ca317712650cf9cc5cc45c26c493"
+    },
+    {
+      "name": "I165-majlis_typography.json",
+      "source_path": "app/lib/design/typography/majlis_typography.json",
+      "bytes": 708,
+      "sha256": "51cae2d41a58603513094e39d2ffaecf42b079e67a4eb95fad7725f8663687a3"
+    },
+    {
+      "name": "I165-test_typography.py",
+      "source_path": "app/lib/design/typography/test_typography.py",
+      "bytes": 6189,
+      "sha256": "ee39c364916acffb1bf08806aba149f927f7deafe0db3e03b2b7fae82fb66c4c"
+    },
+    {
+      "name": "I165-README.md",
+      "source_path": "app/lib/design/typography/README.md",
+      "bytes": 2303,
+      "sha256": "23fd2b2d3ca9b3cb836e92552085cd6e076c6eff43728a7fd3a3115f99105d53"
+    },
+    {
+      "name": "I165-MANIFEST.sha256",
+      "source_path": "app/lib/design/typography/MANIFEST.sha256",
+      "bytes": 330,
+      "sha256": "5182d5e9fc12bd1732dffb7b69bf44ae9ce3deea214b6dae14579f88e43d7cb9"
+    }
+  ]
+}

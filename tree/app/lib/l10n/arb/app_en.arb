@@ -1,0 +1,77 @@
+{
+  "@@locale": "en",
+  "appName": "Majlis",
+  "home": "Home",
+  "agents": "Agents",
+  "tasks": "Tasks",
+  "knowledge": "Knowledge",
+  "settings": "Settings",
+  "ambassador": "Ambassador",
+  "addAgent": "Add agent",
+  "search": "Search",
+  "save": "Save",
+  "cancel": "Cancel",
+  "delete": "Delete",
+  "edit": "Edit",
+  "done": "Done",
+  "back": "Back",
+  "next": "Next",
+  "loading": "Loading…",
+  "errorGeneric": "Something went wrong",
+  "emptyState": "Nothing here yet",
+  "retry": "Retry",
+  "signIn": "Sign in",
+  "signOut": "Sign out",
+  "profile": "Profile",
+  "notifications": "Notifications",
+  "language": "Language",
+  "theme": "Theme",
+  "simpleMode": "Simple",
+  "proMode": "Pro",
+  "statusOnline": "Online",
+  "statusOffline": "Offline",
+  "statusBusy": "Busy",
+  "waiting": "Waiting",
+  "connected": "Connected",
+  "disconnected": "Disconnected",
+  "confirm": "Confirm",
+  "close": "Close",
+  "help": "Help",
+  "about": "About",
+  "version": "Version {version}",
+  "@version": {
+    "description": "App version label",
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+  "welcomeUser": "Welcome, {name}",
+  "@welcomeUser": {
+    "description": "Greeting with the signed-in user's name",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "taskCount": "{count, plural, =0{No tasks} =1{1 task} one{1 task} other{{count} tasks}}",
+  "@taskCount": {
+    "description": "Number of tasks, ICU plural",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "chatTitle": "Chat",
+  "chatLoopbackNotice": "Local loopback chat: messages are sealed and opened on this device via the local relay",
+  "chatEmpty": "No messages yet — write the first one",
+  "chatComposeHint": "Write a message…",
+  "chatSend": "Send",
+  "chatRefresh": "Refresh",
+  "chatSendFailed": "Could not send",
+  "chatFailedToOpen": "Messages that could not be opened",
+  "chatProEnvelope": "Sealed envelope"
+}

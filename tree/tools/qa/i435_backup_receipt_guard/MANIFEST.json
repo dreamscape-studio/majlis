@@ -1,0 +1,26 @@
+{
+  "task": "I-435",
+  "path": "tools/qa/i435_backup_receipt_guard/",
+  "files": {
+    "tools/qa/i435_backup_receipt_guard/backup_receipt_guard.py": {
+      "bytes": 4180,
+      "sha256": "788dd95e743c49721848ca19c06111c8401594d82a4a4f7baf12bf5252b19664"
+    },
+    "tools/qa/i435_backup_receipt_guard/test_backup_receipt_guard.py": {
+      "bytes": 3135,
+      "sha256": "3cc30f421dfcb2af1612ceced76655bfeb480284de08d1c2ccd5f9d1d5e0e0fb"
+    },
+    "tools/qa/i435_backup_receipt_guard/README.md": {
+      "bytes": 713,
+      "sha256": "f61e712e884f18808ddefba5691930054b4eebd6c52585f2a428c44ab43b4c29"
+    },
+    "tools/qa/i435_backup_receipt_guard/samples/clean.json": {
+      "bytes": 260,
+      "sha256": "f8fd8250f09af2bb93b98b64912be8b4ac4e82f693b362e8f2e63bea134e1a40"
+    },
+    "tools/qa/i435_backup_receipt_guard/samples/planted.json": {
+      "bytes": 145,
+      "sha256": "48476dcd869d48884aea8aa2781aaa6db86bc06fd7b55fddbd213abbe3b0a24b"
+    }
+  }
+}

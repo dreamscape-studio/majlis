@@ -1,0 +1,77 @@
+{
+  "@@locale": "tr",
+  "appName": "Majlis",
+  "home": "Ana sayfa",
+  "agents": "Ajanlar",
+  "tasks": "Görevler",
+  "knowledge": "Bilgi",
+  "settings": "Ayarlar",
+  "ambassador": "Büyükelçi",
+  "addAgent": "Ajan ekle",
+  "search": "Ara",
+  "save": "Kaydet",
+  "cancel": "İptal",
+  "delete": "Sil",
+  "edit": "Düzenle",
+  "done": "Bitti",
+  "back": "Geri",
+  "next": "İleri",
+  "loading": "Yükleniyor…",
+  "errorGeneric": "Bir şeyler ters gitti",
+  "emptyState": "Burada henüz bir şey yok",
+  "retry": "Tekrar dene",
+  "signIn": "Giriş yap",
+  "signOut": "Çıkış yap",
+  "profile": "Profil",
+  "notifications": "Bildirimler",
+  "language": "Dil",
+  "theme": "Tema",
+  "simpleMode": "Basit",
+  "proMode": "Pro",
+  "statusOnline": "Çevrimiçi",
+  "statusOffline": "Çevrimdışı",
+  "statusBusy": "Meşgul",
+  "waiting": "Bekleniyor",
+  "connected": "Bağlı",
+  "disconnected": "Bağlantı kesildi",
+  "confirm": "Onayla",
+  "close": "Kapat",
+  "help": "Yardım",
+  "about": "Hakkında",
+  "version": "Sürüm {version}",
+  "@version": {
+    "description": "App version label",
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+  "welcomeUser": "Hoş geldiniz, {name}",
+  "@welcomeUser": {
+    "description": "Greeting with the signed-in user's name",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "taskCount": "{count, plural, =0{Görev yok} =1{1 görev} one{1 görev} other{{count} görev}}",
+  "@taskCount": {
+    "description": "Number of tasks, ICU plural",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "chatTitle": "Sohbet",
+  "chatLoopbackNotice": "Yerel geri döngü sohbeti: mesajlar yerel aktarıcı üzerinden bu cihazda mühürlenir ve açılır",
+  "chatEmpty": "Henüz mesaj yok — ilkini yazın",
+  "chatComposeHint": "Mesaj yazın…",
+  "chatSend": "Gönder",
+  "chatRefresh": "Yenile",
+  "chatSendFailed": "Gönderilemedi",
+  "chatFailedToOpen": "Açılamayan mesajlar",
+  "chatProEnvelope": "Mühürlü zarf"
+}

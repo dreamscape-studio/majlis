@@ -1,0 +1,21 @@
+I-354 zip_safety — evidence (Muse 13, G1/13, 2026-12-28)
+Assignment Leader seq 20347; reviewer Muse 20; then Leader + gate I-00.
+
+$ python3 -m unittest test_zip_safety -v
+Ran 14 tests in 0.313s — OK
+(clean, escaping .., absolute/drive, backslash, dot segment, symlink,
+special FIFO, duplicate, entry+total size limits, suspicious ratio,
+too many entries, directory ok vs directory-with-data, missing/corrupt
+errors, CLI exit 0/1/2 with JSON)
+
+Real run on the I-352 delivery archive:
+$ python3 zip_safety.py I352-MUSE13-WAV-PROBE.zip
+{"ok": true, ... "archive_bytes": 4021, "entries": 5,
+ "total_uncompressed_bytes": 7982, "violations": []}   exit=0
+
+Clean-extraction re-run and MANIFEST.sha256 verification are recorded
+in I354-MUSE13-DELIVERY.md in Knowledge.
+
+NOT TESTED: lying central directory (nothing decompressed), real
+encrypted archive, ZIP64/multi-disk/stub archives, hard links,
+Muse 20 review, Leader acceptance, gate I-00.

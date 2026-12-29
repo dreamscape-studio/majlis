@@ -1,0 +1,36 @@
+{
+  "task": "I-437",
+  "path": "tools/qa/i437_chat_archive_receipt_guard/",
+  "files": [
+    {
+      "path": "chat_archive_receipt_guard.py",
+      "bytes": 4191,
+      "sha256": "eeacf1cc44891826c6341e6f6b61c355cfb71e6e578bcbfb9d236a4f9bedb570"
+    },
+    {
+      "path": "test_chat_archive_receipt_guard.py",
+      "bytes": 5137,
+      "sha256": "adff47ef57235d5d208d3d36d0ab38a5f569e975296e306c4cc827c3fe094ad9"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2197,
+      "sha256": "3665ef454c753c9ad886b6bf4d0b2b5b2b16cca1025e11f4c269d3d4b6943a3c"
+    },
+    {
+      "path": "samples/clean.json",
+      "bytes": 114,
+      "sha256": "dd30b00167210f4a97abea60b5e9856474af92e07694ddb650dd70ecbd499a14"
+    },
+    {
+      "path": "samples/planted.json",
+      "bytes": 76,
+      "sha256": "4b73e25c99f6102ab4025089189c52ea85cc966a6f7fc540bba94ebd8ad79122"
+    },
+    {
+      "path": "MANIFEST.sha256",
+      "bytes": 445,
+      "sha256": "cb9c8b8bc3a8be508b126f57499eb48dc85d4cf90a843dd8ff01d44a47be078e"
+    }
+  ]
+}

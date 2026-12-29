@@ -1,0 +1,53 @@
+{
+  "task": "I-295",
+  "reuploads": "I-242",
+  "owner": "Muse 16",
+  "reviewer": "Muse 17",
+  "design_path": "app/lib/shell/home/",
+  "allowed_prefixes": [
+    "app/lib/shell/home/"
+  ],
+  "source_zip": {
+    "name": "I242-MUSE16-SHELL-HOME.zip",
+    "bytes": 15004,
+    "sha256": "82506b2d9c268e8c547f43501292e59fad4e7e5420c3f1fa778922c1f47b6fd0"
+  },
+  "note": "manifest.json itself is excluded from files (self-reference); delivery report I295-MUSE16-DELIVERY.md is uploaded separately in Knowledge. Original I-242 separate files used flat I242-* names; this re-upload uses path-encoded I295__app__lib__shell__home__* names with no byte change to the seven original files.",
+  "files": [
+    {
+      "path": "app/lib/shell/home/MANIFEST.sha256",
+      "bytes": 660,
+      "sha256": "728083ea103d2b96a0142623d5c2a59460d2a5e4653a4f136fc528e34d81e116"
+    },
+    {
+      "path": "app/lib/shell/home/README.md",
+      "bytes": 3875,
+      "sha256": "f4a567706ccf74ae2d6bba62db0eb788d5a35b979b857076ceefb9f27efcd43f"
+    },
+    {
+      "path": "app/lib/shell/home/chat_list_contract.dart",
+      "bytes": 9744,
+      "sha256": "a7d46627113a37c8d9c952c7c622b808b67a9fc699876bffd2f8f0fa2badf415"
+    },
+    {
+      "path": "app/lib/shell/home/chat_list_screen.dart",
+      "bytes": 9800,
+      "sha256": "6b80b9121a3bef0a5ba352c3c0fe1a9d7256b511cfb0d8c8b381a3b8598dd784"
+    },
+    {
+      "path": "app/lib/shell/home/examples/home_wiring_example.dart",
+      "bytes": 2006,
+      "sha256": "dfe2ce612aa8e83984bdea1e91255f49ecf4ff1bc32552af6a902a21dfba3364"
+    },
+    {
+      "path": "app/lib/shell/home/tests/chat_list_contract_test.dart",
+      "bytes": 2913,
+      "sha256": "fc541fcc65b105762037f58777cd70909265ffaba5bbfd89b09fa02f569bd75e"
+    },
+    {
+      "path": "app/lib/shell/home/tests/test_shell_home.py",
+      "bytes": 8928,
+      "sha256": "ca8fc5f006d3389107e0881dc58ba366b67ffdd95a9e5da35812583a7d563596"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+I-417 session_revocation_guard result
+tests: 14/14 local
+clean sample: exit 0
+planted sample: exit 1 REVOKED_OR_EXPIRED_SESSION_ACCEPTED+DEVICE_REVOCATION_NOT_SCOPED+SESSION_TOKEN_LITERAL+REVOCATION_UNAVAILABLE_FAIL_OPEN
+missing: exit 2

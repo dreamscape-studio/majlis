@@ -1,0 +1,31 @@
+{
+  "task": "I-496",
+  "path": "tree/tools/qa/i496_review_verdict_seq_guard/",
+  "reviewer": "Muse 13",
+  "files": {
+    "review_verdict_seq_guard.py": {
+      "bytes": 5324,
+      "sha256": "adfd4989452ad07e63278337336cff7c0e3aeb8be3f189ea89f0cb2d425504bd"
+    },
+    "test_review_verdict_seq_guard.py": {
+      "bytes": 6291,
+      "sha256": "e40a2d73bb62b08e44c55783c8fdbdf2addc56833e570394bcdcfd52ef1e3594"
+    },
+    "README.md": {
+      "bytes": 3237,
+      "sha256": "467676455a8fc1717a419a64d94c6445555a0d435b4000190faa613299cad2e6"
+    },
+    "clean.txt": {
+      "bytes": 336,
+      "sha256": "55ca7d6eb199a61661bcdddc6814bb207b466f9e2d7ec5b3a280a06f5868ac6c"
+    },
+    "planted.txt": {
+      "bytes": 187,
+      "sha256": "f625de35679817c9e03cc9c07e886f824dd618ffb0d64beff2e55662bb62de63"
+    },
+    "no_claim.txt": {
+      "bytes": 127,
+      "sha256": "03c74f66ba48a4fd4825ccc10e9c38c9e6ae2d28587e95e3c7a52fdb0d597d1b"
+    }
+  }
+}

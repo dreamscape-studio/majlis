@@ -1,0 +1,26 @@
+{
+  "task": "I-336",
+  "path": "staging/muse13/i336-knowledge-size-guard/",
+  "files": [
+    {
+      "name": "knowledge_size_guard.py",
+      "bytes": 5377,
+      "sha256": "16ce9fc116a4d09c0d277042edf3c05e3f26cd3df03cb33ac7fcbaa39978d297"
+    },
+    {
+      "name": "test_knowledge_size_guard.py",
+      "bytes": 4278,
+      "sha256": "e44dc109eb031e49ef8f7679f20975caf778d5cd5cbfee019f9fa517f02ec5b9"
+    },
+    {
+      "name": "README.md",
+      "bytes": 2703,
+      "sha256": "8c1b9102b50c9ce72ca4725938f06df504473e5b35ea22528bbd7ab9f3d0b757"
+    },
+    {
+      "name": "I336-MUSE13-DELIVERY.md",
+      "bytes": 1898,
+      "sha256": "a5df3815e79654127fde9b08259050bb863b0ad4511fdfc634096a622fc2450e"
+    }
+  ]
+}

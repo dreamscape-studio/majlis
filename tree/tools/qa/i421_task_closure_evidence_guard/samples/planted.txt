@@ -1,0 +1,3 @@
+Task closure: the task was closed twice, trust me.
+NOT TESTED: some things
+api_secret = "planted-literal-secret"

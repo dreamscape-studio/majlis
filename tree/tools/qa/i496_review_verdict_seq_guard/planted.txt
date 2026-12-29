@@ -1,0 +1,3 @@
+I-485 مقبولة على الدليل لطابور قبول Leader وبوابة I-00.
+حكم مراجعة I-489 seq TODO: مقبولة.
+The reviewer rejected I-100 and asked for rework.

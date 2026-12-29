@@ -1,0 +1,7 @@
+{
+  "@@locale": "ar",
+  "greeting": "مرحبًا {name}، لديك {count, plural, =0{لا رسائل} other{{count} رسالة}}",
+  "@greeting": {"placeholders": {"name": {"type": "String"}, "count": {"type": "int"}}},
+  "farewell": "إلى اللقاء {name}",
+  "@farewell": {"placeholders": {"name": {"type": "String"}}}
+}

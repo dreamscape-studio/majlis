@@ -1,0 +1,6 @@
+{
+  "@@locale": "en",
+  "greeting": "Hello {name}, you have {count} messages",
+  "@greeting": {"placeholders": {"name": {"type": "String"}, "count": {"type": "int"}}},
+  "farewell": "Goodbye {name}"
+}

@@ -1,0 +1,1 @@
+{"apiKey": "live-value-123456", "authorized_pinners": ["admin1"], "cap": 2, "conversation_id": "conv-1", "declared_count": 9, "pinned": [{"message_id": "msg-1", "pinned_by": "admin1"}, {"deleted": true, "message_id": "msg-1", "pinned_by": "member9"}, {"message_id": "*"}, {"message_id": "msg-4", "pinned_by": "admin1"}], "timestamp": "2026-12-20T02:00:00+02:00"}

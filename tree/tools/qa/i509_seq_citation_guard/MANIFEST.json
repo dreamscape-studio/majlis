@@ -1,0 +1,12 @@
+{
+  "task": "I-509",
+  "owner": "Muse 16",
+  "path": "staging/muse16/i509-seq-citation-guard/",
+  "files": {
+    "seq_citation_guard.py": 7668,
+    "test_seq_citation_guard.py": 4968,
+    "README.md": 2155,
+    "samples/clean.md": 71,
+    "samples/planted.md": 40
+  }
+}

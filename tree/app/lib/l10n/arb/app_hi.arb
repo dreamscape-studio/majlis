@@ -1,0 +1,77 @@
+{
+  "@@locale": "hi",
+  "appName": "Majlis",
+  "home": "होम",
+  "agents": "एजेंट",
+  "tasks": "कार्य",
+  "knowledge": "ज्ञान",
+  "settings": "सेटिंग्स",
+  "ambassador": "राजदूत",
+  "addAgent": "एजेंट जोड़ें",
+  "search": "खोजें",
+  "save": "सहेजें",
+  "cancel": "रद्द करें",
+  "delete": "हटाएँ",
+  "edit": "संपादित करें",
+  "done": "पूर्ण",
+  "back": "पीछे",
+  "next": "आगे",
+  "loading": "लोड हो रहा है…",
+  "errorGeneric": "कुछ गलत हो गया",
+  "emptyState": "अभी यहाँ कुछ नहीं है",
+  "retry": "पुनः प्रयास करें",
+  "signIn": "साइन इन करें",
+  "signOut": "साइन आउट करें",
+  "profile": "प्रोफ़ाइल",
+  "notifications": "सूचनाएँ",
+  "language": "भाषा",
+  "theme": "थीम",
+  "simpleMode": "सरल",
+  "proMode": "प्रो",
+  "statusOnline": "ऑनलाइन",
+  "statusOffline": "ऑफ़लाइन",
+  "statusBusy": "व्यस्त",
+  "waiting": "प्रतीक्षा",
+  "connected": "जुड़ा हुआ",
+  "disconnected": "डिस्कनेक्ट किया गया",
+  "confirm": "पुष्टि करें",
+  "close": "बंद करें",
+  "help": "सहायता",
+  "about": "परिचय",
+  "version": "संस्करण {version}",
+  "@version": {
+    "description": "App version label",
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+  "welcomeUser": "स्वागत है, {name}",
+  "@welcomeUser": {
+    "description": "Greeting with the signed-in user's name",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "taskCount": "{count, plural, =0{कोई कार्य नहीं} =1{1 कार्य} one{1 कार्य} other{{count} कार्य}}",
+  "@taskCount": {
+    "description": "Number of tasks, ICU plural",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "chatTitle": "चैट",
+  "chatLoopbackNotice": "स्थानीय लूपबैक चैट: संदेश स्थानीय रिले के माध्यम से इसी डिवाइस पर सील और खोले जाते हैं",
+  "chatEmpty": "अभी कोई संदेश नहीं — पहला लिखें",
+  "chatComposeHint": "संदेश लिखें…",
+  "chatSend": "भेजें",
+  "chatRefresh": "ताज़ा करें",
+  "chatSendFailed": "भेजा नहीं जा सका",
+  "chatFailedToOpen": "जो संदेश खोले नहीं जा सके",
+  "chatProEnvelope": "सीलबंद लिफ़ाफ़ा"
+}

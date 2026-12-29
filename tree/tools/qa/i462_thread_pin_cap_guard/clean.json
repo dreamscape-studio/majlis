@@ -1,0 +1,1 @@
+{"threads":[{"authorized_pinners":["mod-1","owner-1"],"pin_cap":2,"pinned":[{"message_id":"m-1","pinned_by":"mod-1"},{"message_id":"m-2","pinned_by":"owner-1"}],"thread_id":"th-1"},{"authorized_pinners":["mod-2"],"pin_cap":5,"pinned":[],"thread_id":"th-2"}]}

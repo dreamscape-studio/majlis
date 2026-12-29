@@ -1,0 +1,22 @@
+{
+  "conversation_export_redaction_guard.py": {
+    "bytes": 3827,
+    "sha256": "09c84632ee4a6c2786946b4e670fa6729a2d56708916f9526d3ac501f0396b39"
+  },
+  "test_conversation_export_redaction_guard.py": {
+    "bytes": 4043,
+    "sha256": "f7a774a56df64db26cf1e9e51882ebc54a10b80b11f3d9acf2f7b32c4537f895"
+  },
+  "README.md": {
+    "bytes": 1211,
+    "sha256": "d995d7498fc37c3d76d56595772b05460bf781d15b706bb82b9d7bf43cbd1029"
+  },
+  "samples_clean.json": {
+    "bytes": 478,
+    "sha256": "bd0ed07b2bebfd72b205f40b8e5011ef82775085d2cd4ce82ff247f997734027"
+  },
+  "samples_planted.json": {
+    "bytes": 939,
+    "sha256": "4c5a921b0f12b696016129e1440c5d99171c4eb2ba4d47fbbb8719d47547e70d"
+  }
+}

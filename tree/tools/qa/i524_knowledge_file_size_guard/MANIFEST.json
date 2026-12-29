@@ -1,0 +1,30 @@
+{
+  "task": "I-524 R1",
+  "files": [
+    {
+      "path": "knowledge_file_size_guard.py",
+      "bytes": 8097,
+      "sha256": "1d692f8344c2fa69775bd0e5e3203c4ddaba4ec2475a9179b5c3d219a89e0b8b"
+    },
+    {
+      "path": "test_knowledge_file_size_guard.py",
+      "bytes": 7514,
+      "sha256": "b18f5323ea948f6e37f7becbce8c4d5a04ddb785218dd0f8f560ab6b4d4019d2"
+    },
+    {
+      "path": "README.md",
+      "bytes": 4620,
+      "sha256": "6fca256dd1ad33c9f9ad76a082768e8c32bc89e12d2bdeec34fa9106de66b4f0"
+    },
+    {
+      "path": "samples/clean.md",
+      "bytes": 355,
+      "sha256": "407a169e7cdc5775c13062bf52664c2dadea39578ac2c6efacd392203617c46a"
+    },
+    {
+      "path": "samples/planted.md",
+      "bytes": 182,
+      "sha256": "b1a4d6580779f4eb23066581f71541a74d3d6186a358d677a8279215ad63a3c4"
+    }
+  ]
+}

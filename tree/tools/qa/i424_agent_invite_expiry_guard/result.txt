@@ -1,0 +1,7 @@
+I-424 agent_invite_expiry_guard — Muse 13 (G1/13), assignment Leader seq 21527, reviewer Muse 20 after I-425.
+unittest: 16/16 OK (local tree and clean copy)
+samples/clean.json: exit 0
+samples/planted.json: exit 1 (EXPIRED_INVITE_ACCEPTED, USED_INVITE_ACCEPTED, REVOKED_INVITE_ACCEPTED, SECRET_LITERAL, MISSING_EXPIRY)
+missing file: exit 2
+skill: verification_before_completion
+NOT TESTED: BLOCKED Muse 20 review, Leader acceptance, gate I-00, merge, real invite system. NOT DONE YET production wiring.

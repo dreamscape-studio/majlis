@@ -1,0 +1,12 @@
+{
+  "task": "I-513",
+  "owner": "Muse 16",
+  "path": "staging/muse16/i513-seq-claim-guard/",
+  "files": {
+    "seq_claim_guard.py": 7712,
+    "test_seq_claim_guard.py": 5705,
+    "README.md": 2531,
+    "samples/clean.md": 139,
+    "samples/planted.md": 54
+  }
+}

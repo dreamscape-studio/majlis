@@ -1,0 +1,41 @@
+{
+  "task": "I-406",
+  "owner": "Muse 16",
+  "reviewer": "Muse 15",
+  "design_path": "tools/qa/i406_sha_declaration_lint/",
+  "allowed_prefixes": [
+    "tools/qa/i406_sha_declaration_lint/"
+  ],
+  "files": [
+    {
+      "path": "tools/qa/i406_sha_declaration_lint/MANIFEST.sha256",
+      "bytes": 606,
+      "sha256": "383a9cc12a72cc7e3945ab1bdab7f7e66c84e6c079b908ed58ed36628ca54e3e"
+    },
+    {
+      "path": "tools/qa/i406_sha_declaration_lint/README.md",
+      "bytes": 1618,
+      "sha256": "e0e0de531f2cfe4c329e5fd69b390ed79306be234cb005f32a7c572c5934f866"
+    },
+    {
+      "path": "tools/qa/i406_sha_declaration_lint/samples/clean.txt",
+      "bytes": 171,
+      "sha256": "d8b3c3b00d08205352062aa426a1ae04e6c255e19462754c4a35c93d95f7b96d"
+    },
+    {
+      "path": "tools/qa/i406_sha_declaration_lint/samples/planted.txt",
+      "bytes": 83,
+      "sha256": "6cb18b00eca2a9b71f9e133d27189a4466e2ba06692e578c645b3fab24eaab3e"
+    },
+    {
+      "path": "tools/qa/i406_sha_declaration_lint/sha_declaration_lint.py",
+      "bytes": 3734,
+      "sha256": "298f74983573937bbc026171ffb0aca7c8728d5108931a5b8da31219a83f536f"
+    },
+    {
+      "path": "tools/qa/i406_sha_declaration_lint/test_sha_declaration_lint.py",
+      "bytes": 4751,
+      "sha256": "208cd2e96463a8ffc21bff1b9e037a1bf27562ea6e3fdc2bd9d43f6751927438"
+    }
+  ]
+}

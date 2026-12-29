@@ -1,0 +1,7 @@
+{
+  "@@locale": "en",
+  "appTitle": "Majlis",
+  "greeting": "Hello {name}",
+  "unreadCount": "{count, plural, =0 {No messages} one {One message} other {{count} messages}}",
+  "invite": "{gender, select, female {{name} invited you} male {{name} invited you} other {{name} invited you}}"
+}

@@ -1,0 +1,28 @@
+{
+  "permissions": [
+    {
+      "action": "request",
+      "permission": "microphone",
+      "prior_decision": "none",
+      "purpose": "تسجيل رسالة صوتية يبدأها المستخدم بنفسه",
+      "purpose_ref": "feature:voice-message-record",
+      "scope": "while_in_use"
+    },
+    {
+      "action": "use",
+      "permission": "microphone",
+      "prior_decision": "granted",
+      "purpose": "تشغيل التسجيل الصوتي داخل الجلسة",
+      "purpose_ref": "feature:voice-playback",
+      "scope": "session"
+    },
+    {
+      "action": "none",
+      "permission": "speaker",
+      "prior_decision": "denied_explicit",
+      "purpose": "لا طلب بعد رفض صريح؛ التغيير من إعدادات النظام بيد المستخدم",
+      "purpose_ref": "screen:system-settings",
+      "scope": "once"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "@@locale": "fr",
+  "greeting": "Bonjour {name}, {count, plural, =0{aucun message} other{{count} messages}}",
+  "farewell": "Au revoir {name}"
+}

@@ -1,0 +1,1 @@
+تسليم مزروع: ZIP 100 bytes ثم ZIP size: 200 وبصمة SHA-256 abc123.

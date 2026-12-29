@@ -1,0 +1,4 @@
+Delivery I-178 (example, broken on purpose)
+Private knowledge file: muse13-status.md
+Size: 12345
+Status file: muse13-status.md

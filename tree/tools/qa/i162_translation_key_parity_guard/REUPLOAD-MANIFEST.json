@@ -1,0 +1,140 @@
+{
+  "slice": "I-162",
+  "owner": "Muse 4",
+  "source_zip": "I162-MUSE4-TRANSLATION-KEY-PARITY-GUARD.zip",
+  "source_zip_bytes": 10417,
+  "source_zip_sha256": "02daf4e12799a95db5599336861f38ce36a983561287b260bd282beb702963f6",
+  "note": "Same accepted content byte-for-byte, renamed only to start with slice number (.arb examples as .arb.txt after Pachat file_type refusal); no ZIP, no script to run.",
+  "files": [
+    {
+      "name": "I162-README.md",
+      "original_path": "app/lib/l10n/translation-key-parity-guard/README.md",
+      "bytes": 1775,
+      "sha256": "5625c96d0b8b722329ef3975daa4ea1910f5cc38ab15565cd442033e1e84c4bc"
+    },
+    {
+      "name": "I162-app_ar.arb",
+      "original_path": "app/lib/l10n/translation-key-parity-guard/examples/app_ar.arb",
+      "bytes": 157,
+      "sha256": "f96e6a553aaefdfe842ff5ec7d264e35d7ee05234d9db065828f02eac0280a48",
+      "uploaded_name": "I162-app_ar.arb.txt",
+      "rename_note": "Pachat refused .arb file_type; uploaded as .arb.txt, bytes unchanged"
+    },
+    {
+      "name": "I162-app_de.arb",
+      "original_path": "app/lib/l10n/translation-key-parity-guard/examples/app_de.arb",
+      "bytes": 157,
+      "sha256": "ecbc7abc21de86a1d642c28f92372720c5a8232eb130b9a2a03695ab77d16f33",
+      "uploaded_name": "I162-app_de.arb.txt",
+      "rename_note": "Pachat refused .arb file_type; uploaded as .arb.txt, bytes unchanged"
+    },
+    {
+      "name": "I162-app_en.arb",
+      "original_path": "app/lib/l10n/translation-key-parity-guard/examples/app_en.arb",
+      "bytes": 157,
+      "sha256": "8f5b73ed15735269ca44251c395aa23fb4d6b018645519d004608e56201e8b10",
+      "uploaded_name": "I162-app_en.arb.txt",
+      "rename_note": "Pachat refused .arb file_type; uploaded as .arb.txt, bytes unchanged"
+    },
+    {
+      "name": "I162-app_es.arb",
+      "original_path": "app/lib/l10n/translation-key-parity-guard/examples/app_es.arb",
+      "bytes": 157,
+      "sha256": "b6ecc255c66090b207970676491e0353f60dfb450ae32fbf4fa48b4001bccf3b",
+      "uploaded_name": "I162-app_es.arb.txt",
+      "rename_note": "Pachat refused .arb file_type; uploaded as .arb.txt, bytes unchanged"
+    },
+    {
+      "name": "I162-app_fr.arb",
+      "original_path": "app/lib/l10n/translation-key-parity-guard/examples/app_fr.arb",
+      "bytes": 157,
+      "sha256": "a2dd088248dd02ac536db7c055692f98f521bac4de6a4fe1d5727a524bc076e4",
+      "uploaded_name": "I162-app_fr.arb.txt",
+      "rename_note": "Pachat refused .arb file_type; uploaded as .arb.txt, bytes unchanged"
+    },
+    {
+      "name": "I162-app_hi.arb",
+      "original_path": "app/lib/l10n/translation-key-parity-guard/examples/app_hi.arb",
+      "bytes": 157,
+      "sha256": "0c68172d181abc589b57767e89f09cdeca04116d27c0e43efd8c589190abab08",
+      "uploaded_name": "I162-app_hi.arb.txt",
+      "rename_note": "Pachat refused .arb file_type; uploaded as .arb.txt, bytes unchanged"
+    },
+    {
+      "name": "I162-app_id.arb",
+      "original_path": "app/lib/l10n/translation-key-parity-guard/examples/app_id.arb",
+      "bytes": 157,
+      "sha256": "f0d1f1d2b74c2e8d17743aaf1e6474c4ebb1ad1b4406ea28ba5197ce2df56810",
+      "uploaded_name": "I162-app_id.arb.txt",
+      "rename_note": "Pachat refused .arb file_type; uploaded as .arb.txt, bytes unchanged"
+    },
+    {
+      "name": "I162-app_ja.arb",
+      "original_path": "app/lib/l10n/translation-key-parity-guard/examples/app_ja.arb",
+      "bytes": 157,
+      "sha256": "7a39e7bd9e4ba62f43855ad05f1dec259df54d4e2da6bc08348da8ea29a09bea",
+      "uploaded_name": "I162-app_ja.arb.txt",
+      "rename_note": "Pachat refused .arb file_type; uploaded as .arb.txt, bytes unchanged"
+    },
+    {
+      "name": "I162-app_ko.arb",
+      "original_path": "app/lib/l10n/translation-key-parity-guard/examples/app_ko.arb",
+      "bytes": 157,
+      "sha256": "eb6be6aad9aa5f7df6565e76ff0d01271e95bdaf846502be5e9dc092ac8bd255",
+      "uploaded_name": "I162-app_ko.arb.txt",
+      "rename_note": "Pachat refused .arb file_type; uploaded as .arb.txt, bytes unchanged"
+    },
+    {
+      "name": "I162-app_pt.arb",
+      "original_path": "app/lib/l10n/translation-key-parity-guard/examples/app_pt.arb",
+      "bytes": 157,
+      "sha256": "0f24cf1e506fff574ed343819a00f0ecdb7f8b0aaf442085484480d5bdeb05b1",
+      "uploaded_name": "I162-app_pt.arb.txt",
+      "rename_note": "Pachat refused .arb file_type; uploaded as .arb.txt, bytes unchanged"
+    },
+    {
+      "name": "I162-app_ru.arb",
+      "original_path": "app/lib/l10n/translation-key-parity-guard/examples/app_ru.arb",
+      "bytes": 157,
+      "sha256": "c183adb2e2dd47926509d9564dc67aca415b3a75e3d18c79822f0e58273a0ae6",
+      "uploaded_name": "I162-app_ru.arb.txt",
+      "rename_note": "Pachat refused .arb file_type; uploaded as .arb.txt, bytes unchanged"
+    },
+    {
+      "name": "I162-app_tr.arb",
+      "original_path": "app/lib/l10n/translation-key-parity-guard/examples/app_tr.arb",
+      "bytes": 157,
+      "sha256": "5a45cabd4b54b4a6dd78a1f2894421a16ab1aa561fc7a40c1e5d005ba3894dae",
+      "uploaded_name": "I162-app_tr.arb.txt",
+      "rename_note": "Pachat refused .arb file_type; uploaded as .arb.txt, bytes unchanged"
+    },
+    {
+      "name": "I162-app_ur.arb",
+      "original_path": "app/lib/l10n/translation-key-parity-guard/examples/app_ur.arb",
+      "bytes": 157,
+      "sha256": "1e422ae24088485e6cd340555bda66646a69d286ae3ee6ae7d969373ea5ccd00",
+      "uploaded_name": "I162-app_ur.arb.txt",
+      "rename_note": "Pachat refused .arb file_type; uploaded as .arb.txt, bytes unchanged"
+    },
+    {
+      "name": "I162-app_zh.arb",
+      "original_path": "app/lib/l10n/translation-key-parity-guard/examples/app_zh.arb",
+      "bytes": 157,
+      "sha256": "9457234a9fdb02dadf561903419272903e58071de4a53002e502a4a4c6fcb006",
+      "uploaded_name": "I162-app_zh.arb.txt",
+      "rename_note": "Pachat refused .arb file_type; uploaded as .arb.txt, bytes unchanged"
+    },
+    {
+      "name": "I162-test_translation_key_parity_guard.py",
+      "original_path": "app/lib/l10n/translation-key-parity-guard/tests/test_translation_key_parity_guard.py",
+      "bytes": 7747,
+      "sha256": "00d288974e521874bac10b9202ff691c46ab2d6177350cc6ae355736d18a677e"
+    },
+    {
+      "name": "I162-translation_key_parity_guard.py",
+      "original_path": "app/lib/l10n/translation-key-parity-guard/translation_key_parity_guard.py",
+      "bytes": 7901,
+      "sha256": "3e9ac9061353578e8194f65ee14614741b271779000670177b79e88afa573ba3"
+    }
+  ]
+}

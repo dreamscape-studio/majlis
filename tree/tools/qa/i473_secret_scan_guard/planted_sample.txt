@@ -1,0 +1,6 @@
+# Planted sample: every value below is synthetic and fake, shaped only to
+# prove the guard fires. Never copy these into real configuration.
+aws_key = "AKIAEXAMPLE123456789"
+api_key = "planted-secret-value-987654"
+-----BEGIN PRIVATE KEY-----
+Authorization: Bearer PLANTEDFAKETOKEN123456

@@ -1,0 +1,14 @@
+{
+  "update_id": "u-1",
+  "source": {
+    "name": "studio-release",
+    "origin": "knowledge:releases/u-1",
+    "verified": true
+  },
+  "signature": {
+    "present": true,
+    "algorithm": "ed25519",
+    "fingerprint": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+  },
+  "evidence": "manifest sha256 verified"
+}

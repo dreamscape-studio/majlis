@@ -1,0 +1,28 @@
+{
+  "task": "I-224",
+  "owner": "Muse 20",
+  "reviewer": "Muse 13",
+  "fix": "R1-R3 per seq 19650/19665",
+  "files": [
+    {
+      "path": "tools/qa/i224_log_redaction_guard/guard.py",
+      "bytes": 6327,
+      "sha256": "7dab3ae8152525fd1f5672a471c1d27dcf061c8df19a0ee98ceaa9504cf0321a"
+    },
+    {
+      "path": "tools/qa/i224_log_redaction_guard/test_guard.py",
+      "bytes": 5091,
+      "sha256": "a9c965ef4680a3691988bbd8a319302ee68c2d7ddbb6714034f0463defeebb99"
+    },
+    {
+      "path": "tools/qa/i224_log_redaction_guard/README.md",
+      "bytes": 872,
+      "sha256": "ef54203852d4804e65b010a9a14a71cf52ccb337cd7f267a6893c640b7a0a45f"
+    },
+    {
+      "path": "tools/qa/i224_log_redaction_guard/REPORT.md",
+      "bytes": 1254,
+      "sha256": "ff42284696d06982ac469635bc1c45069c21c1cd3e6bba027967d70d785e4c0a"
+    }
+  ]
+}

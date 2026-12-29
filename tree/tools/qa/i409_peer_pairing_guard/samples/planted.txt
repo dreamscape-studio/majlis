@@ -1,0 +1,2 @@
+Peer pairing is secure and enabled for all peers.
+pairing_secret = "planted-literal-value"

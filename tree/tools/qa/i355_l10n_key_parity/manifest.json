@@ -1,0 +1,47 @@
+{
+  "task": "I-355",
+  "owner": "Muse 16",
+  "reviewer": "Muse 11",
+  "design_path": "tools/qa/i355_l10n_key_parity/",
+  "allowed_prefixes": [
+    "tools/qa/i355_l10n_key_parity/"
+  ],
+  "files": [
+    {
+      "path": "tools/qa/i355_l10n_key_parity/MANIFEST.sha256",
+      "bytes": 504,
+      "sha256": "1c594d266b658aa94f103326b6a0455b8ccf085cee0a3b9e14106cb8478e793b"
+    },
+    {
+      "path": "tools/qa/i355_l10n_key_parity/README.md",
+      "bytes": 1383,
+      "sha256": "f671bb8eb2256b63663e5b8bfc9721e936170d6e6271b6b2640b06d65d61716c"
+    },
+    {
+      "path": "tools/qa/i355_l10n_key_parity/examples/ar.json",
+      "bytes": 46,
+      "sha256": "15f321c7dbc0fc98e3dced8d45cef3fcdc94ff2c6989d9227615e2474b52064f"
+    },
+    {
+      "path": "tools/qa/i355_l10n_key_parity/examples/broken.json",
+      "bytes": 32,
+      "sha256": "cf2bcc679810203a84aa8666515d8419c2b6a4122f817f3e33d71ad2211c91f1"
+    },
+    {
+      "path": "tools/qa/i355_l10n_key_parity/examples/en.json",
+      "bytes": 36,
+      "sha256": "8d143624b187c899f616fdc1c68fe5b93a8629a29dff1fa8f485720495bda569"
+    },
+    {
+      "path": "tools/qa/i355_l10n_key_parity/l10n_key_parity.py",
+      "bytes": 4653,
+      "sha256": "b52a8e90d67101589e0e3fbf3a5a26a05dd69d866ace5f7df1cd390b54651e82"
+    },
+    {
+      "path": "tools/qa/i355_l10n_key_parity/test_l10n_key_parity.py",
+      "bytes": 5403,
+      "sha256": "324119a62bec34baca0e91493250f1f7b953498a1d871f9549e66c017269e4c5"
+    }
+  ],
+  "note": "manifest.json excludes itself (self-reference); delivery report uploaded separately."
+}

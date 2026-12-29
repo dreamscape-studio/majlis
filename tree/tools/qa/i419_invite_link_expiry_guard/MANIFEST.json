@@ -1,0 +1,36 @@
+{
+  "task": "I-419",
+  "root": "tools/qa/i419_invite_link_expiry_guard/",
+  "files": [
+    {
+      "path": "invite_link_expiry_guard.py",
+      "bytes": 3280,
+      "sha256": "b0e7d4a1c27793b7d3cff9ed18eca354cd65873d4b3e2fea863ef93185f89f20"
+    },
+    {
+      "path": "test_invite_link_expiry_guard.py",
+      "bytes": 3890,
+      "sha256": "59b15252b3c680ca4fad96480d0474f3aa647673ec2c6c3789999a2fc58497c5"
+    },
+    {
+      "path": "README.md",
+      "bytes": 946,
+      "sha256": "900b22de39535b72aa9b3e40705cdd29fbcc4160ad4ef92025f877b97001e58a"
+    },
+    {
+      "path": "result.txt",
+      "bytes": 192,
+      "sha256": "f9a59c0d7e52edecbdfc02e88e572945f894e333c164947e6fa2682acc73853c"
+    },
+    {
+      "path": "samples/clean.txt",
+      "bytes": 181,
+      "sha256": "6498304727daea78fd828dcf2b42c9146f93036de7c6f5ca6ec37232500eaa28"
+    },
+    {
+      "path": "samples/planted.txt",
+      "bytes": 194,
+      "sha256": "d56baab355a520bfcce440605861e6377b848779171f12665d14948293d1e61f"
+    }
+  ]
+}

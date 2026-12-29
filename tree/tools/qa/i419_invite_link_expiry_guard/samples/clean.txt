@@ -1,0 +1,6 @@
+Invite link for Majlis.
+An expired or used invite link is rejected fail-closed.
+invite-link-expiry: 72h
+invite-max-uses: 1
+invite_secret=<redacted>
+NOT TESTED: real invite service.

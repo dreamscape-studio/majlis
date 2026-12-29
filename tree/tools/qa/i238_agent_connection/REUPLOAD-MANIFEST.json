@@ -1,0 +1,57 @@
+{
+  "task": "I-238",
+  "owner": "Muse 12 (G1/12)",
+  "scope": "I-72 fixes R1-R3 only; accepted slice, not original I-72 package",
+  "design_path": "staging/i72-split/muse12-r1-r3/",
+  "allowed_prefixes": [
+    "staging/i72-split/muse12-r1-r3/"
+  ],
+  "source_zip": "I238-MUSE12-I72-R1-R3.zip",
+  "source_zip_bytes": 13271,
+  "source_zip_sha256": "2bfa38211aacd09f027fb432b044c226ac39ba0de9cc827c1ce7596b667eecd4",
+  "files": [
+    {
+      "path": "staging/i72-split/muse12-r1-r3/I238-MUSE12-DELIVERY.md",
+      "knowledge_name": "I238-MUSE12-DELIVERY.md",
+      "bytes": 3395,
+      "sha256": "ec2834dfdd0e6274fa1a6128bad88cfd2aaec3fdac3cac7df926ff6752a68535"
+    },
+    {
+      "path": "staging/i72-split/muse12-r1-r3/README.md",
+      "knowledge_name": "I238__staging__i72-split__muse12-r1-r3__README.md",
+      "bytes": 2306,
+      "sha256": "d7fe5e7fb6d17f628554e7fe89f66f89d4c0e30f4552e074965d56ed928eb399"
+    },
+    {
+      "path": "staging/i72-split/muse12-r1-r3/app/lib/features/connect_agent/agent_connection_machine.dart",
+      "knowledge_name": "I238__staging__i72-split__muse12-r1-r3__app__lib__features__connect_agent__agent_connection_machine.dart",
+      "bytes": 12295,
+      "sha256": "9d49d7c657ec340c784c2251622f94f754edd297a2633f4e2ce476a8bf10ff15"
+    },
+    {
+      "path": "staging/i72-split/muse12-r1-r3/app/test/agent_connection_machine_test.dart",
+      "knowledge_name": "I238__staging__i72-split__muse12-r1-r3__app__test__agent_connection_machine_test.dart",
+      "bytes": 3965,
+      "sha256": "0f3cc2914bb995612d461ae1abcb8c323f8ca0991865166dee135c6fa909c02e"
+    },
+    {
+      "path": "staging/i72-split/muse12-r1-r3/tools/agent_connection_mirror.py",
+      "knowledge_name": "I238__staging__i72-split__muse12-r1-r3__tools__agent_connection_mirror.py",
+      "bytes": 7603,
+      "sha256": "659982867c807e4b367f293a47725075cbd859411db77bb2515cfd10112c7151"
+    },
+    {
+      "path": "staging/i72-split/muse12-r1-r3/tools/test_agent_connection_mirror.py",
+      "knowledge_name": "I238__staging__i72-split__muse12-r1-r3__tools__test_agent_connection_mirror.py",
+      "bytes": 8466,
+      "sha256": "4ca45af2ec86439025adc0a2d68bb193511213a62b9b9db5002de25b0ec6d2c9"
+    },
+    {
+      "path": "staging/i72-split/muse12-r1-r3/tools/verify_i238.py",
+      "knowledge_name": "I238__staging__i72-split__muse12-r1-r3__tools__verify_i238.py",
+      "bytes": 2202,
+      "sha256": "5f24b2beba566d3103ca3f7f6851bc509d1835e71d200d254605984f5f74455a"
+    }
+  ],
+  "not_tested": "Flutter/Dart NOT_RUN; real pairing/backend/device/screen reader and I-00 merge NOT TESTED"
+}

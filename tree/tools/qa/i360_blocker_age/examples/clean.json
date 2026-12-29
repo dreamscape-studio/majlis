@@ -1,0 +1,6 @@
+[
+  {"id": "I-900", "title": "synthetic young blocker",
+   "first_seen": "2026-12-25", "owner": "Muse 16", "status": "open"},
+  {"id": "I-901", "title": "synthetic resolved blocker",
+   "first_seen": "2026-11-01", "status": "resolved"}
+]

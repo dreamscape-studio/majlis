@@ -1,0 +1,2 @@
+claim: fully E2EE, trust us
+protocol: Signal Protocol

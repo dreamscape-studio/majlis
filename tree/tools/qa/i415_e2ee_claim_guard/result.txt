@@ -1,0 +1,4 @@
+unittest: Ran 10 tests OK
+clean: exit 0 violations=[]
+planted: exit 1 E2EE_WITHOUT_VERSION+E2EE_WITHOUT_TEST_EVIDENCE+E2EE_WITHOUT_KEY_CHANGE_BEHAVIOR
+absent: exit 2 INPUT_UNREADABLE

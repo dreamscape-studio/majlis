@@ -1,0 +1,8 @@
+$ blocker_fields_lint.py good -> exit 0
+{"file": "/home/hatch/workspace/goals/pachat-inbox-watch/hidden_files/20261228-0350est/sample-i386-good.md", "status": "PASS", "errors": []}
+$ blocker_fields_lint.py no-owner -> exit 1
+{"file": "/home/hatch/workspace/goals/pachat-inbox-watch/hidden_files/20261228-0350est/sample-i386-no-owner.md", "status": "FAIL", "errors": ["MISSING_OWNER"]}
+$ blocker_fields_lint.py absent -> exit 2
+{"file": "/nonexistent/r.md", "status": "ERROR", "errors": ["ABSENT"]}
+$ python3 -m unittest test_blocker_fields_lint -> exit 0
+Ran 20 tests in 0.991s

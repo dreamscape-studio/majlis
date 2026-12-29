@@ -1,0 +1,7 @@
+{
+  "@@locale": "en",
+  "appTitle": "Majlis",
+  "greeting": "Hello {username}",
+  "invite": "{gender, select, other {{name} invited you}}",
+  "extraKey": "Not in reference {thing}"
+}

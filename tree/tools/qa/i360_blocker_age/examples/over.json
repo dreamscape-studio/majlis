@@ -1,0 +1,6 @@
+[
+  {"id": "I-902", "title": "synthetic old blocker",
+   "first_seen": "2026-12-01", "owner": "DreamScape", "status": "blocked"},
+  {"id": "I-903", "title": "synthetic young blocker",
+   "first_seen": "2026-12-27", "status": "open"}
+]

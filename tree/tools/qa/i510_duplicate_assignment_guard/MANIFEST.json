@@ -1,0 +1,41 @@
+{
+  "task": "I-510",
+  "note": "MANIFEST.json and MANIFEST.sha256 excluded from this list; MANIFEST.sha256 covers MANIFEST.json plus the files below.",
+  "files": [
+    {
+      "path": "staging/muse13/i510-duplicate-assignment-guard/DELIVERY.md",
+      "bytes": 2500,
+      "sha256": "80feb20b8649ab8dba044df1840d6a5b62a336c85439499d10596984396a588a"
+    },
+    {
+      "path": "staging/muse13/i510-duplicate-assignment-guard/README.md",
+      "bytes": 2388,
+      "sha256": "85a7baf729e9ff8ba55bd9fb99fba6be8edd9be9fb80646e4b65cbe1fb1568d2"
+    },
+    {
+      "path": "staging/muse13/i510-duplicate-assignment-guard/duplicate_assignment_guard.py",
+      "bytes": 12581,
+      "sha256": "c5191ed4d8d4fec8edb94ab245d927de2c5ccc57a1adad5fb04ffb637876e017"
+    },
+    {
+      "path": "staging/muse13/i510-duplicate-assignment-guard/examples/absent/REPORT.md",
+      "bytes": 46,
+      "sha256": "630a976fb6955cb2a012fe5aad9aae40f9b457e945c3da8be797a95ae3ca340e"
+    },
+    {
+      "path": "staging/muse13/i510-duplicate-assignment-guard/examples/clean/REPORT.md",
+      "bytes": 56,
+      "sha256": "55fcb2c9ccf292721df2e682804948042a89498f58dc01a3ca9887a50ac8ef42"
+    },
+    {
+      "path": "staging/muse13/i510-duplicate-assignment-guard/examples/planted/REPORT.md",
+      "bytes": 50,
+      "sha256": "10653ec097b14431979e5c3ca0216c5bf1f8000b0da953977cbb0b039c214c5e"
+    },
+    {
+      "path": "staging/muse13/i510-duplicate-assignment-guard/test_duplicate_assignment_guard.py",
+      "bytes": 10267,
+      "sha256": "988bdae9c59a6e87477d4c0850e7fe3751484294da746a0c8b62e886a9428d49"
+    }
+  ]
+}

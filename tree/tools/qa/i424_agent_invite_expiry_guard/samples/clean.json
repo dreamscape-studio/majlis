@@ -1,0 +1,5 @@
+{"now": "2026-12-28T12:00:00Z", "invites": [
+  {"status": "pending", "expires_at": "2027-01-04T12:00:00Z", "decision": "accepted", "token": "${INVITE_TOKEN}"},
+  {"status": "expired", "expires_at": "2026-12-21T12:00:00Z", "decision": "rejected"},
+  {"status": "revoked", "expires_at": "2027-01-04T12:00:00Z", "decision": "rejected", "revoked_at": "2026-12-27T12:00:00Z"}
+]}

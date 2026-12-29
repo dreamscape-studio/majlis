@@ -1,0 +1,36 @@
+{
+  "task": "I-417",
+  "root": "tools/qa/i417_session_revocation_guard/",
+  "files": [
+    {
+      "path": "session_revocation_guard.py",
+      "bytes": 3302,
+      "sha256": "bd1f3802ec24ea07d30f2e7fcee2811a59e01b8988ab56080d38f4d9c397b0b0"
+    },
+    {
+      "path": "test_session_revocation_guard.py",
+      "bytes": 4074,
+      "sha256": "9edfa5181e841d3a31340f6768e4943c7fea75ede625e30cd990397297898f18"
+    },
+    {
+      "path": "README.md",
+      "bytes": 1013,
+      "sha256": "90b7d28a7f3372b0dbd126db431737c6f662fa2e2796df1035dcc24f8cd9335b"
+    },
+    {
+      "path": "result.txt",
+      "bytes": 237,
+      "sha256": "acb4b8256e4a6d38be21bc70da71069e6eb9a7254104b16500ed8d269b87157f"
+    },
+    {
+      "path": "samples/clean.txt",
+      "bytes": 278,
+      "sha256": "40bb383ae77456526c46d1e40bd1ca6df493df901fc5ad9a0f27159a4d838fc7"
+    },
+    {
+      "path": "samples/planted.txt",
+      "bytes": 209,
+      "sha256": "15e1e2c8bf37a149779d7feb114959c5a2ab3865908e33f246c019429ae55464"
+    }
+  ]
+}

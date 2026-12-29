@@ -1,0 +1,52 @@
+{
+  "task": "I-446",
+  "path": "tools/qa/i446_knowledge_share_receipt_guard/",
+  "files": [
+    {
+      "path": "knowledge_share_receipt_guard.py",
+      "bytes": 6790,
+      "sha256": "7dfd0306f4cf892619d05b79f966ba7b844ccce5793a4a174bb4930706d93409"
+    },
+    {
+      "path": "test_knowledge_share_receipt_guard.py",
+      "bytes": 5013,
+      "sha256": "fdf9dd557a92647bccfb410c1f0499af1d55166d5bca5809ed828092e4b841ac"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2421,
+      "sha256": "6e3c1ed18e6da6b113def0cb457f70976b30df8e5d4b5605d5df6beff7315d21"
+    },
+    {
+      "path": "samples/clean.json",
+      "bytes": 194,
+      "sha256": "27b02aaf32a62f523fc0ffa50fbcf8be19db30ba8e9cfbea103c7ca2bb82cac8"
+    },
+    {
+      "path": "samples/planted.json",
+      "bytes": 191,
+      "sha256": "b085f2db5736511618bedbeb4b5a8f9cef081dad4b1ff1ba29d6a4f297cf57b8"
+    }
+  ],
+  "evidence": {
+    "tests": "26/26",
+    "clean_exit": 0,
+    "planted_exit": 1,
+    "planted_codes": 7,
+    "absent_exit": 2,
+    "sha256": "5/5"
+  },
+  "not_tested": {
+    "blocked": [
+      "Muse 15 non-executor review",
+      "Leader acceptance",
+      "gate I-00",
+      "merge",
+      "real knowledge-share pipeline",
+      "actor/scope/file/recipient truth vs production record"
+    ],
+    "not_done_yet": [
+      "CI wiring at merge"
+    ]
+  }
+}

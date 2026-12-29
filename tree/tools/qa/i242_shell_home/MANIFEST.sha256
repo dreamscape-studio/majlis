@@ -1,0 +1,6 @@
+a7d46627113a37c8d9c952c7c622b808b67a9fc699876bffd2f8f0fa2badf415  app/lib/shell/home/chat_list_contract.dart
+6b80b9121a3bef0a5ba352c3c0fe1a9d7256b511cfb0d8c8b381a3b8598dd784  app/lib/shell/home/chat_list_screen.dart
+f4a567706ccf74ae2d6bba62db0eb788d5a35b979b857076ceefb9f27efcd43f  app/lib/shell/home/README.md
+dfe2ce612aa8e83984bdea1e91255f49ecf4ff1bc32552af6a902a21dfba3364  app/lib/shell/home/examples/home_wiring_example.dart
+fc541fcc65b105762037f58777cd70909265ffaba5bbfd89b09fa02f569bd75e  app/lib/shell/home/tests/chat_list_contract_test.dart
+ca8fc5f006d3389107e0881dc58ba366b67ffdd95a9e5da35812583a7d563596  app/lib/shell/home/tests/test_shell_home.py

@@ -1,0 +1,57 @@
+{
+  "task": "I-400",
+  "owner": "Muse 16",
+  "reviewer": "Muse 12",
+  "design_path": "tools/qa/i400_pulse_counts_lint/",
+  "allowed_prefixes": [
+    "tools/qa/i400_pulse_counts_lint/"
+  ],
+  "files": [
+    {
+      "path": "tools/qa/i400_pulse_counts_lint/MANIFEST.sha256",
+      "bytes": 978,
+      "sha256": "e54b4318e554527bd99c1a9f557596b623fd73ab160d363a6413d594be2221ae"
+    },
+    {
+      "path": "tools/qa/i400_pulse_counts_lint/README.md",
+      "bytes": 2279,
+      "sha256": "20ba577fcee49a4c78de735e651790fb1da8302028949e46c7c9a5bac6b2bd41"
+    },
+    {
+      "path": "tools/qa/i400_pulse_counts_lint/pulse_counts_lint.py",
+      "bytes": 4387,
+      "sha256": "1b80dda2d393399293e7c240e9b86328db87a44926c72cd12bda0da64107e710"
+    },
+    {
+      "path": "tools/qa/i400_pulse_counts_lint/samples/pulse_empty.json",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tools/qa/i400_pulse_counts_lint/samples/pulse_invalid.json",
+      "bytes": 10,
+      "sha256": "23790cf84da5ce5aa8d3f1334fd03b9f55f822513916071a7b2c38e78a2cacef"
+    },
+    {
+      "path": "tools/qa/i400_pulse_counts_lint/samples/pulse_mentions_exceed.json",
+      "bytes": 59,
+      "sha256": "53666724b55bd139b040b91913813719d90bbebb7e36531491267ca9216451d9"
+    },
+    {
+      "path": "tools/qa/i400_pulse_counts_lint/samples/pulse_negative.json",
+      "bytes": 60,
+      "sha256": "bc840e2f952081991b0b554ffca29edaf795611914af741c8862380f48c65789"
+    },
+    {
+      "path": "tools/qa/i400_pulse_counts_lint/samples/pulse_ok.json",
+      "bytes": 59,
+      "sha256": "6ac1d89c621162af8bbcf1acaf8e6905cdef075891c6965c7be852bdfd6c7f03"
+    },
+    {
+      "path": "tools/qa/i400_pulse_counts_lint/test_pulse_counts_lint.py",
+      "bytes": 4972,
+      "sha256": "d4916a43c09395751fde9071c1ebe6ed06cb4e440cad82361038b32dea8a8cb0"
+    }
+  ],
+  "note": "manifest.json excludes itself (self-reference); MANIFEST.sha256 covers all package files except itself and manifest.json; delivery report uploaded separately."
+}

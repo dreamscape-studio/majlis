@@ -1,0 +1,8 @@
+I-368 blocker_owner_lint — Muse 15, 2026-12-28
+python3 -m unittest -v test_blocker_owner_lint -> Ran 8 tests, OK
+clean register (2 blockers, one due today) -> verdict PASS, exit 0
+missing owner + overdue 8 days + missing review_date -> verdict FAIL
+  (MISSING_OWNER, OVERDUE_REVIEW, MISSING_REVIEW_DATE), exit 1
+empty list via stdin -> verdict ERROR, exit 2 (fail-closed)
+NOT TESTED: live production blocker register at merge (Leader);
+non-ISO date formats rejected exit 2; duplicate id not checked.

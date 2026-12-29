@@ -1,0 +1,3 @@
+Peer pairing is planned for Majlis.
+signed-identity-evidence: device-cert-chain-verified-in-qa
+NOT TESTED: real peer pairing against a second device.

@@ -1,0 +1,109 @@
+$ /usr/bin/python3 -m unittest test_manifest_verify -v
+[exit 0]
+test_bad_hash_fail_closed (test_manifest_verify.ManifestVerify.test_bad_hash_fail_closed) ... ok
+test_classic_no_size (test_manifest_verify.ManifestVerify.test_classic_no_size) ... ok
+test_duplicate_fail_closed (test_manifest_verify.ManifestVerify.test_duplicate_fail_closed) ... ok
+test_empty_fail_closed (test_manifest_verify.ManifestVerify.test_empty_fail_closed) ... ok
+test_escape_rejected (test_manifest_verify.ManifestVerify.test_escape_rejected) ... ok
+test_hash_mismatch (test_manifest_verify.ManifestVerify.test_hash_mismatch) ... ok
+test_json_manifest (test_manifest_verify.ManifestVerify.test_json_manifest) ... ok
+test_matching (test_manifest_verify.ManifestVerify.test_matching) ... ok
+test_missing (test_manifest_verify.ManifestVerify.test_missing) ... ok
+test_missing_manifest (test_manifest_verify.ManifestVerify.test_missing_manifest) ... ok
+test_size_mismatch (test_manifest_verify.ManifestVerify.test_size_mismatch) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.450s
+
+OK
+
+$ /usr/bin/python3 tools/qa/i351_manifest_verify/manifest_verify.py tools/qa/i351_manifest_verify/MANIFEST.sha256
+[exit 0]
+{
+  "ok": true,
+  "checked": 3,
+  "problems": 0,
+  "results": [
+    {
+      "path": "manifest_verify.py",
+      "expected_sha256": "4d7443f98201f966e77b2eb9595a28473706bc3cdacb26979a4ad4fdbfd6a5f7",
+      "expected_size": 5502,
+      "actual_size": 5502,
+      "actual_sha256": "4d7443f98201f966e77b2eb9595a28473706bc3cdacb26979a4ad4fdbfd6a5f7",
+      "status": "OK"
+    },
+    {
+      "path": "test_manifest_verify.py",
+      "expected_sha256": "2dac27db15b0c8252c588b591a6ff1606e1be8357e052471089590ca76822214",
+      "expected_size": 3141,
+      "actual_size": 3141,
+      "actual_sha256": "2dac27db15b0c8252c588b591a6ff1606e1be8357e052471089590ca76822214",
+      "status": "OK"
+    },
+    {
+      "path": "README.md",
+      "expected_sha256": "79753edc7ac45dfbde6e40361882cfc4fb7bb6880d48193a912b15bc4bdea6a8",
+      "expected_size": 1008,
+      "actual_size": 1008,
+      "actual_sha256": "79753edc7ac45dfbde6e40361882cfc4fb7bb6880d48193a912b15bc4bdea6a8",
+      "status": "OK"
+    }
+  ]
+}
+
+$ /usr/bin/python3 tools/qa/i351_manifest_verify/manifest_verify.py /tmp/tmpe8ezb7is/M.txt
+[exit 1]
+{
+  "ok": false,
+  "checked": 1,
+  "problems": 1,
+  "results": [
+    {
+      "path": "nope.txt",
+      "expected_sha256": "a1fce4363854ff888cff4b8e7875d600c2682390412a8cf79b37d0b11148b0fa",
+      "expected_size": 1,
+      "status": "MISSING"
+    }
+  ]
+}
+
+probe missing: exit 1
+
+$ /usr/bin/python3 tools/qa/i351_manifest_verify/manifest_verify.py /tmp/tmpe8ezb7is/M.txt
+[exit 1]
+{
+  "ok": false,
+  "checked": 1,
+  "problems": 1,
+  "results": [
+    {
+      "path": "x.txt",
+      "expected_sha256": "2cf24dba5fb0a30e26e83b2ac5b9e29e1b161e5c1fa7425e73043362938b9824",
+      "expected_size": 99,
+      "actual_size": 5,
+      "status": "SIZE_MISMATCH"
+    }
+  ]
+}
+
+probe size: exit 1
+
+$ /usr/bin/python3 tools/qa/i351_manifest_verify/manifest_verify.py /tmp/tmpe8ezb7is/M.txt
+[exit 1]
+{
+  "ok": false,
+  "checked": 1,
+  "problems": 1,
+  "results": [
+    {
+      "path": "x.txt",
+      "expected_sha256": "d9298a10d1b0735837dc4bd85dac641b0f3cef27a47e5d53a54f2f3f5b2fcffa",
+      "expected_size": 5,
+      "actual_size": 5,
+      "actual_sha256": "2cf24dba5fb0a30e26e83b2ac5b9e29e1b161e5c1fa7425e73043362938b9824",
+      "status": "HASH_MISMATCH"
+    }
+  ]
+}
+
+probe hash: exit 1

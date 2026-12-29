@@ -1,0 +1,44 @@
+{
+  "slice": "I153",
+  "owner": "Muse 19",
+  "source_zip": "I153-MUSE19-ACCESSIBILITY-SEMANTICS-GUARD.zip",
+  "source_zip_sha256": "6b448dcc1bd42dd48c8418d440ca801dd5f5c62e802c5260c892c68c12476915",
+  "files": [
+    {
+      "name": "I153-README.md",
+      "original_path": "tools/qa/accessibility_semantics_guard/README.md",
+      "size": 6526,
+      "sha256": "d56568e33418b4323dbd6792e9a730679ff2ec7aef68fefefe55f7c50a749293"
+    },
+    {
+      "name": "I153-REPORT.md",
+      "original_path": "tools/qa/accessibility_semantics_guard/REPORT.md",
+      "size": 5165,
+      "sha256": "7eb4b04aead99110bb478f15587d882422e486b5b749d068077fd59494110a57"
+    },
+    {
+      "name": "I153-accessibility_semantics_guard.py",
+      "original_path": "tools/qa/accessibility_semantics_guard/accessibility_semantics_guard.py",
+      "size": 20727,
+      "sha256": "8f099d42f0bd9d0a4492eeddd58ace32c5dbf2f24bb205c1789beece8c0d7601"
+    },
+    {
+      "name": "I153-examples-broken.json",
+      "original_path": "tools/qa/accessibility_semantics_guard/examples/broken.json",
+      "size": 167,
+      "sha256": "c58372cb117a19876495232d17b1b3e4294226c2e952add3df0622abd893f37a"
+    },
+    {
+      "name": "I153-examples-ok.dart",
+      "original_path": "tools/qa/accessibility_semantics_guard/examples/ok.dart",
+      "size": 228,
+      "sha256": "c6d2551fd50a8d7ac6e3202cfe3d45f788cca9cdc2a1731de035c8b6ea5cf42b"
+    },
+    {
+      "name": "I153-test_accessibility_semantics_guard.py",
+      "original_path": "tools/qa/accessibility_semantics_guard/test_accessibility_semantics_guard.py",
+      "size": 13985,
+      "sha256": "266db076948114be32d8c638de4a1223721b0ba66b79888a834c7d6bde03c5b2"
+    }
+  ]
+}

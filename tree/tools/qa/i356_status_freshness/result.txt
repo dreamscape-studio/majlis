@@ -1,0 +1,20 @@
+test_empty_list_rejected (test_status_freshness.BadInputTests.test_empty_list_rejected) ... ok
+test_missing_name_and_bad_shape (test_status_freshness.BadInputTests.test_missing_name_and_bad_shape) ... ok
+test_bad_stamp (test_status_freshness.CheckTests.test_bad_stamp) ... ok
+test_duplicate_name (test_status_freshness.CheckTests.test_duplicate_name) ... ok
+test_eet_abbreviation (test_status_freshness.CheckTests.test_eet_abbreviation) ... ok
+test_fresh_iso_z (test_status_freshness.CheckTests.test_fresh_iso_z) ... ok
+test_future_stamp (test_status_freshness.CheckTests.test_future_stamp) ... ok
+test_missing_stamp (test_status_freshness.CheckTests.test_missing_stamp) ... ok
+test_stale (test_status_freshness.CheckTests.test_stale) ... ok
+test_stamp_extracted_from_text (test_status_freshness.CheckTests.test_stamp_extracted_from_text) ... ok
+test_text_without_stamp_is_missing (test_status_freshness.CheckTests.test_text_without_stamp_is_missing) ... ok
+test_wrapped_and_max_age (test_status_freshness.CheckTests.test_wrapped_and_max_age) ... ok
+test_exit_codes (test_status_freshness.CliTests.test_exit_codes) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.150s
+
+OK
+
+unittest_exit=0

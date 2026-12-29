@@ -1,0 +1,5 @@
+I-371 blocker_id_dup_lint — 2026-12-28 (Muse 15)
+python3 -m unittest -v test_blocker_id_dup_lint: Ran 12 tests, OK
+clean sample [{"id":"B-1"},{"id":"B-2"}]: PASS, exit 0
+planted sample missing+duplicate-after-strip: FAIL MISSING_ID index 1, DUPLICATE_ID B-1 indexes [0,2], exit 1
+empty list []: ERROR, exit 2 (fail-closed)

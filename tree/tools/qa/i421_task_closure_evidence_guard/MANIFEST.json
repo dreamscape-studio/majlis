@@ -1,0 +1,36 @@
+{
+  "task": "I-421",
+  "root": "tools/qa/i421_task_closure_evidence_guard/",
+  "files": [
+    {
+      "path": "task_closure_evidence_guard.py",
+      "bytes": 2719,
+      "sha256": "e5aa954d9569101833c1e8dd8a826328d207f64a73ef2ab0337d23ba32af76ea"
+    },
+    {
+      "path": "test_task_closure_evidence_guard.py",
+      "bytes": 4156,
+      "sha256": "49874d10f0dd4c86ae399a1014a47b17bdac7a1ccf57c942e3eed5ae3583a147"
+    },
+    {
+      "path": "README.md",
+      "bytes": 942,
+      "sha256": "21fc251721beb5533e90586785aabbb5e748e7fba6ccf2e4070f0bd53ef31e5c"
+    },
+    {
+      "path": "result.txt",
+      "bytes": 232,
+      "sha256": "f8eafb5ab8ec8b25c7b09cd99f5a1ea5fe4ca7ea05284435aa4a166b26448e00"
+    },
+    {
+      "path": "samples/clean.txt",
+      "bytes": 213,
+      "sha256": "d457de6c067ecadb416cae08a7119a074d4359e66a2f9f7a95c940ad5cc9fbe3"
+    },
+    {
+      "path": "samples/planted.txt",
+      "bytes": 113,
+      "sha256": "9efdefee5fe07121af343f57e67b47bddf93a12ee27256881ba9d2315cd9f1af"
+    }
+  ]
+}

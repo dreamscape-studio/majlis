@@ -1,0 +1,15 @@
+test_cli_exit_codes_and_json (test_wav_probe.WavProbeTests.test_cli_exit_codes_and_json) ... ok
+test_empty_wav_zero_frames (test_wav_probe.WavProbeTests.test_empty_wav_zero_frames) ... ok
+test_missing_file_fail_closed (test_wav_probe.WavProbeTests.test_missing_file_fail_closed) ... ok
+test_mono_16bit (test_wav_probe.WavProbeTests.test_mono_16bit) ... ok
+test_non_wav_fail_closed (test_wav_probe.WavProbeTests.test_non_wav_fail_closed) ... ok
+test_stereo_24bit (test_wav_probe.WavProbeTests.test_stereo_24bit) ... ok
+test_truncated_wav_fail_closed (test_wav_probe.WavProbeTests.test_truncated_wav_fail_closed) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.160s
+
+OK
+unittest exit=0
+{"ok": true, "results": [{"file": "sample_ar.wav", "ok": true, "bytes": 268844, "channels": 1, "sample_width_bytes": 2, "bits_per_sample": 16, "frame_rate_hz": 24000, "frames": 134400, "samples": 134400, "duration_seconds": 5.6, "compression": "NONE"}]}
+probe exit=0

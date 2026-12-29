@@ -1,0 +1,30 @@
+{
+  "task": "I-494",
+  "files": [
+    {
+      "path": "stale_count_claim_guard.py",
+      "bytes": 5072,
+      "sha256": "8100fb2fdbceb15054ca15483dd39799c2a814689569e7615881401e81337b78"
+    },
+    {
+      "path": "test_stale_count_claim_guard.py",
+      "bytes": 4504,
+      "sha256": "b3a26d16de222bd878af4892e10187d26053c63caf9c1c6ccea5f6be27068838"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2550,
+      "sha256": "446f83fdd0b43d8c1db7cfbee9292238a17cb607ef8cba9b438e93d9f13ebacf"
+    },
+    {
+      "path": "samples/clean.md",
+      "bytes": 387,
+      "sha256": "175750a2237e61b4879bca1b2ebe7396baf44c4d588fe98727c05ccd98c34852"
+    },
+    {
+      "path": "samples/planted.md",
+      "bytes": 102,
+      "sha256": "78fc6a90056fa4a3970db778a841c410f94a0f083bbfe09dac4936624e87a6d1"
+    }
+  ]
+}

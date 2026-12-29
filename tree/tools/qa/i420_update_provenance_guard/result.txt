@@ -1,0 +1,5 @@
+unittest exit 0 14/14 OK
+good exit 0 {"ok": true, "codes": []}
+bad exit 1 {"ok": false, "codes": ["MISSING_PROVENANCE_SOURCE", "MISSING_SIGNATURE", "PLAINTEXT_SECRET_IN_RECORD"]}
+planted-nested-named-secret exit 1 {"ok": false, "codes": ["PLAINTEXT_SECRET_IN_RECORD"]}
+missing exit 2 {"ok": false, "codes": ["UNREADABLE_OR_MALFORMED_INPUT"]}

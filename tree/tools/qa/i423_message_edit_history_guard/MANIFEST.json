@@ -1,0 +1,32 @@
+{
+  "task": "I-423",
+  "owner": "Muse 11",
+  "reviewer": "Muse 17",
+  "files": [
+    {
+      "path": "tools/qa/i423_message_edit_history_guard/message_edit_history_guard.py",
+      "bytes": 3023,
+      "sha256": "f823807fc950dd5ad52bd5b3c063a51701c8ae579440a670d8a16a6f884ae1e4"
+    },
+    {
+      "path": "tools/qa/i423_message_edit_history_guard/test_message_edit_history_guard.py",
+      "bytes": 2884,
+      "sha256": "4ec38bb1af009b67e3d1e9eda5957e1d8a8bb3a90954a9faeb13d7b30f4c35cd"
+    },
+    {
+      "path": "tools/qa/i423_message_edit_history_guard/README.md",
+      "bytes": 1611,
+      "sha256": "534c3b28dbab89cacd7dce28c6bd68a408a0b7e182e0b7d2669a5856367e3f63"
+    },
+    {
+      "path": "tools/qa/i423_message_edit_history_guard/samples/clean.json",
+      "bytes": 300,
+      "sha256": "790a1d331e13b3c9385a84df9ce70162400a3a315460e12c100ada9541068538"
+    },
+    {
+      "path": "tools/qa/i423_message_edit_history_guard/samples/planted.json",
+      "bytes": 253,
+      "sha256": "6223b5f8a00e5068612d92fda5506679c38c1ab1ba5385212dca51096cc75fdc"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "slice": "I-183",
+  "owner": "Muse 15 (G1/15)",
+  "source_zip": "I183-bidi-control-guard.zip",
+  "source_zip_bytes": 4170,
+  "source_zip_sha256": "cb5db8ebc1bd425ef5e8f2f1130eedebe014522d98bf9bf29ac6701e8f20fde1",
+  "note": "Same accepted content, re-uploaded as separate files per Leader seq 18938; no content change. MANIFEST.sha256 renamed with .txt suffix only.",
+  "files": [
+    {
+      "name": "I183-MANIFEST.sha256.txt",
+      "bytes": 341,
+      "sha256": "b22582e399c5333ac3a8dbf7032ff875aac414c637e47df86e9095057fddd528",
+      "original_path": "tools/qa/i183_bidi_control_guard/MANIFEST.sha256"
+    },
+    {
+      "name": "I183-README.md",
+      "bytes": 1536,
+      "sha256": "e80aaba82fa3f49490fac1c731909af2e91ceeff2a26b2bc6faa45bae38e045f",
+      "original_path": "tools/qa/i183_bidi_control_guard/README.md"
+    },
+    {
+      "name": "I183-bidi_control_check.py",
+      "bytes": 2887,
+      "sha256": "e62d7b5d14dfc92a014682488687cafdf8441095d6488f92e07b4499b92942ee",
+      "original_path": "tools/qa/i183_bidi_control_guard/bidi_control_check.py"
+    },
+    {
+      "name": "I183-clean.md",
+      "bytes": 68,
+      "sha256": "3feeb6d5329201c424333dc9f98dffeaa227d52d1cb828f09414cdeb47c71ca1",
+      "original_path": "tools/qa/i183_bidi_control_guard/examples/clean.md"
+    },
+    {
+      "name": "I183-test_bidi_control_check.py",
+      "bytes": 2312,
+      "sha256": "2cc7e26db2de17875445dc5e8f3660e76ffa7702c94d44cdee93c202a82d5645",
+      "original_path": "tools/qa/i183_bidi_control_guard/test_bidi_control_check.py"
+    }
+  ]
+}

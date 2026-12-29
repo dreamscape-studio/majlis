@@ -1,0 +1,13 @@
+{
+  "receipts": [
+    {
+      "id": "kr-2",
+      "scope": "knowledge:*",
+      "status": "pending",
+      "timestamp": "2026-12-28T12:00:00",
+      "source_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "target_sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "note": "token=<redacted>"
+    }
+  ]
+}

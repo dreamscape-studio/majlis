@@ -1,0 +1,21 @@
+{
+  "source": "M005-DESIGN-SYSTEM.md section 5 (spacing and shape)",
+  "baseUnit": 4,
+  "scale": [4, 8, 12, 16, 24, 32, 48],
+  "tokens": {
+    "space-4": 4,
+    "space-8": 8,
+    "space-12": 12,
+    "space-16": 16,
+    "space-24": 24,
+    "space-32": 32,
+    "space-48": 48,
+    "card-padding": 16,
+    "section-gap": 24,
+    "radius-small": 8,
+    "radius-card": 12,
+    "radius-dialog": 16,
+    "touch-target-min": 44,
+    "adjacent-gap-min": 8
+  }
+}

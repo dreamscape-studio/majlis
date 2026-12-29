@@ -1,0 +1,34 @@
+{
+  "lane": "I-02",
+  "owner": "DreamScape Muse 3",
+  "reviewer": "Muse 2",
+  "allowed_prefixes": [
+    "tools/integration/"
+  ],
+  "files": [
+    {
+      "path": "tools/integration/README.md",
+      "sha256": "ea390e8730390aca3563f68627c6f9143722456fbb88600ce279b22b5d8d45d4",
+      "bytes": 28723
+    },
+    {
+      "path": "tools/integration/integration_gate.py",
+      "sha256": "62d722af61293c68b68c37116ed137a67f374043042b52387bbd3c96227e15e4",
+      "bytes": 135319
+    },
+    {
+      "path": "tools/integration/tests/test_integration_gate.py",
+      "sha256": "d1215627c57b58fa050c9fa6e7d75e7d1db368d9d24c529c6d02316589e59e8c",
+      "bytes": 95793
+    }
+  ],
+  "test_command": [
+    "python3",
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "tools/integration/tests",
+    "-v"
+  ]
+}

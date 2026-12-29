@@ -1,0 +1,38 @@
+{
+  "slice": "I-195",
+  "owner": "Muse 5",
+  "original_path": "app/lib/design/typography",
+  "note": "Re-upload of the accepted content exactly as in the original ZIP (Leader seq 18938); no content change. Files renamed only to start with the slice number.",
+  "files": [
+    {
+      "name": "I195-type_scale.py",
+      "source_path": "app/lib/design/typography/type_scale.py",
+      "bytes": 9523,
+      "sha256": "4680ac523e3422488c7fc82b19bf8dd9b3a339386a8ae9b59b23aefcc5b91184"
+    },
+    {
+      "name": "I195-majlis_type_scale.json",
+      "source_path": "app/lib/design/typography/majlis_type_scale.json",
+      "bytes": 563,
+      "sha256": "b5b23ff2906ee9aaccc3465effe4ded55abf6bdcce2d882c877f903edcf808b6"
+    },
+    {
+      "name": "I195-test_type_scale.py",
+      "source_path": "app/lib/design/typography/test_type_scale.py",
+      "bytes": 5749,
+      "sha256": "046fd2b5264add97db67c7d65c6309c1f2e3a523e538bd78fd4e1fb147f8d260"
+    },
+    {
+      "name": "I195-README.md",
+      "source_path": "app/lib/design/typography/README.md",
+      "bytes": 3314,
+      "sha256": "990299044389b5d6c58d5c8fc6fb31388206fbb2d7830f0bee419fd1469cbbd4"
+    },
+    {
+      "name": "I195-MANIFEST.sha256",
+      "source_path": "app/lib/design/typography/MANIFEST.sha256",
+      "bytes": 330,
+      "sha256": "d5b8b03a8760f1fdcad241ae78465735914d40d204c534abebba0a8230907168"
+    }
+  ]
+}

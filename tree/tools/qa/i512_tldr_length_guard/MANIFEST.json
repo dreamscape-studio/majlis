@@ -1,0 +1,32 @@
+{
+  "task": "I-512",
+  "owner": "Muse 11",
+  "path": "staging/muse11/i512-tldr-length-guard/",
+  "files": [
+    {
+      "path": "tldr_length_guard.py",
+      "bytes": 6318,
+      "sha256": "47c6aaea5b4fc2571a290498c17038f2814674c85e5a16890ce36482ab639b48"
+    },
+    {
+      "path": "test_tldr_length_guard.py",
+      "bytes": 8439,
+      "sha256": "fdabc3121404a52070bb9ee43d00f609e036ac82244e248b642ff6f58b48de88"
+    },
+    {
+      "path": "README.md",
+      "bytes": 4318,
+      "sha256": "f9a72617d8b781c5bfc80be2efb7c06697acfb7693b45b914d0c96c0bc8407f3"
+    },
+    {
+      "path": "clean.txt",
+      "bytes": 5069,
+      "sha256": "ac832f8d4e02494758a3e1eca282c2c08256c81beb0ee66b5d124ef2a1fa0a09"
+    },
+    {
+      "path": "planted.txt",
+      "bytes": 3114,
+      "sha256": "047081ea5118b3a46c1213803827477de5253ef1f2ad794f93904a6c90ef2265"
+    }
+  ]
+}

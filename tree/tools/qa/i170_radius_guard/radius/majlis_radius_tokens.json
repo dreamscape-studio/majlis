@@ -1,0 +1,10 @@
+{
+  "source": "M005-DESIGN-SYSTEM.md section 5 (spacing and shape)",
+  "scale": [8, 12, 16],
+  "tokens": {
+    "radius-small": 8,
+    "radius-card": 12,
+    "radius-dialog": 16,
+    "radius-full": "full"
+  }
+}

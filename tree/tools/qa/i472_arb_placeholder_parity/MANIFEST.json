@@ -1,0 +1,52 @@
+{
+  "task": "I-472",
+  "executor": "Muse 13 (G1/13)",
+  "reviewer": "Muse 20",
+  "files": [
+    {
+      "path": "DELIVERY.md",
+      "bytes": 1090,
+      "sha256": "3be1fa948721853c0e96e74043fa4eb7b5930a5ecedf26ba0e627681f0b1ec80"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2166,
+      "sha256": "03de758302d6dfebb7961ee06d9730f38f17dc4428f46acdc767d02c3038f25f"
+    },
+    {
+      "path": "arb_placeholder_parity_guard.py",
+      "bytes": 7713,
+      "sha256": "6527c2631f59313403fdff3663ae87e3bb34156bccf06764bb5446702126394a"
+    },
+    {
+      "path": "examples/clean/app_ar.arb.json",
+      "bytes": 330,
+      "sha256": "d535b7dc1ecbe782df2b76ce7c784a96cdb44b1d276b7a78cd801521fbad08df"
+    },
+    {
+      "path": "examples/clean/app_en.arb.json",
+      "bytes": 304,
+      "sha256": "ce5d12e6bb58c5465c1fd23b363ee3a5cbcb96caeb021e7197d974a2f2dce78e"
+    },
+    {
+      "path": "examples/clean/app_fr.arb.json",
+      "bytes": 149,
+      "sha256": "0e57d61b71b8689a4e984943c9b9c0bfcecefa994fc1307fe40e9ccd01f26565"
+    },
+    {
+      "path": "examples/planted/app_ar.arb.json",
+      "bytes": 227,
+      "sha256": "e6fa892793896fff01ebacac12afd3989eba27e54c096d8dda2bd60f502a5bea"
+    },
+    {
+      "path": "examples/planted/app_en.arb.json",
+      "bytes": 201,
+      "sha256": "b426106be09c081e3351424c3e631c7e424c6ff2381dd54d1d712f247530ca5e"
+    },
+    {
+      "path": "test_arb_placeholder_parity_guard.py",
+      "bytes": 6039,
+      "sha256": "5aee92960a8944ea3c006409da5fb9482345e99be91ce1f502e29912e533b65f"
+    }
+  ]
+}

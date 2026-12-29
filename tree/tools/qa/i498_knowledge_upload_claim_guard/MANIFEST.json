@@ -1,0 +1,41 @@
+{
+  "task": "I-498 R2",
+  "note": "MANIFEST.json and MANIFEST.sha256 excluded from this list; MANIFEST.sha256 covers MANIFEST.json plus the files below.",
+  "files": [
+    {
+      "path": "tree/tools/qa/i498_knowledge_upload_claim_guard/DELIVERY.md",
+      "bytes": 1826,
+      "sha256": "d48844afb340831cf21d2b9b0044e4a27d7bc7b9c765e5717dd8babce6d193ce"
+    },
+    {
+      "path": "tree/tools/qa/i498_knowledge_upload_claim_guard/README.md",
+      "bytes": 1889,
+      "sha256": "44fe6f300466adb18c7d84bb9040658777df6cdbdd7d86bac23e729d99ad6396"
+    },
+    {
+      "path": "tree/tools/qa/i498_knowledge_upload_claim_guard/examples/absent/REPORT.md",
+      "bytes": 38,
+      "sha256": "b7d418a9a919f835e1b39bba8c5f8c823efba6509ddb0166383c18f0aff8cd41"
+    },
+    {
+      "path": "tree/tools/qa/i498_knowledge_upload_claim_guard/examples/clean/REPORT.md",
+      "bytes": 104,
+      "sha256": "54ce2ff952b82331d7ce507f871ee209b29e602ed6c56be7b55ddc98aa653dd9"
+    },
+    {
+      "path": "tree/tools/qa/i498_knowledge_upload_claim_guard/examples/planted/REPORT.md",
+      "bytes": 41,
+      "sha256": "7d4fa72947618ae17ee18461e4811ea9e1a35b01b97fa441bebd8d44700c8ae6"
+    },
+    {
+      "path": "tree/tools/qa/i498_knowledge_upload_claim_guard/knowledge_upload_claim_guard.py",
+      "bytes": 5744,
+      "sha256": "6649b25650e895243edfbe41bccd8240194591a8c77a684b4f77455a50c2d207"
+    },
+    {
+      "path": "tree/tools/qa/i498_knowledge_upload_claim_guard/test_knowledge_upload_claim_guard.py",
+      "bytes": 6517,
+      "sha256": "1e44150a911cbfec19a22c84c3368c36161bee4f978a22798cc9cad7902ef982"
+    }
+  ]
+}

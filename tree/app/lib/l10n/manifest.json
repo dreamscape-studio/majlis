@@ -1,0 +1,64 @@
+{
+  "task": "I-03 slice 4",
+  "owner": "DreamScape Muse 4 (G1/4)",
+  "reviewer": "DreamScape Muse 9",
+  "assignment": "Leader seq 8556 + task card seq 8555: complete ur/hi/zh/ja ARB catalogs to 41/41, 14 complete languages + checker PASS",
+  "purpose": "Separate changed files only for Leader I-00 merge gate; no ZIP, no base64. Pachat refuses .arb extension (file_type), so ARB catalogs uploaded as .arb.json with byte-identical JSON content; rename to manifest path on merge. Unchanged I-03 files from slice 3 merge stay as merged.",
+  "measured": "checker PASS exit 0 ar/en/fr/es/de/pt/it/ru/tr/fa/ur/hi/zh/ja 41/41, 0 scaffolds; 13 unit tests OK; negative probe ur settings removed FAIL exit 1; Dart NOT_RUN (no SDK); gen-l10n/device NOT_TESTED",
+  "files": [
+    {
+      "knowledge_name": "I03-README.md",
+      "path": "app/lib/l10n/README.md",
+      "bytes": 7233,
+      "sha256": "62d768990c17ee11aa52ebf95b80f8325e76bbc971ffe16a75a9abfb2a5489f7"
+    },
+    {
+      "knowledge_name": "I03-app-lib-l10n-l10n_catalog.dart",
+      "path": "app/lib/l10n/l10n_catalog.dart",
+      "bytes": 2889,
+      "sha256": "0e8281c1283b7ec9947bc05843e82d251019caf0ee2b5705789baceff4b2eeb9"
+    },
+    {
+      "knowledge_name": "I03-app-lib-l10n-arb-app_ur.arb.json",
+      "path": "app/lib/l10n/arb/app_ur.arb",
+      "bytes": 1845,
+      "sha256": "40eda3d5d6c88e8a9fdf983bf5ac8e8d2a17ea698c279ff742eb58999690a26a"
+    },
+    {
+      "knowledge_name": "I03-app-lib-l10n-arb-app_hi.arb.json",
+      "path": "app/lib/l10n/arb/app_hi.arb",
+      "bytes": 2217,
+      "sha256": "ce4ff3800c8f33ae03bd7c4accde47df74e3e198a8dfbadc7a76f185299da692"
+    },
+    {
+      "knowledge_name": "I03-app-lib-l10n-arb-app_zh.arb.json",
+      "path": "app/lib/l10n/arb/app_zh.arb",
+      "bytes": 1591,
+      "sha256": "450841aac0efd1cc7e987ec57fd8fc27caa950597e9b9aafc94a04387b16cb1e"
+    },
+    {
+      "knowledge_name": "I03-app-lib-l10n-arb-app_ja.arb.json",
+      "path": "app/lib/l10n/arb/app_ja.arb",
+      "bytes": 1768,
+      "sha256": "0d66d12b5df4eb43bebcf19fda78a1489e422e78562e084a1e5d79d8c97ed220"
+    },
+    {
+      "knowledge_name": "I03-app-test-l10n_catalog_test.dart",
+      "path": "app/test/l10n_catalog_test.dart",
+      "bytes": 1381,
+      "sha256": "5a318715629492e48928c7123776802bc04e12e4ed30f3f940be066e8ec1eae6"
+    },
+    {
+      "knowledge_name": "I03-tools-l10n-check_coverage.py",
+      "path": "tools/l10n/check_coverage.py",
+      "bytes": 6241,
+      "sha256": "7f82f8fbb0a3789c4a0def65eab9bbcf3365adc91a0b773517ae2c508bfebfbd"
+    },
+    {
+      "knowledge_name": "I03-tools-l10n-test_check_coverage.py",
+      "path": "tools/l10n/test_check_coverage.py",
+      "bytes": 5897,
+      "sha256": "9ca4cdffa0c456a83ece52e1b54307532f83623ae859152f5de0242fb7860383"
+    }
+  ]
+}

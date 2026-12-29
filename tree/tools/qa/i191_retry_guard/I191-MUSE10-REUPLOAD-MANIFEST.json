@@ -1,0 +1,32 @@
+{
+  "task": "I191",
+  "sourceZip": "I191-MUSE10-RELAY-RETRY-GUARD.zip",
+  "sourceZipBytes": 5455,
+  "sourceZipSha256": "bc81bc113c8cbe410135dec350d5c5f76b8c799433ea12f16c5bb928d24a9d63",
+  "files": [
+    {
+      "path": "relay/retry_guard/retry_guard.py",
+      "uploadedAs": "I191__relay__retry_guard__retry_guard.py",
+      "bytes": 6946,
+      "sha256": "e4d813cff5e20c5347628f813614108d462fee7b2ebf60bfcfea9391b5e6c727"
+    },
+    {
+      "path": "relay/retry_guard/test_retry_guard.py",
+      "uploadedAs": "I191__relay__retry_guard__test_retry_guard.py",
+      "bytes": 5711,
+      "sha256": "8583ab35f67442c5f6cdf094a5c31b2c148eb38440e9f65f16e7aa71d493fcea"
+    },
+    {
+      "path": "relay/retry_guard/README.md",
+      "uploadedAs": "I191__relay__retry_guard__README.md",
+      "bytes": 1952,
+      "sha256": "81a969f4fb2ddcffe9ed9bbd6b6fc863b821b247dc7231ce80bb9f0c7503bf2b"
+    },
+    {
+      "path": "relay/retry_guard/manifest.json",
+      "uploadedAs": "I191__relay__retry_guard__manifest.json",
+      "bytes": 384,
+      "sha256": "67831d2ea23f00beea25c67cfcb9225d3be95866727bab95e78618323568d404"
+    }
+  ]
+}

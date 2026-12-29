@@ -1,0 +1,309 @@
+// Majlis team home: the Simple surface, premium liquid-glass pass
+// (2026-12-30 v2). Leader hero with live state + progress, member
+// rows with agent-state chips (state = claim, not decoration), one
+// surfaced gold primary action, floating glass nav. Navy-gold
+// identity unchanged; glass is the material layer over it.
+import 'package:flutter/material.dart';
+import 'package:go_router/go_router.dart';
+
+import '../design/liquid_glass.dart';
+import '../routing/majlis_router.dart';
+
+class TeamHome extends StatelessWidget {
+  const TeamHome({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      body: GlassBackground(
+        child: SafeArea(
+          child: Stack(
+            children: [
+              ListView(
+                padding: const EdgeInsets.fromLTRB(20, 10, 20, 118),
+                children: [
+                  Row(
+                    children: [
+                      const Text(
+                        'مجلس — فريقك',
+                        style: TextStyle(
+                            fontSize: 26, fontWeight: FontWeight.w700),
+                      ),
+                      const Spacer(),
+                      GlassSurface(
+                        radius: 15,
+                        padding: const EdgeInsets.all(10),
+                        child: IconButton(
+                          icon: const Icon(Icons.tune, size: 21),
+                          tooltip: 'الإعدادات',
+                          onPressed: () =>
+                              context.go(MajlisRoutes.settings),
+                        ),
+                      ),
+                    ],
+                  ),
+                  const SizedBox(height: 14),
+                  // Leader hero: who, live state, current task, progress.
+                  GlassSurface(
+                    radius: MajlisGlassPremium.radiusHero,
+                    padding: const EdgeInsets.all(18),
+                    child: Column(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [
+                        Row(
+                          children: [
+                            const GlassAvatar(label: 'ق', size: 54),
+                            const SizedBox(width: 13),
+                            const Expanded(
+                              child: Column(
+                                crossAxisAlignment: CrossAxisAlignment.start,
+                                children: [
+                                  Text('القائد',
+                                      style: TextStyle(
+                                          fontSize: 20,
+                                          fontWeight: FontWeight.w700)),
+                                  Text('يقود الفريق ويراجع',
+                                      style: TextStyle(
+                                          fontSize: 13.5,
+                                          color:
+                                              MajlisGlassPremium.textMuted)),
+                                ],
+                              ),
+                            ),
+                            const AgentStateChip(
+                                state: AgentState.done, label: 'شغال الآن'),
+                          ],
+                        ),
+                        const SizedBox(height: 13),
+                        const Text(
+                          'بيطبق كل الاستايلات والمصادر على شغلنا، وبيحوّل المخزون لفايدة فعلية في مجلس.',
+                          style: TextStyle(fontSize: 15, height: 1.6),
+                        ),
+                        const SizedBox(height: 12),
+                        ClipRRect(
+                          borderRadius: BorderRadius.circular(99),
+                          child: const LinearProgressIndicator(
+                            value: 0.72,
+                            minHeight: 8,
+                            backgroundColor: Color(0x24FFFFFF),
+                            valueColor:
+                                AlwaysStoppedAnimation(MajlisGlass.gold),
+                          ),
+                        ),
+                        const SizedBox(height: 8),
+                        const Row(
+                          mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                          children: [
+                            Text('تقدم مهمة التطبيق',
+                                style: TextStyle(
+                                    fontSize: 13,
+                                    color: MajlisGlassPremium.textMuted)),
+                            Text('72% — بوابات 15/15',
+                                style: TextStyle(
+                                    fontSize: 13,
+                                    fontWeight: FontWeight.w600,
+                                    color: Color(0xFFFFE9A8))),
+                          ],
+                        ),
+                      ],
+                    ),
+                  ),
+                  const SizedBox(height: 18),
+                  const Row(
+                    mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                    crossAxisAlignment: CrossAxisAlignment.baseline,
+                    textBaseline: TextBaseline.alphabetic,
+                    children: [
+                      Text('أعضاء الفريق',
+                          style: TextStyle(
+                              fontSize: 17.5, fontWeight: FontWeight.w700)),
+                      Text('19 وكيل — الكل بمهام مرقمة',
+                          style: TextStyle(
+                              fontSize: 13,
+                              color: MajlisGlassPremium.textMuted)),
+                    ],
+                  ),
+                  const SizedBox(height: 10),
+                  const _Member(
+                    label: '7',
+                    name: 'Muse 7',
+                    task: 'مراجعة شرائح مجلس قبل الدمج',
+                    state: AgentState.working,
+                    stateLabel: 'بينفذ',
+                    colors: [Color(0xFFBDEBFF), MajlisGlass.sky],
+                    presence: MajlisGlassPremium.presenceBusy,
+                  ),
+                  const _Member(
+                    label: '16',
+                    name: 'Muse 16',
+                    task: 'بيجهز دليل التطبيق والاختبارات',
+                    state: AgentState.thinking,
+                    stateLabel: 'بيفكر',
+                    colors: [Color(0xFFA7F0E6), MajlisGlass.teal],
+                    presence: MajlisGlassPremium.presenceOn,
+                  ),
+                  const _Member(
+                    label: '20',
+                    name: 'Muse 20',
+                    task: 'منتظر مراجعة غير المنفذ',
+                    state: AgentState.waiting,
+                    stateLabel: 'منتظر',
+                    colors: [Color(0xFFFFD3DC), Color(0xFFF28BA8)],
+                    presence: MajlisGlassPremium.presenceWait,
+                  ),
+                  const SizedBox(height: 4),
+                  GoldAction(
+                    label: 'مهمة جديدة',
+                    icon: Icons.add,
+                    onPressed: () => context.go(MajlisRoutes.chat),
+                  ),
+                ],
+              ),
+              // Floating glass nav: one active gold pill, rest quiet.
+              PositionedDirectional(
+                start: 20,
+                end: 20,
+                bottom: 18,
+                child: GlassSurface(
+                  radius: 30,
+                  padding:
+                      const EdgeInsets.symmetric(horizontal: 12, vertical: 9),
+                  child: Row(
+                    mainAxisAlignment: MainAxisAlignment.spaceAround,
+                    children: [
+                      const _NavItem(
+                          icon: Icons.groups_outlined,
+                          label: 'الفريق',
+                          active: true),
+                      _NavItem(
+                        icon: Icons.chat_bubble_outline,
+                        label: 'المحادثة',
+                        onTap: () => context.go(MajlisRoutes.chat),
+                      ),
+                      _NavItem(
+                        icon: Icons.menu_book_outlined,
+                        label: 'المعرفة',
+                        onTap: () => context.go(MajlisRoutes.knowledge),
+                      ),
+                      _NavItem(
+                        icon: Icons.tune,
+                        label: 'الإعدادات',
+                        onTap: () => context.go(MajlisRoutes.settings),
+                      ),
+                    ],
+                  ),
+                ),
+              ),
+            ],
+          ),
+        ),
+      ),
+    );
+  }
+}
+
+class _Member extends StatelessWidget {
+  const _Member({
+    required this.label,
+    required this.name,
+    required this.task,
+    required this.state,
+    required this.stateLabel,
+    required this.colors,
+    required this.presence,
+  });
+
+  final String label;
+  final String name;
+  final String task;
+  final AgentState state;
+  final String stateLabel;
+  final List<Color> colors;
+  final Color presence;
+
+  @override
+  Widget build(BuildContext context) {
+    return GlassSurface(
+      radius: MajlisGlassPremium.radiusCard,
+      margin: const EdgeInsets.only(bottom: 10),
+      padding: const EdgeInsets.symmetric(horizontal: 15, vertical: 11),
+      child: Row(
+        children: [
+          GlassAvatar(
+              label: label, size: 46, colors: colors, presence: presence),
+          const SizedBox(width: 12),
+          Expanded(
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Text(name,
+                    style: const TextStyle(
+                        fontSize: 16, fontWeight: FontWeight.w600)),
+                Text(task,
+                    maxLines: 1,
+                    overflow: TextOverflow.ellipsis,
+                    style: const TextStyle(
+                        fontSize: 13.5,
+                        color: MajlisGlassPremium.textMuted)),
+              ],
+            ),
+          ),
+          AgentStateChip(state: state, label: stateLabel),
+        ],
+      ),
+    );
+  }
+}
+
+class _NavItem extends StatelessWidget {
+  const _NavItem({
+    required this.icon,
+    required this.label,
+    this.active = false,
+    this.onTap,
+  });
+
+  final IconData icon;
+  final String label;
+  final bool active;
+  final VoidCallback? onTap;
+
+  @override
+  Widget build(BuildContext context) {
+    final content = Column(
+      mainAxisSize: MainAxisSize.min,
+      children: [
+        Icon(icon,
+            size: 22,
+            color: active
+                ? MajlisGlassPremium.ink
+                : MajlisGlassPremium.textMuted),
+        const SizedBox(height: 3),
+        Text(label,
+            style: TextStyle(
+                fontSize: 11.5,
+                fontWeight: active ? FontWeight.w700 : FontWeight.w400,
+                color: active
+                    ? MajlisGlassPremium.ink
+                    : MajlisGlassPremium.textMuted)),
+      ],
+    );
+    return InkWell(
+      borderRadius: BorderRadius.circular(20),
+      onTap: onTap,
+      child: Container(
+        padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 7),
+        decoration: active
+            ? BoxDecoration(
+                borderRadius: BorderRadius.circular(20),
+                gradient: const LinearGradient(colors: [
+                  MajlisGlassPremium.goldLight,
+                  MajlisGlass.gold,
+                ]),
+              )
+            : null,
+        child: content,
+      ),
+    );
+  }
+}

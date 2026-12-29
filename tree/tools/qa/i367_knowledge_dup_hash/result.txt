@@ -1,0 +1,13 @@
+$ python3 -m unittest test_knowledge_dup_hash.py
+Ran 10 tests in 0.574s
+
+OK
+$ python3 knowledge_dup_hash.py samples/clean.json; echo exit=$?
+{"findings": [], "hashed": 2, "items": 2, "status": "PASS", "unhashed": 0}
+exit=0
+$ python3 knowledge_dup_hash.py samples/planted.json; echo exit=$?
+{"findings": [{"code": "DUPLICATE_HASH", "count": 2, "entries": [{"name": "alpha-copy.md", "size": 120}, {"name": "alpha.md", "size": 120}], "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"}, {"code": "SAME_NAME_DIFFERENT_SIZE", "count": 2, "name": "beta.md", "sizes": [240, 999], "variants": ["Beta.md", "beta.md"]}], "hashed": 4, "items": 5, "status": "FAIL", "unhashed": 1}
+exit=1
+$ echo "[]" > /tmp/empty.json; python3 knowledge_dup_hash.py /tmp/empty.json; echo exit=$?
+{"status": "ERROR", "error": "inventory must be a non-empty list of items"}
+exit=2

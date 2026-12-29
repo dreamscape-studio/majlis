@@ -1,0 +1,3 @@
+chatTitle
+chatSend
+chatEmptyState

@@ -1,0 +1,7 @@
+{
+  "@@locale": "ar",
+  "greeting": "مرحبًا {username}",
+  "@greeting": {"placeholders": {"username": {"type": "String"}, "count": {"type": "String"}}},
+  "extraKey": "زائد {name}",
+  "@ghost": {"placeholders": {}}
+}

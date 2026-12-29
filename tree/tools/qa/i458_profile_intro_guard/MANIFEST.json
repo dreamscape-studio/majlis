@@ -1,0 +1,35 @@
+{
+  "task": "I-458",
+  "files": [
+    {
+      "path": "profile_intro_guard.py",
+      "bytes": 6214,
+      "sha256": "1d56940e71328e5d1cfa1c3bc86515fa68d7abd44e96f863689d8e9ff147090e"
+    },
+    {
+      "path": "test_profile_intro_guard.py",
+      "bytes": 6556,
+      "sha256": "d1fea7f5db7c7f09d203730bc57e6a1154626a0c19587c0b2566a4b19335445c"
+    },
+    {
+      "path": "README.md",
+      "bytes": 3819,
+      "sha256": "a2a36a8b758aef2e91b16cbbca70f527c986d29bbaeeb3fd65ff08739c3ba3de"
+    },
+    {
+      "path": "samples/clean.json",
+      "bytes": 141,
+      "sha256": "22ce9f60a0c46a5272117c6b2433390cec96c3ed1b6dd1b95bbfc78a1da66b94"
+    },
+    {
+      "path": "samples/planted.json",
+      "bytes": 475,
+      "sha256": "653ba1985fdf82ed9851d39fe0e477067fe4a7bbd8b4c246900b27d1326eeb9c"
+    },
+    {
+      "path": "MANIFEST.sha256",
+      "bytes": 431,
+      "sha256": "e6739e2a0906b0a3e8ca6a7085ad4b6f738fdfd289bc363169fdd7fab2682e9d"
+    }
+  ]
+}

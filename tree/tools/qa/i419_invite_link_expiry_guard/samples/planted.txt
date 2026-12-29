@@ -1,0 +1,5 @@
+Invite link: an expired invite link is accepted during grace.
+invite-link-expiry: 72h
+invite-max-uses: 1
+The invite link is reusable by the whole group.
+invite_secret = "planted-literal-secret"

@@ -1,0 +1,22 @@
+{
+  "README.md": {
+    "bytes": 2833,
+    "sha256": "197e5f8ffa12999b2fc3001cf0237b46065ee074bc5ce77e2f889483ac9ea370"
+  },
+  "message_pin_cap_guard.py": {
+    "bytes": 7020,
+    "sha256": "4b1994213ad8513ef1dbed585ca00e966e31947e3c1b8996087c4b616d93c336"
+  },
+  "samples/clean.json": {
+    "bytes": 255,
+    "sha256": "87ace10943db3f92f9f3398000a3f614b6cb7317b8fc90883e2de6e305ff373f"
+  },
+  "samples/planted.json": {
+    "bytes": 363,
+    "sha256": "96355f8b35e00724a5c29c687de4d6d1dcdf28b65f4aa0c62d2a899e91fe6a54"
+  },
+  "test_message_pin_cap_guard.py": {
+    "bytes": 5806,
+    "sha256": "14e60a31144c2d6d69586d3602f314e3cc8b256fdb3ccee03e8c8687dbc18287"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "slice": "I-184",
+  "owner": "Muse 5",
+  "original_path": "app/lib/design/spacing",
+  "note": "Re-upload of the accepted content exactly as in the original ZIP (Leader seq 18938); no content change. Files renamed only to start with the slice number.",
+  "files": [
+    {
+      "name": "I184-spacing.py",
+      "source_path": "app/lib/design/spacing/spacing.py",
+      "bytes": 5198,
+      "sha256": "558b3a432530bad82de2a316dff434f876c8d119b6f7df265a9e1d7c3ef576c6"
+    },
+    {
+      "name": "I184-majlis_spacing.json",
+      "source_path": "app/lib/design/spacing/majlis_spacing.json",
+      "bytes": 429,
+      "sha256": "f2b84ff89751799a0e5028290f2e075036dc75cbe015de757f7bc853ada72a48"
+    },
+    {
+      "name": "I184-test_spacing.py",
+      "source_path": "app/lib/design/spacing/test_spacing.py",
+      "bytes": 4314,
+      "sha256": "c6108e39d86504704465ef37220b5470927b3a32044ecae1bf3284af70a3b844"
+    },
+    {
+      "name": "I184-README.md",
+      "source_path": "app/lib/design/spacing/README.md",
+      "bytes": 2227,
+      "sha256": "a39353f8b434c6505048c7e1abefa30066bb0a80858d96c357cee5791e9414c9"
+    },
+    {
+      "name": "I184-MANIFEST.sha256",
+      "source_path": "app/lib/design/spacing/MANIFEST.sha256",
+      "bytes": 321,
+      "sha256": "b91253fcf6cf81d829e393b4ca637a175e8c3bbbb2ef0a783ce0ea3b6040ba9b"
+    }
+  ]
+}

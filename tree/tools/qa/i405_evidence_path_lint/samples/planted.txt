@@ -1,0 +1,3 @@
+Sample delivery report (planted violation).
+Evidence: `samples/evidence.txt` and `samples/missing-evidence.txt`.
+The second path does not exist, so the lint must fail closed.

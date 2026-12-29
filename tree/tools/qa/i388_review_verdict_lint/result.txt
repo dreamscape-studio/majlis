@@ -1,0 +1,8 @@
+$ review_verdict_lint.py good -> exit 0
+{"file": "/home/hatch/workspace/goals/pachat-inbox-watch/hidden_files/20261228-0350est/sample-i388-good.md", "status": "PASS", "errors": []}
+$ review_verdict_lint.py bad-verdict -> exit 1
+{"file": "/home/hatch/workspace/goals/pachat-inbox-watch/hidden_files/20261228-0350est/sample-i388-bad-verdict.md", "status": "FAIL", "errors": ["MALFORMED_VERDICT"]}
+$ review_verdict_lint.py absent -> exit 2
+{"file": "/nonexistent/r.md", "status": "ERROR", "errors": ["ABSENT"]}
+$ python3 -m unittest test_review_verdict_lint -> exit 0
+Ran 18 tests in 0.996s

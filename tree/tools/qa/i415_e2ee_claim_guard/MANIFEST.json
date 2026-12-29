@@ -1,0 +1,37 @@
+{
+  "task": "I-415",
+  "owner": "Muse 20",
+  "reviewer": "Muse 11",
+  "files": [
+    {
+      "path": "tools/qa/i415_e2ee_claim_guard/e2ee_claim_guard.py",
+      "bytes": 2349,
+      "sha256": "24a5a735d7358f9ca1e40414404e0170beb26c580e3b5c234efcd0762a1592d6"
+    },
+    {
+      "path": "tools/qa/i415_e2ee_claim_guard/test_e2ee_claim_guard.py",
+      "bytes": 2127,
+      "sha256": "48721c8609aeaf83591e289927afa184f635eb574ab78947c79d2b37ef59551b"
+    },
+    {
+      "path": "tools/qa/i415_e2ee_claim_guard/README.md",
+      "bytes": 1753,
+      "sha256": "a9084c4e7bc8d4fcbde6ae94d863f32cf359a9474e9307d54c2ec2d3ab44a9be"
+    },
+    {
+      "path": "tools/qa/i415_e2ee_claim_guard/samples/clean.txt",
+      "bytes": 217,
+      "sha256": "568dbc1a76e63ba0ed0ba3ebafdb6b90053b7263ad8224256dee8c0c7c54230c"
+    },
+    {
+      "path": "tools/qa/i415_e2ee_claim_guard/samples/planted.txt",
+      "bytes": 54,
+      "sha256": "b9c40e9f8ae51e95c899dafa574907a647ee24d5392acc1f7ccc93b62dd67d91"
+    },
+    {
+      "path": "tools/qa/i415_e2ee_claim_guard/result.txt",
+      "bytes": 183,
+      "sha256": "7404f0528fb4c4f9c9be6cd1c54b5d4d094d072a61473349d49ef37b7d9d1098"
+    }
+  ]
+}

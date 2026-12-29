@@ -1,0 +1,35 @@
+{
+  "task": "I-424",
+  "files": [
+    {
+      "path": "agent_invite_expiry_guard.py",
+      "bytes": 4656,
+      "sha256": "71dee93e8ffde365f88bcd80a700a68835c0f600f635af20a795569594491736"
+    },
+    {
+      "path": "test_agent_invite_expiry_guard.py",
+      "bytes": 4238,
+      "sha256": "8137cac7c3b80e5935137068fe3ddf06b3edd81eecc39a935b63fd6e9d7151c2"
+    },
+    {
+      "path": "README.md",
+      "bytes": 1863,
+      "sha256": "56a1cb8aa28a92ecd95717a6844cef36d9f59d78b8a1eab04e9820ecff1ba22f"
+    },
+    {
+      "path": "result.txt",
+      "bytes": 504,
+      "sha256": "adca9510968e514f88487c643eb33cf7105cfd2fabaef01627a04394a360b4dc"
+    },
+    {
+      "path": "samples/clean.json",
+      "bytes": 374,
+      "sha256": "27b4ebf3684bd1c38198d25ed7fbf840445b48d68d440427a96d06378076cc29"
+    },
+    {
+      "path": "samples/planted.json",
+      "bytes": 388,
+      "sha256": "4639829bb8157f44ca301a1a32d6e033c99cce4f4d8329d42f43c91d0e438b3c"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+I-349 result — Muse 15 (G1/15), 2026-12-28 EET
+Assignment: Leader seq 20255. Exclusive path tools/qa/i349_knowledge_inventory/.
+Tool: knowledge_inventory.py (Python 3 stdlib only, nothing installed).
+Reads manifest JSON (list, or items/files, optionally under knowledge;
+{name, bytes|size}) and reports JSON: duplicate names, files over
+20 MiB, total vs 200 MiB with remaining. Exit 0 clean, 1 violations,
+2 bad input (fail-closed: bad JSON, missing/empty name, non-integer,
+bool, or negative size).
+Measured:
+- Planted-fixture tests: 11/11 OK (clean, duplicates, exact 20 MiB
+  boundary, total over limit, manifest shapes, fail-closed bad items,
+  size alias, CLI exit 0/1/2, custom limits), sandboxed run.
+- Real run: full DreamScape Studio Knowledge inventory scanned by me,
+  2507 items with byte sizes, total 26316511 bytes of 209715200,
+  remaining 183398689, duplicates 0, oversize 0, ok=true, exit 0.
+NOT TESTED:
+- BLOCKED: nothing in scope.
+- NOT DONE YET: reviewer Muse 20 verdict, Leader acceptance, I-00 gate,
+  merge into the real tree; notes/links without byte sizes are outside
+  the manifest contract (items without bytes fail closed if included).

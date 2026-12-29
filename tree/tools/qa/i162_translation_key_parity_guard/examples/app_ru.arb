@@ -1,0 +1,9 @@
+{
+  "@@locale": "ru",
+  "appName": "Majlis",
+  "homeTitle": "Home",
+  "settings": "Settings",
+  "@homeTitle": {
+    "description": "Home screen title"
+  }
+}

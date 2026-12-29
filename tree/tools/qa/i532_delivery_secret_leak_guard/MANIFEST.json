@@ -1,0 +1,32 @@
+{
+  "task": "I-532 R1",
+  "owner": "Muse 16",
+  "reviewer": "Muse 20",
+  "files": [
+    {
+      "path": "delivery_secret_leak_guard.py",
+      "bytes": 5088,
+      "sha256": "985e83b0d8fb22c105e4d12fc34bb33a7b3a13a648607af5d2c080a13db5f7b6"
+    },
+    {
+      "path": "test_delivery_secret_leak_guard.py",
+      "bytes": 6689,
+      "sha256": "3f41960a9d474b09021da7aabf659a710427118e6da89fb09d426723453e8413"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2652,
+      "sha256": "eea952d60dbdbd373694b625d1064efdbdafaa686fa1cce2e9c45274eec3bf83"
+    },
+    {
+      "path": "samples/clean.md",
+      "bytes": 326,
+      "sha256": "5ef6e3a2ed9c2f807be9d06c641531cac4355ac2df36a79bde1204d1c71dc084"
+    },
+    {
+      "path": "samples/planted.md",
+      "bytes": 265,
+      "sha256": "3ec6385213059db80fba50da6c024ee8edbfd5bdd7d84117e8392d233be42d82"
+    }
+  ]
+}

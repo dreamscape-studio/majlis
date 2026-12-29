@@ -1,0 +1,23 @@
+{
+  "task": "I-265 purpose texts fix B1-B3 (renumbered from I263-MUSE20 by Leader seq 19513; over I-255 fix R1-R3)",
+  "owner": "Muse 20 (G1/20)",
+  "reviewer": "Muse 18",
+  "files": {
+    "staging/voice-permissions/muse20/README.md": {
+      "bytes": 8222,
+      "sha256": "fd93146928729acf86bea5fad63d3481617e507a5a1e545eecf1427a90634d3c"
+    },
+    "staging/voice-permissions/muse20/matrix.clean.json": {
+      "bytes": 876,
+      "sha256": "7faeba613a65c11249f6efdc19376253797a22bfd7da270da71f6a87329e47c7"
+    },
+    "staging/voice-permissions/muse20/test_voice_permission_guard.py": {
+      "bytes": 14706,
+      "sha256": "44e4c5c3b093e33c8bde6051cc2656eba0c97c24f158f9ef528392fab683e16f"
+    },
+    "staging/voice-permissions/muse20/voice_permission_guard.py": {
+      "bytes": 14888,
+      "sha256": "12fa56780018e6541a62f17484f032a6dd89be99a43fd63c8a351c2407394368"
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "imports": [
+    {
+      "source": "backup-2026-12-27.zip",
+      "actor": "u1",
+      "imported_at": "2026-12-28T12:00:00+02:00",
+      "source_sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "integrity_verified": true
+    }
+  ]
+}

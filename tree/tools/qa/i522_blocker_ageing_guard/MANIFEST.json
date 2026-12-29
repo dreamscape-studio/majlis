@@ -1,0 +1,31 @@
+{
+  "task": "I-522",
+  "revision": "R1",
+  "files": [
+    {
+      "path": "blocker_ageing_guard.py",
+      "bytes": 7632,
+      "sha256": "4e879e312818073c490f2715c787479e0eda673c03a8f2b3eb8fe704b0fa02aa"
+    },
+    {
+      "path": "test_blocker_ageing_guard.py",
+      "bytes": 8389,
+      "sha256": "67a7f805d1b2d9c0db41ed392b3dced984d91f2ec9f3a1a5cb3c427d6e7e201d"
+    },
+    {
+      "path": "README.md",
+      "bytes": 3269,
+      "sha256": "b7f75537a7fc0f5e506c4e65606e67eec04190e427aabe01028dbc794cc3ab2b"
+    },
+    {
+      "path": "samples/clean.md",
+      "bytes": 372,
+      "sha256": "8b57ac6681fcd9ac4e11662c7ec0ae23ed455c9d7b0a6610e2a521ab562c6ce5"
+    },
+    {
+      "path": "samples/planted.md",
+      "bytes": 318,
+      "sha256": "c1caa6c2912d5dfe786641d38f353c2c8df3be12c37966cef183e64d35924f2d"
+    }
+  ]
+}

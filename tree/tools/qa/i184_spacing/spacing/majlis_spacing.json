@@ -1,0 +1,17 @@
+{
+  "task": "I-184",
+  "official_tokens": false,
+  "source_rule": "M005-DESIGN-SYSTEM.md section 5: 4px base unit, proposed scale 4, 8, 12, 16, 24, 32, 48; card padding 16; section separation 24. Proposed values only, adoption at I-00 gate.",
+  "base_unit": 4,
+  "min_step_ratio": 1.25,
+  "max_step_ratio": 2.0,
+  "scale": {
+    "xs": 4,
+    "sm": 8,
+    "md": 12,
+    "lg": 16,
+    "xl": 24,
+    "xxl": 32,
+    "xxxl": 48
+  }
+}

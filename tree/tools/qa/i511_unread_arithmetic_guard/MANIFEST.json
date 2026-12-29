@@ -1,0 +1,35 @@
+{
+  "task": "I-511",
+  "files": [
+    {
+      "path": "unread_arithmetic_guard.py",
+      "bytes": 11215,
+      "sha256": "6740e15c04c5141c0fc2e8e2a40ee43ea83a665cc3350c0f69cbc42406046aa8"
+    },
+    {
+      "path": "test_unread_arithmetic_guard.py",
+      "bytes": 9207,
+      "sha256": "442bea5ca8226b86884445000db63ccec0c0ac454ccf8d65884cfbdc057519c2"
+    },
+    {
+      "path": "README.md",
+      "bytes": 3323,
+      "sha256": "0ff28b5804a422fff3c2196f5f6145bfe975e18c0ee5c105fe00fd941c920ec2"
+    },
+    {
+      "path": "DELIVERY.md",
+      "bytes": 2326,
+      "sha256": "79f3c2e418fbb04126931edc93207024b8ff01eec95a0f64718ec15a73b8a406"
+    },
+    {
+      "path": "samples/clean.md",
+      "bytes": 181,
+      "sha256": "e5d17cc7e722aaa8f1df2f9e78d812cb9e24a226343007e114c3d65ed79556e4"
+    },
+    {
+      "path": "samples/planted.md",
+      "bytes": 181,
+      "sha256": "458b946c23fa197cb3b7ba523b6bb8c76af1535618f4d68582049cc986d06ffc"
+    }
+  ]
+}

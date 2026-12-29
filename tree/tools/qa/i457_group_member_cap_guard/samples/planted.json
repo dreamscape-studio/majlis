@@ -1,0 +1,20 @@
+{
+  "group_id": "g1",
+  "member_cap": 3,
+  "members": [
+    "a",
+    "b",
+    "c",
+    "c"
+  ],
+  "pending_invites": [
+    "a",
+    "d",
+    "d",
+    "tbd"
+  ],
+  "proposed_additions": [
+    "e"
+  ],
+  "note": "Bearer plantedtoken123"
+}

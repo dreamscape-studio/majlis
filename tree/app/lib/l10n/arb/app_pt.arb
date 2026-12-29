@@ -1,0 +1,77 @@
+{
+  "@@locale": "pt",
+  "appName": "Majlis",
+  "home": "Início",
+  "agents": "Agentes",
+  "tasks": "Tarefas",
+  "knowledge": "Conhecimento",
+  "settings": "Definições",
+  "ambassador": "Embaixador",
+  "addAgent": "Adicionar agente",
+  "search": "Pesquisar",
+  "save": "Guardar",
+  "cancel": "Cancelar",
+  "delete": "Eliminar",
+  "edit": "Editar",
+  "done": "Concluído",
+  "back": "Voltar",
+  "next": "Seguinte",
+  "loading": "A carregar…",
+  "errorGeneric": "Algo correu mal",
+  "emptyState": "Ainda não há nada aqui",
+  "retry": "Tentar novamente",
+  "signIn": "Iniciar sessão",
+  "signOut": "Terminar sessão",
+  "profile": "Perfil",
+  "notifications": "Notificações",
+  "language": "Idioma",
+  "theme": "Tema",
+  "simpleMode": "Simples",
+  "proMode": "Pro",
+  "statusOnline": "Online",
+  "statusOffline": "Offline",
+  "statusBusy": "Ocupado",
+  "waiting": "À espera",
+  "connected": "Conectado",
+  "disconnected": "Desconectado",
+  "confirm": "Confirmar",
+  "close": "Fechar",
+  "help": "Ajuda",
+  "about": "Acerca de",
+  "version": "Versão {version}",
+  "@version": {
+    "description": "App version label",
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+  "welcomeUser": "Boas-vindas, {name}",
+  "@welcomeUser": {
+    "description": "Greeting with the signed-in user's name",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "taskCount": "{count, plural, =0{Sem tarefas} =1{1 tarefa} one{1 tarefa} many{{count} tarefas} other{{count} tarefas}}",
+  "@taskCount": {
+    "description": "Number of tasks, ICU plural",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "chatTitle": "Conversa",
+  "chatLoopbackNotice": "Conversa local em loopback: as mensagens são seladas e abertas neste dispositivo pelo relé local",
+  "chatEmpty": "Ainda sem mensagens — escreva a primeira",
+  "chatComposeHint": "Escreva uma mensagem…",
+  "chatSend": "Enviar",
+  "chatRefresh": "Atualizar",
+  "chatSendFailed": "Não foi possível enviar",
+  "chatFailedToOpen": "Mensagens que não puderam ser abertas",
+  "chatProEnvelope": "Envelope selado"
+}

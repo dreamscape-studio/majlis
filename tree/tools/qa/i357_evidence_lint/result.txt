@@ -1,0 +1,15 @@
+$ python3 -m unittest test_evidence_lint -v
+test_bad_input_exit_2 (test_evidence_lint.CliTests.test_bad_input_exit_2) ... ok
+test_dir_pass_and_fail (test_evidence_lint.CliTests.test_dir_pass_and_fail) ... ok
+test_arabic_reviewer_and_evidence (test_evidence_lint.LintTests.test_arabic_reviewer_and_evidence) ... ok
+test_empty_report_missing_all (test_evidence_lint.LintTests.test_empty_report_missing_all) ... ok
+test_good_report_passes (test_evidence_lint.LintTests.test_good_report_passes) ... ok
+test_missing_each (test_evidence_lint.LintTests.test_missing_each) ... ok
+test_reviewer_word_without_name_fails (test_evidence_lint.LintTests.test_reviewer_word_without_name_fails) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.367s
+
+OK
+
+exit=0

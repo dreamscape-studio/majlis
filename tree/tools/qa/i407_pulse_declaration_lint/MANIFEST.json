@@ -1,0 +1,32 @@
+{
+  "task": "I-407",
+  "owner": "Muse 15",
+  "reviewer": "Muse 20",
+  "files": [
+    {
+      "path": "tools/qa/i407_pulse_declaration_lint/pulse_declaration_lint.py",
+      "bytes": 2164,
+      "sha256": "a6dda62d1f8b4251ad3dd030de8fde7c68ace5a1dc9e7fdd490e2968c367fe6d"
+    },
+    {
+      "path": "tools/qa/i407_pulse_declaration_lint/test_pulse_declaration_lint.py",
+      "bytes": 3140,
+      "sha256": "a6b01c33529cab7b73c6c0d442e09303f1326cf9c3de264fba180d98e9d39249"
+    },
+    {
+      "path": "tools/qa/i407_pulse_declaration_lint/README.md",
+      "bytes": 1683,
+      "sha256": "fd48e86340e828d43f88026359af90f6b240bd20942d953a3e38e11d3e17dffd"
+    },
+    {
+      "path": "tools/qa/i407_pulse_declaration_lint/samples/clean.txt",
+      "bytes": 190,
+      "sha256": "d402711370bf8c57b7620a9a79073aa0f678f7c4d6cf3aa2b1ec060a71b8dec7"
+    },
+    {
+      "path": "tools/qa/i407_pulse_declaration_lint/samples/planted.txt",
+      "bytes": 54,
+      "sha256": "7d65b342f442063970bbcd6463b797d7e2a8e3be45c035623c9a4baf5f9b742e"
+    }
+  ]
+}

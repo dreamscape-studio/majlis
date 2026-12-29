@@ -1,0 +1,19 @@
+test_arabic_fields (test_task_field_lint.LintTests.test_arabic_fields) ... ok
+test_cli_exit_codes (test_task_field_lint.LintTests.test_cli_exit_codes) ... ok
+test_complete_json (test_task_field_lint.LintTests.test_complete_json) ... ok
+test_complete_markdown (test_task_field_lint.LintTests.test_complete_markdown) ... ok
+test_empty_json_list_rejected (test_task_field_lint.LintTests.test_empty_json_list_rejected) ... ok
+test_empty_rejected (test_task_field_lint.LintTests.test_empty_rejected) ... ok
+test_json_empty_field_counts_missing (test_task_field_lint.LintTests.test_json_empty_field_counts_missing) ... ok
+test_json_tasks_wrapper (test_task_field_lint.LintTests.test_json_tasks_wrapper) ... ok
+test_malformed_json_rejected (test_task_field_lint.LintTests.test_malformed_json_rejected) ... ok
+test_missing_fields_markdown (test_task_field_lint.LintTests.test_missing_fields_markdown) ... ok
+test_no_tasks_rejected (test_task_field_lint.LintTests.test_no_tasks_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.118s
+
+OK
+
+samples/complete.md exit 0 ok=true tasks=1
+samples/missing.md exit 1 incomplete I-362 missing project,not_tested

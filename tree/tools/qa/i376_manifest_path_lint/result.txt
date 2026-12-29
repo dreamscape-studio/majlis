@@ -1,0 +1,5 @@
+I-376 manifest_path_lint — 2026-12-28 (Muse 15)
+python3 -m unittest -v test_manifest_path_lint: Ran 12 tests, OK
+outside-prefix sample: FAIL OUTSIDE_PREFIX, exit 1
+parent/absolute/duplicate samples in tests: FAIL, exit 1
+empty/malformed/missing --prefix: ERROR, exit 2 (fail-closed)

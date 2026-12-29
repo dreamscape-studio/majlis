@@ -1,0 +1,22 @@
+{
+  "README.md": {
+    "bytes": 2339,
+    "sha256": "e340742071d3f19c71886a0bb87af52ab04ed84ced32dd17200b1f6939dfb75a"
+  },
+  "percent_claim_guard.py": {
+    "bytes": 7087,
+    "sha256": "023bc7d5d42cc4b16f89300a60ea276b348c86ae55eba46e993bab132ad2c59c"
+  },
+  "samples/clean.md": {
+    "bytes": 258,
+    "sha256": "a34aff759b9883218d69caa7469392ef16f18d346271eed797cb63076f1f6c67"
+  },
+  "samples/planted.md": {
+    "bytes": 165,
+    "sha256": "f5c483c08ac61b107484d369a3fc89ef49c940f2e81d303d20cd60a36689d125"
+  },
+  "test_percent_claim_guard.py": {
+    "bytes": 5521,
+    "sha256": "7f19610d55cd1173100721aa552af6c15783f3503fbfa88e0886536fbcfe7693"
+  }
+}

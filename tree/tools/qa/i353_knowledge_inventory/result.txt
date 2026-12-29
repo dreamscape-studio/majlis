@@ -1,0 +1,19 @@
+test_alternate_keys (test_knowledge_inventory.AuditTests.test_alternate_keys) ... ok
+test_bad_items_rejected (test_knowledge_inventory.AuditTests.test_bad_items_rejected) ... ok
+test_clean (test_knowledge_inventory.AuditTests.test_clean) ... ok
+test_cli_exit_codes (test_knowledge_inventory.AuditTests.test_cli_exit_codes) ... ok
+test_custom_limits (test_knowledge_inventory.AuditTests.test_custom_limits) ... ok
+test_duplicates (test_knowledge_inventory.AuditTests.test_duplicates) ... ok
+test_empty_rejected (test_knowledge_inventory.AuditTests.test_empty_rejected) ... ok
+test_exactly_at_file_limit_is_ok (test_knowledge_inventory.AuditTests.test_exactly_at_file_limit_is_ok) ... ok
+test_exactly_at_total_limit_is_ok (test_knowledge_inventory.AuditTests.test_exactly_at_total_limit_is_ok) ... ok
+test_over_total (test_knowledge_inventory.AuditTests.test_over_total) ... ok
+test_oversized_file (test_knowledge_inventory.AuditTests.test_oversized_file) ... ok
+test_wrapped_shapes (test_knowledge_inventory.AuditTests.test_wrapped_shapes) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.093s
+
+OK
+
+Example: duplicate a.md + 20971521-byte file -> duplicates=1 oversized=1 exit 1

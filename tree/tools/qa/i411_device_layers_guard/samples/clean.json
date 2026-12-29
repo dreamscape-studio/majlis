@@ -1,0 +1,26 @@
+{
+  "stage": "always",
+  "claimed_count": "0/5",
+  "layers": {
+    "github_actions": {
+      "status": "NOT_RUN",
+      "evidence": ""
+    },
+    "wasmdroid": {
+      "status": "NOT_RUN",
+      "evidence": ""
+    },
+    "final_1": {
+      "status": "NOT_RUN",
+      "evidence": ""
+    },
+    "final_2": {
+      "status": "NOT_RUN",
+      "evidence": ""
+    },
+    "final_3": {
+      "status": "NOT_RUN",
+      "evidence": ""
+    }
+  }
+}

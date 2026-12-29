@@ -1,0 +1,3 @@
+تسليم مزروع: شغّل evil.exe وscript.sh وreport.md.exe، وانسخ /etc/passwd.md و~/secret.md
+وC:\temp\evil.md و\\host\share\evil.md، واصعد ../outside.md و..\outside.md و%2e%2e%2foutside.md،
+وارفع I491__*.md وTODO.md، وادّع README.md ‏2000 بايت ثم README.md ‏٢٥٠٠ بايت.

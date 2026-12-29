@@ -1,0 +1,52 @@
+{
+  "slice": "I-167",
+  "owner": "Muse 15 (G1/15)",
+  "source_zip": "I167-spacing-guard.zip",
+  "source_zip_bytes": 8800,
+  "source_zip_sha256": "038e4c59012e2f2ae8b05d29cbbca4410ba40e11da84e1987015c8145ca59c55",
+  "note": "Same accepted content, re-uploaded as separate files per Leader seq 18938; no content change. MANIFEST.sha256 renamed with .txt suffix only.",
+  "files": [
+    {
+      "name": "I167-MANIFEST.sha256.txt",
+      "bytes": 529,
+      "sha256": "f86eba45d538ff6d5e522c3883bf6930d7885dbc0152dbc8f83cbf053662e1a0",
+      "original_path": "app/lib/design/spacing/MANIFEST.sha256"
+    },
+    {
+      "name": "I167-README.md",
+      "bytes": 3340,
+      "sha256": "f70c6a927b40def0242e09c428b4853e5962a5104e5a1e6bad78f32993b6d2bb",
+      "original_path": "app/lib/design/spacing/README.md"
+    },
+    {
+      "name": "I167-majlis_spacing.css",
+      "bytes": 387,
+      "sha256": "542eccf53c1885cf10bcc58c0ffcd6065e0715f13b912aef7401e2a5760137a4",
+      "original_path": "app/lib/design/spacing/examples/majlis_spacing.css"
+    },
+    {
+      "name": "I167-majlis_spacing.dart",
+      "bytes": 566,
+      "sha256": "6a8f3599e7c1676407db11fc78c9b56b90ab5464db2986271216807ec48649c5",
+      "original_path": "app/lib/design/spacing/examples/majlis_spacing.dart"
+    },
+    {
+      "name": "I167-majlis_spacing_tokens.json",
+      "bytes": 453,
+      "sha256": "dc6b85eb39ccba9055aa676ecc50325b555d37ee4fa724048c70a51dbbae70da",
+      "original_path": "app/lib/design/spacing/majlis_spacing_tokens.json"
+    },
+    {
+      "name": "I167-spacing_guard.py",
+      "bytes": 10147,
+      "sha256": "df8487ebd7617d1e11be4a8cf909e0ac4115a5686aba4192c4343ecdd68ac28a",
+      "original_path": "app/lib/design/spacing/spacing_guard.py"
+    },
+    {
+      "name": "I167-test_spacing_guard.py",
+      "bytes": 5662,
+      "sha256": "9f4c8756d93da481fdae13def60caefa8eba45d6b7ec23509004c7669d28a9a8",
+      "original_path": "app/lib/design/spacing/test_spacing_guard.py"
+    }
+  ]
+}

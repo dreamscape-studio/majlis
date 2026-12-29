@@ -1,0 +1,5 @@
+تسليم I-491: الحارس في tree/tools/qa/i491_knowledge_filename_guard/knowledge_filename_guard.py ‏8000 بايت،
+والاختبارات test_knowledge_filename_guard.py (7,000 bytes)، وREADME.md ‏2000 بايت ثم README.md ‏2000 بايت،
+وحزمة I491-MUSE11-KNOWLEDGE-FILENAME-GUARD.zip ‏12.24 KB أي I491-MUSE11-KNOWLEDGE-FILENAME-GUARD.zip ‏12240 بايت،
+وبصمات MANIFEST.sha256 وبيانات MANIFEST.json وملف ROLE-11-رئيس-قسم-واجهة-العميل.md.
+مرجع النطاق pachat.ai وإصدار Python 3.11 ليسا ادعاء ملف.

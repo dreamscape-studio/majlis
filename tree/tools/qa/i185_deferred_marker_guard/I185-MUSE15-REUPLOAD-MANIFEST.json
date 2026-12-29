@@ -1,0 +1,40 @@
+{
+  "slice": "I-185",
+  "owner": "Muse 15 (G1/15)",
+  "source_zip": "I185-deferred-marker-guard.zip",
+  "source_zip_bytes": 4090,
+  "source_zip_sha256": "7ddde95bafade22c863d40499e275dbc82b33349edd25d74f3f26489f80d72d4",
+  "note": "Same accepted content, re-uploaded as separate files per Leader seq 18938; no content change. MANIFEST.sha256 renamed with .txt suffix only.",
+  "files": [
+    {
+      "name": "I185-deferred_marker_check.py",
+      "bytes": 2440,
+      "sha256": "ca03c8b49f0d8eae37aa75606d90f574f42375bf1861848aea8396cf41503b5a",
+      "original_path": "tools/qa/i185_deferred_marker_guard/deferred_marker_check.py"
+    },
+    {
+      "name": "I185-test_deferred_marker_check.py",
+      "bytes": 3202,
+      "sha256": "97b6a80f07df40d8a74fa90b081d907bd09edf15e434964adbf3883bd48f41c0",
+      "original_path": "tools/qa/i185_deferred_marker_guard/test_deferred_marker_check.py"
+    },
+    {
+      "name": "I185-README.md",
+      "bytes": 1317,
+      "sha256": "add6b5eea4228e600f111a0298ee08389404bcad2ac7867ede4b3f3c779148d1",
+      "original_path": "tools/qa/i185_deferred_marker_guard/README.md"
+    },
+    {
+      "name": "I185-MANIFEST.sha256.txt",
+      "bytes": 347,
+      "sha256": "598b1907a474ceb6c434f7ee187520bd8c4ff6dc2d3ab4130630fabcd7ec0854",
+      "original_path": "tools/qa/i185_deferred_marker_guard/MANIFEST.sha256"
+    },
+    {
+      "name": "I185-clean.md",
+      "bytes": 109,
+      "sha256": "c131e02df1fb365c383a341573e63f7d1a49032702ba37f0e484161c7ff2d8ef",
+      "original_path": "tools/qa/i185_deferred_marker_guard/examples/clean.md"
+    }
+  ]
+}

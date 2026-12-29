@@ -1,0 +1,8 @@
+{
+  "scope": "all",
+  "timestamp": "2026-12-28T15:00:00",
+  "source": "usb-stick",
+  "meta": {
+    "token": "live-value-123"
+  }
+}

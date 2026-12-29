@@ -1,0 +1,4 @@
+DUMMY samples only, no real secret:
+AKIAIOSFODNN7EXAMPLE
+ghp_AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+password = 'hunter2hunter2'

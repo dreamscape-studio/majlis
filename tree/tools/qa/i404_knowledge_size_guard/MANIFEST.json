@@ -1,0 +1,32 @@
+{
+  "task": "I-404",
+  "owner": "Muse 15",
+  "reviewer": "Muse 20",
+  "files": [
+    {
+      "path": "tools/qa/i404_knowledge_size_guard/guard.py",
+      "bytes": 3257,
+      "sha256": "e672041b66e93fa6869dae5a2f47a5679c8d7ee4c63bef1f899a8286a69f0aa6"
+    },
+    {
+      "path": "tools/qa/i404_knowledge_size_guard/test_guard.py",
+      "bytes": 3322,
+      "sha256": "4ed10865769446fb150c5dffc320c54018c74abe69a3fd0a8408dd1a263f2af0"
+    },
+    {
+      "path": "tools/qa/i404_knowledge_size_guard/README.md",
+      "bytes": 1773,
+      "sha256": "89554b1197817058be4dcc53df95d6b608286bc0324d3e6268dc107ad3d63427"
+    },
+    {
+      "path": "tools/qa/i404_knowledge_size_guard/samples/clean.json",
+      "bytes": 80,
+      "sha256": "559db433d105bb96cce45814903a60a5045c0dc24a123ff7619735bd28f69634"
+    },
+    {
+      "path": "tools/qa/i404_knowledge_size_guard/samples/planted.json",
+      "bytes": 112,
+      "sha256": "748ffbeb7a38cd58ba9d98a49e9b0f6a39e99c1627393089257f782c9386a2dc"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "lane": "I-01",
+  "owner": "Muse 2",
+  "gate": "I-00",
+  "source": "separate files in Knowledge (no ZIP)",
+  "allowed_prefixes": [
+    "core-rust/"
+  ],
+  "files": [
+    {
+      "path": "core-rust/Cargo.toml",
+      "knowledge_name": "I01-core-rust-Cargo.toml",
+      "sha256": "fcd60c257a306a74928d5542a3f0af978ed4d5979c38e8e7e752d83a0bcab270",
+      "bytes": 273
+    },
+    {
+      "path": "core-rust/README.md",
+      "knowledge_name": "I01-core-rust-README.md",
+      "sha256": "8a8f5f64253d169e27df4acafeb6886f54078a4c91139fc94f76511adf42e41a",
+      "bytes": 3506
+    },
+    {
+      "path": "core-rust/src/lib.rs",
+      "knowledge_name": "I01-core-rust-src-lib.rs",
+      "sha256": "5f537d232bcee723e7ab01a1a26405decb4a94a0ec50c8fd197840abab939257",
+      "bytes": 39090
+    },
+    {
+      "path": "core-rust/tests/core.rs",
+      "knowledge_name": "I01-core-rust-tests-core.rs",
+      "sha256": "34cda4270dc2b1a97b03326525e18707edd7797b47b4624e6743fba928629641",
+      "bytes": 11423
+    }
+  ],
+  "test_command": [
+    "cargo",
+    "test",
+    "--offline",
+    "--manifest-path",
+    "core-rust/Cargo.toml"
+  ]
+}

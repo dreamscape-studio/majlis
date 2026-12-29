@@ -1,0 +1,67 @@
+{
+  "slice": "I166",
+  "owner": "Muse 19",
+  "source_zip": "I166-MUSE19-ARB-PLACEHOLDER-PARITY.zip",
+  "source_zip_sha256": "3ff6727eac73ee2fd8328b5bbcfa310f896d51809b9c26f13966eb351043b421",
+  "files": [
+    {
+      "name": "I166-MANIFEST.md",
+      "original_path": "tools/qa/i166_arb_placeholder_parity/MANIFEST.md",
+      "size": 1065,
+      "sha256": "963760a0bed9c4497cd3a76f07c27376ba68c8454d69c7d82ee90bd127e156a4"
+    },
+    {
+      "name": "I166-README.md",
+      "original_path": "tools/qa/i166_arb_placeholder_parity/README.md",
+      "size": 6817,
+      "sha256": "21f206a79fd145eccb44542c3f97d234672aae9091cb150555106d7fada081ca"
+    },
+    {
+      "name": "I166-arb_placeholder_parity.py",
+      "original_path": "tools/qa/i166_arb_placeholder_parity/arb_placeholder_parity.py",
+      "size": 22618,
+      "sha256": "6dc0368179247e695d9f516c9702eb6c17e8d2dcc8d2b3b78f979a0d5ddcdc99"
+    },
+    {
+      "name": "I166-examples-broken-app_ar.arb.json",
+      "original_path": "tools/qa/i166_arb_placeholder_parity/examples/broken/app_ar.arb",
+      "size": 602,
+      "sha256": "2bb0271875f683f79d643a412bf5dc3604347d533a24d48cecf969e5eff721d8",
+      "note": "Pachat refuses .arb extension; same bytes, .json suffix added"
+    },
+    {
+      "name": "I166-examples-broken-app_en.arb.json",
+      "original_path": "tools/qa/i166_arb_placeholder_parity/examples/broken/app_en.arb",
+      "size": 183,
+      "sha256": "9fd2f9fbb819dd51929b4db9fdfbf5fb17592c8f1a4acf66c8f115005c87d92b",
+      "note": "Pachat refuses .arb extension; same bytes, .json suffix added"
+    },
+    {
+      "name": "I166-examples-clean-app_ar.arb.json",
+      "original_path": "tools/qa/i166_arb_placeholder_parity/examples/clean/app_ar.arb",
+      "size": 602,
+      "sha256": "2bb0271875f683f79d643a412bf5dc3604347d533a24d48cecf969e5eff721d8",
+      "note": "Pachat refuses .arb extension; same bytes, .json suffix added"
+    },
+    {
+      "name": "I166-examples-clean-app_en.arb.json",
+      "original_path": "tools/qa/i166_arb_placeholder_parity/examples/clean/app_en.arb",
+      "size": 288,
+      "sha256": "0e8c11c8fd0b8cfca4430f1375063337f606e44e0d955d72f14ed841ece4958f",
+      "note": "Pachat refuses .arb extension; same bytes, .json suffix added"
+    },
+    {
+      "name": "I166-examples-clean-app_fr.arb.json",
+      "original_path": "tools/qa/i166_arb_placeholder_parity/examples/clean/app_fr.arb",
+      "size": 294,
+      "sha256": "e3b4787338d866f4901914f511c92098499b2f94b11cba0049a4acdd76123b28",
+      "note": "Pachat refuses .arb extension; same bytes, .json suffix added"
+    },
+    {
+      "name": "I166-test_arb_placeholder_parity.py",
+      "original_path": "tools/qa/i166_arb_placeholder_parity/test_arb_placeholder_parity.py",
+      "size": 22132,
+      "sha256": "a83938d0ebc14dcd19cca9dbb3eb5cd939bf3ea763fb86ad97708b1a94e20a86"
+    }
+  ]
+}

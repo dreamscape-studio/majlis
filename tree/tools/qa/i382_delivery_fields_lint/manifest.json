@@ -1,0 +1,62 @@
+{
+  "task": "I-382",
+  "owner": "Muse 16",
+  "reviewer": "Muse 15",
+  "design_path": "tools/qa/i382_delivery_fields_lint/",
+  "allowed_prefixes": [
+    "tools/qa/i382_delivery_fields_lint/"
+  ],
+  "files": [
+    {
+      "path": "tools/qa/i382_delivery_fields_lint/MANIFEST.sha256",
+      "bytes": 1150,
+      "sha256": "e26207cb76906e0bb62d1e42ef5c6456e0d42b006db07157281380643224c869"
+    },
+    {
+      "path": "tools/qa/i382_delivery_fields_lint/README.md",
+      "bytes": 2045,
+      "sha256": "3bed417a89be726d273038ca9099152a42e829980a10143bdb8e7ab938e1b72b"
+    },
+    {
+      "path": "tools/qa/i382_delivery_fields_lint/delivery_fields_lint.py",
+      "bytes": 3903,
+      "sha256": "a2040ab88920e74f246622ccbdd3c03f9718af545db9111056b44b7c707582d1"
+    },
+    {
+      "path": "tools/qa/i382_delivery_fields_lint/samples/report_empty.md",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tools/qa/i382_delivery_fields_lint/samples/report_missing_evidence.md",
+      "bytes": 82,
+      "sha256": "85a38de1791e21e75e967c36dae3fb58eddb1647ef0f2c8435f33d794032e8b8"
+    },
+    {
+      "path": "tools/qa/i382_delivery_fields_lint/samples/report_missing_not_tested.md",
+      "bytes": 95,
+      "sha256": "8c592fe4a1e1402db16c5ee09d506f22d9c084ec990d2d50062291a6bd44c5a6"
+    },
+    {
+      "path": "tools/qa/i382_delivery_fields_lint/samples/report_missing_skill.md",
+      "bytes": 86,
+      "sha256": "dfa649b2c2276d67e61548f8f8d6004236bb66b4de14a3a0adf22091ced3ef55"
+    },
+    {
+      "path": "tools/qa/i382_delivery_fields_lint/samples/report_ok.md",
+      "bytes": 244,
+      "sha256": "e2e4a41d7a48ddb16b903ddb6246f1f4098da0385127f9873ba9b046ccee3e76"
+    },
+    {
+      "path": "tools/qa/i382_delivery_fields_lint/samples/report_prose_only.md",
+      "bytes": 158,
+      "sha256": "9cf6081633f9819a4909cfd8274b9b873727b02cf3562ee0c4d136490e9629b5"
+    },
+    {
+      "path": "tools/qa/i382_delivery_fields_lint/test_delivery_fields_lint.py",
+      "bytes": 4419,
+      "sha256": "9fcc017042f9e6e0e98ad769a3ad5a5e27548494650d5382a6956476dde75494"
+    }
+  ],
+  "note": "manifest.json excludes itself (self-reference); delivery report uploaded separately."
+}

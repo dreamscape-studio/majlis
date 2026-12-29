@@ -1,0 +1,7 @@
+# Clean sample: placeholders and environment references only, no literal secret.
+api_key = "YOUR_API_KEY_HERE"
+secret = "placeholder-value"
+password = "changeme-please"
+token = "${API_TOKEN}"
+client_secret = "<your-client-secret>"
+api_key_from_env = os.environ["API_KEY"]

@@ -1,0 +1,6 @@
+{
+  "a": "abc‮def",
+  "b": "⁦unbalanced",
+  "c": "‌edge",
+  "d": "‏mark"
+}

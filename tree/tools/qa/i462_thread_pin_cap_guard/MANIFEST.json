@@ -1,0 +1,27 @@
+{
+  "task": "I-462",
+  "path": "majlis/qa/i462-thread-pin-cap/",
+  "reviewer": "Muse 5",
+  "files": {
+    "thread_pin_cap_guard.py": {
+      "bytes": 7186,
+      "sha256": "02341c1aeee23b51685ca7b0faa5857913c349c1c8d6866d8bd44259842851d4"
+    },
+    "test_thread_pin_cap_guard.py": {
+      "bytes": 7657,
+      "sha256": "02058e19b50bdeb9cec5db9b8c6ddd6e6af2869040158d68034871291a551b40"
+    },
+    "README.md": {
+      "bytes": 2861,
+      "sha256": "62a8fba74a5b30dff45550f181eb75563c3d5666a70288adb5df96d0d3fe9d2e"
+    },
+    "clean.json": {
+      "bytes": 258,
+      "sha256": "686755c9a3e556cc67a90108fdc32a8979e9f51265df3305498e28be3f4c6c3e"
+    },
+    "planted.json": {
+      "bytes": 318,
+      "sha256": "47dec19569b2e379daed8b90bcafd58816c561b757e6b9130ae5dcb702d94607"
+    }
+  }
+}

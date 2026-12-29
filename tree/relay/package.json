@@ -1,0 +1,18 @@
+{
+  "description": "Majlis optional relay (lane I-09): Workers-compatible handler, stored queue, ack/expiry/batching, token-check interface. Standard library only at runtime, no runtime dependencies.",
+  "engines": {
+    "node": ">=24"
+  },
+  "name": "majlis-relay",
+  "private": true,
+  "scripts": {
+    "test": "node --test tests/*.test.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "type": "module",
+  "version": "0.1.0",
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "^5.9.0"
+  }
+}

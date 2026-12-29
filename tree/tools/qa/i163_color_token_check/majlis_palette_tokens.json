@@ -1,0 +1,12 @@
+{
+  "origin": "M005-DESIGN-SYSTEM.md, colours section",
+  "palette": {
+    "gold-300": "#E3C565",
+    "gold-500": "#C9A227",
+    "gold-600": "#7A5E0E",
+    "navy-700": "#12315E",
+    "navy-800": "#12233D",
+    "navy-900": "#0F2340",
+    "navy-950": "#0A1628"
+  }
+}

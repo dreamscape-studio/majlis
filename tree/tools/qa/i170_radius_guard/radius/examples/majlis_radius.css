@@ -1,0 +1,7 @@
+/* Example CSS radius declarations checked by radius_guard.py. */
+:root {
+  --radius-small: 8px;
+  --radius-card: 12px;
+  --radius-dialog: 16px;
+  --radius-full: 9999px;
+}

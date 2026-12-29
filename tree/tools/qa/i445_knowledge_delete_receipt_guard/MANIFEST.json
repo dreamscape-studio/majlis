@@ -1,0 +1,26 @@
+{
+  "task": "I-445",
+  "path": "tools/qa/i445_knowledge_delete_receipt_guard/",
+  "files": {
+    "tools/qa/i445_knowledge_delete_receipt_guard/knowledge_delete_receipt_guard.py": {
+      "bytes": 4796,
+      "sha256": "21ff22e5044aac5e19979b295f3703b91f1b61ea4d1bfaf958ae1900f3dc674a"
+    },
+    "tools/qa/i445_knowledge_delete_receipt_guard/test_knowledge_delete_receipt_guard.py": {
+      "bytes": 3857,
+      "sha256": "8c603c333b56541797a463d0d8be26b361e6fc6bae259b41c027183d6c2fc1c3"
+    },
+    "tools/qa/i445_knowledge_delete_receipt_guard/README.md": {
+      "bytes": 1056,
+      "sha256": "000e709a1b56ee6e8d854e55cfe31912f522ecffa001fbe29e50b12b5e5d4431"
+    },
+    "tools/qa/i445_knowledge_delete_receipt_guard/samples/clean.json": {
+      "bytes": 225,
+      "sha256": "cda8ad44374bbe80ee21bf0b8139be095776a7a54366f640044698967d9b8070"
+    },
+    "tools/qa/i445_knowledge_delete_receipt_guard/samples/planted.json": {
+      "bytes": 139,
+      "sha256": "ef351b680b8df4f212bd0ba51fecee98051e7b50a84f1df45ae862ad46857398"
+    }
+  }
+}

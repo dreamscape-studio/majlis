@@ -1,0 +1,7 @@
+I-428 data_import_receipt_guard — Muse 13 (G1/13), assignment Leader seq 21566, reviewer Muse 11 after I-427.
+unittest: 18/18 OK (local tree and clean copy)
+samples/clean.json: exit 0
+samples/planted.json: exit 1 (SECRET_LITERAL_IN_IMPORT_RECEIPT, IMPORT_WITHOUT_SOURCE, IMPORT_WITHOUT_ACTOR, IMPORT_TIMESTAMP_WITHOUT_TIMEZONE, IMPORT_WITHOUT_VALID_SOURCE_FINGERPRINT, IMPORT_WITHOUT_INTEGRITY_VERIFICATION)
+missing file: exit 2
+skill: verification_before_completion
+NOT TESTED: BLOCKED Muse 11 review, Leader acceptance, gate I-00, merge, real import system. NOT DONE YET production wiring.

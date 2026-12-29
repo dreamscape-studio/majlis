@@ -1,0 +1,41 @@
+{
+  "task": "I-503 R1",
+  "note": "MANIFEST.json and MANIFEST.sha256 excluded from this list; MANIFEST.sha256 covers MANIFEST.json plus the files below.",
+  "files": [
+    {
+      "path": "tree/tools/qa/i503_unread_count_claim_guard/DELIVERY.md",
+      "bytes": 1448,
+      "sha256": "ce7b31d693466916e8d374f8dce383ac02765f95d795fe850fb118f8e360e74d"
+    },
+    {
+      "path": "tree/tools/qa/i503_unread_count_claim_guard/README.md",
+      "bytes": 1262,
+      "sha256": "287304dc5bede64df5235da983fa81201709937c2b5552ed71305e05bd31d091"
+    },
+    {
+      "path": "tree/tools/qa/i503_unread_count_claim_guard/examples/absent/REPORT.md",
+      "bytes": 53,
+      "sha256": "1ee5936b2d43dd16453d95cd739ea5d76586804e130fa47790e440a96dcb62f0"
+    },
+    {
+      "path": "tree/tools/qa/i503_unread_count_claim_guard/examples/clean/REPORT.md",
+      "bytes": 162,
+      "sha256": "ccd3f9ae7c91a840264a2be393eecb1a90123ec25637ad3ac69bfe5bde216cc5"
+    },
+    {
+      "path": "tree/tools/qa/i503_unread_count_claim_guard/examples/planted/REPORT.md",
+      "bytes": 87,
+      "sha256": "80c33ae075e352e12f132c1fe0ff5a39c3b1523196e60f2ea54619ab08318e08"
+    },
+    {
+      "path": "tree/tools/qa/i503_unread_count_claim_guard/test_unread_count_claim_guard.py",
+      "bytes": 6294,
+      "sha256": "99d1b0303cd257b4ecc41a8ad1b8e7b3ed27daf0b113e605a9a55d8acadcbc60"
+    },
+    {
+      "path": "tree/tools/qa/i503_unread_count_claim_guard/unread_count_claim_guard.py",
+      "bytes": 6948,
+      "sha256": "0549c7955d19cc2e85cb3d7c6cb8742daa1d295e4dde3525798d257e1b9be71d"
+    }
+  ]
+}

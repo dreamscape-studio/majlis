@@ -1,0 +1,2 @@
+persistent identity enabled
+api_key = "planted-fake-value-123"

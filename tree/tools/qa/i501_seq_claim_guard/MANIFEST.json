@@ -1,0 +1,36 @@
+{
+  "task": "I-501",
+  "revision": "R1",
+  "files": [
+    {
+      "path": "seq_claim_guard.py",
+      "bytes": 7767,
+      "sha256": "c443a3eceb183ea907feb7df53677b40f3f91c12471f95e7cc5471aeeb926788"
+    },
+    {
+      "path": "test_seq_claim_guard.py",
+      "bytes": 7296,
+      "sha256": "799141c9f5ca7cab78aaea95a0dd060520b23f81efb5596bdc64f687eb336df8"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2812,
+      "sha256": "9885e507a4d0bf11a0f0f6b6ce631b8df82aba14e28351ba2646ec5fbe1c0d92"
+    },
+    {
+      "path": "DELIVERY.md",
+      "bytes": 2069,
+      "sha256": "68ea584e2c1bfbe2167ccd3de971304c6c7429cb480a4f42d5a51a1798932b64"
+    },
+    {
+      "path": "samples/clean.md",
+      "bytes": 207,
+      "sha256": "23da2dda3af1cbd32ad820a9512ecb984c856ea6c41f5f76512ba375f1e7f8ea"
+    },
+    {
+      "path": "samples/planted.md",
+      "bytes": 101,
+      "sha256": "7a26cd38fe96ec700b6ec52c3fb11b0399b711086f0a5e3bc8a6df351a426005"
+    }
+  ]
+}

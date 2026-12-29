@@ -1,0 +1,28 @@
+$ python3 -m unittest test_hardcoded_strings -v
+test_candidates (test_hardcoded_strings.CandidateTests.test_candidates) ... ok
+test_non_candidates (test_hardcoded_strings.CandidateTests.test_non_candidates) ... ok
+test_bad_input_exit_2 (test_hardcoded_strings.CliTests.test_bad_input_exit_2) ... ok
+test_clean_exit_0 (test_hardcoded_strings.CliTests.test_clean_exit_0) ... ok
+test_fixture_tree_findings_and_exit_1 (test_hardcoded_strings.CliTests.test_fixture_tree_findings_and_exit_1) ... ok
+test_empty_dir_exit_2 (test_hardcoded_strings.EmptyInputTests.test_empty_dir_exit_2) ... ok
+test_only_generated_dir_exit_2 (test_hardcoded_strings.EmptyInputTests.test_only_generated_dir_exit_2) ... ok
+test_adjacent_literals_separate (test_hardcoded_strings.LexerTests.test_adjacent_literals_separate) ... ok
+test_basic_single_and_double (test_hardcoded_strings.LexerTests.test_basic_single_and_double) ... ok
+test_comments_skipped_incl_nested_block (test_hardcoded_strings.LexerTests.test_comments_skipped_incl_nested_block) ... ok
+test_directive_uris_skipped (test_hardcoded_strings.LexerTests.test_directive_uris_skipped) ... ok
+test_escapes_and_interpolation_flag (test_hardcoded_strings.LexerTests.test_escapes_and_interpolation_flag) ... ok
+test_line_and_column (test_hardcoded_strings.LexerTests.test_line_and_column) ... ok
+test_raw_string_no_escape_no_interpolation (test_hardcoded_strings.LexerTests.test_raw_string_no_escape_no_interpolation) ... ok
+test_triple_quoted_multiline_line_numbers (test_hardcoded_strings.LexerTests.test_triple_quoted_multiline_line_numbers) ... ok
+test_unterminated_does_not_swallow_rest (test_hardcoded_strings.LexerTests.test_unterminated_does_not_swallow_rest) ... ok
+test_map_index_nested_key_kept (test_hardcoded_strings.NestedInterpolationTests.test_map_index_nested_key_kept) ... ok
+test_nested_braces_and_double_quoted_inside (test_hardcoded_strings.NestedInterpolationTests.test_nested_braces_and_double_quoted_inside) ... ok
+test_ternary_arabic_nested_strings_one_literal (test_hardcoded_strings.NestedInterpolationTests.test_ternary_arabic_nested_strings_one_literal) ... ok
+test_unicode_escape_resolved (test_hardcoded_strings.NestedInterpolationTests.test_unicode_escape_resolved) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 0.674s
+
+OK
+
+exit=0

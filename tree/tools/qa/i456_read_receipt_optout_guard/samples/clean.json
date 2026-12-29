@@ -1,0 +1,14 @@
+{
+  "users": {
+    "u1": {"read_receipts": "opt_out"},
+    "u2": {"read_receipts": "opt_in"}
+  },
+  "surfaces": [
+    {"surface": "message_list", "receipts": [{"reader_id": "u2", "message_id": "m1", "read_at": "2026-12-28T10:00:00Z"}], "counted_reader_ids": ["u2"]},
+    {"surface": "message_detail", "receipts": [{"reader_id": "u2", "message_id": "m1", "read_at": "2026-12-28T10:00:00Z"}], "counted_reader_ids": ["u2"]},
+    {"surface": "push_notification", "receipts": [], "counted_reader_ids": []},
+    {"surface": "email_digest", "receipts": [], "counted_reader_ids": []},
+    {"surface": "api_response", "receipts": [{"reader_id": "u2", "message_id": "m1", "read_at": "2026-12-28T10:00:00Z"}], "counted_reader_ids": ["u2"]},
+    {"surface": "websocket_event", "receipts": [{"reader_id": "u2", "message_id": "m1", "read_at": "2026-12-28T10:00:00Z"}], "counted_reader_ids": ["u2"]}
+  ]
+}

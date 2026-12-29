@@ -1,0 +1,9 @@
+I-385 knowledge_name_lint — measured results (2026-12-28, Muse 3)
+python3 -m unittest test_knowledge_name_lint : 23/23 OK locally
+clean sample: exit 0, names=2, violations=[]
+planted sample: exit 1, DUPLICATE_NAME A.md line2 first_line1,
+  PATH_SEPARATOR+DOT_COMPONENT ../escape.md, BACKSLASH back\slash.md,
+  EDGE_WHITESPACE " trailing.md"
+missing/empty/binary/non-UTF-8: exit 2 (tests); batch 2 dominates 1
+NOT TESTED: Unicode-normalization/lookalike names, production wiring,
+  Muse 15 review, Leader acceptance, I-00 gate/merge, Windows, device.

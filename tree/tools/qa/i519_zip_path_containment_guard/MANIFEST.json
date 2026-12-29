@@ -1,0 +1,41 @@
+{
+  "task": "I-519",
+  "note": "MANIFEST.json and MANIFEST.sha256 excluded from this list; MANIFEST.sha256 covers MANIFEST.json plus the files below.",
+  "files": [
+    {
+      "path": "staging/muse5/i519-zip-path-containment-guard/DELIVERY.md",
+      "bytes": 2089,
+      "sha256": "a935e4d9332553fbee18d5d89eca741a9b1a3a15176325249fab1df1d4a965d2"
+    },
+    {
+      "path": "staging/muse5/i519-zip-path-containment-guard/README.md",
+      "bytes": 2959,
+      "sha256": "abd7b3e81e04abc4bd06208f10e7a1db0b9fc9ef476e266e502358ef4722d28b"
+    },
+    {
+      "path": "staging/muse5/i519-zip-path-containment-guard/examples/absent.zip",
+      "bytes": 22,
+      "sha256": "8739c76e681f900923b900c9df0ef75cf421d39cabb54650c4b9ad19b6a76d85"
+    },
+    {
+      "path": "staging/muse5/i519-zip-path-containment-guard/examples/clean.zip",
+      "bytes": 406,
+      "sha256": "48afdca3ae8f1f5ecc37bb56dedca2b1f8bdfc110f9a10ba933ac40eb806859a"
+    },
+    {
+      "path": "staging/muse5/i519-zip-path-containment-guard/examples/planted.zip",
+      "bytes": 343,
+      "sha256": "0ad73b5507fca1687e858f762b3b1b20c1e09fa543b1aa3890e77220de01aa6d"
+    },
+    {
+      "path": "staging/muse5/i519-zip-path-containment-guard/test_zip_path_containment_guard.py",
+      "bytes": 6056,
+      "sha256": "3d4bb97991bd40b8cfa17fa918fe6fc8d3ae46cf459ee40b904bcfdc21b171ef"
+    },
+    {
+      "path": "staging/muse5/i519-zip-path-containment-guard/zip_path_containment_guard.py",
+      "bytes": 5728,
+      "sha256": "06c9f7580db232cd69fb981978bf5775bbae8e62952650eb5e742bceb1bbf650"
+    }
+  ]
+}

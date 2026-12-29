@@ -1,0 +1,8 @@
+[package]
+name = "majlis-sync-cursor-guard"
+version = "0.1.0"
+edition = "2021"
+description = "Fail-closed guard for a monotonically advancing sync cursor (I-174)"
+license = "MIT OR Apache-2.0"
+
+[dependencies]

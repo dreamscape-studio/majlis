@@ -1,0 +1,5 @@
+Pulse type: scheduled check
+Pulse type: delivery
+Unread: 8
+Unread: 3
+Work continues as usual.

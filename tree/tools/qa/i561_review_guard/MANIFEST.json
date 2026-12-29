@@ -1,0 +1,30 @@
+{
+  "task": "I-561",
+  "files": [
+    {
+      "path": "review_guard.py",
+      "bytes": 6545,
+      "sha256": "da19a02c6dbf38669fad97927e79634df72d07234640f76c2cf62ceb09aca7ac"
+    },
+    {
+      "path": "test_review_guard.py",
+      "bytes": 3367,
+      "sha256": "fb6711a98c6e19ee2af221ffec4cfee1b7db06ab2053cb58abdcaf83f831e278"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2091,
+      "sha256": "f5d74c56ca3db33df6a83c90eff23567d08559cac54ea32a7f85b49aa55fb161"
+    },
+    {
+      "path": "samples/clean.md",
+      "bytes": 131,
+      "sha256": "6023a7f4c18fd8879f60faa2992067882c9ddd89641eb19f0dffbc140c1da1b0"
+    },
+    {
+      "path": "samples/planted.md",
+      "bytes": 57,
+      "sha256": "0948210636e9f131e6ea35b85d315a8486d5305b87f882f0149f26ba46b04834"
+    }
+  ]
+}

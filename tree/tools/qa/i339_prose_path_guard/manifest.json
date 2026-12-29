@@ -1,0 +1,25 @@
+{
+ "task": "I-339-R1",
+ "files": {
+  "prose_path_guard.py": {
+   "bytes": 3684,
+   "sha256": "800af3945e78238b1f4e917b461fb013d2a578caa55a28ab199ffb317cf1f602"
+  },
+  "test_prose_path_guard.py": {
+   "bytes": 3574,
+   "sha256": "892e78a4ffd3dcdf82fda84d54c40d1daafd68d7f23e15c360f3b0a4c96ff24d"
+  },
+  "README.md": {
+   "bytes": 924,
+   "sha256": "ea03f9b27873f2ee190250c475a4e80f8c56b9a81af233701419d6f0ab826498"
+  },
+  "result.txt": {
+   "bytes": 1500,
+   "sha256": "bd0aaf50c534662c08abe179484ffb285f4018fba7d2fa44448e6d79fb272abf"
+  },
+  "I339-MUSE9-DELIVERY-R1.md": {
+   "bytes": 1847,
+   "sha256": "ff206dee1190c8fd4374699f94f242d6b9908abc0cc44582c9facba48fd26452"
+  }
+ }
+}

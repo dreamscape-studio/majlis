@@ -1,0 +1,35 @@
+{
+  "task": "I-506 R1",
+  "files": [
+    {
+      "path": "reviewer_independence_guard.py",
+      "bytes": 8290,
+      "sha256": "7e236783f846db1b5318d066c45fa97a04d50b596fe25b40a68d71dbad5f658b"
+    },
+    {
+      "path": "test_reviewer_independence_guard.py",
+      "bytes": 8207,
+      "sha256": "7ecfa132047281c904de335de576c31f43ccffffbf2c56bbb26efaa5ded20b2e"
+    },
+    {
+      "path": "README.md",
+      "bytes": 3081,
+      "sha256": "629ee8ab27f6e3bfe4e601337236d9ebe7595c2a6fe42e28a7bfabce3c729028"
+    },
+    {
+      "path": "DELIVERY.md",
+      "bytes": 2766,
+      "sha256": "200cc1cf3bb6b4c4bf82cd3134d49897ca271dcca8a25f7c2593d1c7025480ff"
+    },
+    {
+      "path": "samples/clean.md",
+      "bytes": 139,
+      "sha256": "5db5262fe19f381982da61bfaf655aa33e3872bf637fb42ce0b1fd962158ade3"
+    },
+    {
+      "path": "samples/planted.md",
+      "bytes": 100,
+      "sha256": "d765318b70e582df578b1708f3092fe9f644a12169b21e3db931faf9330b5b66"
+    }
+  ]
+}

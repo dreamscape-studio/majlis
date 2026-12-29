@@ -1,0 +1,65 @@
+{
+  "lane": "I-06",
+  "owner": "DreamScape Muse 3",
+  "reviewer": "DreamScape Muse 10",
+  "allowed_prefixes": [
+    "connectors/"
+  ],
+  "files": [
+    {
+      "path": "connectors/README.md",
+      "sha256": "302a00c7ff366d862eadf1f1946f31830ebbc16261c3b9a95466acddc084a057",
+      "bytes": 6094
+    },
+    {
+      "path": "connectors/package.json",
+      "sha256": "5fa5ff5dc9ca45203786bb3a101ccc2e7767b7afee59c194d6f8e8b269a41215",
+      "bytes": 460
+    },
+    {
+      "path": "connectors/src/audit.ts",
+      "sha256": "b91596dbfe1f8ec6b842aeba5c0fb4a6ad15b669e72c8dae9d9d791ef521265f",
+      "bytes": 10708
+    },
+    {
+      "path": "connectors/src/index.ts",
+      "sha256": "52fdfe5c908d0a501030012d8cab8a4c5bd2f07f2f9647e24945cfb23f455d6e",
+      "bytes": 116
+    },
+    {
+      "path": "connectors/src/policy.ts",
+      "sha256": "40b8f412c5a7a9a57e54817d2821849b2d18c92ef0418428b4beb2015c4774cc",
+      "bytes": 9039
+    },
+    {
+      "path": "connectors/src/registry.ts",
+      "sha256": "26f74d9bb17352ea1ed0c0a06738948aa6bd968f8309bca71bd4ebe66395e370",
+      "bytes": 5259
+    },
+    {
+      "path": "connectors/src/types.ts",
+      "sha256": "8056c395e5bc1c3475f1601a6b225ae1166f324da27d486e36b41235a12f82ce",
+      "bytes": 4166
+    },
+    {
+      "path": "connectors/tests/audit.test.ts",
+      "sha256": "b68bbffc410051839b03d83f5bbf3dcb2688278249f7506de6a23bc4ace3a527",
+      "bytes": 8826
+    },
+    {
+      "path": "connectors/tests/policy.test.ts",
+      "sha256": "a429a46acd1171529d69f10df5e70252fe23d2618a63f7d4c0d1b1f728bfe8dc",
+      "bytes": 10530
+    },
+    {
+      "path": "connectors/tests/registry.test.ts",
+      "sha256": "ad354771f1011ea5c0ff2ef6302cba782422e2d04d949a20dcf01efac1af6a54",
+      "bytes": 3894
+    },
+    {
+      "path": "connectors/tsconfig.json",
+      "sha256": "834654e8dd3d81e5646afde9b7a8626a460daa53bd448f860067e729f9bdb834",
+      "bytes": 440
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "@@locale": "ar",
+  "appTitle": "مجلس",
+  "@appTitle": {"description": "Application title"},
+  "greeting": "مرحبًا {name}",
+  "@greeting": {"description": "Greeting", "placeholders": {"name": {"type": "String"}}},
+  "unreadCount": "{count, plural, =0 {لا رسائل} one {رسالة واحدة} other {{count} رسالة}}",
+  "@unreadCount": {"placeholders": {"count": {"type": "int"}}},
+  "invite": "{gender, select, female {{name} دعتك} male {{name} دعاك} other {{name} دعاك}}",
+  "@invite": {"placeholders": {"gender": {"type": "String"}, "name": {"type": "String"}}}
+}

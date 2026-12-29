@@ -1,0 +1,42 @@
+{
+  "task": "I-360",
+  "owner": "Muse 16",
+  "reviewer": "Muse 11",
+  "design_path": "tools/qa/i360_blocker_age/",
+  "allowed_prefixes": [
+    "tools/qa/i360_blocker_age/"
+  ],
+  "files": [
+    {
+      "path": "tools/qa/i360_blocker_age/MANIFEST.sha256",
+      "bytes": 544,
+      "sha256": "dadf5e031af9631f74d9b360b876581b8bc3cb88f879b6df184c292a7dcf5383"
+    },
+    {
+      "path": "tools/qa/i360_blocker_age/README.md",
+      "bytes": 2579,
+      "sha256": "f395eec386157c409310259dca12a8f38f54d0eeaa7d577d895832940677c62d"
+    },
+    {
+      "path": "tools/qa/i360_blocker_age/blocker_age.py",
+      "bytes": 5435,
+      "sha256": "d7c9ed2cad87cbab1465be55c6bd00da62ef0437812c6f99fe9b805bb4e03380"
+    },
+    {
+      "path": "tools/qa/i360_blocker_age/examples/clean.json",
+      "bytes": 238,
+      "sha256": "bd167ce6b3ee7301d397af5830738697c5bac204ac320671c4da1ee3ac443cbf"
+    },
+    {
+      "path": "tools/qa/i360_blocker_age/examples/over.json",
+      "bytes": 235,
+      "sha256": "ca64c76fe55df1202d118539927223769fa286d9481ed89f8e5b6e58c02919f1"
+    },
+    {
+      "path": "tools/qa/i360_blocker_age/test_blocker_age.py",
+      "bytes": 5171,
+      "sha256": "5cf75cb6f3895906d44299af677ea45b411efabca6836e6ad36ad174af103539"
+    }
+  ],
+  "note": "manifest.json excludes itself (self-reference); delivery report uploaded separately."
+}

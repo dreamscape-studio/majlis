@@ -1,0 +1,72 @@
+I-358 bidi_lint — run 2026-12-28 EET (Muse 11)
+
+$ python3 -m unittest test_bidi_lint -v
+test_bad_input_fail_closed (test_bidi_lint.BidiLintTests.test_bad_input_fail_closed) ... ok
+test_balanced_isolate_allowed (test_bidi_lint.BidiLintTests.test_balanced_isolate_allowed) ... ok
+test_clean_arabic (test_bidi_lint.BidiLintTests.test_clean_arabic) ... ok
+test_cli_exit_codes (test_bidi_lint.BidiLintTests.test_cli_exit_codes) ... ok
+test_deprecated_format (test_bidi_lint.BidiLintTests.test_deprecated_format) ... ok
+test_embedding_flagged (test_bidi_lint.BidiLintTests.test_embedding_flagged) ... ok
+test_key_control (test_bidi_lint.BidiLintTests.test_key_control) ... ok
+test_marks_allowed (test_bidi_lint.BidiLintTests.test_marks_allowed) ... ok
+test_mismatched_closer (test_bidi_lint.BidiLintTests.test_mismatched_closer) ... ok
+test_nested_isolates_balanced (test_bidi_lint.BidiLintTests.test_nested_isolates_balanced) ... ok
+test_nested_paths_and_non_arabic (test_bidi_lint.BidiLintTests.test_nested_paths_and_non_arabic) ... ok
+test_override_flagged_even_when_balanced (test_bidi_lint.BidiLintTests.test_override_flagged_even_when_balanced) ... ok
+test_stray_closers (test_bidi_lint.BidiLintTests.test_stray_closers) ... ok
+test_unclosed_isolate (test_bidi_lint.BidiLintTests.test_unclosed_isolate) ... ok
+test_unclosed_override_also_unclosed_embedding (test_bidi_lint.BidiLintTests.test_unclosed_override_also_unclosed_embedding) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.151s
+
+OK
+
+$ python3 bidi_lint.py samples/clean_ar.json
+{
+  "ok": true,
+  "strings_checked": 3,
+  "arabic_strings": 2,
+  "marks": 3,
+  "isolates": 1,
+  "issues": [],
+  "issue_count": 0
+}
+exit=0
+
+$ python3 bidi_lint.py samples/broken_ar.json
+{
+  "ok": false,
+  "strings_checked": 3,
+  "arabic_strings": 3,
+  "marks": 0,
+  "isolates": 1,
+  "issues": [
+    {
+      "path": "$.app.welcome",
+      "kind": "override_control",
+      "codepoint": "U+202E",
+      "name": "RLO",
+      "index": 7,
+      "has_arabic": true
+    },
+    {
+      "path": "$.app.unclosed",
+      "kind": "unclosed_isolate",
+      "codepoint": "U+2066",
+      "name": "LRI",
+      "index": 6,
+      "has_arabic": true
+    },
+    {
+      "path": "$.app.stray",
+      "kind": "stray_pdi",
+      "codepoint": "U+2069",
+      "name": "PDI",
+      "index": 6,
+      "has_arabic": true
+    }
+  ],
+  "issue_count": 3
+}
+exit=1

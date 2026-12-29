@@ -1,0 +1,1 @@
+{"receipts":[{"scope":"user:1234/messages","actor":"retention-job","timestamp":"2026-12-28T10:00:00Z","post_verification":{"result":"verified","verified_at":"2026-12-28T10:05:00Z","method":"count-query"}}]}

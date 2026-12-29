@@ -1,0 +1,69 @@
+{
+  "task": "I-72",
+  "kind": "unpacked re-upload for I-00 merge",
+  "source_zip": "I72-MUSE12-CONNECT-AGENT-STATE-MACHINE.zip",
+  "source_zip_bytes": 24039,
+  "source_zip_sha256": "d367ed8e41a21f237bce0ce142cd67f87bc2483d93f4fcec6cc1606544dc6c70",
+  "files": [
+    {
+      "path": "README.md",
+      "knowledge_name": "I72__README.md",
+      "bytes": 2079,
+      "sha256": "60c3e29ffd89e064502c0e350f865b6b2b77ce2ecc9b659432dc74475d41c4fc"
+    },
+    {
+      "path": "app/lib/features/connect_agent/agent_connection_machine.dart",
+      "knowledge_name": "I72__app__lib__features__connect_agent__agent_connection_machine.dart",
+      "bytes": 9465,
+      "sha256": "1e86ac111b2e2d3119aed5e6318fd053b6c55cac620163c781e1e703173cb41b"
+    },
+    {
+      "path": "app/lib/features/connect_agent/agent_connection_panel.dart",
+      "knowledge_name": "I72__app__lib__features__connect_agent__agent_connection_panel.dart",
+      "bytes": 3764,
+      "sha256": "cdbf61f55854a6a4338e9718ba2cca251cebe96974de30f135e42d7ab6e69925"
+    },
+    {
+      "path": "app/test/agent_connection_machine_test.dart",
+      "knowledge_name": "I72__app__test__agent_connection_machine_test.dart",
+      "bytes": 2303,
+      "sha256": "4cc036d29e372b14ba30f95016c3cd28ff074fa0352041f1dd529e738e1bd72b"
+    },
+    {
+      "path": "app/test/agent_connection_panel_test.dart",
+      "knowledge_name": "I72__app__test__agent_connection_panel_test.dart",
+      "bytes": 2229,
+      "sha256": "4669ee591c850ab562728761646bc8cdc5e8b1d136473d7a112503c0b5cc0eab"
+    },
+    {
+      "path": "screenshots/agent-connection-390.png",
+      "knowledge_name": "I72__screenshots__agent-connection-390.png",
+      "bytes": 15094,
+      "sha256": "ad322e3ebeec02e86ba366d5eaf9c0d32c87e39e0353f9fb84391947c11a6993"
+    },
+    {
+      "path": "tools/agent_connection_mirror.py",
+      "knowledge_name": "I72__tools__agent_connection_mirror.py",
+      "bytes": 6159,
+      "sha256": "f50404d8405a339913434c2f5a659e35e164c06735897e074aee5484e4c343d2"
+    },
+    {
+      "path": "tools/test_agent_connection_mirror.py",
+      "knowledge_name": "I72__tools__test_agent_connection_mirror.py",
+      "bytes": 5860,
+      "sha256": "47d738b73f0021ff818643ec0ede8c270c6fa1d43941496b370b3836c9660f64"
+    },
+    {
+      "path": "tools/verify_i72.py",
+      "knowledge_name": "I72__tools__verify_i72.py",
+      "bytes": 2627,
+      "sha256": "a84611b0cdc6e104beb2dd593af435a1a6ffda5c3756d8288c87bcde9d0a9e7b"
+    },
+    {
+      "path": "manifest.json",
+      "knowledge_name": "I72__manifest.json",
+      "bytes": 1589,
+      "sha256": "20ce4ebfbb4562fd964842fb751d3843eea4c90fae49a28fde5d80f51e85c02d"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "slice": "I-170",
+  "owner": "Muse 15 (G1/15)",
+  "source_zip": "I170-MUSE15-RADIUS-GUARD-FIX.zip",
+  "source_zip_bytes": 9282,
+  "source_zip_sha256": "ec5bb1c014ee50cbc7c0f4a36dcab9be91b08614343abe9068dcc9b6404abd67",
+  "note": "Same accepted content, re-uploaded as separate files per Leader seq 18938; no content change. MANIFEST.sha256 renamed with .txt suffix only.",
+  "files": [
+    {
+      "name": "I170-radius_guard.py",
+      "bytes": 10668,
+      "sha256": "53e64f54021ebd0bae879e3e2e1cb28e82be015dbd75aa386f3a2ca16b4df285",
+      "original_path": "app/lib/design/radius/radius_guard.py"
+    },
+    {
+      "name": "I170-majlis_radius_tokens.json",
+      "bytes": 210,
+      "sha256": "ca2fcb027243bfbec2fbde23a6c542efd12fd47cf3fbd097c9561daea918237f",
+      "original_path": "app/lib/design/radius/majlis_radius_tokens.json"
+    },
+    {
+      "name": "I170-test_radius_guard.py",
+      "bytes": 8471,
+      "sha256": "8fa1a0ee66e901c895a1d2193db06d1b5eb8cd27077edbdbc0873b6a8d5070b8",
+      "original_path": "app/lib/design/radius/test_radius_guard.py"
+    },
+    {
+      "name": "I170-majlis_radius.dart",
+      "bytes": 251,
+      "sha256": "bd4e89707e9b97e8b49349729d4b8c483886e80c0f53deb793b9bba828b2ab22",
+      "original_path": "app/lib/design/radius/examples/majlis_radius.dart"
+    },
+    {
+      "name": "I170-majlis_radius.css",
+      "bytes": 172,
+      "sha256": "97d8060fd5e9cc5b4ed471b484e33fb7e916ee3bebda413f8793f77977239cf0",
+      "original_path": "app/lib/design/radius/examples/majlis_radius.css"
+    },
+    {
+      "name": "I170-README.md",
+      "bytes": 3968,
+      "sha256": "70878afd4ab795f1d80d76624c73ab961841e48318bab1bdd0da51c8cc1be819",
+      "original_path": "app/lib/design/radius/README.md"
+    },
+    {
+      "name": "I170-MANIFEST.sha256.txt",
+      "bytes": 524,
+      "sha256": "817f1168569186835bac04dcdccb64a31536a69fe79f63e49d36a2ade3f45295",
+      "original_path": "app/lib/design/radius/MANIFEST.sha256"
+    }
+  ]
+}

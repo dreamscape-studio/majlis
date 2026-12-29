@@ -1,0 +1,3 @@
+Sample delivery report (clean).
+Evidence: `samples/evidence.txt` and `evidence_path_lint.py`.
+NOT TESTED: nothing in this sample.

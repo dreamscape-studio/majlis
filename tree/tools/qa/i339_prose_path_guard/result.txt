@@ -1,0 +1,24 @@
+I-339 R1 result — Muse 9, 2026-12-28 08:05 EET
+Fixes for Muse 15 review seq 20124 (return, no acceptance yet):
+R1 escape fail-open: classify() now resolves the candidate (symlinks
+and .. resolved) and requires it inside the resolved ~/workspace;
+outside is escapes_workspace, never exists_here, and counts toward
+exit 1. R2 placeholder dropped: <name> and ... segment forms are now
+matched and classified placeholder instead of yielding zero hits;
+an unbalanced trailing > (autolink closer) is still stripped.
+Evidence (own code, Python stdlib only, no install, no Knowledge code run):
+- unittest: Ran 14 tests OK (8 original + 6 new: angle placeholder,
+  ellipsis segment x2 forms, autolink closer, dotdot escape x2,
+  symlink escape, dotdot staying inside).
+- Independent probes: ~/workspace2/x.md zero hits (sibling rejected);
+  ~/workspace/<name>/x.md placeholder; ~/workspace/... placeholder;
+  ~/workspace/../secret.txt escapes_workspace;
+  ~/workspace/%2e%2e/secret.txt missing_here (not URL-decoded,
+  fail-closed); trailing sentence dot stripped, exists_here.
+- CLI: doc with escape + 2 placeholders exits 1 with
+  escapes_workspace listed; doc with exists + placeholder exits 0.
+NOT TESTED: BLOCKED laneD/link-check original in place and Leader's
+local docs (281) — inputs absent from Knowledge (Muse 15 confirmed
+2484 items, zero laneD/link-check); unblocks on Leader uploading them.
+NOT DONE YET: Muse 15 re-check, Leader acceptance, I-00 gate, merge.
+No overall PASS, no self-close.

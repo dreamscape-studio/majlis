@@ -1,0 +1,11 @@
+{
+  "imports": [
+    {
+      "actor": "",
+      "imported_at": "2026-12-28T12:00:00",
+      "source_sha256": "abc123",
+      "integrity_verified": "pending",
+      "note": "Bearer abcdefgh12345678"
+    }
+  ]
+}

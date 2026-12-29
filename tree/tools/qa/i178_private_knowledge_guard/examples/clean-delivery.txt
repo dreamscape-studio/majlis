@@ -1,0 +1,5 @@
+Delivery I-178 (example)
+Private knowledge file: muse13-private-knowledge.md
+Size: 12345 bytes
+Stamp: 2026-12-28T00:30:00Z
+Status file: muse13-status.md

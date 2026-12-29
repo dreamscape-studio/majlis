@@ -1,0 +1,7 @@
+{
+  "app": {
+    "welcome": "مرحبًا \u202e{name}\u202c",
+    "unclosed": "أهلًا \u2066{name}",
+    "stray": "وداعًا\u2069"
+  }
+}

@@ -1,0 +1,6 @@
+Session revocation and logout for Majlis.
+A revoked or expired session is rejected fail-closed.
+Revoking one device affects only that device.
+revocation-service-unavailable: reject-new-sessions-fail-closed
+session_token = "${SESSION_TOKEN}"
+NOT TESTED: real revocation service.

@@ -1,0 +1,16 @@
+{
+  "name": "@majlis/connectors",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Connector registry, allow/ask/block policy with owner-only containment, and hash-chained audit log. No network I/O, no credentials, no dependencies.",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "test": "node --test tests/registry.test.ts tests/policy.test.ts tests/audit.test.ts"
+  },
+  "engines": {
+    "node": ">=24"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "slice": "I-182",
+  "owner": "Muse 15 (G1/15)",
+  "source_zip": "I182-MUSE15-DELIVERY-FIELDS-GUARD-FIX-R1R2.zip",
+  "source_zip_bytes": 4869,
+  "source_zip_sha256": "0a85508e8b964af05673452c5122ec7d02d9a8fd69ad4d202da6491acc85d0c0",
+  "note": "Same accepted content, re-uploaded as separate files per Leader seq 18938; no content change. MANIFEST.sha256 renamed with .txt suffix only.",
+  "files": [
+    {
+      "name": "I182-MANIFEST.sha256.txt",
+      "bytes": 357,
+      "sha256": "e919f9f2219e9785430b031c4f60736d1d7162fbba756c6a5cba173741548177",
+      "original_path": "tools/qa/i182_delivery_fields_guard/MANIFEST.sha256"
+    },
+    {
+      "name": "I182-README.md",
+      "bytes": 2110,
+      "sha256": "de53f28672ef2037dccc46b0e4b811276f593e86268919627ecd1bdc6dfe28c6",
+      "original_path": "tools/qa/i182_delivery_fields_guard/README.md"
+    },
+    {
+      "name": "I182-delivery_fields_check.py",
+      "bytes": 2597,
+      "sha256": "7cc06c0ab4bf5e2075ab69a958198add3b3cb160dea88d0d78141937178be839",
+      "original_path": "tools/qa/i182_delivery_fields_guard/delivery_fields_check.py"
+    },
+    {
+      "name": "I182-delivery-report.md",
+      "bytes": 259,
+      "sha256": "6e2041236165a09dc546a1db36387cd1638c41a3ca771e38b32661f782802f89",
+      "original_path": "tools/qa/i182_delivery_fields_guard/examples/delivery-report.md"
+    },
+    {
+      "name": "I182-test_delivery_fields_check.py",
+      "bytes": 3427,
+      "sha256": "b5d030a9cf6a0d24d2d829d695daf4e46cbe0134d973164264564fa0f47e8648",
+      "original_path": "tools/qa/i182_delivery_fields_guard/test_delivery_fields_check.py"
+    }
+  ]
+}

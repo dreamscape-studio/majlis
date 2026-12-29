@@ -1,0 +1,41 @@
+{
+  "task": "I-504 R1",
+  "note": "MANIFEST.json and MANIFEST.sha256 excluded from this list; MANIFEST.sha256 covers MANIFEST.json plus the files below.",
+  "files": [
+    {
+      "path": "tree/tools/qa/i504_task_number_consistency/DELIVERY.md",
+      "bytes": 1206,
+      "sha256": "3b8cd28b3081ae33e4837dc1b8993fa2a98b51007cbe3443131cbea49daf0d8c"
+    },
+    {
+      "path": "tree/tools/qa/i504_task_number_consistency/README.md",
+      "bytes": 1382,
+      "sha256": "540f803aeaf4a9a23a202b58027565ab5025aaf09507a659af7b1635dc786d62"
+    },
+    {
+      "path": "tree/tools/qa/i504_task_number_consistency/examples/absent/REPORT.md",
+      "bytes": 46,
+      "sha256": "630a976fb6955cb2a012fe5aad9aae40f9b457e945c3da8be797a95ae3ca340e"
+    },
+    {
+      "path": "tree/tools/qa/i504_task_number_consistency/examples/clean/REPORT.md",
+      "bytes": 91,
+      "sha256": "a27d31c42c2ceb5cc5b8191efcd61d49e0621f2802a3ee48cca6a7699b21f3f9"
+    },
+    {
+      "path": "tree/tools/qa/i504_task_number_consistency/examples/planted/REPORT.md",
+      "bytes": 76,
+      "sha256": "1eabbc803bc6b489caa8e95114970d317db2e3320c4e31d337f2bace12817580"
+    },
+    {
+      "path": "tree/tools/qa/i504_task_number_consistency/task_number_consistency_guard.py",
+      "bytes": 6529,
+      "sha256": "7bdf50b49748899ac0d2891f42a7199413bd3e75240c4e0e955489619682db0f"
+    },
+    {
+      "path": "tree/tools/qa/i504_task_number_consistency/test_task_number_consistency_guard.py",
+      "bytes": 6188,
+      "sha256": "b300fd1e68e918c732a8fb2452104a94486ee18b844ffe2787124e00fddb43a1"
+    }
+  ]
+}

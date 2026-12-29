@@ -1,0 +1,1 @@
+{"receipts":[{"backup_id":"bk-planted-01","note":"token=planted-secret-value","timestamp":"2026-12-20T02:00:00Z"},{"backup_fingerprint":"not-a-fingerprint","backup_id":"bk-planted-02","restore_verification":{"status":"failed","verified_at":"2026-12-19T03:30:00Z"}}]}

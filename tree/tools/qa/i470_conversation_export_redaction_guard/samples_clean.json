@@ -1,0 +1,19 @@
+{
+  "max_messages": 1000,
+  "exports": [
+    {
+      "id": "exp-1",
+      "conversation_id": "conv-1",
+      "requested_by": "user-1",
+      "format": "json",
+      "message_count": 1000,
+      "redacted_count": 3,
+      "secret_scan": "pass",
+      "includes_attachments": false,
+      "attachment_count": 0,
+      "created_at": 1700000000,
+      "expires_at": 1702592000,
+      "checksum_sha256": "a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1"
+    }
+  ]
+}

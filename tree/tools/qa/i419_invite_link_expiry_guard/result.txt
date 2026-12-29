@@ -1,0 +1,5 @@
+I-419 invite_link_expiry_guard result
+tests: 14/14 local
+clean sample: exit 0
+planted sample: exit 1 EXPIRED_OR_USED_INVITE_ACCEPTED+INVITE_REUSE_ALLOWED+INVITE_SECRET_LITERAL
+missing: exit 2

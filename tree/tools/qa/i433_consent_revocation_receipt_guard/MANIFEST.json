@@ -1,0 +1,35 @@
+{
+  "task": "I-433",
+  "files": [
+    {
+      "path": "consent_revocation_receipt_guard.py",
+      "bytes": 5627,
+      "sha256": "179e04ef0b55fb1fbd7708dcf571c21a9692d91cce506b9fd674945b6fe54867"
+    },
+    {
+      "path": "test_consent_revocation_receipt_guard.py",
+      "bytes": 4167,
+      "sha256": "65d4b4577845a1d0bc6f367ae588067910a919cca7b15e8ffa8af13cecb4a0a5"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2961,
+      "sha256": "03405d41026542510abfcfc8abcc034f8344360933be125659b53ad8722b826d"
+    },
+    {
+      "path": "samples/clean.json",
+      "bytes": 156,
+      "sha256": "fe4001eaa6c040d1a71b4b8f9fcf91b5cb51bd15bcdd16a61e02d9f47aaceeb5"
+    },
+    {
+      "path": "samples/planted.json",
+      "bytes": 132,
+      "sha256": "81ad49c54e726562fbd0115a0398e9bc7775df10fd1acebf2b8231a3eaee6f84"
+    },
+    {
+      "path": "MANIFEST.sha256",
+      "bytes": 457,
+      "sha256": "913fc18befbfbbbcb0eb13574f2b40fda360267d70934715d376c8817e3c860a"
+    }
+  ]
+}

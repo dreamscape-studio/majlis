@@ -1,0 +1,5 @@
+I-422 audit_log_tamper_guard result
+tests: 16/16 local and clean copy
+clean sample: exit 0
+planted sample: exit 1 SECRET_LITERAL+AUDIT_ENTRY_MALFORMED+AUDIT_ENTRY_MISSING+AUDIT_CHAIN_BROKEN+AUDIT_HASH_MISMATCH
+missing: exit 2

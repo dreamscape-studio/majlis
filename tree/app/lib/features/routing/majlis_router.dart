@@ -1,0 +1,243 @@
+// Majlis routing slice (go_router, BSD-3-Clause — see
+// docs/THIRD-PARTY-LICENCES.md; trial passed 2026-12-26, adopted
+// 2026-12-27 with this slice).
+//
+// One declarative route table for the whole app so deep links,
+// back-stack behaviour, and the Simple/Pro guard live in exactly one
+// place. Arabic-first: every screen is wrapped RTL here until the
+// I-03 locale wiring lands; paths stay ASCII so links never break.
+import 'package:flutter/material.dart';
+import 'package:go_router/go_router.dart';
+
+import '../chat/chat_controller.dart';
+import '../chat/chat_screen.dart';
+import '../home/team_home_screen.dart';
+import '../knowledge/knowledge_detail_screen.dart';
+import '../knowledge/knowledge_list_screen.dart';
+import '../knowledge/knowledge_models.dart';
+import '../knowledge/knowledge_repository.dart';
+import '../knowledge/knowledge_strings.dart';
+
+/// Canonical paths. Screens navigate through these constants only —
+/// no string literals scattered through the UI.
+abstract final class MajlisRoutes {
+  static const String home = '/';
+  static const String knowledge = '/knowledge';
+  static const String chat = '/chat';
+  static const String settings = '/settings';
+
+  /// Pro-only diagnostics surface; guarded by [AppMode].
+  static const String pro = '/pro';
+
+  static String knowledgeDetail(String itemId) =>
+      '/knowledge/${Uri.encodeComponent(itemId)}';
+}
+
+/// Simple surface by default; Pro unlocks the deeper screens.
+/// Held in a [ValueNotifier] so the router guard and the settings
+/// toggle share one source of truth.
+enum AppMode { simple, pro }
+
+GoRouter createMajlisRouter({
+  required KnowledgeRepository knowledgeRepository,
+  KnowledgeStrings knowledgeStrings = const ArabicKnowledgeStrings(),
+  ValueNotifier<AppMode>? mode,
+  ChatController? chatController,
+  String initialLocation = MajlisRoutes.home,
+}) {
+  // Shipped chat is the labelled local loopback until peer pairing and
+  // a real relay endpoint land; tests inject their own controller.
+  final chat = chatController ?? ChatController.loopbackSelf();
+  final appMode = mode ?? ValueNotifier<AppMode>(AppMode.simple);
+  return GoRouter(
+    initialLocation: initialLocation,
+    refreshListenable: appMode,
+    redirect: (context, state) {
+      final goingPro = state.matchedLocation == MajlisRoutes.pro;
+      if (goingPro && appMode.value == AppMode.simple) {
+        return MajlisRoutes.settings;
+      }
+      return null;
+    },
+    routes: [
+      GoRoute(
+        path: MajlisRoutes.home,
+        builder: (context, state) => const _Rtl(child: TeamHome()),
+      ),
+      GoRoute(
+        path: MajlisRoutes.knowledge,
+        builder: (context, state) => _Rtl(
+          child: KnowledgeListScreen(
+            repository: knowledgeRepository,
+            strings: knowledgeStrings,
+          ),
+        ),
+        routes: [
+          GoRoute(
+            path: ':itemId',
+            builder: (context, state) => _Rtl(
+              child: _KnowledgeDetailLoader(
+                itemId: state.pathParameters['itemId'] ?? '',
+                repository: knowledgeRepository,
+                strings: knowledgeStrings,
+              ),
+            ),
+          ),
+        ],
+      ),
+      GoRoute(
+        path: MajlisRoutes.chat,
+        builder: (context, state) => _Rtl(
+          child: ValueListenableBuilder<AppMode>(
+            valueListenable: appMode,
+            builder: (context, value, _) =>
+                ChatScreen(controller: chat, proMode: value == AppMode.pro),
+          ),
+        ),
+      ),
+      GoRoute(
+        path: MajlisRoutes.settings,
+        builder: (context, state) =>
+            _Rtl(child: _SettingsScreen(mode: appMode)),
+      ),
+      GoRoute(
+        path: MajlisRoutes.pro,
+        builder: (context, state) => const _Rtl(child: _ProScreen()),
+      ),
+    ],
+    errorBuilder: (context, state) => const _Rtl(child: _NotFoundScreen()),
+  );
+}
+
+class _Rtl extends StatelessWidget {
+  const _Rtl({required this.child});
+  final Widget child;
+
+  @override
+  Widget build(BuildContext context) =>
+      Directionality(textDirection: TextDirection.rtl, child: child);
+}
+
+/// Deep-link entry to a Knowledge item: resolve the id against the
+/// repository, then hand the real detail screen its seed item.
+/// Unknown ids land on the same Arabic not-found page as bad paths —
+/// never a raw error code.
+class _KnowledgeDetailLoader extends StatelessWidget {
+  const _KnowledgeDetailLoader({
+    required this.itemId,
+    required this.repository,
+    required this.strings,
+  });
+
+  final String itemId;
+  final KnowledgeRepository repository;
+  final KnowledgeStrings strings;
+
+  @override
+  Widget build(BuildContext context) {
+    return FutureBuilder<KnowledgeSnapshot>(
+      future: repository.load(),
+      builder: (context, snapshot) {
+        if (snapshot.connectionState != ConnectionState.done) {
+          return const Scaffold(
+            body: Center(child: CircularProgressIndicator()),
+          );
+        }
+        final items = snapshot.data?.items ?? const <KnowledgeItem>[];
+        for (final item in items) {
+          if (item.id == itemId) {
+            return KnowledgeDetailScreen(
+              item: item,
+              strings: strings,
+              repository: repository,
+              snapshot: snapshot.data,
+            );
+          }
+        }
+        return const _NotFoundScreen();
+      },
+    );
+  }
+}
+
+class _SettingsScreen extends StatelessWidget {
+  const _SettingsScreen({required this.mode});
+  final ValueNotifier<AppMode> mode;
+
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      appBar: AppBar(title: const Text('الإعدادات')),
+      body: ValueListenableBuilder<AppMode>(
+        valueListenable: mode,
+        builder: (context, value, _) {
+          final isPro = value == AppMode.pro;
+          return ListView(
+            padding: const EdgeInsets.all(16),
+            children: [
+              Card(
+                child: SwitchListTile(
+                  title: const Text('وضع المحترفين'),
+                  subtitle: Text(
+                    isPro
+                        ? 'الشاشات العميقة مفتوحة'
+                        : 'السطح البسيط فقط — فعّله للشاشات العميقة',
+                  ),
+                  value: isPro,
+                  onChanged: (on) =>
+                      mode.value = on ? AppMode.pro : AppMode.simple,
+                ),
+              ),
+              if (isPro) ...[
+                const SizedBox(height: 16),
+                FilledButton.icon(
+                  onPressed: () => context.go(MajlisRoutes.pro),
+                  icon: const Icon(Icons.tune),
+                  label: const Text('أدوات المحترفين'),
+                ),
+              ],
+            ],
+          );
+        },
+      ),
+    );
+  }
+}
+
+class _ProScreen extends StatelessWidget {
+  const _ProScreen();
+
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      appBar: AppBar(title: const Text('أدوات المحترفين')),
+      body: const Center(child: Text('شاشات العمق تصل مع شرائحها')),
+    );
+  }
+}
+
+class _NotFoundScreen extends StatelessWidget {
+  const _NotFoundScreen();
+
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      appBar: AppBar(title: const Text('مجلس')),
+      body: Center(
+        child: Column(
+          mainAxisSize: MainAxisSize.min,
+          children: [
+            const Icon(Icons.explore_off, size: 48),
+            const SizedBox(height: 16),
+            const Text('الصفحة دي مش موجودة'),
+            const SizedBox(height: 16),
+            FilledButton(
+              onPressed: () => context.go(MajlisRoutes.home),
+              child: const Text('رجوع للفريق'),
+            ),
+          ],
+        ),
+      ),
+    );
+  }
+}
