@@ -140,10 +140,6 @@ jobs:
         with:
           distribution: temurin
           java-version: "17"
-          cache: gradle
-          cache-dependency-path: |
-            tree/app/android/*.gradle.kts
-            tree/app/android/gradle/wrapper/gradle-wrapper.properties
 
       - uses: subosito/flutter-action@v2.24.0
         with:
