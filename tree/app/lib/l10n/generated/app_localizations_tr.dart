@@ -658,4 +658,25 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get homeNavTeam => 'Ekip';
+
+  @override
+  String get routerProMode => 'Pro modu';
+
+  @override
+  String get routerProModeOnSubtitle => 'Derin ekranlar açık';
+
+  @override
+  String get routerProModeOffSubtitle => 'Yalnızca basit yüzey — derin ekranlar için açın';
+
+  @override
+  String get routerProTools => 'Pro araçları';
+
+  @override
+  String get routerProToolsBody => 'Derinlik ekranları dilimleriyle birlikte geliyor';
+
+  @override
+  String get routerNotFound => 'Bu sayfa yok';
+
+  @override
+  String get routerBackToTeam => 'Ekibe geri dön';
 }

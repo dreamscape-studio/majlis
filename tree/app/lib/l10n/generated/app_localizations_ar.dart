@@ -676,4 +676,25 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get homeNavTeam => 'الفريق';
+
+  @override
+  String get routerProMode => 'وضع المحترفين';
+
+  @override
+  String get routerProModeOnSubtitle => 'الشاشات العميقة مفتوحة';
+
+  @override
+  String get routerProModeOffSubtitle => 'السطح البسيط فقط — فعّله للشاشات العميقة';
+
+  @override
+  String get routerProTools => 'أدوات المحترفين';
+
+  @override
+  String get routerProToolsBody => 'شاشات العمق تصل مع شرائحها';
+
+  @override
+  String get routerNotFound => 'الصفحة دي مش موجودة';
+
+  @override
+  String get routerBackToTeam => 'رجوع للفريق';
 }

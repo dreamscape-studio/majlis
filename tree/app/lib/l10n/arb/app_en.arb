@@ -366,5 +366,12 @@
     }
   },
   "homeNewTask": "New task",
-  "homeNavTeam": "Team"
+  "homeNavTeam": "Team",
+  "routerProMode": "Pro mode",
+  "routerProModeOnSubtitle": "The deep screens are open",
+  "routerProModeOffSubtitle": "Simple surface only — turn it on for the deep screens",
+  "routerProTools": "Pro tools",
+  "routerProToolsBody": "The depth screens arrive with their slices",
+  "routerNotFound": "This page doesn't exist",
+  "routerBackToTeam": "Back to the team"
 }

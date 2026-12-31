@@ -670,4 +670,25 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get homeNavTeam => 'Команда';
+
+  @override
+  String get routerProMode => 'Режим Про';
+
+  @override
+  String get routerProModeOnSubtitle => 'Глубокие экраны открыты';
+
+  @override
+  String get routerProModeOffSubtitle => 'Только простая поверхность — включите для глубоких экранов';
+
+  @override
+  String get routerProTools => 'Инструменты Про';
+
+  @override
+  String get routerProToolsBody => 'Экраны глубины придут со своими частями';
+
+  @override
+  String get routerNotFound => 'Эта страница не существует';
+
+  @override
+  String get routerBackToTeam => 'Назад к команде';
 }

@@ -366,5 +366,12 @@
     }
   },
   "homeNewTask": "新建任务",
-  "homeNavTeam": "团队"
+  "homeNavTeam": "团队",
+  "routerProMode": "专业模式",
+  "routerProModeOnSubtitle": "深层屏幕已打开",
+  "routerProModeOffSubtitle": "仅简单界面 — 打开它以使用深层屏幕",
+  "routerProTools": "专业工具",
+  "routerProToolsBody": "深度屏幕将随其切片一同到来",
+  "routerNotFound": "此页面不存在",
+  "routerBackToTeam": "返回团队"
 }

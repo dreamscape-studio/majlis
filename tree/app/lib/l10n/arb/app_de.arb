@@ -366,5 +366,12 @@
     }
   },
   "homeNewTask": "Neue Aufgabe",
-  "homeNavTeam": "Team"
+  "homeNavTeam": "Team",
+  "routerProMode": "Pro-Modus",
+  "routerProModeOnSubtitle": "Die tiefen Bildschirme sind offen",
+  "routerProModeOffSubtitle": "Nur die einfache Oberfläche — für die tiefen Bildschirme einschalten",
+  "routerProTools": "Pro-Werkzeuge",
+  "routerProToolsBody": "Die Tiefen-Bildschirme kommen mit ihren Scheiben",
+  "routerNotFound": "Diese Seite existiert nicht",
+  "routerBackToTeam": "Zurück zum Team"
 }

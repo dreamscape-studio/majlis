@@ -366,5 +366,12 @@
     }
   },
   "homeNewTask": "مهمة جديدة",
-  "homeNavTeam": "الفريق"
+  "homeNavTeam": "الفريق",
+  "routerProMode": "وضع المحترفين",
+  "routerProModeOnSubtitle": "الشاشات العميقة مفتوحة",
+  "routerProModeOffSubtitle": "السطح البسيط فقط — فعّله للشاشات العميقة",
+  "routerProTools": "أدوات المحترفين",
+  "routerProToolsBody": "شاشات العمق تصل مع شرائحها",
+  "routerNotFound": "الصفحة دي مش موجودة",
+  "routerBackToTeam": "رجوع للفريق"
 }

@@ -657,4 +657,25 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get homeNavTeam => '团队';
+
+  @override
+  String get routerProMode => '专业模式';
+
+  @override
+  String get routerProModeOnSubtitle => '深层屏幕已打开';
+
+  @override
+  String get routerProModeOffSubtitle => '仅简单界面 — 打开它以使用深层屏幕';
+
+  @override
+  String get routerProTools => '专业工具';
+
+  @override
+  String get routerProToolsBody => '深度屏幕将随其切片一同到来';
+
+  @override
+  String get routerNotFound => '此页面不存在';
+
+  @override
+  String get routerBackToTeam => '返回团队';
 }

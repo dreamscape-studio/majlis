@@ -366,5 +366,12 @@
     }
   },
   "homeNewTask": "Yeni görev",
-  "homeNavTeam": "Ekip"
+  "homeNavTeam": "Ekip",
+  "routerProMode": "Pro modu",
+  "routerProModeOnSubtitle": "Derin ekranlar açık",
+  "routerProModeOffSubtitle": "Yalnızca basit yüzey — derin ekranlar için açın",
+  "routerProTools": "Pro araçları",
+  "routerProToolsBody": "Derinlik ekranları dilimleriyle birlikte geliyor",
+  "routerNotFound": "Bu sayfa yok",
+  "routerBackToTeam": "Ekibe geri dön"
 }

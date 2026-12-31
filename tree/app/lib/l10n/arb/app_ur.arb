@@ -366,5 +366,12 @@
     }
   },
   "homeNewTask": "نیا کام",
-  "homeNavTeam": "ٹیم"
+  "homeNavTeam": "ٹیم",
+  "routerProMode": "پرو موڈ",
+  "routerProModeOnSubtitle": "گہری اسکرینیں کھلی ہیں",
+  "routerProModeOffSubtitle": "صرف سادہ سطح — گہری اسکرینوں کے لیے اسے آن کریں",
+  "routerProTools": "پرو اوزار",
+  "routerProToolsBody": "گہرائی کی اسکرینیں اپنے حصوں کے ساتھ آئیں گی",
+  "routerNotFound": "یہ صفحہ موجود نہیں ہے",
+  "routerBackToTeam": "ٹیم کی طرف واپس"
 }

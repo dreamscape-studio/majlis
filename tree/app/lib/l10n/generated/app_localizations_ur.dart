@@ -658,4 +658,25 @@ class AppLocalizationsUr extends AppLocalizations {
 
   @override
   String get homeNavTeam => 'ٹیم';
+
+  @override
+  String get routerProMode => 'پرو موڈ';
+
+  @override
+  String get routerProModeOnSubtitle => 'گہری اسکرینیں کھلی ہیں';
+
+  @override
+  String get routerProModeOffSubtitle => 'صرف سادہ سطح — گہری اسکرینوں کے لیے اسے آن کریں';
+
+  @override
+  String get routerProTools => 'پرو اوزار';
+
+  @override
+  String get routerProToolsBody => 'گہرائی کی اسکرینیں اپنے حصوں کے ساتھ آئیں گی';
+
+  @override
+  String get routerNotFound => 'یہ صفحہ موجود نہیں ہے';
+
+  @override
+  String get routerBackToTeam => 'ٹیم کی طرف واپس';
 }

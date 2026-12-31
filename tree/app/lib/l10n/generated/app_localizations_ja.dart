@@ -658,4 +658,25 @@ class AppLocalizationsJa extends AppLocalizations {
 
   @override
   String get homeNavTeam => 'チーム';
+
+  @override
+  String get routerProMode => 'プロモード';
+
+  @override
+  String get routerProModeOnSubtitle => '深い画面が開いています';
+
+  @override
+  String get routerProModeOffSubtitle => 'シンプルな画面のみ — 深い画面を使うにはオンにしてください';
+
+  @override
+  String get routerProTools => 'プロツール';
+
+  @override
+  String get routerProToolsBody => '深さの画面はそのスライスと一緒に届きます';
+
+  @override
+  String get routerNotFound => 'このページは存在しません';
+
+  @override
+  String get routerBackToTeam => 'チームに戻る';
 }

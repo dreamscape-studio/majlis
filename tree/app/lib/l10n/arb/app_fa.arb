@@ -366,5 +366,12 @@
     }
   },
   "homeNewTask": "وظیفه جدید",
-  "homeNavTeam": "تیم"
+  "homeNavTeam": "تیم",
+  "routerProMode": "حالت حرفه‌ای",
+  "routerProModeOnSubtitle": "صفحه‌های عمیق باز هستند",
+  "routerProModeOffSubtitle": "فقط سطح ساده — برای صفحه‌های عمیق فعالش کنید",
+  "routerProTools": "ابزارهای حرفه‌ای",
+  "routerProToolsBody": "صفحه‌های عمق با بخش‌هایشان می‌رسند",
+  "routerNotFound": "این صفحه وجود ندارد",
+  "routerBackToTeam": "بازگشت به تیم"
 }

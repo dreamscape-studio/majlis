@@ -1252,6 +1252,48 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Team'**
   String get homeNavTeam;
+
+  /// No description provided for @routerProMode.
+  ///
+  /// In en, this message translates to:
+  /// **'Pro mode'**
+  String get routerProMode;
+
+  /// No description provided for @routerProModeOnSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'The deep screens are open'**
+  String get routerProModeOnSubtitle;
+
+  /// No description provided for @routerProModeOffSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Simple surface only — turn it on for the deep screens'**
+  String get routerProModeOffSubtitle;
+
+  /// No description provided for @routerProTools.
+  ///
+  /// In en, this message translates to:
+  /// **'Pro tools'**
+  String get routerProTools;
+
+  /// No description provided for @routerProToolsBody.
+  ///
+  /// In en, this message translates to:
+  /// **'The depth screens arrive with their slices'**
+  String get routerProToolsBody;
+
+  /// No description provided for @routerNotFound.
+  ///
+  /// In en, this message translates to:
+  /// **'This page doesn\'t exist'**
+  String get routerNotFound;
+
+  /// No description provided for @routerBackToTeam.
+  ///
+  /// In en, this message translates to:
+  /// **'Back to the team'**
+  String get routerBackToTeam;
 }
 
 class _AppLocalizationsDelegate

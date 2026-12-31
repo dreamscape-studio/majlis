@@ -658,4 +658,25 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get homeNavTeam => 'تیم';
+
+  @override
+  String get routerProMode => 'حالت حرفه‌ای';
+
+  @override
+  String get routerProModeOnSubtitle => 'صفحه‌های عمیق باز هستند';
+
+  @override
+  String get routerProModeOffSubtitle => 'فقط سطح ساده — برای صفحه‌های عمیق فعالش کنید';
+
+  @override
+  String get routerProTools => 'ابزارهای حرفه‌ای';
+
+  @override
+  String get routerProToolsBody => 'صفحه‌های عمق با بخش‌هایشان می‌رسند';
+
+  @override
+  String get routerNotFound => 'این صفحه وجود ندارد';
+
+  @override
+  String get routerBackToTeam => 'بازگشت به تیم';
 }

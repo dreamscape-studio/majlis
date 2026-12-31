@@ -366,5 +366,12 @@
     }
   },
   "homeNewTask": "Nuova attività",
-  "homeNavTeam": "Team"
+  "homeNavTeam": "Team",
+  "routerProMode": "Modalità Pro",
+  "routerProModeOnSubtitle": "Le schermate profonde sono aperte",
+  "routerProModeOffSubtitle": "Solo la superficie semplice: attivala per le schermate profonde",
+  "routerProTools": "Strumenti Pro",
+  "routerProToolsBody": "Le schermate di profondità arrivano con le loro fette",
+  "routerNotFound": "Questa pagina non esiste",
+  "routerBackToTeam": "Torna al team"
 }

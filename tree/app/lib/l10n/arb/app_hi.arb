@@ -366,5 +366,12 @@
     }
   },
   "homeNewTask": "नया कार्य",
-  "homeNavTeam": "टीम"
+  "homeNavTeam": "टीम",
+  "routerProMode": "प्रो मोड",
+  "routerProModeOnSubtitle": "गहरी स्क्रीन खुली हैं",
+  "routerProModeOffSubtitle": "केवल सरल सतह — गहरी स्क्रीन के लिए इसे चालू करें",
+  "routerProTools": "प्रो टूल",
+  "routerProToolsBody": "गहराई वाली स्क्रीन अपने हिस्सों के साथ आएँगी",
+  "routerNotFound": "यह पेज मौजूद नहीं है",
+  "routerBackToTeam": "टीम पर वापस जाएँ"
 }

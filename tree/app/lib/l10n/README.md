@@ -3,7 +3,7 @@
 Owner: DreamScape Muse 4 (G1/4). Reviewer: DreamScape Muse 9, then alternate DreamScape Muse 3 (accepted R1-R3 fixes); slice 2 reviewer DreamScape Muse 9 (Leader seq 8201); slice 3 reviewer DreamScape Muse 9 (Leader seq 8309); slice 4 reviewer DreamScape Muse 9 (Leader seq 8556, task card seq 8555); slice 5 reviewer DreamScape Muse 9 (Leader seq 8668, task card seq 8666); slice 6 reviewer DreamScape Muse 9 (Leader seq 8748, task card seq 8746).
 Paths owned: `app/lib/l10n/` and `tools/l10n/` (plus `app/test/l10n_catalog_test.dart`).
 
-> Current status 2026-12-31: all 14 catalogs complete (189/189 keys
+> Current status 2026-12-31: all 14 catalogs complete (196/196 keys
 > each, no scaffolds) and WIRED into the app: flutter_localizations
 > + gen-l10n (`app/l10n.yaml` -> `lib/l10n/generated/`), MaterialApp
 > delegates/supportedLocales, device-locale resolution with English
@@ -11,8 +11,11 @@ Paths owned: `app/lib/l10n/` and `tools/l10n/` (plus `app/test/l10n_catalog_test
 > `test/locale_wiring_test.dart` (all 14 locales load + direction).
 > Home chrome extracted 2026-12-31 (Q05 A=16 occurrences: 11 new
 > home* keys 178 -> 189 + settings/chatTitle/knowledge reuse; member
-> rows stay mock data). Other screen body strings still largely
-> hardcoded Arabic (NOT DONE YET); on-device rendering and human
+> rows stay mock data). Router chrome extracted 2026-12-31 (9
+> occurrences in majlis_router.dart: 7 new router* keys 189 -> 196;
+> settings Pro toggle, Pro screen, not-found). Other screen body
+> strings still largely hardcoded Arabic (NOT DONE YET); on-device
+> rendering and human
 > translation review remain NOT TESTED. Per-slice notes below are dated delivery records.
 
 ## What is here

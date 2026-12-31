@@ -366,5 +366,12 @@
     }
   },
   "homeNewTask": "Nouvelle tâche",
-  "homeNavTeam": "Équipe"
+  "homeNavTeam": "Équipe",
+  "routerProMode": "Mode Pro",
+  "routerProModeOnSubtitle": "Les écrans profonds sont ouverts",
+  "routerProModeOffSubtitle": "Surface simple uniquement — activez-la pour les écrans profonds",
+  "routerProTools": "Outils Pro",
+  "routerProToolsBody": "Les écrans de profondeur arrivent avec leurs tranches",
+  "routerNotFound": "Cette page n'existe pas",
+  "routerBackToTeam": "Retour à l'équipe"
 }

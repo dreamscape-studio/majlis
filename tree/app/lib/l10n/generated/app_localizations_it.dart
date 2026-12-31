@@ -664,4 +664,25 @@ class AppLocalizationsIt extends AppLocalizations {
 
   @override
   String get homeNavTeam => 'Team';
+
+  @override
+  String get routerProMode => 'Modalità Pro';
+
+  @override
+  String get routerProModeOnSubtitle => 'Le schermate profonde sono aperte';
+
+  @override
+  String get routerProModeOffSubtitle => 'Solo la superficie semplice: attivala per le schermate profonde';
+
+  @override
+  String get routerProTools => 'Strumenti Pro';
+
+  @override
+  String get routerProToolsBody => 'Le schermate di profondità arrivano con le loro fette';
+
+  @override
+  String get routerNotFound => 'Questa pagina non esiste';
+
+  @override
+  String get routerBackToTeam => 'Torna al team';
 }

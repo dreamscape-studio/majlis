@@ -366,5 +366,12 @@
     }
   },
   "homeNewTask": "Новая задача",
-  "homeNavTeam": "Команда"
+  "homeNavTeam": "Команда",
+  "routerProMode": "Режим Про",
+  "routerProModeOnSubtitle": "Глубокие экраны открыты",
+  "routerProModeOffSubtitle": "Только простая поверхность — включите для глубоких экранов",
+  "routerProTools": "Инструменты Про",
+  "routerProToolsBody": "Экраны глубины придут со своими частями",
+  "routerNotFound": "Эта страница не существует",
+  "routerBackToTeam": "Назад к команде"
 }

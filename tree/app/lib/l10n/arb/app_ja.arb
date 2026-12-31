@@ -366,5 +366,12 @@
     }
   },
   "homeNewTask": "新しいタスク",
-  "homeNavTeam": "チーム"
+  "homeNavTeam": "チーム",
+  "routerProMode": "プロモード",
+  "routerProModeOnSubtitle": "深い画面が開いています",
+  "routerProModeOffSubtitle": "シンプルな画面のみ — 深い画面を使うにはオンにしてください",
+  "routerProTools": "プロツール",
+  "routerProToolsBody": "深さの画面はそのスライスと一緒に届きます",
+  "routerNotFound": "このページは存在しません",
+  "routerBackToTeam": "チームに戻る"
 }

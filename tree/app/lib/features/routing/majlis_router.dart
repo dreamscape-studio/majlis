@@ -149,7 +149,7 @@ GoRouter createMajlisRouter({
 
 /// Deep-link entry to a Knowledge item: resolve the id against the
 /// repository, then hand the real detail screen its seed item.
-/// Unknown ids land on the same Arabic not-found page as bad paths —
+/// Unknown ids land on the same localized not-found page as bad paths —
 /// never a raw error code.
 class _KnowledgeDetailLoader extends StatelessWidget {
   const _KnowledgeDetailLoader({
@@ -198,8 +198,9 @@ class _SettingsScreen extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    final l10n = AppLocalizations.of(context);
     return Scaffold(
-      appBar: AppBar(title: Text(AppLocalizations.of(context).settings)),
+      appBar: AppBar(title: Text(l10n.settings)),
       body: ValueListenableBuilder<AppMode>(
         valueListenable: mode,
         builder: (context, value, _) {
@@ -212,16 +213,16 @@ class _SettingsScreen extends StatelessWidget {
                 // produced two toggle stops, the second unlabelled).
                 child: Semantics(
                   toggled: isPro,
-                  label: 'وضع المحترفين',
+                  label: l10n.routerProMode,
                   onTap: () =>
                       mode.value = isPro ? AppMode.simple : AppMode.pro,
                   excludeSemantics: true,
                   child: SwitchListTile(
-                    title: const Text('وضع المحترفين'),
+                    title: Text(l10n.routerProMode),
                     subtitle: Text(
                       isPro
-                          ? 'الشاشات العميقة مفتوحة'
-                          : 'السطح البسيط فقط — فعّله للشاشات العميقة',
+                          ? l10n.routerProModeOnSubtitle
+                          : l10n.routerProModeOffSubtitle,
                     ),
                     value: isPro,
                     onChanged: (on) =>
@@ -234,7 +235,7 @@ class _SettingsScreen extends StatelessWidget {
                 FilledButton.icon(
                   onPressed: () => context.go(MajlisRoutes.pro),
                   icon: const Icon(Icons.tune),
-                  label: const Text('أدوات المحترفين'),
+                  label: Text(l10n.routerProTools),
                 ),
               ],
             ],
@@ -250,9 +251,10 @@ class _ProScreen extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    final l10n = AppLocalizations.of(context);
     return Scaffold(
-      appBar: AppBar(title: const Text('أدوات المحترفين')),
-      body: const Center(child: Text('شاشات العمق تصل مع شرائحها')),
+      appBar: AppBar(title: Text(l10n.routerProTools)),
+      body: Center(child: Text(l10n.routerProToolsBody)),
     );
   }
 }
@@ -262,19 +264,20 @@ class _NotFoundScreen extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    final l10n = AppLocalizations.of(context);
     return Scaffold(
-      appBar: AppBar(title: Text(AppLocalizations.of(context).appName)),
+      appBar: AppBar(title: Text(l10n.appName)),
       body: Center(
         child: Column(
           mainAxisSize: MainAxisSize.min,
           children: [
             const Icon(Icons.explore_off, size: 48),
             const SizedBox(height: 16),
-            const Text('الصفحة دي مش موجودة'),
+            Text(l10n.routerNotFound),
             const SizedBox(height: 16),
             FilledButton(
               onPressed: () => context.go(MajlisRoutes.home),
-              child: const Text('رجوع للفريق'),
+              child: Text(l10n.routerBackToTeam),
             ),
           ],
         ),
