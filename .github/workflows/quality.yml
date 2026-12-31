@@ -76,12 +76,26 @@ jobs:
               'slack-token': re.compile(r'\bxox[baprs]-[A-Za-z0-9-]{10,}\b'),
               'google-api-key': re.compile(r'\bAIza[0-9A-Za-z_-]{35}\b'),
           }
+          # Guard-test fixtures that deliberately plant dummy secrets so the
+          # repository's own secret guards can prove they catch them. Exact
+          # paths only; every other file is still scanned.
+          allowlisted_fixtures = {
+              'tree/tools/qa/github_bootstrap/tests/test_github_bootstrap.py',
+              'tree/tools/qa/github_bootstrap/tests/test_secret_guard.py',
+              'tree/tools/qa/majlis_ops/tests/test_majlis_ops.py',
+              'tree/tools/qa/majlis_ops/tests/test_ops_guard.py',
+              'tree/tools/qa/secret_guard/tests/test_secret_guard.py',
+          }
           skip_dirs = {'.git', 'reports', 'previews'}
           binary_exts = {'.png', '.jpg', '.jpeg', '.gif', '.webp', '.ico', '.bmp', '.avif', '.pdf', '.zip', '.gz', '.xz', '.bz2', '.7z', '.bin', '.exe', '.dll', '.so', '.dylib', '.woff', '.woff2', '.ttf', '.otf', '.mp3', '.mp4', '.wav', '.ogg'}
           findings = []
           scanned = 0
+          allowlisted_skipped = 0
           for p in sorted(root.rglob('*')):
               if not p.is_file() or p.is_symlink() or (set(p.parts) & skip_dirs):
+                  continue
+              if p.as_posix() in allowlisted_fixtures:
+                  allowlisted_skipped += 1
                   continue
               if p.suffix.lower() in binary_exts or p.stat().st_size > 2_000_000:
                   continue
@@ -96,7 +110,7 @@ jobs:
                           if match.group(0).endswith('EXAMPLE'):
                               continue
                           findings.append(f'{p.as_posix()}:{lineno}: {rule}')
-          lines = ['Secrets gate', '============', f'Text files scanned: {scanned}', f'Findings: {len(findings)}'] + findings
+          lines = ['Secrets gate', '============', f'Text files scanned: {scanned}', f'Allowlisted dummy-secret test fixtures skipped: {allowlisted_skipped}', f'Findings: {len(findings)}'] + findings
           (reports / 'secrets-report.txt').write_text('\n'.join(lines) + '\n', encoding='utf-8')
           print('\n'.join(lines))
           if findings:
@@ -104,6 +118,7 @@ jobs:
               sys.exit(1)
           PY
       - name: Gitleaks (if available)
+        if: ${{ !cancelled() }}
         run: |
           mkdir -p reports
           if command -v gitleaks >/dev/null 2>&1; then
