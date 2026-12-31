@@ -93,7 +93,10 @@ case "$MODE" in
     done
     [ "$shot_ok" = 1 ]
     python3 ../tools/check_screenshot.py "$ARTIFACTS/android-home.png"
-    adb logcat -d > "$ARTIFACTS/android-logcat.txt"
+    # Bounded logcat: full -d dump hung 76s, exit 255, emulator
+    # died (main run 52993079348, after screenshot PASS).
+    timeout 30 adb logcat -d -t 1000 > "$ARTIFACTS/android-logcat.txt" || true
+    test -s "$ARTIFACTS/android-logcat.txt"
     if grep -E "FATAL EXCEPTION|Process: $APP_ID.*has died|ANR in $APP_ID" \
         "$ARTIFACTS/android-logcat.txt"; then
       echo "FAIL: crash/ANR for $APP_ID in logcat"
