@@ -14,6 +14,16 @@
 // or a vetted, licence-recorded package. Do not claim otherwise.
 import 'dart:typed_data';
 
+/// Big-endian 64-bit length write as two 32-bit halves.
+/// ByteData.setUint64 throws "Uint64 accessor not supported by
+/// dart2js" on web — measured run 52973568517: the app crashed
+/// before first frame, blank web screenshot. Lengths here are bit
+/// lengths of in-memory buffers, exact in a JS number (< 2^53).
+void _setUint64BE(ByteData data, int offset, int value) {
+  data.setUint32(offset, value ~/ 4294967296);
+  data.setUint32(offset + 4, value % 4294967296);
+}
+
 // ---------------------------------------------------------------- SHA-256
 const _k256 = <int>[
   0x428a2f98,
@@ -102,7 +112,8 @@ Uint8List sha256(List<int> data) {
   while (padded.length % 64 != 56) {
     padded.addByte(0);
   }
-  final lenBytes = ByteData(8)..setUint64(0, bitLen);
+  final lenBytes = ByteData(8);
+  _setUint64BE(lenBytes, 0, bitLen);
   padded.add(lenBytes.buffer.asUint8List());
   final msg = padded.toBytes();
   final w = Uint32List(64);
@@ -363,9 +374,9 @@ Uint8List _ghash(BigInt h, List<int> aad, List<int> ciphertext) {
 
   absorb(aad);
   absorb(ciphertext);
-  final lens = ByteData(16)
-    ..setUint64(0, aad.length * 8)
-    ..setUint64(8, ciphertext.length * 8);
+  final lens = ByteData(16);
+  _setUint64BE(lens, 0, aad.length * 8);
+  _setUint64BE(lens, 8, ciphertext.length * 8);
   y = _gf128Mul(y ^ _bytesToBig(lens.buffer.asUint8List()), h);
   return _bigTo16(y);
 }

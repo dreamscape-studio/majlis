@@ -74,6 +74,7 @@ try {
     ws.onopen = resolve;
     ws.onerror = reject;
   });
+  let pageError = null;
   ws.onmessage = (event) => {
     const msg = JSON.parse(event.data);
     if (msg.id && pending.has(msg.id)) {
@@ -85,7 +86,8 @@ try {
       const text = msg.params.args.map((a) => a.value ?? a.description ?? '').join(' ');
       console.error(`[console.${msg.params.type}] ${text}`);
     } else if (msg.method === 'Runtime.exceptionThrown') {
-      console.error(`[page exception] ${JSON.stringify(msg.params.exceptionDetails).slice(0, 500)}`);
+      pageError = JSON.stringify(msg.params.exceptionDetails).slice(0, 500);
+      console.error(`[page exception] ${pageError}`);
     } else if (msg.method === 'Log.entryAdded') {
       console.error(`[log.${msg.params.entry.level}] ${msg.params.entry.text}`);
     }
@@ -102,7 +104,7 @@ try {
   // Real-time wait for the Flutter scene (CanvasKit wasm compile +
   // first frame). 90s ceiling; a blank app fails here, loudly.
   let scene = false;
-  for (let i = 0; i < 180 && !scene; i++) {
+  for (let i = 0; i < 180 && !scene && !pageError; i++) {
     await sleep(500);
     scene = await evaluate(ws, `(() => {
       const view = document.querySelector('flutter-view');
@@ -115,7 +117,7 @@ try {
   if (!scene) {
     const dom = await evaluate(ws, 'document.documentElement.outerHTML');
     writeFileSync(domPath, `<!DOCTYPE html>\n${dom}`);
-    throw new Error('flutter scene/canvas never appeared within 90s (see DOM artifact + console above)');
+    throw new Error(`flutter scene/canvas never appeared${pageError ? `; page exception: ${pageError}` : ' within 90s'} (see DOM artifact + console above)`);
   }
   console.error('flutter scene present; waiting for frames to draw');
   await evaluate(ws, `new Promise((r) =>
