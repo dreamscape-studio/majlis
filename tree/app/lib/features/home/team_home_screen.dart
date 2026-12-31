@@ -24,11 +24,16 @@ class TeamHome extends StatelessWidget {
                 children: [
                   Row(
                     children: [
-                      const Expanded(
-                        child: Text(
-                          'مجلس — فريقك',
-                          style: TextStyle(
-                              fontSize: 26, fontWeight: FontWeight.w700),
+                      Expanded(
+                        // O3-03: no AppBar here, so the title carries
+                        // header semantics itself (TalkBack heading nav).
+                        child: Semantics(
+                          header: true,
+                          child: const Text(
+                            'مجلس — فريقك',
+                            style: TextStyle(
+                                fontSize: 26, fontWeight: FontWeight.w700),
+                          ),
                         ),
                       ),
                       GlassSurface(
@@ -84,6 +89,10 @@ class TeamHome extends StatelessWidget {
                         ClipRRect(
                           borderRadius: BorderRadius.circular(99),
                           child: const LinearProgressIndicator(
+                            // O3 slice2 R2: spoken name + value
+                            // (was an unlabeled progress node).
+                            semanticsLabel: 'تقدم مهمة التطبيق',
+                            semanticsValue: '72%',
                             value: 0.72,
                             minHeight: 8,
                             backgroundColor: Color(0x24FFFFFF),
@@ -112,15 +121,20 @@ class TeamHome extends StatelessWidget {
                     ),
                   ),
                   const SizedBox(height: 18),
-                  const Row(
+                  Row(
                     mainAxisAlignment: MainAxisAlignment.spaceBetween,
                     crossAxisAlignment: CrossAxisAlignment.baseline,
                     textBaseline: TextBaseline.alphabetic,
                     children: [
                       Flexible(
-                          child: Text('أعضاء الفريق',
-                          style: TextStyle(
-                              fontSize: 17.5, fontWeight: FontWeight.w700))),
+                          // O3-03: section title is a heading too.
+                          child: Semantics(
+                            header: true,
+                            child: const Text('أعضاء الفريق',
+                                style: TextStyle(
+                                    fontSize: 17.5,
+                                    fontWeight: FontWeight.w700)),
+                          )),
                       Flexible(
                           child: Text('19 وكيل — الكل بمهام مرقمة',
                           style: TextStyle(
@@ -297,7 +311,15 @@ class _NavItem extends StatelessWidget {
         ),
       ],
     );
-    return InkWell(
+    // O3-02: nav item announces as a button; the active tab carries
+    // selected state (was focusable+tap only, active tab plain text).
+    return Semantics(
+      button: onTap != null,
+      selected: active,
+      label: label,
+      onTap: onTap,
+      excludeSemantics: true,
+      child: InkWell(
       borderRadius: BorderRadius.circular(20),
       onTap: onTap,
       child: Container(
@@ -312,6 +334,7 @@ class _NavItem extends StatelessWidget {
               )
             : null,
         child: content,
+      ),
       ),
     );
   }

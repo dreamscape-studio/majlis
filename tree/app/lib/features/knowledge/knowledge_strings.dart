@@ -23,6 +23,7 @@ abstract class KnowledgeStrings {
   String get download;
   String get copyName;
   String get copyId;
+  String get copied;
   String get newerVersion;
   String get reload;
   String usage(String used, String total);
@@ -87,7 +88,8 @@ const knowledgeStringKeys = <String>[
   'knowledge.offline', 'knowledge.updated', 'knowledge.replaced',
   'knowledge.new', 'knowledge.uploading', 'knowledge.uploadFailed',
   'knowledge.retry', 'knowledge.download', 'knowledge.copyName',
-  'knowledge.copyId', 'knowledge.newerVersion', 'knowledge.reload',
+  'knowledge.copyId', 'knowledge.copied', 'knowledge.newerVersion',
+  'knowledge.reload',
   'knowledge.usage', 'knowledge.filterAll', 'knowledge.filterMine',
   'knowledge.filterStatus', 'knowledge.filterDeliveries',
   'knowledge.filterImages', 'knowledge.filterLinksNotes',
@@ -124,6 +126,7 @@ class ArabicKnowledgeStrings implements KnowledgeStrings {
   @override String get download => 'تنزيل';
   @override String get copyName => 'نسخ الاسم';
   @override String get copyId => 'نسخ المعرّف';
+  @override String get copied => 'تم النسخ';
   @override String get newerVersion => 'استُبدل هذا الملف بنسخة أحدث';
   @override String get reload => 'إعادة تحميل';
   @override String usage(String used, String total) => '$used من $total';
@@ -208,6 +211,7 @@ class EnglishKnowledgeStrings implements KnowledgeStrings {
   @override String get download => 'Download';
   @override String get copyName => 'Copy name';
   @override String get copyId => 'Copy ID';
+  @override String get copied => 'Copied';
   @override String get newerVersion => 'This file was replaced by a newer version';
   @override String get reload => 'Reload';
   @override String usage(String used, String total) => '$used of $total';

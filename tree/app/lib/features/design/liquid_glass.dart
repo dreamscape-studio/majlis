@@ -118,6 +118,14 @@ class GlassSurface extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    // O3 slice2 R7: honour platform accessibility settings —
+    // reduce-motion / accessible navigation (TalkBack, Switch
+    // Access) swap blur for the solid navy surface, wiring the
+    // previously dead reducedTransparency flag.
+    final mq = MediaQuery.maybeOf(context);
+    final reduced = MajlisGlass.reducedTransparency ||
+        (mq?.disableAnimations ?? false) ||
+        (mq?.accessibleNavigation ?? false);
     final borderRadius = BorderRadius.circular(radius);
     final content = Container(
       padding: padding,
@@ -161,7 +169,7 @@ class GlassSurface extends StatelessWidget {
       margin: margin,
       child: ClipRRect(
         borderRadius: borderRadius,
-        child: MajlisGlass.reducedTransparency
+        child: reduced
             ? ColoredBox(color: MajlisGlass.navySurface, child: content)
             : BackdropFilter(
                 filter: ImageFilter.blur(
@@ -337,7 +345,14 @@ class GoldAction extends StatelessWidget {
       ),
       child: Material(
         color: Colors.transparent,
-        child: InkWell(
+        // O3-02: primary action announces as a button (was
+        // focusable+tap only, no button role for TalkBack).
+        child: Semantics(
+          button: onPressed != null,
+          label: label,
+          onTap: onPressed,
+          excludeSemantics: true,
+          child: InkWell(
           borderRadius: BorderRadius.circular(20),
           onTap: onPressed,
           child: Padding(
@@ -354,6 +369,7 @@ class GoldAction extends StatelessWidget {
                         color: MajlisGlassPremium.ink)),
               ],
             ),
+          ),
           ),
         ),
       ),
