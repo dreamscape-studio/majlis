@@ -149,6 +149,9 @@ class AppLocalizationsUr extends AppLocalizations {
   String get chatTitle => 'گفتگو';
 
   @override
+  String get chatMessages => 'پیغامات';
+
+  @override
   String get chatLoopbackNotice =>
       'مقامی لوپ بیک گفتگو: پیغامات اسی آلے پر مقامی ریلے کے ذریعے مہر بند اور کھولے جاتے ہیں';
 
@@ -183,4 +186,204 @@ class AppLocalizationsUr extends AppLocalizations {
   String activityError(String error) {
     return 'خرابی پیش آئی: $error';
   }
+
+  @override
+  String get activityOverviewTitle => 'عمومی جائزہ';
+
+  @override
+  String get activityTimelineTitle => 'ٹائم لائن';
+
+  @override
+  String get activityMentionsTitle => 'تذکرے';
+
+  @override
+  String get activityTasksTitle => 'کام';
+
+  @override
+  String get activityApprovalsTitle => 'منظوریاں';
+
+  @override
+  String get activityFilesTitle => 'فائلیں';
+
+  @override
+  String get activityAgentsTitle => 'ایجنٹس';
+
+  @override
+  String get activityRunsTitle => 'رنز';
+
+  @override
+  String get activityMessagesTitle => 'پیغامات';
+
+  @override
+  String get activityNotificationsTitle => 'اطلاعات';
+
+  @override
+  String get activitySearchTitle => 'سرگرمی کی تلاش';
+
+  @override
+  String get activitySavedTitle => 'محفوظ شدہ';
+
+  @override
+  String get activityHelpTitle => 'مدد';
+
+  @override
+  String get activityAccessibilityTitle => 'رسائی';
+
+  @override
+  String get activityDiagnosticsTitle => 'تشخیصات';
+
+  @override
+  String get activityAuditLogTitle => 'آڈٹ لاگ';
+
+  @override
+  String get activityRelayActivityTitle => 'ریلے سرگرمی';
+
+  @override
+  String get activityTokenUsageTitle => 'ٹوکن کا استعمال';
+
+  @override
+  String get activityMergeQueueTitle => 'ضم کی قطار';
+
+  @override
+  String get activityGatesTitle => 'معیار کے دروازے';
+
+  @override
+  String get activityExportsTitle => 'برآمدات';
+
+  @override
+  String get activityOverviewSubtitle => 'ٹیم کی سرگرمی کا خلاصہ';
+
+  @override
+  String get activityTimelineSubtitle => 'تمام واقعات ترتیب سے';
+
+  @override
+  String get activityMentionsSubtitle => 'کس نے کب آپ کا ذکر کیا';
+
+  @override
+  String get activityTasksSubtitle => 'آپ کے کام اور ان کی حالت';
+
+  @override
+  String get activityApprovalsSubtitle => 'درخواستیں جنہیں آپ کے فیصلے کی ضرورت ہے';
+
+  @override
+  String get activityFilesSubtitle => 'حال ہی میں تبدیل شدہ فائلیں';
+
+  @override
+  String get activityAgentsSubtitle => 'ہر ایجنٹ کی حالت';
+
+  @override
+  String get activityRunsSubtitle => 'حالیہ رنز اور ان کے نتائج';
+
+  @override
+  String get activityMessagesSubtitle => 'ٹیم کے تازہ ترین پیغامات';
+
+  @override
+  String get activityNotificationsSubtitle => 'انتباہات جنہیں آپ کی توجہ چاہیے';
+
+  @override
+  String get activitySearchSubtitle => 'تمام سرگرمی میں تلاش کریں';
+
+  @override
+  String get activitySavedSubtitle => 'واپسی کے لیے محفوظ کردہ اشیاء';
+
+  @override
+  String get activityHelpSubtitle => 'ہر اسکرین آسان زبان میں سمجھائی گئی';
+
+  @override
+  String get activityAccessibilitySubtitle => 'زوم، تضاد اور اسکرین ریڈر';
+
+  @override
+  String get activityDiagnosticsSubtitle => 'نظام کی تفصیلی صحت';
+
+  @override
+  String get activityAuditLogSubtitle => 'کس نے کیا اور کب کیا';
+
+  @override
+  String get activityRelayActivitySubtitle => 'کنکشن اور ریلے کی حالت';
+
+  @override
+  String get activityTokenUsageSubtitle => 'ہر ایجنٹ کا استعمال';
+
+  @override
+  String get activityMergeQueueSubtitle => 'ضم کے منتظر حصے';
+
+  @override
+  String get activityGatesSubtitle => 'معیار کے گیٹس کے نتائج';
+
+  @override
+  String get activityExportsSubtitle => 'سرگرمی اور رپورٹس برآمد کریں';
+
+  @override
+  String get activityOverviewHelp => 'ٹیم کی سرگرمی کا خلاصہ۔ اسے سرگرمی کے مینو سے کھولیں۔';
+
+  @override
+  String get activityTimelineHelp => 'تمام واقعات ترتیب سے۔ اسے سرگرمی کے مینو سے کھولیں۔';
+
+  @override
+  String get activityMentionsHelp => 'کس نے کب آپ کا ذکر کیا۔ اسے سرگرمی کے مینو سے کھولیں۔';
+
+  @override
+  String get activityTasksHelp => 'آپ کے کام اور ان کی حالت۔ اسے سرگرمی کے مینو سے کھولیں۔';
+
+  @override
+  String get activityApprovalsHelp => 'درخواستیں جنہیں آپ کے فیصلے کی ضرورت ہے۔ اسے سرگرمی کے مینو سے کھولیں۔';
+
+  @override
+  String get activityFilesHelp => 'حال ہی میں تبدیل شدہ فائلیں۔ اسے سرگرمی کے مینو سے کھولیں۔';
+
+  @override
+  String get activityAgentsHelp => 'ہر ایجنٹ کی حالت۔ اسے سرگرمی کے مینو سے کھولیں۔';
+
+  @override
+  String get activityRunsHelp => 'حالیہ رنز اور ان کے نتائج۔ اسے سرگرمی کے مینو سے کھولیں۔';
+
+  @override
+  String get activityMessagesHelp => 'ٹیم کے تازہ ترین پیغامات۔ اسے سرگرمی کے مینو سے کھولیں۔';
+
+  @override
+  String get activityNotificationsHelp => 'انتباہات جنہیں آپ کی توجہ چاہیے۔ اسے سرگرمی کے مینو سے کھولیں۔';
+
+  @override
+  String get activitySearchHelp => 'تمام سرگرمی میں تلاش کریں۔ اسے سرگرمی کے مینو سے کھولیں۔';
+
+  @override
+  String get activitySavedHelp => 'واپسی کے لیے محفوظ کردہ اشیاء۔ اسے سرگرمی کے مینو سے کھولیں۔';
+
+  @override
+  String get activityHelpHelp => 'ہر اسکرین آسان زبان میں سمجھائی گئی۔ اسے سرگرمی کے مینو سے کھولیں۔';
+
+  @override
+  String get activityAccessibilityHelp => 'زوم، تضاد اور اسکرین ریڈر۔ اسے سرگرمی کے مینو سے کھولیں۔';
+
+  @override
+  String get activityDiagnosticsHelp => 'نظام کی تفصیلی صحت۔ اسے سرگرمی کے مینو سے کھولیں۔';
+
+  @override
+  String get activityAuditLogHelp => 'کس نے کیا اور کب کیا۔ اسے سرگرمی کے مینو سے کھولیں۔';
+
+  @override
+  String get activityRelayActivityHelp => 'کنکشن اور ریلے کی حالت۔ اسے سرگرمی کے مینو سے کھولیں۔';
+
+  @override
+  String get activityTokenUsageHelp => 'ہر ایجنٹ کا استعمال۔ اسے سرگرمی کے مینو سے کھولیں۔';
+
+  @override
+  String get activityMergeQueueHelp => 'ضم کے منتظر حصے۔ اسے سرگرمی کے مینو سے کھولیں۔';
+
+  @override
+  String get activityGatesHelp => 'معیار کے گیٹس کے نتائج۔ اسے سرگرمی کے مینو سے کھولیں۔';
+
+  @override
+  String get activityExportsHelp => 'سرگرمی اور رپورٹس برآمد کریں۔ اسے سرگرمی کے مینو سے کھولیں۔';
+
+  @override
+  String activityScreenPosition(int index, int total) {
+    return '$total میں سے اسکرین $index';
+  }
+
+  @override
+  String get activitySimpleModeSemantics => 'سادہ موڈ';
+
+  @override
+  String get activityProModeSemantics => 'پرو موڈ';
 }

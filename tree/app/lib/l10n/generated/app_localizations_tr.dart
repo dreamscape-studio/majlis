@@ -149,6 +149,9 @@ class AppLocalizationsTr extends AppLocalizations {
   String get chatTitle => 'Sohbet';
 
   @override
+  String get chatMessages => 'Mesajlar';
+
+  @override
   String get chatLoopbackNotice =>
       'Yerel geri döngü sohbeti: mesajlar yerel aktarıcı üzerinden bu cihazda mühürlenir ve açılır';
 
@@ -183,4 +186,204 @@ class AppLocalizationsTr extends AppLocalizations {
   String activityError(String error) {
     return 'Bir hata oluştu: $error';
   }
+
+  @override
+  String get activityOverviewTitle => 'Genel bakış';
+
+  @override
+  String get activityTimelineTitle => 'Zaman çizelgesi';
+
+  @override
+  String get activityMentionsTitle => 'Bahsedilmeler';
+
+  @override
+  String get activityTasksTitle => 'Görevler';
+
+  @override
+  String get activityApprovalsTitle => 'Onaylar';
+
+  @override
+  String get activityFilesTitle => 'Dosyalar';
+
+  @override
+  String get activityAgentsTitle => 'Ajanlar';
+
+  @override
+  String get activityRunsTitle => 'Çalıştırmalar';
+
+  @override
+  String get activityMessagesTitle => 'Mesajlar';
+
+  @override
+  String get activityNotificationsTitle => 'Bildirimler';
+
+  @override
+  String get activitySearchTitle => 'Etkinlikte ara';
+
+  @override
+  String get activitySavedTitle => 'Kaydedilenler';
+
+  @override
+  String get activityHelpTitle => 'Yardım';
+
+  @override
+  String get activityAccessibilityTitle => 'Erişilebilirlik';
+
+  @override
+  String get activityDiagnosticsTitle => 'Tanılama';
+
+  @override
+  String get activityAuditLogTitle => 'Denetim günlüğü';
+
+  @override
+  String get activityRelayActivityTitle => 'Aktarıcı etkinliği';
+
+  @override
+  String get activityTokenUsageTitle => 'Token kullanımı';
+
+  @override
+  String get activityMergeQueueTitle => 'Birleştirme kuyruğu';
+
+  @override
+  String get activityGatesTitle => 'Kalite kapıları';
+
+  @override
+  String get activityExportsTitle => 'Dışa aktarımlar';
+
+  @override
+  String get activityOverviewSubtitle => 'Ekip etkinliğinin özeti';
+
+  @override
+  String get activityTimelineSubtitle => 'Tüm olaylar sırayla';
+
+  @override
+  String get activityMentionsSubtitle => 'Sizi kim, ne zaman andı';
+
+  @override
+  String get activityTasksSubtitle => 'Görevleriniz ve durumları';
+
+  @override
+  String get activityApprovalsSubtitle => 'Kararınızı bekleyen istekler';
+
+  @override
+  String get activityFilesSubtitle => 'Son değişen dosyalar';
+
+  @override
+  String get activityAgentsSubtitle => 'Her ajanın durumu';
+
+  @override
+  String get activityRunsSubtitle => 'Son çalıştırmalar ve sonuçları';
+
+  @override
+  String get activityMessagesSubtitle => 'Ekibin son mesajları';
+
+  @override
+  String get activityNotificationsSubtitle => 'Dikkatinizi gerektiren uyarılar';
+
+  @override
+  String get activitySearchSubtitle => 'Tüm etkinlikte arayın';
+
+  @override
+  String get activitySavedSubtitle => 'Geri dönmek için kaydettikleriniz';
+
+  @override
+  String get activityHelpSubtitle => 'Her ekran sade dille açıklandı';
+
+  @override
+  String get activityAccessibilitySubtitle => 'Yakınlaştırma, kontrast ve ekran okuyucu';
+
+  @override
+  String get activityDiagnosticsSubtitle => 'Ayrıntılı sistem sağlığı';
+
+  @override
+  String get activityAuditLogSubtitle => 'Kim neyi ne zaman yaptı';
+
+  @override
+  String get activityRelayActivitySubtitle => 'Bağlantı ve röle durumu';
+
+  @override
+  String get activityTokenUsageSubtitle => 'Ajan başına kullanım';
+
+  @override
+  String get activityMergeQueueSubtitle => 'Birleşmeyi bekleyen dilimler';
+
+  @override
+  String get activityGatesSubtitle => 'Kalite kapısı sonuçları';
+
+  @override
+  String get activityExportsSubtitle => 'Etkinliği ve raporları dışa aktarın';
+
+  @override
+  String get activityOverviewHelp => 'Ekip etkinliğinin özeti. Etkinlik menüsünden açın.';
+
+  @override
+  String get activityTimelineHelp => 'Tüm olaylar sırayla. Etkinlik menüsünden açın.';
+
+  @override
+  String get activityMentionsHelp => 'Sizi kim, ne zaman andı. Etkinlik menüsünden açın.';
+
+  @override
+  String get activityTasksHelp => 'Görevleriniz ve durumları. Etkinlik menüsünden açın.';
+
+  @override
+  String get activityApprovalsHelp => 'Kararınızı bekleyen istekler. Etkinlik menüsünden açın.';
+
+  @override
+  String get activityFilesHelp => 'Son değişen dosyalar. Etkinlik menüsünden açın.';
+
+  @override
+  String get activityAgentsHelp => 'Her ajanın durumu. Etkinlik menüsünden açın.';
+
+  @override
+  String get activityRunsHelp => 'Son çalıştırmalar ve sonuçları. Etkinlik menüsünden açın.';
+
+  @override
+  String get activityMessagesHelp => 'Ekibin son mesajları. Etkinlik menüsünden açın.';
+
+  @override
+  String get activityNotificationsHelp => 'Dikkatinizi gerektiren uyarılar. Etkinlik menüsünden açın.';
+
+  @override
+  String get activitySearchHelp => 'Tüm etkinlikte arayın. Etkinlik menüsünden açın.';
+
+  @override
+  String get activitySavedHelp => 'Geri dönmek için kaydettikleriniz. Etkinlik menüsünden açın.';
+
+  @override
+  String get activityHelpHelp => 'Her ekran sade dille açıklandı. Etkinlik menüsünden açın.';
+
+  @override
+  String get activityAccessibilityHelp => 'Yakınlaştırma, kontrast ve ekran okuyucu. Etkinlik menüsünden açın.';
+
+  @override
+  String get activityDiagnosticsHelp => 'Ayrıntılı sistem sağlığı. Etkinlik menüsünden açın.';
+
+  @override
+  String get activityAuditLogHelp => 'Kim neyi ne zaman yaptı. Etkinlik menüsünden açın.';
+
+  @override
+  String get activityRelayActivityHelp => 'Bağlantı ve röle durumu. Etkinlik menüsünden açın.';
+
+  @override
+  String get activityTokenUsageHelp => 'Ajan başına kullanım. Etkinlik menüsünden açın.';
+
+  @override
+  String get activityMergeQueueHelp => 'Birleşmeyi bekleyen dilimler. Etkinlik menüsünden açın.';
+
+  @override
+  String get activityGatesHelp => 'Kalite kapısı sonuçları. Etkinlik menüsünden açın.';
+
+  @override
+  String get activityExportsHelp => 'Etkinliği ve raporları dışa aktarın. Etkinlik menüsünden açın.';
+
+  @override
+  String activityScreenPosition(int index, int total) {
+    return 'Ekran $index, toplam $total';
+  }
+
+  @override
+  String get activitySimpleModeSemantics => 'Basit mod';
+
+  @override
+  String get activityProModeSemantics => 'Pro modu';
 }

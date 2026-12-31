@@ -152,6 +152,9 @@ class AppLocalizationsAr extends AppLocalizations {
   String get chatTitle => 'المحادثة';
 
   @override
+  String get chatMessages => 'الرسائل';
+
+  @override
   String get chatLoopbackNotice =>
       'محادثة محلية تجريبية: الرسالة تُختم وتُفتح على هذا الجهاز عبر المرحّل المحلي';
 
@@ -186,4 +189,204 @@ class AppLocalizationsAr extends AppLocalizations {
   String activityError(String error) {
     return 'حصل خطأ: $error';
   }
+
+  @override
+  String get activityOverviewTitle => 'نظرة عامة';
+
+  @override
+  String get activityTimelineTitle => 'الخط الزمني';
+
+  @override
+  String get activityMentionsTitle => 'الإشارات';
+
+  @override
+  String get activityTasksTitle => 'المهام';
+
+  @override
+  String get activityApprovalsTitle => 'الموافقات';
+
+  @override
+  String get activityFilesTitle => 'الملفات';
+
+  @override
+  String get activityAgentsTitle => 'الوكلاء';
+
+  @override
+  String get activityRunsTitle => 'التشغيلات';
+
+  @override
+  String get activityMessagesTitle => 'الرسائل';
+
+  @override
+  String get activityNotificationsTitle => 'الإشعارات';
+
+  @override
+  String get activitySearchTitle => 'بحث النشاط';
+
+  @override
+  String get activitySavedTitle => 'المحفوظات';
+
+  @override
+  String get activityHelpTitle => 'المساعدة';
+
+  @override
+  String get activityAccessibilityTitle => 'إمكانية الوصول';
+
+  @override
+  String get activityDiagnosticsTitle => 'التشخيصات';
+
+  @override
+  String get activityAuditLogTitle => 'سجل التدقيق';
+
+  @override
+  String get activityRelayActivityTitle => 'نشاط المرحل';
+
+  @override
+  String get activityTokenUsageTitle => 'استهلاك الرموز';
+
+  @override
+  String get activityMergeQueueTitle => 'قائمة الدمج';
+
+  @override
+  String get activityGatesTitle => 'البوابات';
+
+  @override
+  String get activityExportsTitle => 'التصدير';
+
+  @override
+  String get activityOverviewSubtitle => 'ملخص نشاط الفريق';
+
+  @override
+  String get activityTimelineSubtitle => 'كل الأحداث بالترتيب';
+
+  @override
+  String get activityMentionsSubtitle => 'من ذكرك ومتى';
+
+  @override
+  String get activityTasksSubtitle => 'مهامك وحالتها';
+
+  @override
+  String get activityApprovalsSubtitle => 'طلبات تحتاج قرارك';
+
+  @override
+  String get activityFilesSubtitle => 'ملفات تغيرت مؤخرًا';
+
+  @override
+  String get activityAgentsSubtitle => 'حالة كل وكيل';
+
+  @override
+  String get activityRunsSubtitle => 'تشغيلات حديثة ونتائجها';
+
+  @override
+  String get activityMessagesSubtitle => 'رسائل الفريق الأخيرة';
+
+  @override
+  String get activityNotificationsSubtitle => 'تنبيهات تحتاج انتباهك';
+
+  @override
+  String get activitySearchSubtitle => 'ابحث في كل النشاط';
+
+  @override
+  String get activitySavedSubtitle => 'عناصر حفظتها للرجوع';
+
+  @override
+  String get activityHelpSubtitle => 'شرح كل شاشة بلغة بسيطة';
+
+  @override
+  String get activityAccessibilitySubtitle => 'تكبير وتباين وقارئ شاشة';
+
+  @override
+  String get activityDiagnosticsSubtitle => 'صحة النظام بالتفصيل';
+
+  @override
+  String get activityAuditLogSubtitle => 'من فعل ماذا ومتى';
+
+  @override
+  String get activityRelayActivitySubtitle => 'حالة الاتصال والترحيل';
+
+  @override
+  String get activityTokenUsageSubtitle => 'استهلاك كل وكيل';
+
+  @override
+  String get activityMergeQueueSubtitle => 'شرائح تنتظر الدمج';
+
+  @override
+  String get activityGatesSubtitle => 'نتائج بوابات الجودة';
+
+  @override
+  String get activityExportsSubtitle => 'تصدير النشاط والتقارير';
+
+  @override
+  String get activityOverviewHelp => 'ملخص نشاط الفريق. افتحها من قائمة النشاط.';
+
+  @override
+  String get activityTimelineHelp => 'كل الأحداث بالترتيب. افتحها من قائمة النشاط.';
+
+  @override
+  String get activityMentionsHelp => 'من ذكرك ومتى. افتحها من قائمة النشاط.';
+
+  @override
+  String get activityTasksHelp => 'مهامك وحالتها. افتحها من قائمة النشاط.';
+
+  @override
+  String get activityApprovalsHelp => 'طلبات تحتاج قرارك. افتحها من قائمة النشاط.';
+
+  @override
+  String get activityFilesHelp => 'ملفات تغيرت مؤخرًا. افتحها من قائمة النشاط.';
+
+  @override
+  String get activityAgentsHelp => 'حالة كل وكيل. افتحها من قائمة النشاط.';
+
+  @override
+  String get activityRunsHelp => 'تشغيلات حديثة ونتائجها. افتحها من قائمة النشاط.';
+
+  @override
+  String get activityMessagesHelp => 'رسائل الفريق الأخيرة. افتحها من قائمة النشاط.';
+
+  @override
+  String get activityNotificationsHelp => 'تنبيهات تحتاج انتباهك. افتحها من قائمة النشاط.';
+
+  @override
+  String get activitySearchHelp => 'ابحث في كل النشاط. افتحها من قائمة النشاط.';
+
+  @override
+  String get activitySavedHelp => 'عناصر حفظتها للرجوع. افتحها من قائمة النشاط.';
+
+  @override
+  String get activityHelpHelp => 'شرح كل شاشة بلغة بسيطة. افتحها من قائمة النشاط.';
+
+  @override
+  String get activityAccessibilityHelp => 'تكبير وتباين وقارئ شاشة. افتحها من قائمة النشاط.';
+
+  @override
+  String get activityDiagnosticsHelp => 'صحة النظام بالتفصيل. افتحها من قائمة النشاط.';
+
+  @override
+  String get activityAuditLogHelp => 'من فعل ماذا ومتى. افتحها من قائمة النشاط.';
+
+  @override
+  String get activityRelayActivityHelp => 'حالة الاتصال والترحيل. افتحها من قائمة النشاط.';
+
+  @override
+  String get activityTokenUsageHelp => 'استهلاك كل وكيل. افتحها من قائمة النشاط.';
+
+  @override
+  String get activityMergeQueueHelp => 'شرائح تنتظر الدمج. افتحها من قائمة النشاط.';
+
+  @override
+  String get activityGatesHelp => 'نتائج بوابات الجودة. افتحها من قائمة النشاط.';
+
+  @override
+  String get activityExportsHelp => 'تصدير النشاط والتقارير. افتحها من قائمة النشاط.';
+
+  @override
+  String activityScreenPosition(int index, int total) {
+    return 'شاشة $index من $total';
+  }
+
+  @override
+  String get activitySimpleModeSemantics => 'وضع بسيط';
+
+  @override
+  String get activityProModeSemantics => 'وضع محترفين';
 }

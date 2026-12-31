@@ -371,6 +371,12 @@ abstract class AppLocalizations {
   /// **'Chat'**
   String get chatTitle;
 
+  /// No description provided for @chatMessages.
+  ///
+  /// In en, this message translates to:
+  /// **'Messages'**
+  String get chatMessages;
+
   /// No description provided for @chatLoopbackNotice.
   ///
   /// In en, this message translates to:
@@ -436,6 +442,402 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'An error occurred: {error}'**
   String activityError(String error);
+
+  /// No description provided for @activityOverviewTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Overview'**
+  String get activityOverviewTitle;
+
+  /// No description provided for @activityTimelineTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Timeline'**
+  String get activityTimelineTitle;
+
+  /// No description provided for @activityMentionsTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Mentions'**
+  String get activityMentionsTitle;
+
+  /// No description provided for @activityTasksTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Tasks'**
+  String get activityTasksTitle;
+
+  /// No description provided for @activityApprovalsTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Approvals'**
+  String get activityApprovalsTitle;
+
+  /// No description provided for @activityFilesTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Files'**
+  String get activityFilesTitle;
+
+  /// No description provided for @activityAgentsTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Agents'**
+  String get activityAgentsTitle;
+
+  /// No description provided for @activityRunsTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Runs'**
+  String get activityRunsTitle;
+
+  /// No description provided for @activityMessagesTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Messages'**
+  String get activityMessagesTitle;
+
+  /// No description provided for @activityNotificationsTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Notifications'**
+  String get activityNotificationsTitle;
+
+  /// No description provided for @activitySearchTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Search activity'**
+  String get activitySearchTitle;
+
+  /// No description provided for @activitySavedTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Saved'**
+  String get activitySavedTitle;
+
+  /// No description provided for @activityHelpTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Help'**
+  String get activityHelpTitle;
+
+  /// No description provided for @activityAccessibilityTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Accessibility'**
+  String get activityAccessibilityTitle;
+
+  /// No description provided for @activityDiagnosticsTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Diagnostics'**
+  String get activityDiagnosticsTitle;
+
+  /// No description provided for @activityAuditLogTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Audit log'**
+  String get activityAuditLogTitle;
+
+  /// No description provided for @activityRelayActivityTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Relay activity'**
+  String get activityRelayActivityTitle;
+
+  /// No description provided for @activityTokenUsageTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Token usage'**
+  String get activityTokenUsageTitle;
+
+  /// No description provided for @activityMergeQueueTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Merge queue'**
+  String get activityMergeQueueTitle;
+
+  /// No description provided for @activityGatesTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Gates'**
+  String get activityGatesTitle;
+
+  /// No description provided for @activityExportsTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Exports'**
+  String get activityExportsTitle;
+
+  /// No description provided for @activityOverviewSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Summary of team activity'**
+  String get activityOverviewSubtitle;
+
+  /// No description provided for @activityTimelineSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'All events in order'**
+  String get activityTimelineSubtitle;
+
+  /// No description provided for @activityMentionsSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Who mentioned you and when'**
+  String get activityMentionsSubtitle;
+
+  /// No description provided for @activityTasksSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Your tasks and their status'**
+  String get activityTasksSubtitle;
+
+  /// No description provided for @activityApprovalsSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Requests needing your decision'**
+  String get activityApprovalsSubtitle;
+
+  /// No description provided for @activityFilesSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Recently changed files'**
+  String get activityFilesSubtitle;
+
+  /// No description provided for @activityAgentsSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Status of each agent'**
+  String get activityAgentsSubtitle;
+
+  /// No description provided for @activityRunsSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Recent runs and their results'**
+  String get activityRunsSubtitle;
+
+  /// No description provided for @activityMessagesSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Latest team messages'**
+  String get activityMessagesSubtitle;
+
+  /// No description provided for @activityNotificationsSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Alerts needing your attention'**
+  String get activityNotificationsSubtitle;
+
+  /// No description provided for @activitySearchSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Search all activity'**
+  String get activitySearchSubtitle;
+
+  /// No description provided for @activitySavedSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Items you saved to revisit'**
+  String get activitySavedSubtitle;
+
+  /// No description provided for @activityHelpSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Every screen explained in plain language'**
+  String get activityHelpSubtitle;
+
+  /// No description provided for @activityAccessibilitySubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Zoom, contrast and screen reader'**
+  String get activityAccessibilitySubtitle;
+
+  /// No description provided for @activityDiagnosticsSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Detailed system health'**
+  String get activityDiagnosticsSubtitle;
+
+  /// No description provided for @activityAuditLogSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Who did what and when'**
+  String get activityAuditLogSubtitle;
+
+  /// No description provided for @activityRelayActivitySubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Connection and relay status'**
+  String get activityRelayActivitySubtitle;
+
+  /// No description provided for @activityTokenUsageSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Usage by each agent'**
+  String get activityTokenUsageSubtitle;
+
+  /// No description provided for @activityMergeQueueSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Slices waiting to merge'**
+  String get activityMergeQueueSubtitle;
+
+  /// No description provided for @activityGatesSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Quality gate results'**
+  String get activityGatesSubtitle;
+
+  /// No description provided for @activityExportsSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Export activity and reports'**
+  String get activityExportsSubtitle;
+
+  /// No description provided for @activityOverviewHelp.
+  ///
+  /// In en, this message translates to:
+  /// **'Summary of team activity. Open it from the Activity menu.'**
+  String get activityOverviewHelp;
+
+  /// No description provided for @activityTimelineHelp.
+  ///
+  /// In en, this message translates to:
+  /// **'All events in order. Open it from the Activity menu.'**
+  String get activityTimelineHelp;
+
+  /// No description provided for @activityMentionsHelp.
+  ///
+  /// In en, this message translates to:
+  /// **'Who mentioned you and when. Open it from the Activity menu.'**
+  String get activityMentionsHelp;
+
+  /// No description provided for @activityTasksHelp.
+  ///
+  /// In en, this message translates to:
+  /// **'Your tasks and their status. Open it from the Activity menu.'**
+  String get activityTasksHelp;
+
+  /// No description provided for @activityApprovalsHelp.
+  ///
+  /// In en, this message translates to:
+  /// **'Requests needing your decision. Open it from the Activity menu.'**
+  String get activityApprovalsHelp;
+
+  /// No description provided for @activityFilesHelp.
+  ///
+  /// In en, this message translates to:
+  /// **'Recently changed files. Open it from the Activity menu.'**
+  String get activityFilesHelp;
+
+  /// No description provided for @activityAgentsHelp.
+  ///
+  /// In en, this message translates to:
+  /// **'Status of each agent. Open it from the Activity menu.'**
+  String get activityAgentsHelp;
+
+  /// No description provided for @activityRunsHelp.
+  ///
+  /// In en, this message translates to:
+  /// **'Recent runs and their results. Open it from the Activity menu.'**
+  String get activityRunsHelp;
+
+  /// No description provided for @activityMessagesHelp.
+  ///
+  /// In en, this message translates to:
+  /// **'Latest team messages. Open it from the Activity menu.'**
+  String get activityMessagesHelp;
+
+  /// No description provided for @activityNotificationsHelp.
+  ///
+  /// In en, this message translates to:
+  /// **'Alerts needing your attention. Open it from the Activity menu.'**
+  String get activityNotificationsHelp;
+
+  /// No description provided for @activitySearchHelp.
+  ///
+  /// In en, this message translates to:
+  /// **'Search all activity. Open it from the Activity menu.'**
+  String get activitySearchHelp;
+
+  /// No description provided for @activitySavedHelp.
+  ///
+  /// In en, this message translates to:
+  /// **'Items you saved to revisit. Open it from the Activity menu.'**
+  String get activitySavedHelp;
+
+  /// No description provided for @activityHelpHelp.
+  ///
+  /// In en, this message translates to:
+  /// **'Every screen explained in plain language. Open it from the Activity menu.'**
+  String get activityHelpHelp;
+
+  /// No description provided for @activityAccessibilityHelp.
+  ///
+  /// In en, this message translates to:
+  /// **'Zoom, contrast and screen reader. Open it from the Activity menu.'**
+  String get activityAccessibilityHelp;
+
+  /// No description provided for @activityDiagnosticsHelp.
+  ///
+  /// In en, this message translates to:
+  /// **'Detailed system health. Open it from the Activity menu.'**
+  String get activityDiagnosticsHelp;
+
+  /// No description provided for @activityAuditLogHelp.
+  ///
+  /// In en, this message translates to:
+  /// **'Who did what and when. Open it from the Activity menu.'**
+  String get activityAuditLogHelp;
+
+  /// No description provided for @activityRelayActivityHelp.
+  ///
+  /// In en, this message translates to:
+  /// **'Connection and relay status. Open it from the Activity menu.'**
+  String get activityRelayActivityHelp;
+
+  /// No description provided for @activityTokenUsageHelp.
+  ///
+  /// In en, this message translates to:
+  /// **'Usage by each agent. Open it from the Activity menu.'**
+  String get activityTokenUsageHelp;
+
+  /// No description provided for @activityMergeQueueHelp.
+  ///
+  /// In en, this message translates to:
+  /// **'Slices waiting to merge. Open it from the Activity menu.'**
+  String get activityMergeQueueHelp;
+
+  /// No description provided for @activityGatesHelp.
+  ///
+  /// In en, this message translates to:
+  /// **'Quality gate results. Open it from the Activity menu.'**
+  String get activityGatesHelp;
+
+  /// No description provided for @activityExportsHelp.
+  ///
+  /// In en, this message translates to:
+  /// **'Export activity and reports. Open it from the Activity menu.'**
+  String get activityExportsHelp;
+
+  /// Accessibility semantics: screen position in the Activity catalog
+  ///
+  /// In en, this message translates to:
+  /// **'Screen {index} of {total}'**
+  String activityScreenPosition(int index, int total);
+
+  /// No description provided for @activitySimpleModeSemantics.
+  ///
+  /// In en, this message translates to:
+  /// **'Simple mode'**
+  String get activitySimpleModeSemantics;
+
+  /// No description provided for @activityProModeSemantics.
+  ///
+  /// In en, this message translates to:
+  /// **'Pro mode'**
+  String get activityProModeSemantics;
 }
 
 class _AppLocalizationsDelegate

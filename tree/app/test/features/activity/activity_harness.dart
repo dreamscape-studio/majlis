@@ -20,6 +20,7 @@ Future<ActivityController> pumpActivity(
   WidgetTester tester,
   ActivityScreenSpec spec, {
   List<ActivityEvent> events = const [],
+  String locale = 'ar',
 }) async {
   final controller = ActivityController(
     InMemoryActivityRepository({spec.id: events}),
@@ -27,7 +28,7 @@ Future<ActivityController> pumpActivity(
   await controller.load(spec.id);
   await tester.pumpWidget(
     MaterialApp(
-      locale: const Locale('ar'),
+      locale: Locale(locale),
       supportedLocales: AppLocalizations.supportedLocales,
       localizationsDelegates: const [
         AppLocalizations.delegate,
@@ -36,7 +37,9 @@ Future<ActivityController> pumpActivity(
         GlobalCupertinoLocalizations.delegate,
       ],
       home: Directionality(
-        textDirection: TextDirection.rtl,
+        textDirection: const {'ar', 'fa', 'ur'}.contains(locale)
+            ? TextDirection.rtl
+            : TextDirection.ltr,
         child: ActivityScreen(spec: spec, controller: controller),
       ),
     ),
@@ -49,6 +52,7 @@ Future<void> pumpIndex(
   WidgetTester tester, {
   required bool proMode,
   void Function(ActivityScreenSpec)? onOpen,
+  String locale = 'ar',
 }) async {
   // Tall surface so the lazy ListView builds every tile.
   tester.view.physicalSize = const Size(800, 4000);
@@ -56,7 +60,7 @@ Future<void> pumpIndex(
   addTearDown(tester.view.reset);
   await tester.pumpWidget(
     MaterialApp(
-      locale: const Locale('ar'),
+      locale: Locale(locale),
       supportedLocales: AppLocalizations.supportedLocales,
       localizationsDelegates: const [
         AppLocalizations.delegate,
@@ -65,7 +69,9 @@ Future<void> pumpIndex(
         GlobalCupertinoLocalizations.delegate,
       ],
       home: Directionality(
-        textDirection: TextDirection.rtl,
+        textDirection: const {'ar', 'fa', 'ur'}.contains(locale)
+            ? TextDirection.rtl
+            : TextDirection.ltr,
         child: ActivityIndexScreen(
           proMode: proMode,
           onOpen: onOpen ?? (_) {},

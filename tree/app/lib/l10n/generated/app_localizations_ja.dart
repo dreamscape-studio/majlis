@@ -149,6 +149,9 @@ class AppLocalizationsJa extends AppLocalizations {
   String get chatTitle => 'チャット';
 
   @override
+  String get chatMessages => 'メッセージ';
+
+  @override
   String get chatLoopbackNotice =>
       'ローカル・ループバック・チャット：メッセージはローカルリレーを通じてこのデバイスで封印・開封されます';
 
@@ -183,4 +186,204 @@ class AppLocalizationsJa extends AppLocalizations {
   String activityError(String error) {
     return 'エラーが発生しました：$error';
   }
+
+  @override
+  String get activityOverviewTitle => '概要';
+
+  @override
+  String get activityTimelineTitle => 'タイムライン';
+
+  @override
+  String get activityMentionsTitle => 'メンション';
+
+  @override
+  String get activityTasksTitle => 'タスク';
+
+  @override
+  String get activityApprovalsTitle => '承認';
+
+  @override
+  String get activityFilesTitle => 'ファイル';
+
+  @override
+  String get activityAgentsTitle => 'エージェント';
+
+  @override
+  String get activityRunsTitle => '実行';
+
+  @override
+  String get activityMessagesTitle => 'メッセージ';
+
+  @override
+  String get activityNotificationsTitle => '通知';
+
+  @override
+  String get activitySearchTitle => 'アクティビティ検索';
+
+  @override
+  String get activitySavedTitle => '保存済み';
+
+  @override
+  String get activityHelpTitle => 'ヘルプ';
+
+  @override
+  String get activityAccessibilityTitle => 'アクセシビリティ';
+
+  @override
+  String get activityDiagnosticsTitle => '診断';
+
+  @override
+  String get activityAuditLogTitle => '監査ログ';
+
+  @override
+  String get activityRelayActivityTitle => 'リレーアクティビティ';
+
+  @override
+  String get activityTokenUsageTitle => 'トークン使用量';
+
+  @override
+  String get activityMergeQueueTitle => 'マージキュー';
+
+  @override
+  String get activityGatesTitle => '品質ゲート';
+
+  @override
+  String get activityExportsTitle => 'エクスポート';
+
+  @override
+  String get activityOverviewSubtitle => 'チームのアクティビティの概要';
+
+  @override
+  String get activityTimelineSubtitle => 'すべてのイベントを順番に';
+
+  @override
+  String get activityMentionsSubtitle => '誰がいつあなたにメンションしたか';
+
+  @override
+  String get activityTasksSubtitle => 'あなたのタスクとその状態';
+
+  @override
+  String get activityApprovalsSubtitle => 'あなたの判断が必要なリクエスト';
+
+  @override
+  String get activityFilesSubtitle => '最近変更されたファイル';
+
+  @override
+  String get activityAgentsSubtitle => '各エージェントの状態';
+
+  @override
+  String get activityRunsSubtitle => '最近の実行とその結果';
+
+  @override
+  String get activityMessagesSubtitle => 'チームの最新メッセージ';
+
+  @override
+  String get activityNotificationsSubtitle => '注意が必要なアラート';
+
+  @override
+  String get activitySearchSubtitle => 'すべてのアクティビティを検索';
+
+  @override
+  String get activitySavedSubtitle => '後で見るために保存した項目';
+
+  @override
+  String get activityHelpSubtitle => 'すべての画面をわかりやすい言葉で説明';
+
+  @override
+  String get activityAccessibilitySubtitle => 'ズーム、コントラスト、スクリーンリーダー';
+
+  @override
+  String get activityDiagnosticsSubtitle => 'システムの詳細な状態';
+
+  @override
+  String get activityAuditLogSubtitle => '誰がいつ何をしたか';
+
+  @override
+  String get activityRelayActivitySubtitle => '接続とリレーの状態';
+
+  @override
+  String get activityTokenUsageSubtitle => 'エージェントごとの使用量';
+
+  @override
+  String get activityMergeQueueSubtitle => 'マージ待ちのスライス';
+
+  @override
+  String get activityGatesSubtitle => '品質ゲートの結果';
+
+  @override
+  String get activityExportsSubtitle => 'アクティビティとレポートをエクスポート';
+
+  @override
+  String get activityOverviewHelp => 'チームのアクティビティの概要。「アクティビティ」メニューから開いてください。';
+
+  @override
+  String get activityTimelineHelp => 'すべてのイベントを順番に。「アクティビティ」メニューから開いてください。';
+
+  @override
+  String get activityMentionsHelp => '誰がいつあなたにメンションしたか。「アクティビティ」メニューから開いてください。';
+
+  @override
+  String get activityTasksHelp => 'あなたのタスクとその状態。「アクティビティ」メニューから開いてください。';
+
+  @override
+  String get activityApprovalsHelp => 'あなたの判断が必要なリクエスト。「アクティビティ」メニューから開いてください。';
+
+  @override
+  String get activityFilesHelp => '最近変更されたファイル。「アクティビティ」メニューから開いてください。';
+
+  @override
+  String get activityAgentsHelp => '各エージェントの状態。「アクティビティ」メニューから開いてください。';
+
+  @override
+  String get activityRunsHelp => '最近の実行とその結果。「アクティビティ」メニューから開いてください。';
+
+  @override
+  String get activityMessagesHelp => 'チームの最新メッセージ。「アクティビティ」メニューから開いてください。';
+
+  @override
+  String get activityNotificationsHelp => '注意が必要なアラート。「アクティビティ」メニューから開いてください。';
+
+  @override
+  String get activitySearchHelp => 'すべてのアクティビティを検索。「アクティビティ」メニューから開いてください。';
+
+  @override
+  String get activitySavedHelp => '後で見るために保存した項目。「アクティビティ」メニューから開いてください。';
+
+  @override
+  String get activityHelpHelp => 'すべての画面をわかりやすい言葉で説明。「アクティビティ」メニューから開いてください。';
+
+  @override
+  String get activityAccessibilityHelp => 'ズーム、コントラスト、スクリーンリーダー。「アクティビティ」メニューから開いてください。';
+
+  @override
+  String get activityDiagnosticsHelp => 'システムの詳細な状態。「アクティビティ」メニューから開いてください。';
+
+  @override
+  String get activityAuditLogHelp => '誰がいつ何をしたか。「アクティビティ」メニューから開いてください。';
+
+  @override
+  String get activityRelayActivityHelp => '接続とリレーの状態。「アクティビティ」メニューから開いてください。';
+
+  @override
+  String get activityTokenUsageHelp => 'エージェントごとの使用量。「アクティビティ」メニューから開いてください。';
+
+  @override
+  String get activityMergeQueueHelp => 'マージ待ちのスライス。「アクティビティ」メニューから開いてください。';
+
+  @override
+  String get activityGatesHelp => '品質ゲートの結果。「アクティビティ」メニューから開いてください。';
+
+  @override
+  String get activityExportsHelp => 'アクティビティとレポートをエクスポート。「アクティビティ」メニューから開いてください。';
+
+  @override
+  String activityScreenPosition(int index, int total) {
+    return '$total 画面中 $index 画面目';
+  }
+
+  @override
+  String get activitySimpleModeSemantics => 'シンプルモード';
+
+  @override
+  String get activityProModeSemantics => 'プロモード';
 }

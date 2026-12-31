@@ -149,6 +149,9 @@ class AppLocalizationsDe extends AppLocalizations {
   String get chatTitle => 'Chat';
 
   @override
+  String get chatMessages => 'Nachrichten';
+
+  @override
   String get chatLoopbackNotice =>
       'Lokaler Loopback-Chat: Nachrichten werden auf diesem Gerät über das lokale Relay versiegelt und geöffnet';
 
@@ -184,4 +187,204 @@ class AppLocalizationsDe extends AppLocalizations {
   String activityError(String error) {
     return 'Ein Fehler ist aufgetreten: $error';
   }
+
+  @override
+  String get activityOverviewTitle => 'Übersicht';
+
+  @override
+  String get activityTimelineTitle => 'Zeitverlauf';
+
+  @override
+  String get activityMentionsTitle => 'Erwähnungen';
+
+  @override
+  String get activityTasksTitle => 'Aufgaben';
+
+  @override
+  String get activityApprovalsTitle => 'Genehmigungen';
+
+  @override
+  String get activityFilesTitle => 'Dateien';
+
+  @override
+  String get activityAgentsTitle => 'Agenten';
+
+  @override
+  String get activityRunsTitle => 'Läufe';
+
+  @override
+  String get activityMessagesTitle => 'Nachrichten';
+
+  @override
+  String get activityNotificationsTitle => 'Benachrichtigungen';
+
+  @override
+  String get activitySearchTitle => 'Aktivität suchen';
+
+  @override
+  String get activitySavedTitle => 'Gespeichert';
+
+  @override
+  String get activityHelpTitle => 'Hilfe';
+
+  @override
+  String get activityAccessibilityTitle => 'Barrierefreiheit';
+
+  @override
+  String get activityDiagnosticsTitle => 'Diagnose';
+
+  @override
+  String get activityAuditLogTitle => 'Prüfprotokoll';
+
+  @override
+  String get activityRelayActivityTitle => 'Relay-Aktivität';
+
+  @override
+  String get activityTokenUsageTitle => 'Tokenverbrauch';
+
+  @override
+  String get activityMergeQueueTitle => 'Merge-Warteschlange';
+
+  @override
+  String get activityGatesTitle => 'Qualitätstore';
+
+  @override
+  String get activityExportsTitle => 'Exporte';
+
+  @override
+  String get activityOverviewSubtitle => 'Zusammenfassung der Teamaktivität';
+
+  @override
+  String get activityTimelineSubtitle => 'Alle Ereignisse in Reihenfolge';
+
+  @override
+  String get activityMentionsSubtitle => 'Wer dich erwähnt hat und wann';
+
+  @override
+  String get activityTasksSubtitle => 'Deine Aufgaben und ihr Status';
+
+  @override
+  String get activityApprovalsSubtitle => 'Anfragen, die deine Entscheidung brauchen';
+
+  @override
+  String get activityFilesSubtitle => 'Kürzlich geänderte Dateien';
+
+  @override
+  String get activityAgentsSubtitle => 'Status jedes Agenten';
+
+  @override
+  String get activityRunsSubtitle => 'Letzte Läufe und ihre Ergebnisse';
+
+  @override
+  String get activityMessagesSubtitle => 'Neueste Teamnachrichten';
+
+  @override
+  String get activityNotificationsSubtitle => 'Hinweise, die deine Aufmerksamkeit brauchen';
+
+  @override
+  String get activitySearchSubtitle => 'Gesamte Aktivität durchsuchen';
+
+  @override
+  String get activitySavedSubtitle => 'Gespeicherte Elemente zum Wiederfinden';
+
+  @override
+  String get activityHelpSubtitle => 'Jeder Bildschirm einfach erklärt';
+
+  @override
+  String get activityAccessibilitySubtitle => 'Zoom, Kontrast und Screenreader';
+
+  @override
+  String get activityDiagnosticsSubtitle => 'Detaillierter Systemzustand';
+
+  @override
+  String get activityAuditLogSubtitle => 'Wer hat was wann getan';
+
+  @override
+  String get activityRelayActivitySubtitle => 'Verbindungs- und Relay-Status';
+
+  @override
+  String get activityTokenUsageSubtitle => 'Nutzung pro Agent';
+
+  @override
+  String get activityMergeQueueSubtitle => 'Slices, die auf das Mergen warten';
+
+  @override
+  String get activityGatesSubtitle => 'Ergebnisse der Quality Gates';
+
+  @override
+  String get activityExportsSubtitle => 'Aktivität und Berichte exportieren';
+
+  @override
+  String get activityOverviewHelp => 'Zusammenfassung der Teamaktivität. Öffnen Sie sie über das Menü „Aktivität“.';
+
+  @override
+  String get activityTimelineHelp => 'Alle Ereignisse in Reihenfolge. Öffnen Sie sie über das Menü „Aktivität“.';
+
+  @override
+  String get activityMentionsHelp => 'Wer dich erwähnt hat und wann. Öffnen Sie sie über das Menü „Aktivität“.';
+
+  @override
+  String get activityTasksHelp => 'Deine Aufgaben und ihr Status. Öffnen Sie sie über das Menü „Aktivität“.';
+
+  @override
+  String get activityApprovalsHelp => 'Anfragen, die deine Entscheidung brauchen. Öffnen Sie sie über das Menü „Aktivität“.';
+
+  @override
+  String get activityFilesHelp => 'Kürzlich geänderte Dateien. Öffnen Sie sie über das Menü „Aktivität“.';
+
+  @override
+  String get activityAgentsHelp => 'Status jedes Agenten. Öffnen Sie sie über das Menü „Aktivität“.';
+
+  @override
+  String get activityRunsHelp => 'Letzte Läufe und ihre Ergebnisse. Öffnen Sie sie über das Menü „Aktivität“.';
+
+  @override
+  String get activityMessagesHelp => 'Neueste Teamnachrichten. Öffnen Sie sie über das Menü „Aktivität“.';
+
+  @override
+  String get activityNotificationsHelp => 'Hinweise, die deine Aufmerksamkeit brauchen. Öffnen Sie sie über das Menü „Aktivität“.';
+
+  @override
+  String get activitySearchHelp => 'Gesamte Aktivität durchsuchen. Öffnen Sie sie über das Menü „Aktivität“.';
+
+  @override
+  String get activitySavedHelp => 'Gespeicherte Elemente zum Wiederfinden. Öffnen Sie sie über das Menü „Aktivität“.';
+
+  @override
+  String get activityHelpHelp => 'Jeder Bildschirm einfach erklärt. Öffnen Sie sie über das Menü „Aktivität“.';
+
+  @override
+  String get activityAccessibilityHelp => 'Zoom, Kontrast und Screenreader. Öffnen Sie sie über das Menü „Aktivität“.';
+
+  @override
+  String get activityDiagnosticsHelp => 'Detaillierter Systemzustand. Öffnen Sie sie über das Menü „Aktivität“.';
+
+  @override
+  String get activityAuditLogHelp => 'Wer hat was wann getan. Öffnen Sie sie über das Menü „Aktivität“.';
+
+  @override
+  String get activityRelayActivityHelp => 'Verbindungs- und Relay-Status. Öffnen Sie sie über das Menü „Aktivität“.';
+
+  @override
+  String get activityTokenUsageHelp => 'Nutzung pro Agent. Öffnen Sie sie über das Menü „Aktivität“.';
+
+  @override
+  String get activityMergeQueueHelp => 'Slices, die auf das Mergen warten. Öffnen Sie sie über das Menü „Aktivität“.';
+
+  @override
+  String get activityGatesHelp => 'Ergebnisse der Quality Gates. Öffnen Sie sie über das Menü „Aktivität“.';
+
+  @override
+  String get activityExportsHelp => 'Aktivität und Berichte exportieren. Öffnen Sie sie über das Menü „Aktivität“.';
+
+  @override
+  String activityScreenPosition(int index, int total) {
+    return 'Bildschirm $index von $total';
+  }
+
+  @override
+  String get activitySimpleModeSemantics => 'Einfacher Modus';
+
+  @override
+  String get activityProModeSemantics => 'Pro-Modus';
 }
