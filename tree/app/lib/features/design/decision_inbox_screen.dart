@@ -17,8 +17,11 @@
 // 14-locale catalog owns every string; the inbox keys
 // (decisionInbox* title/empty/approve/reject/urgency/count,
 // Q51) resolve through DecisionInboxStrings.fromLocalizations.
-// No string is hard-coded here. Still not routed: the router
-// swap and the resolve-capable repository remain (Q23).
+// No string is hard-coded here. Routed at /activity/approvals
+// since Q54; a resolve-capable repository exists since Q61
+// (DecisionActivityRepository), but the shipped default is still
+// the load-only stub, so the router resolvers report false and
+// decisions stay queued until a real source is wired as default.
 //
 // Data surface: pending approvals are ActivityEvents of kind
 // approval on the Activity approvals screen (catalog id

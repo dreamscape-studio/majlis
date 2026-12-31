@@ -2067,7 +2067,7 @@
     "properties": [
       {
         "name": "majlis:git-head",
-        "value": "f83907c4b5a0e262e3687589edf6784844e4f00b"
+        "value": "403113a7b543375683d4de730c73a818ea13c7b7"
       },
       {
         "name": "majlis:scope",
@@ -2119,10 +2119,10 @@
       },
       {
         "name": "majlis:source-sha256:BUILD-FACTS.md",
-        "value": "fe3b7cb7d02eb6c67ec0db21d8ec49f56b39e761b70abc4dfe7abefae03a5f7e"
+        "value": "961f517ab1d72c6585d7f8f07ece749ef87c9b3244ea76206aa52c5ed963d7fc"
       }
     ],
-    "timestamp": "2026-12-31T15:17:06Z",
+    "timestamp": "2026-12-31T15:34:29Z",
     "tools": [
       {
         "name": "tree/tools/generate_sbom.py",
@@ -2131,7 +2131,7 @@
       }
     ]
   },
-  "serialNumber": "urn:uuid:32ab3640-2539-5490-971a-02b5f870f438",
+  "serialNumber": "urn:uuid:8846d727-3769-52f2-9b29-ce5f26313d9c",
   "specVersion": "1.5",
   "version": 1
 }
