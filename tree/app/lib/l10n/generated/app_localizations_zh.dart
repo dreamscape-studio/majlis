@@ -149,6 +149,9 @@ class AppLocalizationsZh extends AppLocalizations {
   String get chatTitle => '聊天';
 
   @override
+  String get chatMessages => '消息';
+
+  @override
   String get chatLoopbackNotice => '本地回环聊天：消息通过本地中继在本设备上封存和打开';
 
   @override

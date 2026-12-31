@@ -66,6 +66,7 @@
     }
   },
   "chatTitle": "Discussion",
+  "chatMessages": "Messages",
   "chatLoopbackNotice": "Discussion locale en boucle : les messages sont scellés et ouverts sur cet appareil via le relais local",
   "chatEmpty": "Aucun message — écrivez le premier",
   "chatComposeHint": "Écrire un message…",

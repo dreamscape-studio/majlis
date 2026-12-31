@@ -149,6 +149,9 @@ class AppLocalizationsDe extends AppLocalizations {
   String get chatTitle => 'Chat';
 
   @override
+  String get chatMessages => 'Nachrichten';
+
+  @override
   String get chatLoopbackNotice =>
       'Lokaler Loopback-Chat: Nachrichten werden auf diesem Gerät über das lokale Relay versiegelt und geöffnet';
 

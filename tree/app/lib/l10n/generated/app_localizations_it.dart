@@ -150,6 +150,9 @@ class AppLocalizationsIt extends AppLocalizations {
   String get chatTitle => 'Chat';
 
   @override
+  String get chatMessages => 'Messaggi';
+
+  @override
   String get chatLoopbackNotice =>
       'Chat locale in loopback: i messaggi vengono sigillati e aperti su questo dispositivo tramite il relay locale';
 

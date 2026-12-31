@@ -149,6 +149,9 @@ class AppLocalizationsUr extends AppLocalizations {
   String get chatTitle => 'گفتگو';
 
   @override
+  String get chatMessages => 'پیغامات';
+
+  @override
   String get chatLoopbackNotice =>
       'مقامی لوپ بیک گفتگو: پیغامات اسی آلے پر مقامی ریلے کے ذریعے مہر بند اور کھولے جاتے ہیں';
 

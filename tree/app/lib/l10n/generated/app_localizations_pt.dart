@@ -150,6 +150,9 @@ class AppLocalizationsPt extends AppLocalizations {
   String get chatTitle => 'Conversa';
 
   @override
+  String get chatMessages => 'Mensagens';
+
+  @override
   String get chatLoopbackNotice =>
       'Conversa local em loopback: as mensagens são seladas e abertas neste dispositivo pelo relé local';
 

@@ -371,6 +371,12 @@ abstract class AppLocalizations {
   /// **'Chat'**
   String get chatTitle;
 
+  /// No description provided for @chatMessages.
+  ///
+  /// In en, this message translates to:
+  /// **'Messages'**
+  String get chatMessages;
+
   /// No description provided for @chatLoopbackNotice.
   ///
   /// In en, this message translates to:

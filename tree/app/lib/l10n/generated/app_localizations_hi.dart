@@ -149,6 +149,9 @@ class AppLocalizationsHi extends AppLocalizations {
   String get chatTitle => 'चैट';
 
   @override
+  String get chatMessages => 'संदेश';
+
+  @override
   String get chatLoopbackNotice =>
       'स्थानीय लूपबैक चैट: संदेश स्थानीय रिले के माध्यम से इसी डिवाइस पर सील और खोले जाते हैं';
 

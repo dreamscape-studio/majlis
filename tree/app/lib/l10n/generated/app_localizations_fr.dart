@@ -150,6 +150,9 @@ class AppLocalizationsFr extends AppLocalizations {
   String get chatTitle => 'Discussion';
 
   @override
+  String get chatMessages => 'Messages';
+
+  @override
   String get chatLoopbackNotice =>
       'Discussion locale en boucle : les messages sont scellés et ouverts sur cet appareil via le relais local';
 

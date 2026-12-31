@@ -151,6 +151,9 @@ class AppLocalizationsRu extends AppLocalizations {
   String get chatTitle => 'Чат';
 
   @override
+  String get chatMessages => 'Сообщения';
+
+  @override
   String get chatLoopbackNotice =>
       'Локальный чат (loopback): сообщения запечатываются и открываются на этом устройстве через локальный ретранслятор';
 

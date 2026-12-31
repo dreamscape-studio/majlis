@@ -66,6 +66,7 @@
     }
   },
   "chatTitle": "Conversa",
+  "chatMessages": "Mensagens",
   "chatLoopbackNotice": "Conversa local em loopback: as mensagens são seladas e abertas neste dispositivo pelo relé local",
   "chatEmpty": "Ainda sem mensagens — escreva a primeira",
   "chatComposeHint": "Escreva uma mensagem…",

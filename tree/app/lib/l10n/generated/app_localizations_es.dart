@@ -150,6 +150,9 @@ class AppLocalizationsEs extends AppLocalizations {
   String get chatTitle => 'Chat';
 
   @override
+  String get chatMessages => 'Mensajes';
+
+  @override
   String get chatLoopbackNotice =>
       'Chat local en bucle: los mensajes se sellan y se abren en este dispositivo mediante el relé local';
 

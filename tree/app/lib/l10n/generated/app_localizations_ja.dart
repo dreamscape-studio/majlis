@@ -149,6 +149,9 @@ class AppLocalizationsJa extends AppLocalizations {
   String get chatTitle => 'チャット';
 
   @override
+  String get chatMessages => 'メッセージ';
+
+  @override
   String get chatLoopbackNotice =>
       'ローカル・ループバック・チャット：メッセージはローカルリレーを通じてこのデバイスで封印・開封されます';
 

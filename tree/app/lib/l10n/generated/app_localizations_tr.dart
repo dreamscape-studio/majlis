@@ -149,6 +149,9 @@ class AppLocalizationsTr extends AppLocalizations {
   String get chatTitle => 'Sohbet';
 
   @override
+  String get chatMessages => 'Mesajlar';
+
+  @override
   String get chatLoopbackNotice =>
       'Yerel geri döngü sohbeti: mesajlar yerel aktarıcı üzerinden bu cihazda mühürlenir ve açılır';
 

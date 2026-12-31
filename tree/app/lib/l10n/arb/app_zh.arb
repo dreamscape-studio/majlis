@@ -66,6 +66,7 @@
     }
   },
   "chatTitle": "聊天",
+  "chatMessages": "消息",
   "chatLoopbackNotice": "本地回环聊天：消息通过本地中继在本设备上封存和打开",
   "chatEmpty": "暂无消息——写下第一条",
   "chatComposeHint": "写消息…",

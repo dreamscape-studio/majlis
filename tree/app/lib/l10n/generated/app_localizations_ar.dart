@@ -152,6 +152,9 @@ class AppLocalizationsAr extends AppLocalizations {
   String get chatTitle => 'المحادثة';
 
   @override
+  String get chatMessages => 'الرسائل';
+
+  @override
   String get chatLoopbackNotice =>
       'محادثة محلية تجريبية: الرسالة تُختم وتُفتح على هذا الجهاز عبر المرحّل المحلي';
 

@@ -66,6 +66,7 @@
     }
   },
   "chatTitle": "Chat",
+  "chatMessages": "Messages",
   "chatLoopbackNotice": "Local loopback chat: messages are sealed and opened on this device via the local relay",
   "chatEmpty": "No messages yet — write the first one",
   "chatComposeHint": "Write a message…",

@@ -66,6 +66,7 @@
     }
   },
   "chatTitle": "Chat",
+  "chatMessages": "Mensajes",
   "chatLoopbackNotice": "Chat local en bucle: los mensajes se sellan y se abren en este dispositivo mediante el relé local",
   "chatEmpty": "Aún no hay mensajes: escribe el primero",
   "chatComposeHint": "Escribe un mensaje…",

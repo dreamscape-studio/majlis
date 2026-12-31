@@ -66,6 +66,7 @@
     }
   },
   "chatTitle": "Chat",
+  "chatMessages": "Nachrichten",
   "chatLoopbackNotice": "Lokaler Loopback-Chat: Nachrichten werden auf diesem Gerät über das lokale Relay versiegelt und geöffnet",
   "chatEmpty": "Noch keine Nachrichten — schreiben Sie die erste",
   "chatComposeHint": "Nachricht schreiben…",

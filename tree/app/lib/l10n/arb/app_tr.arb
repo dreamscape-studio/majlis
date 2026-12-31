@@ -66,6 +66,7 @@
     }
   },
   "chatTitle": "Sohbet",
+  "chatMessages": "Mesajlar",
   "chatLoopbackNotice": "Yerel geri döngü sohbeti: mesajlar yerel aktarıcı üzerinden bu cihazda mühürlenir ve açılır",
   "chatEmpty": "Henüz mesaj yok — ilkini yazın",
   "chatComposeHint": "Mesaj yazın…",

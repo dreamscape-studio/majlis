@@ -149,6 +149,9 @@ class AppLocalizationsFa extends AppLocalizations {
   String get chatTitle => 'گفتگو';
 
   @override
+  String get chatMessages => 'پیام‌ها';
+
+  @override
   String get chatLoopbackNotice =>
       'گفتگوی محلی آزمایشی: پیام‌ها روی همین دستگاه از راه رلهٔ محلی مهر و باز می‌شوند';
 

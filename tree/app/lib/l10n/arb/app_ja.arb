@@ -66,6 +66,7 @@
     }
   },
   "chatTitle": "チャット",
+  "chatMessages": "メッセージ",
   "chatLoopbackNotice": "ローカル・ループバック・チャット：メッセージはローカルリレーを通じてこのデバイスで封印・開封されます",
   "chatEmpty": "メッセージはまだありません — 最初の一通を書いてください",
   "chatComposeHint": "メッセージを書く…",
