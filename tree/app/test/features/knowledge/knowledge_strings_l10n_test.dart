@@ -1,8 +1,9 @@
 import 'package:flutter/widgets.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:majlis_app/features/knowledge/knowledge_strings.dart';
 import 'package:majlis_app/features/knowledge/knowledge_strings_l10n.dart';
 import 'package:majlis_app/l10n/generated/app_localizations.dart';
+
+import 'knowledge_strings_fixtures.dart';
 
 void main() {
   group('AppLocalizationsKnowledgeStrings slices 1-3', () {
@@ -79,7 +80,7 @@ void main() {
       expect(s.loadMore, ar.loadMore);
       expect(s.showingCount(3, 9), ar.showingCount(3, 9));
       expect(s.staleCache('t'), ar.staleCache('t'));
-      // Size units slice, Arabic exact-preserved vs the bundled fallback.
+      // Size units slice, Arabic exact-preserved vs the test fixture.
       for (final n in [0, 512, 1023, 1024, 1536, 1048576, 2621440]) {
         expect(s.formatSize(n), ar.formatSize(n), reason: 'formatSize($n)');
         expect(s.rawBytes(n), ar.rawBytes(n), reason: 'rawBytes($n)');
@@ -88,7 +89,7 @@ void main() {
 
     test('size units resolve from each locale catalog, thresholds exact', () {
       const en = EnglishKnowledgeStrings();
-      // English fallback preserves the former formatBytes output exactly.
+      // English fixture preserves the former formatBytes output exactly.
       expect(en.formatSize(512), '512 B');
       expect(en.formatSize(1536), '1.5 KB');
       expect(en.formatSize(2621440), '2.5 MB');

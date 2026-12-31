@@ -1,6 +1,8 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:majlis_app/features/knowledge/knowledge.dart';
 
+import 'knowledge_strings_fixtures.dart';
+
 KnowledgeItem item(String name, {String owner = 'Muse 8', int size = 100,
     DateTime? added, DateTime? replaced, String? taskNumber,
     KnowledgeKind kind = KnowledgeKind.document}) {

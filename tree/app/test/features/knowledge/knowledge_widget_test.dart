@@ -2,6 +2,8 @@ import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:majlis_app/features/knowledge/knowledge.dart';
 
+import 'knowledge_strings_fixtures.dart';
+
 KnowledgeSnapshot snap(List<KnowledgeItem> items) => KnowledgeSnapshot(
       items: items,
       usedBytes: 1024,

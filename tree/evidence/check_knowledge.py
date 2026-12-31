@@ -15,14 +15,33 @@ def check(name, ok, detail=''):
     checks.append((name, bool(ok), detail))
 
 # Catalog keys counted automatically (R2: total may change with I-03).
+# 63 listed keys vs 62 interface members: formatSize reads 3 size keys
+# and rawBytes reuses sizeBytes, so overrides track members, not keys.
 keys = re.findall(r"'knowledge\.[A-Za-z]+'", src['knowledge_strings.dart'])
 check('string_keys_unique', len(keys) == len(set(keys)) and len(keys) > 39,
       f'{len(keys)} keys')
+iface = src['knowledge_strings.dart'].split(
+    'abstract class KnowledgeStrings {')[1].split('\n}')[0]
+members = re.findall(r'(?m)^  String (?:get )?(\w+)', iface)
+check('interface_members_counted', len(members) == 62,
+      f'{len(members)} members')
+# Q26 first slice: bundled ar/en fallback retired from production lib
+# to test fixtures; lib must not reference the fixture classes and the
+# catalog adapter must not carry a fallback delegate.
+check('no_bundled_fallback_in_lib',
+      'ArabicKnowledgeStrings' not in all_src
+      and 'EnglishKnowledgeStrings' not in all_src
+      and 'fallback' not in src['knowledge_strings_l10n.dart'].split(
+          'class AppLocalizationsKnowledgeStrings')[1],
+      'lib clean, adapter fallback-free')
+fixtures = (root / 'app/test/features/knowledge'
+            / 'knowledge_strings_fixtures.dart').read_text(encoding='utf-8')
 for cls in ('ArabicKnowledgeStrings', 'EnglishKnowledgeStrings'):
-    body = src['knowledge_strings.dart'].split(f'class {cls}')[1]
+    body = fixtures.split(f'class {cls}')[1]
     body = body.split('\nclass ')[0]
-    check(f'{cls}_implements_all_keys', body.count('@override') == len(keys),
-          f"{body.count('@override')}/{len(keys)} overrides")
+    check(f'{cls}_fixture_implements_all_members',
+          body.count('@override') == len(members),
+          f"{body.count('@override')}/{len(members)} overrides")
 
 states = ['loading', 'empty', 'noResults', 'filterEmpty', 'networkError',
           'offline', 'uploading', 'uploadFailed', 'tooLargeToPreview',

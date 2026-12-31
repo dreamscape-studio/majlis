@@ -3,22 +3,14 @@ import 'knowledge_strings.dart';
 
 /// Knowledge strings backed by the ARB catalogs (slices 1-3 plus the
 /// size-units slice of the knowledge_strings extraction, 2026-12-31):
-/// all 60 members plus
-/// retry/cancel — which reuse the existing catalog keys — resolve
-/// from [AppLocalizations] in all 14 locales, no locale falls back;
+/// all 62 members (retry/cancel reuse the existing catalog keys) resolve
+/// from [AppLocalizations] in all 14 locales; the former bundled
+/// ar/en fallback is retired to test fixtures (Q26 first slice),
 /// screens keep reading through [KnowledgeStrings] unchanged.
 class AppLocalizationsKnowledgeStrings implements KnowledgeStrings {
-  AppLocalizationsKnowledgeStrings(this.l10n, {KnowledgeStrings? fallback})
-      : fallback = fallback ??
-            (l10n.localeName.startsWith('ar')
-                ? const ArabicKnowledgeStrings()
-                : const EnglishKnowledgeStrings());
+  const AppLocalizationsKnowledgeStrings(this.l10n);
 
   final AppLocalizations l10n;
-
-  /// Retained for constructor compatibility; no member delegates to it
-  /// since slice 3 completed the extraction.
-  final KnowledgeStrings fallback;
 
   // --- Slice 1: catalog-backed (20 new keys + retry/cancel reuse) ---
   @override
