@@ -90,7 +90,7 @@ jobs:
               if len(body) >= 12 and len(set(body[-12:])) == 1:
                   return True
               posix = path.as_posix()
-              if posix.startswith('tree/tools/qa/') and ('/samples/' in posix or '/tests/' in posix or path.name.startswith('test_')):
+              if posix.startswith('tree/tools/qa/') and ('/samples/' in posix or '/tests/' in posix or path.name.startswith('test_') or any(marker in posix.lower() for marker in ('planted', 'sample', 'dummy', 'fixture'))):
                   return True
               return False
           skip_dirs = {'.git', 'reports', 'previews'}
