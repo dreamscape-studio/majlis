@@ -13,79 +13,16 @@ class AppLocalizationsAr extends AppLocalizations {
   String get appName => 'مجلس';
 
   @override
-  String get home => 'الرئيسية';
-
-  @override
-  String get agents => 'الوكلاء';
-
-  @override
-  String get tasks => 'المهام';
-
-  @override
   String get knowledge => 'المعرفة';
 
   @override
   String get settings => 'الإعدادات';
 
   @override
-  String get ambassador => 'السفير';
-
-  @override
-  String get addAgent => 'إضافة وكيل';
-
-  @override
-  String get search => 'بحث';
-
-  @override
-  String get save => 'حفظ';
-
-  @override
   String get cancel => 'إلغاء';
 
   @override
-  String get delete => 'حذف';
-
-  @override
-  String get edit => 'تعديل';
-
-  @override
-  String get done => 'تم';
-
-  @override
-  String get back => 'رجوع';
-
-  @override
-  String get next => 'التالي';
-
-  @override
-  String get loading => 'جارٍ التحميل…';
-
-  @override
-  String get errorGeneric => 'حدث خطأ ما';
-
-  @override
-  String get emptyState => 'لا شيء هنا بعد';
-
-  @override
   String get retry => 'إعادة المحاولة';
-
-  @override
-  String get signIn => 'تسجيل الدخول';
-
-  @override
-  String get signOut => 'تسجيل الخروج';
-
-  @override
-  String get profile => 'الملف الشخصي';
-
-  @override
-  String get notifications => 'الإشعارات';
-
-  @override
-  String get language => 'اللغة';
-
-  @override
-  String get theme => 'المظهر';
 
   @override
   String get simpleMode => 'بسيط';
@@ -97,56 +34,10 @@ class AppLocalizationsAr extends AppLocalizations {
   String get statusOnline => 'متصل';
 
   @override
-  String get statusOffline => 'غير متصل';
-
-  @override
   String get statusBusy => 'مشغول';
 
   @override
   String get waiting => 'في الانتظار';
-
-  @override
-  String get connected => 'تم الاتصال';
-
-  @override
-  String get disconnected => 'انقطع الاتصال';
-
-  @override
-  String get confirm => 'تأكيد';
-
-  @override
-  String get close => 'إغلاق';
-
-  @override
-  String get help => 'مساعدة';
-
-  @override
-  String get about => 'حول';
-
-  @override
-  String version(String version) {
-    return 'الإصدار $version';
-  }
-
-  @override
-  String welcomeUser(String name) {
-    return 'أهلًا، $name';
-  }
-
-  @override
-  String taskCount(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count مهمة',
-      two: 'مهمتان',
-      one: 'مهمة واحدة',
-      zero: 'لا مهام',
-      many: '$count مهمة',
-      few: '$count مهام',
-    );
-    return '$_temp0';
-  }
 
   @override
   String get chatTitle => 'المحادثة';

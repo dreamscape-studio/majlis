@@ -1,70 +1,15 @@
 {
   "@@locale": "fa",
   "appName": "Majlis",
-  "home": "خانه",
-  "agents": "عامل‌ها",
-  "tasks": "وظایف",
   "knowledge": "دانش",
   "settings": "تنظیمات",
-  "ambassador": "سفیر",
-  "addAgent": "افزودن عامل",
-  "search": "جستجو",
-  "save": "ذخیره",
   "cancel": "لغو",
-  "delete": "حذف",
-  "edit": "ویرایش",
-  "done": "انجام شد",
-  "back": "بازگشت",
-  "next": "بعدی",
-  "loading": "در حال بارگذاری…",
-  "errorGeneric": "مشکلی پیش آمد",
-  "emptyState": "هنوز چیزی اینجا نیست",
   "retry": "تلاش دوباره",
-  "signIn": "ورود",
-  "signOut": "خروج",
-  "profile": "نمایه",
-  "notifications": "اعلان‌ها",
-  "language": "زبان",
-  "theme": "پوسته",
   "simpleMode": "ساده",
   "proMode": "حرفه‌ای",
   "statusOnline": "آنلاین",
-  "statusOffline": "آفلاین",
   "statusBusy": "مشغول",
   "waiting": "در انتظار",
-  "connected": "متصل",
-  "disconnected": "قطع شده",
-  "confirm": "تأیید",
-  "close": "بستن",
-  "help": "راهنما",
-  "about": "درباره",
-  "version": "نسخه {version}",
-  "@version": {
-    "description": "App version label",
-    "placeholders": {
-      "version": {
-        "type": "String"
-      }
-    }
-  },
-  "welcomeUser": "خوش آمدید، {name}",
-  "@welcomeUser": {
-    "description": "Greeting with the signed-in user's name",
-    "placeholders": {
-      "name": {
-        "type": "String"
-      }
-    }
-  },
-  "taskCount": "{count, plural, =0{وظیفه‌ای نیست} =1{1 وظیفه} one{1 وظیفه} other{{count} وظیفه}}",
-  "@taskCount": {
-    "description": "Number of tasks, ICU plural",
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "chatTitle": "گفتگو",
   "chatMessages": "پیام‌ها",
   "chatLoopbackNotice": "گفتگوی محلی آزمایشی: پیام‌ها روی همین دستگاه از راه رلهٔ محلی مهر و باز می‌شوند",

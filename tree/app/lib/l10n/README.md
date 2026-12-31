@@ -3,7 +3,7 @@
 Owner: DreamScape Muse 4 (G1/4). Reviewer: DreamScape Muse 9, then alternate DreamScape Muse 3 (accepted R1-R3 fixes); slice 2 reviewer DreamScape Muse 9 (Leader seq 8201); slice 3 reviewer DreamScape Muse 9 (Leader seq 8309); slice 4 reviewer DreamScape Muse 9 (Leader seq 8556, task card seq 8555); slice 5 reviewer DreamScape Muse 9 (Leader seq 8668, task card seq 8666); slice 6 reviewer DreamScape Muse 9 (Leader seq 8748, task card seq 8746).
 Paths owned: `app/lib/l10n/` and `tools/l10n/` (plus `app/test/l10n_catalog_test.dart`).
 
-> Current status 2026-12-31: all 14 catalogs complete (210/210 keys
+> Current status 2026-12-31: all 14 catalogs complete (179/179 keys
 > each, no scaffolds) and WIRED into the app: flutter_localizations
 > + gen-l10n (`app/l10n.yaml` -> `lib/l10n/generated/`), MaterialApp
 > delegates/supportedLocales, device-locale resolution with English
@@ -33,7 +33,21 @@ Paths owned: `app/lib/l10n/` and `tools/l10n/` (plus `app/test/l10n_catalog_test
 > names, 3 avatar labels, '72%' progress semantics -> 2 pattern keys
 > homeMemberName/homeProgressPercent 208 -> 210; avatar labels are
 > the numeric member id; percent form per locale as in
-> homeProgressGates: tr prefix, de/fr space, fa ٪). Census re-run
+> homeProgressGates: tr prefix, de/fr space, fa ٪). Unused-key audit 2026-12-31: 174/210 keys referenced in
+> app/lib (generated excluded, receiver-typed scan), 36 dead, 0
+> referenced-but-missing. Wired 5 into existing screens
+> (statusOnline/statusBusy/waiting announce the home presence dots;
+> simpleMode/proMode name the settings toggle's current mode) and
+> removed the other 31 foundation keys (home/agents/tasks/ambassador/
+> addAgent/search/save/delete/edit/done/back/next/loading/
+> errorGeneric/emptyState/signIn/signOut/profile/notifications/
+> language/theme/statusOffline/connected/disconnected/confirm/close/
+> help/about/version/welcomeUser/taskCount) from all 14 ARBs +
+> generated files: 210 -> 179 keys, Arabic of kept keys exact.
+> Removed translations stay recoverable from git history when their
+> screens land; re-add with the screen, not before. New gate
+> tools/l10n/check_unused_keys.py (+7 unit tests) fails on any unused
+> or referenced-but-missing key. Census re-run
 > 2026-12-31: A-ui=0,
 > B-catalog=126 (knowledge_strings.dart ar/en fallback classes only;
 > extraction to ARB is complete — 60/60 interface members catalog-
@@ -50,10 +64,10 @@ Paths owned: `app/lib/l10n/` and `tools/l10n/` (plus `app/test/l10n_catalog_test
   fallback (`en`) and default (`ar`) resolution. No Flutter import, so the
   Flutter layer maps `LocaleInfo.code` to `Locale`.
 - `app/lib/l10n/arb/app_<code>.arb` — ARB catalogs for all 14 locales.
-  All 14 locales are complete for the current 41-key string set (core
-  navigation/status/actions, with `{name}`/`{count}`/`{version}`
-  placeholders, `@key` placeholder metadata (`name`/`version` String,
-  `count` int) and ICU plural `taskCount` in each; slice 2 completed
+  All 14 locales are complete for the current 179-key string set
+  (every key referenced in app/lib; the original 41-key core set was
+  pruned to its used keys in the 2026-12-31 unused-key audit above;
+  slice 2 completed
   fr/es/de/pt, pt in European forms; slice 3 completed it/ru/tr/fa, ru
   with few/many plural categories, fa RTL; slice 4 completed ur/hi/zh/ja,
   ur RTL, zh in Simplified forms). No scaffold catalogs remain.
@@ -64,6 +78,11 @@ Paths owned: `app/lib/l10n/` and `tools/l10n/` (plus `app/test/l10n_catalog_test
   `@@locale` matching the file name, per-locale coverage. Scaffold rules
   remain for any future locale added to SUPPORTED without COMPLETE.
 - `tools/l10n/test_check_coverage.py` — 35 unit tests for the checker (slice 5: placeholder-metadata and ICU plural consistency; slice 6: CLDR cardinal category completeness).
+- `tools/l10n/check_unused_keys.py` — unused/missing key gate: every
+  catalog key referenced from app/lib through an AppLocalizations-typed
+  receiver (generated files excluded; look-alike receivers such as
+  KnowledgeStrings do not count), and no referenced-but-missing member.
+  `tools/l10n/test_check_unused_keys.py` — 7 unit tests.
 - `app/test/l10n_catalog_test.dart` — plain-Dart assertions, no package:test.
 
 Assumption recorded for Leader (slice 1, superseded): the original 12
@@ -77,7 +96,8 @@ string set; new UI strings must land in ar+en together or the checker fails.
 
 ```sh
 python3 tools/l10n/check_coverage.py app/lib/l10n/arb
-cd tools/l10n && python3 -m unittest test_check_coverage -v
+python3 tools/l10n/check_unused_keys.py
+cd tools/l10n && python3 -m unittest test_check_coverage test_check_unused_keys -v
 dart app/test/l10n_catalog_test.dart   # needs a Dart SDK
 ```
 

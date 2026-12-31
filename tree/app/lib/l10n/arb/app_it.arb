@@ -1,70 +1,15 @@
 {
   "@@locale": "it",
   "appName": "Majlis",
-  "home": "Home",
-  "agents": "Agenti",
-  "tasks": "Attività",
   "knowledge": "Conoscenza",
   "settings": "Impostazioni",
-  "ambassador": "Ambasciatore",
-  "addAgent": "Aggiungi agente",
-  "search": "Cerca",
-  "save": "Salva",
   "cancel": "Annulla",
-  "delete": "Elimina",
-  "edit": "Modifica",
-  "done": "Fatto",
-  "back": "Indietro",
-  "next": "Avanti",
-  "loading": "Caricamento…",
-  "errorGeneric": "Si è verificato un errore",
-  "emptyState": "Ancora niente qui",
   "retry": "Riprova",
-  "signIn": "Accedi",
-  "signOut": "Esci",
-  "profile": "Profilo",
-  "notifications": "Notifiche",
-  "language": "Lingua",
-  "theme": "Tema",
   "simpleMode": "Semplice",
   "proMode": "Pro",
   "statusOnline": "Online",
-  "statusOffline": "Offline",
   "statusBusy": "Occupato",
   "waiting": "In attesa",
-  "connected": "Connesso",
-  "disconnected": "Disconnesso",
-  "confirm": "Conferma",
-  "close": "Chiudi",
-  "help": "Aiuto",
-  "about": "Informazioni",
-  "version": "Versione {version}",
-  "@version": {
-    "description": "App version label",
-    "placeholders": {
-      "version": {
-        "type": "String"
-      }
-    }
-  },
-  "welcomeUser": "Ciao, {name}",
-  "@welcomeUser": {
-    "description": "Greeting with the signed-in user's name",
-    "placeholders": {
-      "name": {
-        "type": "String"
-      }
-    }
-  },
-  "taskCount": "{count, plural, =0{Nessuna attività} =1{1 attività} one{1 attività} many{{count} attività} other{{count} attività}}",
-  "@taskCount": {
-    "description": "Number of tasks, ICU plural",
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "chatTitle": "Chat",
   "chatMessages": "Messaggi",
   "chatLoopbackNotice": "Chat locale in loopback: i messaggi vengono sigillati e aperti su questo dispositivo tramite il relay locale",

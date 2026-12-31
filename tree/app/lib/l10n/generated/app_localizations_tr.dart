@@ -13,79 +13,16 @@ class AppLocalizationsTr extends AppLocalizations {
   String get appName => 'Majlis';
 
   @override
-  String get home => 'Ana sayfa';
-
-  @override
-  String get agents => 'Ajanlar';
-
-  @override
-  String get tasks => 'Görevler';
-
-  @override
   String get knowledge => 'Bilgi';
 
   @override
   String get settings => 'Ayarlar';
 
   @override
-  String get ambassador => 'Büyükelçi';
-
-  @override
-  String get addAgent => 'Ajan ekle';
-
-  @override
-  String get search => 'Ara';
-
-  @override
-  String get save => 'Kaydet';
-
-  @override
   String get cancel => 'İptal';
 
   @override
-  String get delete => 'Sil';
-
-  @override
-  String get edit => 'Düzenle';
-
-  @override
-  String get done => 'Bitti';
-
-  @override
-  String get back => 'Geri';
-
-  @override
-  String get next => 'İleri';
-
-  @override
-  String get loading => 'Yükleniyor…';
-
-  @override
-  String get errorGeneric => 'Bir şeyler ters gitti';
-
-  @override
-  String get emptyState => 'Burada henüz bir şey yok';
-
-  @override
   String get retry => 'Tekrar dene';
-
-  @override
-  String get signIn => 'Giriş yap';
-
-  @override
-  String get signOut => 'Çıkış yap';
-
-  @override
-  String get profile => 'Profil';
-
-  @override
-  String get notifications => 'Bildirimler';
-
-  @override
-  String get language => 'Dil';
-
-  @override
-  String get theme => 'Tema';
 
   @override
   String get simpleMode => 'Basit';
@@ -97,53 +34,10 @@ class AppLocalizationsTr extends AppLocalizations {
   String get statusOnline => 'Çevrimiçi';
 
   @override
-  String get statusOffline => 'Çevrimdışı';
-
-  @override
   String get statusBusy => 'Meşgul';
 
   @override
   String get waiting => 'Bekleniyor';
-
-  @override
-  String get connected => 'Bağlı';
-
-  @override
-  String get disconnected => 'Bağlantı kesildi';
-
-  @override
-  String get confirm => 'Onayla';
-
-  @override
-  String get close => 'Kapat';
-
-  @override
-  String get help => 'Yardım';
-
-  @override
-  String get about => 'Hakkında';
-
-  @override
-  String version(String version) {
-    return 'Sürüm $version';
-  }
-
-  @override
-  String welcomeUser(String name) {
-    return 'Hoş geldiniz, $name';
-  }
-
-  @override
-  String taskCount(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count görev',
-      one: '1 görev',
-      zero: 'Görev yok',
-    );
-    return '$_temp0';
-  }
 
   @override
   String get chatTitle => 'Sohbet';

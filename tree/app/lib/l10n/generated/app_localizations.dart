@@ -125,24 +125,6 @@ abstract class AppLocalizations {
   /// **'Majlis'**
   String get appName;
 
-  /// No description provided for @home.
-  ///
-  /// In en, this message translates to:
-  /// **'Home'**
-  String get home;
-
-  /// No description provided for @agents.
-  ///
-  /// In en, this message translates to:
-  /// **'Agents'**
-  String get agents;
-
-  /// No description provided for @tasks.
-  ///
-  /// In en, this message translates to:
-  /// **'Tasks'**
-  String get tasks;
-
   /// No description provided for @knowledge.
   ///
   /// In en, this message translates to:
@@ -155,125 +137,17 @@ abstract class AppLocalizations {
   /// **'Settings'**
   String get settings;
 
-  /// No description provided for @ambassador.
-  ///
-  /// In en, this message translates to:
-  /// **'Ambassador'**
-  String get ambassador;
-
-  /// No description provided for @addAgent.
-  ///
-  /// In en, this message translates to:
-  /// **'Add agent'**
-  String get addAgent;
-
-  /// No description provided for @search.
-  ///
-  /// In en, this message translates to:
-  /// **'Search'**
-  String get search;
-
-  /// No description provided for @save.
-  ///
-  /// In en, this message translates to:
-  /// **'Save'**
-  String get save;
-
   /// No description provided for @cancel.
   ///
   /// In en, this message translates to:
   /// **'Cancel'**
   String get cancel;
 
-  /// No description provided for @delete.
-  ///
-  /// In en, this message translates to:
-  /// **'Delete'**
-  String get delete;
-
-  /// No description provided for @edit.
-  ///
-  /// In en, this message translates to:
-  /// **'Edit'**
-  String get edit;
-
-  /// No description provided for @done.
-  ///
-  /// In en, this message translates to:
-  /// **'Done'**
-  String get done;
-
-  /// No description provided for @back.
-  ///
-  /// In en, this message translates to:
-  /// **'Back'**
-  String get back;
-
-  /// No description provided for @next.
-  ///
-  /// In en, this message translates to:
-  /// **'Next'**
-  String get next;
-
-  /// No description provided for @loading.
-  ///
-  /// In en, this message translates to:
-  /// **'Loading…'**
-  String get loading;
-
-  /// No description provided for @errorGeneric.
-  ///
-  /// In en, this message translates to:
-  /// **'Something went wrong'**
-  String get errorGeneric;
-
-  /// No description provided for @emptyState.
-  ///
-  /// In en, this message translates to:
-  /// **'Nothing here yet'**
-  String get emptyState;
-
   /// No description provided for @retry.
   ///
   /// In en, this message translates to:
   /// **'Retry'**
   String get retry;
-
-  /// No description provided for @signIn.
-  ///
-  /// In en, this message translates to:
-  /// **'Sign in'**
-  String get signIn;
-
-  /// No description provided for @signOut.
-  ///
-  /// In en, this message translates to:
-  /// **'Sign out'**
-  String get signOut;
-
-  /// No description provided for @profile.
-  ///
-  /// In en, this message translates to:
-  /// **'Profile'**
-  String get profile;
-
-  /// No description provided for @notifications.
-  ///
-  /// In en, this message translates to:
-  /// **'Notifications'**
-  String get notifications;
-
-  /// No description provided for @language.
-  ///
-  /// In en, this message translates to:
-  /// **'Language'**
-  String get language;
-
-  /// No description provided for @theme.
-  ///
-  /// In en, this message translates to:
-  /// **'Theme'**
-  String get theme;
 
   /// No description provided for @simpleMode.
   ///
@@ -293,12 +167,6 @@ abstract class AppLocalizations {
   /// **'Online'**
   String get statusOnline;
 
-  /// No description provided for @statusOffline.
-  ///
-  /// In en, this message translates to:
-  /// **'Offline'**
-  String get statusOffline;
-
   /// No description provided for @statusBusy.
   ///
   /// In en, this message translates to:
@@ -310,60 +178,6 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Waiting'**
   String get waiting;
-
-  /// No description provided for @connected.
-  ///
-  /// In en, this message translates to:
-  /// **'Connected'**
-  String get connected;
-
-  /// No description provided for @disconnected.
-  ///
-  /// In en, this message translates to:
-  /// **'Disconnected'**
-  String get disconnected;
-
-  /// No description provided for @confirm.
-  ///
-  /// In en, this message translates to:
-  /// **'Confirm'**
-  String get confirm;
-
-  /// No description provided for @close.
-  ///
-  /// In en, this message translates to:
-  /// **'Close'**
-  String get close;
-
-  /// No description provided for @help.
-  ///
-  /// In en, this message translates to:
-  /// **'Help'**
-  String get help;
-
-  /// No description provided for @about.
-  ///
-  /// In en, this message translates to:
-  /// **'About'**
-  String get about;
-
-  /// App version label
-  ///
-  /// In en, this message translates to:
-  /// **'Version {version}'**
-  String version(String version);
-
-  /// Greeting with the signed-in user's name
-  ///
-  /// In en, this message translates to:
-  /// **'Welcome, {name}'**
-  String welcomeUser(String name);
-
-  /// Number of tasks, ICU plural
-  ///
-  /// In en, this message translates to:
-  /// **'{count, plural, =0{No tasks} =1{1 task} one{1 task} other{{count} tasks}}'**
-  String taskCount(int count);
 
   /// No description provided for @chatTitle.
   ///

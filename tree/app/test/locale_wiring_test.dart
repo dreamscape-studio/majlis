@@ -26,8 +26,9 @@ void main() {
     final context = await _pump(tester, deviceLocales: [const Locale('fr', 'CA')]);
     expect(Localizations.localeOf(context).languageCode, 'fr');
     expect(Directionality.of(context), TextDirection.ltr);
-    expect(AppLocalizations.of(context).home, 'Accueil');
-    expect(AppLocalizations.of(context).taskCount(2), '2 tâches');
+    expect(AppLocalizations.of(context).settings, 'Paramètres');
+    expect(AppLocalizations.of(context).homeTitle,
+        'Majlis — votre équipe');
   });
 
   testWidgets('device unsupported (ko/id) falls back to English LTR',
@@ -36,7 +37,7 @@ void main() {
         tester, deviceLocales: [const Locale('ko'), const Locale('id')]);
     expect(Localizations.localeOf(context).languageCode, 'en');
     expect(Directionality.of(context), TextDirection.ltr);
-    expect(AppLocalizations.of(context).home, 'Home');
+    expect(AppLocalizations.of(context).settings, 'Settings');
   });
 
   testWidgets('device ar-EG resolves Arabic full RTL', (tester) async {
@@ -64,7 +65,8 @@ void main() {
       final context = await _pump(tester, locale: Locale(code));
       expect(Localizations.localeOf(context).languageCode, code,
           reason: code);
-      expect(AppLocalizations.of(context).home, isNotEmpty, reason: code);
+      expect(AppLocalizations.of(context).settings, isNotEmpty,
+          reason: code);
       expect(
         Directionality.of(context),
         ['ar', 'fa', 'ur'].contains(code)

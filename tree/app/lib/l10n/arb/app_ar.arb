@@ -1,70 +1,15 @@
 {
   "@@locale": "ar",
   "appName": "مجلس",
-  "home": "الرئيسية",
-  "agents": "الوكلاء",
-  "tasks": "المهام",
   "knowledge": "المعرفة",
   "settings": "الإعدادات",
-  "ambassador": "السفير",
-  "addAgent": "إضافة وكيل",
-  "search": "بحث",
-  "save": "حفظ",
   "cancel": "إلغاء",
-  "delete": "حذف",
-  "edit": "تعديل",
-  "done": "تم",
-  "back": "رجوع",
-  "next": "التالي",
-  "loading": "جارٍ التحميل…",
-  "errorGeneric": "حدث خطأ ما",
-  "emptyState": "لا شيء هنا بعد",
   "retry": "إعادة المحاولة",
-  "signIn": "تسجيل الدخول",
-  "signOut": "تسجيل الخروج",
-  "profile": "الملف الشخصي",
-  "notifications": "الإشعارات",
-  "language": "اللغة",
-  "theme": "المظهر",
   "simpleMode": "بسيط",
   "proMode": "احترافي",
   "statusOnline": "متصل",
-  "statusOffline": "غير متصل",
   "statusBusy": "مشغول",
   "waiting": "في الانتظار",
-  "connected": "تم الاتصال",
-  "disconnected": "انقطع الاتصال",
-  "confirm": "تأكيد",
-  "close": "إغلاق",
-  "help": "مساعدة",
-  "about": "حول",
-  "version": "الإصدار {version}",
-  "@version": {
-    "description": "App version label",
-    "placeholders": {
-      "version": {
-        "type": "String"
-      }
-    }
-  },
-  "welcomeUser": "أهلًا، {name}",
-  "@welcomeUser": {
-    "description": "Greeting with the signed-in user's name",
-    "placeholders": {
-      "name": {
-        "type": "String"
-      }
-    }
-  },
-  "taskCount": "{count, plural, =0{لا مهام} =1{مهمة واحدة} =2{مهمتان} few{{count} مهام} many{{count} مهمة} zero{لا مهام} one{مهمة واحدة} two{مهمتان} other{{count} مهمة}}",
-  "@taskCount": {
-    "description": "Number of tasks, ICU plural",
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "chatTitle": "المحادثة",
   "chatMessages": "الرسائل",
   "chatLoopbackNotice": "محادثة محلية تجريبية: الرسالة تُختم وتُفتح على هذا الجهاز عبر المرحّل المحلي",

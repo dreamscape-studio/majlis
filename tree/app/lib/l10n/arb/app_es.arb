@@ -1,70 +1,15 @@
 {
   "@@locale": "es",
   "appName": "Majlis",
-  "home": "Inicio",
-  "agents": "Agentes",
-  "tasks": "Tareas",
   "knowledge": "Conocimiento",
   "settings": "Ajustes",
-  "ambassador": "Embajador",
-  "addAgent": "Añadir agente",
-  "search": "Buscar",
-  "save": "Guardar",
   "cancel": "Cancelar",
-  "delete": "Eliminar",
-  "edit": "Editar",
-  "done": "Hecho",
-  "back": "Atrás",
-  "next": "Siguiente",
-  "loading": "Cargando…",
-  "errorGeneric": "Algo salió mal",
-  "emptyState": "Aún no hay nada aquí",
   "retry": "Reintentar",
-  "signIn": "Iniciar sesión",
-  "signOut": "Cerrar sesión",
-  "profile": "Perfil",
-  "notifications": "Notificaciones",
-  "language": "Idioma",
-  "theme": "Tema",
   "simpleMode": "Simple",
   "proMode": "Pro",
   "statusOnline": "En línea",
-  "statusOffline": "Sin conexión",
   "statusBusy": "Ocupado",
   "waiting": "Esperando",
-  "connected": "Conectado",
-  "disconnected": "Desconectado",
-  "confirm": "Confirmar",
-  "close": "Cerrar",
-  "help": "Ayuda",
-  "about": "Acerca de",
-  "version": "Versión {version}",
-  "@version": {
-    "description": "App version label",
-    "placeholders": {
-      "version": {
-        "type": "String"
-      }
-    }
-  },
-  "welcomeUser": "Te damos la bienvenida, {name}",
-  "@welcomeUser": {
-    "description": "Greeting with the signed-in user's name",
-    "placeholders": {
-      "name": {
-        "type": "String"
-      }
-    }
-  },
-  "taskCount": "{count, plural, =0{Sin tareas} =1{1 tarea} one{1 tarea} many{{count} tareas} other{{count} tareas}}",
-  "@taskCount": {
-    "description": "Number of tasks, ICU plural",
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "chatTitle": "Chat",
   "chatMessages": "Mensajes",
   "chatLoopbackNotice": "Chat local en bucle: los mensajes se sellan y se abren en este dispositivo mediante el relé local",

@@ -221,6 +221,9 @@ class _SettingsScreen extends StatelessWidget {
                 child: Semantics(
                   toggled: isPro,
                   label: l10n.routerProMode,
+                  // Current mode by name (unused-key audit 2026-12-31:
+                  // simpleMode/proMode wired here, not just on/off).
+                  value: isPro ? l10n.proMode : l10n.simpleMode,
                   onTap: () =>
                       mode.value = isPro ? AppMode.simple : AppMode.pro,
                   excludeSemantics: true,

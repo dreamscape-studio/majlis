@@ -276,12 +276,17 @@ class GlassAvatar extends StatelessWidget {
     this.size = 50,
     this.colors = const [MajlisGlassPremium.goldLight, MajlisGlass.gold],
     this.presence = MajlisGlassPremium.presenceOn,
+    this.presenceLabel,
   });
 
   final String label;
   final double size;
   final List<Color> colors;
   final Color presence;
+
+  /// Spoken presence state (localized by the caller); the dot is
+  /// color-only, so without this it announces nothing.
+  final String? presenceLabel;
 
   @override
   Widget build(BuildContext context) {
@@ -316,13 +321,17 @@ class GlassAvatar extends StatelessWidget {
         PositionedDirectional(
           bottom: 1,
           start: 1,
-          child: Container(
-            width: 13,
-            height: 13,
-            decoration: BoxDecoration(
-              color: presence,
-              shape: BoxShape.circle,
-              border: Border.all(color: const Color(0xFF0D2142), width: 2.5),
+          child: Semantics(
+            label: presenceLabel,
+            child: Container(
+              width: 13,
+              height: 13,
+              decoration: BoxDecoration(
+                color: presence,
+                shape: BoxShape.circle,
+                border:
+                    Border.all(color: const Color(0xFF0D2142), width: 2.5),
+              ),
             ),
           ),
         ),

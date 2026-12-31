@@ -22,6 +22,8 @@ class TeamHome extends StatelessWidget {
     // literals extracted 2026-12-31: member name pattern +
     // progress percent semantics -> homeMemberName/homeProgressPercent
     // (208 -> 210 keys); avatar labels are the numeric member id.
+    // Unused-key audit 2026-12-31: presence dots announce
+    // statusOnline/statusBusy/waiting (color-only before).
     final l10n = AppLocalizations.of(context);
     // Large text (a11y matrix scale 2.0 on 320px): state chips stack
     // under the name instead of squeezing/overflowing the row —
@@ -72,7 +74,10 @@ class TeamHome extends StatelessWidget {
                         if (largeText) ...[
                           Row(
                             children: [
-                              GlassAvatar(label: l10n.homeLeaderInitial, size: 54),
+                              GlassAvatar(
+                                  label: l10n.homeLeaderInitial,
+                                  size: 54,
+                                  presenceLabel: l10n.statusOnline),
                               const SizedBox(width: 13),
                               Expanded(
                                 child: Column(
@@ -100,7 +105,10 @@ class TeamHome extends StatelessWidget {
                         ] else
                           Row(
                             children: [
-                              GlassAvatar(label: l10n.homeLeaderInitial, size: 54),
+                              GlassAvatar(
+                                  label: l10n.homeLeaderInitial,
+                                  size: 54,
+                                  presenceLabel: l10n.statusOnline),
                               const SizedBox(width: 13),
                               Expanded(
                                 child: Column(
@@ -195,6 +203,7 @@ class TeamHome extends StatelessWidget {
                     stateLabel: l10n.homeStateWorking,
                     colors: const [Color(0xFFBDEBFF), MajlisGlass.sky],
                     presence: MajlisGlassPremium.presenceBusy,
+                    presenceLabel: l10n.statusBusy,
                   ),
                   _Member(
                     number: 16,
@@ -203,6 +212,7 @@ class TeamHome extends StatelessWidget {
                     stateLabel: l10n.homeStateThinking,
                     colors: const [Color(0xFFA7F0E6), MajlisGlass.teal],
                     presence: MajlisGlassPremium.presenceOn,
+                    presenceLabel: l10n.statusOnline,
                   ),
                   _Member(
                     number: 20,
@@ -211,6 +221,7 @@ class TeamHome extends StatelessWidget {
                     stateLabel: l10n.homeStateWaiting,
                     colors: const [Color(0xFFFFD3DC), Color(0xFFF28BA8)],
                     presence: MajlisGlassPremium.presenceWait,
+                    presenceLabel: l10n.waiting,
                   ),
                   const SizedBox(height: 4),
                   GoldAction(
@@ -271,6 +282,7 @@ class _Member extends StatelessWidget {
     required this.stateLabel,
     required this.colors,
     required this.presence,
+    required this.presenceLabel,
   });
 
   final int number;
@@ -279,6 +291,7 @@ class _Member extends StatelessWidget {
   final String stateLabel;
   final List<Color> colors;
   final Color presence;
+  final String presenceLabel;
 
   @override
   Widget build(BuildContext context) {
@@ -301,7 +314,11 @@ class _Member extends StatelessWidget {
       ),
     );
     final avatar = GlassAvatar(
-        label: '$number', size: 46, colors: colors, presence: presence);
+        label: '$number',
+        size: 46,
+        colors: colors,
+        presence: presence,
+        presenceLabel: presenceLabel);
     return GlassSurface(
       radius: MajlisGlassPremium.radiusCard,
       margin: const EdgeInsets.only(bottom: 10),

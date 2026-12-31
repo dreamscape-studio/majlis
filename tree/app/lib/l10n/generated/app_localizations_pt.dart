@@ -13,79 +13,16 @@ class AppLocalizationsPt extends AppLocalizations {
   String get appName => 'Majlis';
 
   @override
-  String get home => 'Início';
-
-  @override
-  String get agents => 'Agentes';
-
-  @override
-  String get tasks => 'Tarefas';
-
-  @override
   String get knowledge => 'Conhecimento';
 
   @override
   String get settings => 'Definições';
 
   @override
-  String get ambassador => 'Embaixador';
-
-  @override
-  String get addAgent => 'Adicionar agente';
-
-  @override
-  String get search => 'Pesquisar';
-
-  @override
-  String get save => 'Guardar';
-
-  @override
   String get cancel => 'Cancelar';
 
   @override
-  String get delete => 'Eliminar';
-
-  @override
-  String get edit => 'Editar';
-
-  @override
-  String get done => 'Concluído';
-
-  @override
-  String get back => 'Voltar';
-
-  @override
-  String get next => 'Seguinte';
-
-  @override
-  String get loading => 'A carregar…';
-
-  @override
-  String get errorGeneric => 'Algo correu mal';
-
-  @override
-  String get emptyState => 'Ainda não há nada aqui';
-
-  @override
   String get retry => 'Tentar novamente';
-
-  @override
-  String get signIn => 'Iniciar sessão';
-
-  @override
-  String get signOut => 'Terminar sessão';
-
-  @override
-  String get profile => 'Perfil';
-
-  @override
-  String get notifications => 'Notificações';
-
-  @override
-  String get language => 'Idioma';
-
-  @override
-  String get theme => 'Tema';
 
   @override
   String get simpleMode => 'Simples';
@@ -97,54 +34,10 @@ class AppLocalizationsPt extends AppLocalizations {
   String get statusOnline => 'Online';
 
   @override
-  String get statusOffline => 'Offline';
-
-  @override
   String get statusBusy => 'Ocupado';
 
   @override
   String get waiting => 'À espera';
-
-  @override
-  String get connected => 'Conectado';
-
-  @override
-  String get disconnected => 'Desconectado';
-
-  @override
-  String get confirm => 'Confirmar';
-
-  @override
-  String get close => 'Fechar';
-
-  @override
-  String get help => 'Ajuda';
-
-  @override
-  String get about => 'Acerca de';
-
-  @override
-  String version(String version) {
-    return 'Versão $version';
-  }
-
-  @override
-  String welcomeUser(String name) {
-    return 'Boas-vindas, $name';
-  }
-
-  @override
-  String taskCount(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count tarefas',
-      many: '$count tarefas',
-      one: '1 tarefa',
-      zero: 'Sem tarefas',
-    );
-    return '$_temp0';
-  }
 
   @override
   String get chatTitle => 'Conversa';

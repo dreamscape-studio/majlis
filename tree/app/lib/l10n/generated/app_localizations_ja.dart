@@ -13,79 +13,16 @@ class AppLocalizationsJa extends AppLocalizations {
   String get appName => 'Majlis';
 
   @override
-  String get home => 'ホーム';
-
-  @override
-  String get agents => 'エージェント';
-
-  @override
-  String get tasks => 'タスク';
-
-  @override
   String get knowledge => 'ナレッジ';
 
   @override
   String get settings => '設定';
 
   @override
-  String get ambassador => 'アンバサダー';
-
-  @override
-  String get addAgent => 'エージェントを追加';
-
-  @override
-  String get search => '検索';
-
-  @override
-  String get save => '保存';
-
-  @override
   String get cancel => 'キャンセル';
 
   @override
-  String get delete => '削除';
-
-  @override
-  String get edit => '編集';
-
-  @override
-  String get done => '完了';
-
-  @override
-  String get back => '戻る';
-
-  @override
-  String get next => '次へ';
-
-  @override
-  String get loading => '読み込み中…';
-
-  @override
-  String get errorGeneric => 'エラーが発生しました';
-
-  @override
-  String get emptyState => 'まだ何もありません';
-
-  @override
   String get retry => '再試行';
-
-  @override
-  String get signIn => 'サインイン';
-
-  @override
-  String get signOut => 'サインアウト';
-
-  @override
-  String get profile => 'プロフィール';
-
-  @override
-  String get notifications => '通知';
-
-  @override
-  String get language => '言語';
-
-  @override
-  String get theme => 'テーマ';
 
   @override
   String get simpleMode => 'シンプル';
@@ -97,53 +34,10 @@ class AppLocalizationsJa extends AppLocalizations {
   String get statusOnline => 'オンライン';
 
   @override
-  String get statusOffline => 'オフライン';
-
-  @override
   String get statusBusy => '取り込み中';
 
   @override
   String get waiting => '待機中';
-
-  @override
-  String get connected => '接続済み';
-
-  @override
-  String get disconnected => '切断済み';
-
-  @override
-  String get confirm => '確認';
-
-  @override
-  String get close => '閉じる';
-
-  @override
-  String get help => 'ヘルプ';
-
-  @override
-  String get about => '概要';
-
-  @override
-  String version(String version) {
-    return 'バージョン $version';
-  }
-
-  @override
-  String welcomeUser(String name) {
-    return 'ようこそ、$name';
-  }
-
-  @override
-  String taskCount(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count 件のタスク',
-      one: '1 件のタスク',
-      zero: 'タスクなし',
-    );
-    return '$_temp0';
-  }
 
   @override
   String get chatTitle => 'チャット';

@@ -1,70 +1,15 @@
 {
   "@@locale": "ru",
   "appName": "Majlis",
-  "home": "Главная",
-  "agents": "Агенты",
-  "tasks": "Задачи",
   "knowledge": "Знания",
   "settings": "Настройки",
-  "ambassador": "Посол",
-  "addAgent": "Добавить агента",
-  "search": "Поиск",
-  "save": "Сохранить",
   "cancel": "Отмена",
-  "delete": "Удалить",
-  "edit": "Изменить",
-  "done": "Готово",
-  "back": "Назад",
-  "next": "Далее",
-  "loading": "Загрузка…",
-  "errorGeneric": "Что-то пошло не так",
-  "emptyState": "Здесь пока пусто",
   "retry": "Повторить",
-  "signIn": "Войти",
-  "signOut": "Выйти",
-  "profile": "Профиль",
-  "notifications": "Уведомления",
-  "language": "Язык",
-  "theme": "Тема",
   "simpleMode": "Простой",
   "proMode": "Про",
   "statusOnline": "Онлайн",
-  "statusOffline": "Офлайн",
   "statusBusy": "Занят",
   "waiting": "Ожидание",
-  "connected": "Подключено",
-  "disconnected": "Отключено",
-  "confirm": "Подтвердить",
-  "close": "Закрыть",
-  "help": "Справка",
-  "about": "О программе",
-  "version": "Версия {version}",
-  "@version": {
-    "description": "App version label",
-    "placeholders": {
-      "version": {
-        "type": "String"
-      }
-    }
-  },
-  "welcomeUser": "Добро пожаловать, {name}",
-  "@welcomeUser": {
-    "description": "Greeting with the signed-in user's name",
-    "placeholders": {
-      "name": {
-        "type": "String"
-      }
-    }
-  },
-  "taskCount": "{count, plural, =0{Нет задач} =1{1 задача} few{{count} задачи} many{{count} задач} one{{count} задача} other{{count} задачи}}",
-  "@taskCount": {
-    "description": "Number of tasks, ICU plural",
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "chatTitle": "Чат",
   "chatMessages": "Сообщения",
   "chatLoopbackNotice": "Локальный чат (loopback): сообщения запечатываются и открываются на этом устройстве через локальный ретранслятор",

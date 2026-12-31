@@ -1,70 +1,15 @@
 {
   "@@locale": "fr",
   "appName": "Majlis",
-  "home": "Accueil",
-  "agents": "Agents",
-  "tasks": "Tâches",
   "knowledge": "Connaissances",
   "settings": "Paramètres",
-  "ambassador": "Ambassadeur",
-  "addAgent": "Ajouter un agent",
-  "search": "Rechercher",
-  "save": "Enregistrer",
   "cancel": "Annuler",
-  "delete": "Supprimer",
-  "edit": "Modifier",
-  "done": "Terminé",
-  "back": "Retour",
-  "next": "Suivant",
-  "loading": "Chargement…",
-  "errorGeneric": "Une erreur s'est produite",
-  "emptyState": "Rien ici pour le moment",
   "retry": "Réessayer",
-  "signIn": "Se connecter",
-  "signOut": "Se déconnecter",
-  "profile": "Profil",
-  "notifications": "Notifications",
-  "language": "Langue",
-  "theme": "Thème",
   "simpleMode": "Simple",
   "proMode": "Pro",
   "statusOnline": "En ligne",
-  "statusOffline": "Hors ligne",
   "statusBusy": "Occupé",
   "waiting": "En attente",
-  "connected": "Connecté",
-  "disconnected": "Déconnecté",
-  "confirm": "Confirmer",
-  "close": "Fermer",
-  "help": "Aide",
-  "about": "À propos",
-  "version": "Version {version}",
-  "@version": {
-    "description": "App version label",
-    "placeholders": {
-      "version": {
-        "type": "String"
-      }
-    }
-  },
-  "welcomeUser": "Bienvenue, {name}",
-  "@welcomeUser": {
-    "description": "Greeting with the signed-in user's name",
-    "placeholders": {
-      "name": {
-        "type": "String"
-      }
-    }
-  },
-  "taskCount": "{count, plural, =0{Aucune tâche} =1{1 tâche} one{1 tâche} many{{count} tâches} other{{count} tâches}}",
-  "@taskCount": {
-    "description": "Number of tasks, ICU plural",
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "chatTitle": "Discussion",
   "chatMessages": "Messages",
   "chatLoopbackNotice": "Discussion locale en boucle : les messages sont scellés et ouverts sur cet appareil via le relais local",
