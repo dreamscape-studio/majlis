@@ -625,4 +625,39 @@ class AppLocalizationsJa extends AppLocalizations {
     return '$percent%';
   }
 
+  @override
+  String get decisionInboxTitle => '決定';
+
+  @override
+  String get decisionInboxEmptyTitle => 'すべて完了';
+
+  @override
+  String get decisionInboxEmptyDetail => '回答を待っているものはありません。';
+
+  @override
+  String get decisionInboxApprove => '承認';
+
+  @override
+  String get decisionInboxReject => '却下';
+
+  @override
+  String get decisionInboxUrgencyLow => '低';
+
+  @override
+  String get decisionInboxUrgencyNormal => '通常';
+
+  @override
+  String get decisionInboxUrgencyHigh => '高';
+
+  @override
+  String decisionInboxPendingCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count 件が決定待ち',
+      one: '1 件が決定待ち',
+      zero: '0 件が決定待ち',
+    );
+    return '$_temp0';
+  }
 }

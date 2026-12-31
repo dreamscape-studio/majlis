@@ -372,5 +372,22 @@
         "type": "int"
       }
     }
+  },
+  "decisionInboxTitle": "القرارات",
+  "decisionInboxEmptyTitle": "كل شيء منجز",
+  "decisionInboxEmptyDetail": "لا توجد قرارات تنتظر ردك الآن.",
+  "decisionInboxApprove": "موافقة",
+  "decisionInboxReject": "رفض",
+  "decisionInboxUrgencyLow": "منخفضة",
+  "decisionInboxUrgencyNormal": "عادية",
+  "decisionInboxUrgencyHigh": "عالية",
+  "decisionInboxPendingCount": "{count, plural, =0{0 بانتظار القرار} =1{1 بانتظار القرار} zero{0 بانتظار القرار} one{1 بانتظار القرار} two{2 بانتظار القرار} few{{count} بانتظار القرار} many{{count} بانتظار القرار} other{{count} بانتظار القرار}}",
+  "@decisionInboxPendingCount": {
+    "description": "Decision inbox (Q51): spoken pending-decision count",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
   }
 }

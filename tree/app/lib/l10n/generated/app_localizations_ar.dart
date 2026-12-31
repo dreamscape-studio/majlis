@@ -640,4 +640,42 @@ class AppLocalizationsAr extends AppLocalizations {
     return '$percent%';
   }
 
+  @override
+  String get decisionInboxTitle => 'القرارات';
+
+  @override
+  String get decisionInboxEmptyTitle => 'كل شيء منجز';
+
+  @override
+  String get decisionInboxEmptyDetail => 'لا توجد قرارات تنتظر ردك الآن.';
+
+  @override
+  String get decisionInboxApprove => 'موافقة';
+
+  @override
+  String get decisionInboxReject => 'رفض';
+
+  @override
+  String get decisionInboxUrgencyLow => 'منخفضة';
+
+  @override
+  String get decisionInboxUrgencyNormal => 'عادية';
+
+  @override
+  String get decisionInboxUrgencyHigh => 'عالية';
+
+  @override
+  String decisionInboxPendingCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count بانتظار القرار',
+      two: '2 بانتظار القرار',
+      one: '1 بانتظار القرار',
+      zero: '0 بانتظار القرار',
+      many: '$count بانتظار القرار',
+      few: '$count بانتظار القرار',
+    );
+    return '$_temp0';
+  }
 }

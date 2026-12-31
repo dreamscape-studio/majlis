@@ -372,5 +372,22 @@
         "type": "int"
       }
     }
+  },
+  "decisionInboxTitle": "決定",
+  "decisionInboxEmptyTitle": "すべて完了",
+  "decisionInboxEmptyDetail": "回答を待っているものはありません。",
+  "decisionInboxApprove": "承認",
+  "decisionInboxReject": "却下",
+  "decisionInboxUrgencyLow": "低",
+  "decisionInboxUrgencyNormal": "通常",
+  "decisionInboxUrgencyHigh": "高",
+  "decisionInboxPendingCount": "{count, plural, =0{0 件が決定待ち} =1{1 件が決定待ち} other{{count} 件が決定待ち}}",
+  "@decisionInboxPendingCount": {
+    "description": "Decision inbox (Q51): spoken pending-decision count",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
   }
 }

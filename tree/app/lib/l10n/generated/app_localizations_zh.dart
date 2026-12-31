@@ -624,4 +624,39 @@ class AppLocalizationsZh extends AppLocalizations {
     return '$percent%';
   }
 
+  @override
+  String get decisionInboxTitle => '决定';
+
+  @override
+  String get decisionInboxEmptyTitle => '全部完成';
+
+  @override
+  String get decisionInboxEmptyDetail => '没有等待你回复的事项。';
+
+  @override
+  String get decisionInboxApprove => '批准';
+
+  @override
+  String get decisionInboxReject => '拒绝';
+
+  @override
+  String get decisionInboxUrgencyLow => '低';
+
+  @override
+  String get decisionInboxUrgencyNormal => '普通';
+
+  @override
+  String get decisionInboxUrgencyHigh => '高';
+
+  @override
+  String decisionInboxPendingCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count 项等待决定',
+      one: '1 项等待决定',
+      zero: '0 项等待决定',
+    );
+    return '$_temp0';
+  }
 }

@@ -15,9 +15,10 @@
 //
 // Copy stays caller-supplied via DecisionInboxStrings so the
 // 14-locale catalog owns every string; the inbox keys
-// (approve/reject/empty/urgency/count) do not exist in the ARBs
-// yet, which is why this screen is not routed yet — see the Q23
-// remainder in the commit message. No string is hard-coded here.
+// (decisionInbox* title/empty/approve/reject/urgency/count,
+// Q51) resolve through DecisionInboxStrings.fromLocalizations.
+// No string is hard-coded here. Still not routed: the router
+// swap and the resolve-capable repository remain (Q23).
 //
 // Data surface: pending approvals are ActivityEvents of kind
 // approval on the Activity approvals screen (catalog id
@@ -27,11 +28,13 @@
 // the design feature can read its event type without a cycle.
 import 'package:flutter/material.dart';
 
+import '../../l10n/generated/app_localizations.dart';
 import '../activity/activity_models.dart';
 import 'decision_inbox.dart';
 
-/// Caller-supplied copy for [DecisionInboxScreen], resolved from
-/// AppLocalizations by the routing slice that mounts the screen.
+/// Caller-supplied copy for [DecisionInboxScreen]; the routing
+/// slice that mounts the screen resolves it via
+/// [DecisionInboxStrings.fromLocalizations].
 class DecisionInboxStrings {
   const DecisionInboxStrings({
     required this.title,
@@ -42,6 +45,24 @@ class DecisionInboxStrings {
     required this.urgencyLabels,
     this.countSemanticsLabel,
   });
+
+  /// Every string from the 14-locale catalog (decisionInbox*
+  /// keys); Arabic copy is the golden-test wording, exact.
+  factory DecisionInboxStrings.fromLocalizations(AppLocalizations l10n) {
+    return DecisionInboxStrings(
+      title: l10n.decisionInboxTitle,
+      emptyTitle: l10n.decisionInboxEmptyTitle,
+      emptyDetail: l10n.decisionInboxEmptyDetail,
+      approveLabel: l10n.decisionInboxApprove,
+      rejectLabel: l10n.decisionInboxReject,
+      urgencyLabels: {
+        DecisionUrgency.low: l10n.decisionInboxUrgencyLow,
+        DecisionUrgency.normal: l10n.decisionInboxUrgencyNormal,
+        DecisionUrgency.high: l10n.decisionInboxUrgencyHigh,
+      },
+      countSemanticsLabel: l10n.decisionInboxPendingCount,
+    );
+  }
 
   final String title;
   final String emptyTitle;

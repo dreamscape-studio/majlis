@@ -372,5 +372,22 @@
         "type": "int"
       }
     }
+  },
+  "decisionInboxTitle": "决定",
+  "decisionInboxEmptyTitle": "全部完成",
+  "decisionInboxEmptyDetail": "没有等待你回复的事项。",
+  "decisionInboxApprove": "批准",
+  "decisionInboxReject": "拒绝",
+  "decisionInboxUrgencyLow": "低",
+  "decisionInboxUrgencyNormal": "普通",
+  "decisionInboxUrgencyHigh": "高",
+  "decisionInboxPendingCount": "{count, plural, =0{0 项等待决定} =1{1 项等待决定} other{{count} 项等待决定}}",
+  "@decisionInboxPendingCount": {
+    "description": "Decision inbox (Q51): spoken pending-decision count",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
   }
 }

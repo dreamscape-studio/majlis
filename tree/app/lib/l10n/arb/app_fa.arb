@@ -372,5 +372,22 @@
         "type": "int"
       }
     }
+  },
+  "decisionInboxTitle": "تصمیم‌ها",
+  "decisionInboxEmptyTitle": "همه‌چیز انجام شد",
+  "decisionInboxEmptyDetail": "چیزی منتظر پاسخ شما نیست.",
+  "decisionInboxApprove": "تأیید",
+  "decisionInboxReject": "رد",
+  "decisionInboxUrgencyLow": "کم",
+  "decisionInboxUrgencyNormal": "عادی",
+  "decisionInboxUrgencyHigh": "زیاد",
+  "decisionInboxPendingCount": "{count, plural, =0{0 در انتظار تصمیم} =1{1 در انتظار تصمیم} one{1 در انتظار تصمیم} other{{count} در انتظار تصمیم}}",
+  "@decisionInboxPendingCount": {
+    "description": "Decision inbox (Q51): spoken pending-decision count",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
   }
 }

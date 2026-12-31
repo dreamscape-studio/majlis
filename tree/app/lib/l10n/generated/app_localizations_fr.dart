@@ -630,4 +630,40 @@ class AppLocalizationsFr extends AppLocalizations {
     return '$percent %';
   }
 
+  @override
+  String get decisionInboxTitle => 'Décisions';
+
+  @override
+  String get decisionInboxEmptyTitle => 'Tout est à jour';
+
+  @override
+  String get decisionInboxEmptyDetail => 'Rien n\'attend ta réponse.';
+
+  @override
+  String get decisionInboxApprove => 'Approuver';
+
+  @override
+  String get decisionInboxReject => 'Rejeter';
+
+  @override
+  String get decisionInboxUrgencyLow => 'Basse';
+
+  @override
+  String get decisionInboxUrgencyNormal => 'Normale';
+
+  @override
+  String get decisionInboxUrgencyHigh => 'Haute';
+
+  @override
+  String decisionInboxPendingCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count en attente d\'une décision',
+      one: '1 en attente d\'une décision',
+      zero: '0 en attente d\'une décision',
+      many: '$count en attente d\'une décision',
+    );
+    return '$_temp0';
+  }
 }

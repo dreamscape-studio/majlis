@@ -372,5 +372,22 @@
         "type": "int"
       }
     }
+  },
+  "decisionInboxTitle": "فیصلے",
+  "decisionInboxEmptyTitle": "سب مکمل",
+  "decisionInboxEmptyDetail": "کچھ بھی آپ کے جواب کا منتظر نہیں۔",
+  "decisionInboxApprove": "منظور کریں",
+  "decisionInboxReject": "مسترد کریں",
+  "decisionInboxUrgencyLow": "کم",
+  "decisionInboxUrgencyNormal": "معمول",
+  "decisionInboxUrgencyHigh": "زیادہ",
+  "decisionInboxPendingCount": "{count, plural, =0{0 فیصلے کے منتظر} =1{1 فیصلے کا منتظر} one{1 فیصلے کا منتظر} other{{count} فیصلے کے منتظر}}",
+  "@decisionInboxPendingCount": {
+    "description": "Decision inbox (Q51): spoken pending-decision count",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
   }
 }

@@ -1192,6 +1192,60 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'{percent}%'**
   String homeProgressPercent(int percent);
+
+  /// No description provided for @decisionInboxTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Decisions'**
+  String get decisionInboxTitle;
+
+  /// No description provided for @decisionInboxEmptyTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'All clear'**
+  String get decisionInboxEmptyTitle;
+
+  /// No description provided for @decisionInboxEmptyDetail.
+  ///
+  /// In en, this message translates to:
+  /// **'Nothing is waiting on you.'**
+  String get decisionInboxEmptyDetail;
+
+  /// No description provided for @decisionInboxApprove.
+  ///
+  /// In en, this message translates to:
+  /// **'Approve'**
+  String get decisionInboxApprove;
+
+  /// No description provided for @decisionInboxReject.
+  ///
+  /// In en, this message translates to:
+  /// **'Reject'**
+  String get decisionInboxReject;
+
+  /// No description provided for @decisionInboxUrgencyLow.
+  ///
+  /// In en, this message translates to:
+  /// **'Low'**
+  String get decisionInboxUrgencyLow;
+
+  /// No description provided for @decisionInboxUrgencyNormal.
+  ///
+  /// In en, this message translates to:
+  /// **'Normal'**
+  String get decisionInboxUrgencyNormal;
+
+  /// No description provided for @decisionInboxUrgencyHigh.
+  ///
+  /// In en, this message translates to:
+  /// **'High'**
+  String get decisionInboxUrgencyHigh;
+
+  /// Decision inbox (Q51): spoken pending-decision count
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, =0{0 waiting for a decision} =1{1 waiting for a decision} one{1 waiting for a decision} other{{count} waiting for a decision}}'**
+  String decisionInboxPendingCount(int count);
 }
 
 class _AppLocalizationsDelegate

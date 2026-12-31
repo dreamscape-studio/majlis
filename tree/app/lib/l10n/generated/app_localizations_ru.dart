@@ -635,4 +635,41 @@ class AppLocalizationsRu extends AppLocalizations {
     return '$percent%';
   }
 
+  @override
+  String get decisionInboxTitle => 'Решения';
+
+  @override
+  String get decisionInboxEmptyTitle => 'Всё готово';
+
+  @override
+  String get decisionInboxEmptyDetail => 'Ничто не ждёт вашего ответа.';
+
+  @override
+  String get decisionInboxApprove => 'Одобрить';
+
+  @override
+  String get decisionInboxReject => 'Отклонить';
+
+  @override
+  String get decisionInboxUrgencyLow => 'Низкая';
+
+  @override
+  String get decisionInboxUrgencyNormal => 'Обычная';
+
+  @override
+  String get decisionInboxUrgencyHigh => 'Высокая';
+
+  @override
+  String decisionInboxPendingCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count ждут решения',
+      one: '$count ждёт решения',
+      zero: '0 ждут решения',
+      many: '$count ждут решения',
+      few: '$count ждут решения',
+    );
+    return '$_temp0';
+  }
 }

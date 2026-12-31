@@ -372,5 +372,22 @@
         "type": "int"
       }
     }
+  },
+  "decisionInboxTitle": "Kararlar",
+  "decisionInboxEmptyTitle": "Her şey tamam",
+  "decisionInboxEmptyDetail": "Yanıtını bekleyen bir şey yok.",
+  "decisionInboxApprove": "Onayla",
+  "decisionInboxReject": "Reddet",
+  "decisionInboxUrgencyLow": "Düşük",
+  "decisionInboxUrgencyNormal": "Normal",
+  "decisionInboxUrgencyHigh": "Yüksek",
+  "decisionInboxPendingCount": "{count, plural, =0{0 karar bekliyor} =1{1 karar bekliyor} one{1 karar bekliyor} other{{count} karar bekliyor}}",
+  "@decisionInboxPendingCount": {
+    "description": "Decision inbox (Q51): spoken pending-decision count",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
   }
 }

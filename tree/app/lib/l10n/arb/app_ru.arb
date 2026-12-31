@@ -372,5 +372,22 @@
         "type": "int"
       }
     }
+  },
+  "decisionInboxTitle": "Решения",
+  "decisionInboxEmptyTitle": "Всё готово",
+  "decisionInboxEmptyDetail": "Ничто не ждёт вашего ответа.",
+  "decisionInboxApprove": "Одобрить",
+  "decisionInboxReject": "Отклонить",
+  "decisionInboxUrgencyLow": "Низкая",
+  "decisionInboxUrgencyNormal": "Обычная",
+  "decisionInboxUrgencyHigh": "Высокая",
+  "decisionInboxPendingCount": "{count, plural, =0{0 ждут решения} =1{1 ждёт решения} one{{count} ждёт решения} few{{count} ждут решения} many{{count} ждут решения} other{{count} ждут решения}}",
+  "@decisionInboxPendingCount": {
+    "description": "Decision inbox (Q51): spoken pending-decision count",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
   }
 }

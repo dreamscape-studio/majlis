@@ -372,5 +372,22 @@
         "type": "int"
       }
     }
+  },
+  "decisionInboxTitle": "Décisions",
+  "decisionInboxEmptyTitle": "Tout est à jour",
+  "decisionInboxEmptyDetail": "Rien n'attend ta réponse.",
+  "decisionInboxApprove": "Approuver",
+  "decisionInboxReject": "Rejeter",
+  "decisionInboxUrgencyLow": "Basse",
+  "decisionInboxUrgencyNormal": "Normale",
+  "decisionInboxUrgencyHigh": "Haute",
+  "decisionInboxPendingCount": "{count, plural, =0{0 en attente d'une décision} =1{1 en attente d'une décision} one{1 en attente d'une décision} many{{count} en attente d'une décision} other{{count} en attente d'une décision}}",
+  "@decisionInboxPendingCount": {
+    "description": "Decision inbox (Q51): spoken pending-decision count",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
   }
 }

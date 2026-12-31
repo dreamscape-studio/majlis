@@ -625,4 +625,39 @@ class AppLocalizationsUr extends AppLocalizations {
     return '$percent%';
   }
 
+  @override
+  String get decisionInboxTitle => 'فیصلے';
+
+  @override
+  String get decisionInboxEmptyTitle => 'سب مکمل';
+
+  @override
+  String get decisionInboxEmptyDetail => 'کچھ بھی آپ کے جواب کا منتظر نہیں۔';
+
+  @override
+  String get decisionInboxApprove => 'منظور کریں';
+
+  @override
+  String get decisionInboxReject => 'مسترد کریں';
+
+  @override
+  String get decisionInboxUrgencyLow => 'کم';
+
+  @override
+  String get decisionInboxUrgencyNormal => 'معمول';
+
+  @override
+  String get decisionInboxUrgencyHigh => 'زیادہ';
+
+  @override
+  String decisionInboxPendingCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count فیصلے کے منتظر',
+      one: '1 فیصلے کا منتظر',
+      zero: '0 فیصلے کے منتظر',
+    );
+    return '$_temp0';
+  }
 }

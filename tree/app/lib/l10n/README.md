@@ -3,7 +3,7 @@
 Owner: DreamScape Muse 4 (G1/4). Reviewer: DreamScape Muse 9, then alternate DreamScape Muse 3 (accepted R1-R3 fixes); slice 2 reviewer DreamScape Muse 9 (Leader seq 8201); slice 3 reviewer DreamScape Muse 9 (Leader seq 8309); slice 4 reviewer DreamScape Muse 9 (Leader seq 8556, task card seq 8555); slice 5 reviewer DreamScape Muse 9 (Leader seq 8668, task card seq 8666); slice 6 reviewer DreamScape Muse 9 (Leader seq 8748, task card seq 8746).
 Paths owned: `app/lib/l10n/` and `tools/l10n/` (plus `app/test/l10n_catalog_test.dart`).
 
-> Current status 2026-12-31: all 14 catalogs complete (179/179 keys
+> Current status 2026-12-31: all 14 catalogs complete (188/188 keys
 > each, no scaffolds) and WIRED into the app: flutter_localizations
 > + gen-l10n (`app/l10n.yaml` -> `lib/l10n/generated/`), MaterialApp
 > delegates/supportedLocales, device-locale resolution with English
@@ -54,7 +54,11 @@ Paths owned: `app/lib/l10n/` and `tools/l10n/` (plus `app/test/l10n_catalog_test
 > backed, fallback field never delegated to — classes remain for
 > tests/standalone use), C-mock=0. Remaining
 > literals elsewhere are internal exception/protocol/format strings,
-> not user-visible chrome. On-device rendering and human
+> not user-visible chrome. Decision-inbox keys added 2026-12-31
+> (Q51: 9 decisionInbox* title/empty/approve/reject/urgency/
+> count-plural keys 179 -> 188, Arabic exact from the golden test,
+> wired via DecisionInboxStrings.fromLocalizations; router swap +
+> resolve-capable repository remain). On-device rendering and human
 > translation review remain NOT TESTED. Per-slice notes below are dated delivery records.
 
 ## What is here
@@ -64,7 +68,7 @@ Paths owned: `app/lib/l10n/` and `tools/l10n/` (plus `app/test/l10n_catalog_test
   fallback (`en`) and default (`ar`) resolution. No Flutter import, so the
   Flutter layer maps `LocaleInfo.code` to `Locale`.
 - `app/lib/l10n/arb/app_<code>.arb` — ARB catalogs for all 14 locales.
-  All 14 locales are complete for the current 179-key string set
+  All 14 locales are complete for the current 188-key string set
   (every key referenced in app/lib; the original 41-key core set was
   pruned to its used keys in the 2026-12-31 unused-key audit above;
   slice 2 completed

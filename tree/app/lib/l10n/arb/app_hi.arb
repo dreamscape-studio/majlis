@@ -372,5 +372,22 @@
         "type": "int"
       }
     }
+  },
+  "decisionInboxTitle": "निर्णय",
+  "decisionInboxEmptyTitle": "सब पूरा",
+  "decisionInboxEmptyDetail": "कुछ भी आपके जवाब की प्रतीक्षा नहीं कर रहा।",
+  "decisionInboxApprove": "स्वीकृत करें",
+  "decisionInboxReject": "अस्वीकार करें",
+  "decisionInboxUrgencyLow": "कम",
+  "decisionInboxUrgencyNormal": "सामान्य",
+  "decisionInboxUrgencyHigh": "अधिक",
+  "decisionInboxPendingCount": "{count, plural, =0{0 निर्णय की प्रतीक्षा में} =1{1 निर्णय की प्रतीक्षा में} one{1 निर्णय की प्रतीक्षा में} other{{count} निर्णय की प्रतीक्षा में}}",
+  "@decisionInboxPendingCount": {
+    "description": "Decision inbox (Q51): spoken pending-decision count",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
   }
 }
