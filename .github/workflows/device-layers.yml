@@ -63,7 +63,7 @@ jobs:
         with:
           persist-credentials: false
 
-      - uses: subosito/flutter-action@v2.24.0
+      - uses: subosito/flutter-action@65e5822761c45b7f5db6a348c78e39e77e3ff2dc # v2.24.0
         with:
           flutter-version: ${{ env.FLUTTER_VERSION }}
           channel: stable
@@ -103,7 +103,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-      - uses: subosito/flutter-action@v2.24.0
+      - uses: subosito/flutter-action@65e5822761c45b7f5db6a348c78e39e77e3ff2dc # v2.24.0
         with:
           flutter-version: ${{ env.FLUTTER_VERSION }}
           channel: stable
@@ -114,7 +114,7 @@ jobs:
           flutter pub get
           flutter build web --release 2>&1 | tee web-build.log
           ls -l build/web/index.html
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
         with:
           node-version: "22"
       - name: Screenshot with headless Chrome (asserted non-blank)
@@ -164,7 +164,7 @@ jobs:
           # No gradle cache: android/ is generated later in this job,
           # so cache-dependency-path matches nothing and setup-java fails.
 
-      - uses: subosito/flutter-action@v2.24.0
+      - uses: subosito/flutter-action@65e5822761c45b7f5db6a348c78e39e77e3ff2dc # v2.24.0
         with:
           flutter-version: ${{ env.FLUTTER_VERSION }}
           channel: stable
@@ -189,7 +189,7 @@ jobs:
 
       # Each script line runs as its own command; no line continuations.
       - name: Emulator smoke test
-        uses: reactivecircus/android-emulator-runner@v2.38.0
+        uses: reactivecircus/android-emulator-runner@a421e43855164a8197daf9d8d40fe71c6996bb0d # v2.38.0
         with:
           api-level: 35
           target: google_apis
@@ -239,7 +239,7 @@ jobs:
       - name: Prepare artifacts dir
         run: mkdir -p ../../device-artifacts
 
-      - uses: subosito/flutter-action@v2.24.0
+      - uses: subosito/flutter-action@65e5822761c45b7f5db6a348c78e39e77e3ff2dc # v2.24.0
         with:
           flutter-version: ${{ env.FLUTTER_VERSION }}
           channel: stable
