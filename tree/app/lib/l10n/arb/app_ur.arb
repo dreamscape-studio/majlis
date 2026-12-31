@@ -85,8 +85,7 @@
         "type": "String"
       }
     }
-  }
-,
+  },
   "activityOverviewTitle": "عمومی جائزہ",
   "activityTimelineTitle": "ٹائم لائن",
   "activityMentionsTitle": "تذکرے",
@@ -226,5 +225,113 @@
       }
     }
   },
-  "knowledgeFilterAll": "سب"
+  "knowledgeFilterAll": "سب",
+  "knowledgeFilterMine": "میری فائلیں",
+  "knowledgeFilterStatus": "اسٹیٹس فائلیں",
+  "knowledgeFilterDeliveries": "ڈیلیوریاں",
+  "knowledgeFilterImages": "تصاویر",
+  "knowledgeFilterLinksNotes": "لنکس اور نوٹس",
+  "knowledgeSortNewest": "حال ہی میں تبدیل شدہ",
+  "knowledgeSortName": "نام الف–ی",
+  "knowledgeSortLargest": "سب سے بڑی پہلے",
+  "knowledgeSortOldest": "سب سے پرانی پہلے",
+  "knowledgeShowAll": "سب دکھائیں",
+  "knowledgeUpdatesAvailable": "اپ ڈیٹس دستیاب ہیں",
+  "knowledgeNoPermission": "اس آئٹم کو کھولنے کی اجازت نہیں",
+  "knowledgeCancelUpload": "اپ لوڈ منسوخ کریں",
+  "knowledgeRemoveLocal": "مقامی فہرست سے ہٹائیں",
+  "knowledgeTooLargeToPreview": "یہاں پیش نظارے کے لیے بہت بڑی",
+  "knowledgeSearchResultsCount": "{count, plural, =0{0 نتائج} =1{1 نتیجہ} one{1 نتیجہ} other{{count} نتائج}}",
+  "@knowledgeSearchResultsCount": {
+    "description": "Knowledge strings slice 2: knowledgeSearchResultsCount",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "knowledgeNoNew": "کچھ نیا نہیں",
+  "knowledgeFilterEmpty": "اس فلٹر میں کوئی آئٹم نہیں",
+  "knowledgeOpenExternal": "بیرونی لنک کھولیں: {host}",
+  "@knowledgeOpenExternal": {
+    "description": "Knowledge strings slice 2: knowledgeOpenExternal",
+    "placeholders": {
+      "host": {
+        "type": "String"
+      }
+    }
+  },
+  "knowledgeView": "دیکھیں",
+  "knowledgeRefresh": "تازہ کریں",
+  "knowledgeCachedError": "تازہ نہیں ہو سکا: {reason} — {time} کی محفوظ نقل دکھائی جا رہی ہے",
+  "@knowledgeCachedError": {
+    "description": "Knowledge strings slice 3: knowledgeCachedError",
+    "placeholders": {
+      "reason": {
+        "type": "String"
+      },
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "knowledgeJustNow": "ابھی ابھی",
+  "knowledgeMinutesAgo": "{count, plural, =0{0 منٹ پہلے} =1{1 منٹ پہلے} one{1 منٹ پہلے} other{{count} منٹ پہلے}}",
+  "@knowledgeMinutesAgo": {
+    "description": "Knowledge strings slice 3: knowledgeMinutesAgo",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "knowledgeHoursAgo": "{count, plural, =0{0 گھنٹے پہلے} =1{1 گھنٹہ پہلے} one{1 گھنٹہ پہلے} other{{count} گھنٹے پہلے}}",
+  "@knowledgeHoursAgo": {
+    "description": "Knowledge strings slice 3: knowledgeHoursAgo",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "knowledgeDaysAgo": "{count, plural, =0{0 دن پہلے} =1{1 دن پہلے} one{1 دن پہلے} other{{count} دن پہلے}}",
+  "@knowledgeDaysAgo": {
+    "description": "Knowledge strings slice 3: knowledgeDaysAgo",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "knowledgeSortBy": "ترتیب دیں",
+  "knowledgeFileType": "فائل کی قسم",
+  "knowledgeAddedOn": "شامل کیا گیا",
+  "knowledgeUnavailableHere": "یہاں دستیاب نہیں",
+  "knowledgePreviewUnavailable": "پیش منظر لوڈ نہیں ہو سکا",
+  "knowledgeProSection": "Pro",
+  "knowledgeIdLabel": "ID",
+  "knowledgeHashLabel": "SHA-256",
+  "knowledgeDetailNotFound": "یہ آئٹم اب موجود نہیں",
+  "knowledgeLoadMore": "مزید لوڈ کریں",
+  "knowledgeShowingCount": "{total} میں سے {visible} دکھائے جا رہے ہیں",
+  "@knowledgeShowingCount": {
+    "description": "Knowledge strings slice 3: knowledgeShowingCount",
+    "placeholders": {
+      "visible": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "knowledgeStaleCache": "{time} کی محفوظ نقل پرانی ہو سکتی ہے",
+  "@knowledgeStaleCache": {
+    "description": "Knowledge strings slice 3: knowledgeStaleCache",
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  }
 }

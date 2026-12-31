@@ -85,8 +85,7 @@
         "type": "String"
       }
     }
-  }
-,
+  },
   "activityOverviewTitle": "Overview",
   "activityTimelineTitle": "Timeline",
   "activityMentionsTitle": "Mentions",
@@ -226,5 +225,113 @@
       }
     }
   },
-  "knowledgeFilterAll": "All"
+  "knowledgeFilterAll": "All",
+  "knowledgeFilterMine": "My files",
+  "knowledgeFilterStatus": "Status files",
+  "knowledgeFilterDeliveries": "Deliveries",
+  "knowledgeFilterImages": "Images",
+  "knowledgeFilterLinksNotes": "Links & notes",
+  "knowledgeSortNewest": "Recently changed",
+  "knowledgeSortName": "Name A–Z",
+  "knowledgeSortLargest": "Largest first",
+  "knowledgeSortOldest": "Oldest first",
+  "knowledgeShowAll": "Show all",
+  "knowledgeUpdatesAvailable": "Updates available",
+  "knowledgeNoPermission": "No permission to open this item",
+  "knowledgeCancelUpload": "Cancel upload",
+  "knowledgeRemoveLocal": "Remove from local list",
+  "knowledgeTooLargeToPreview": "Too large to preview here",
+  "knowledgeSearchResultsCount": "{count, plural, =0{0 results} =1{1 result} one{1 result} other{{count} results}}",
+  "@knowledgeSearchResultsCount": {
+    "description": "Knowledge strings slice 2: knowledgeSearchResultsCount",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "knowledgeNoNew": "Nothing new",
+  "knowledgeFilterEmpty": "No items in this filter",
+  "knowledgeOpenExternal": "Open external link: {host}",
+  "@knowledgeOpenExternal": {
+    "description": "Knowledge strings slice 2: knowledgeOpenExternal",
+    "placeholders": {
+      "host": {
+        "type": "String"
+      }
+    }
+  },
+  "knowledgeView": "View",
+  "knowledgeRefresh": "Refresh",
+  "knowledgeCachedError": "Could not refresh: {reason} — showing saved copy from {time}",
+  "@knowledgeCachedError": {
+    "description": "Knowledge strings slice 3: knowledgeCachedError",
+    "placeholders": {
+      "reason": {
+        "type": "String"
+      },
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "knowledgeJustNow": "Just now",
+  "knowledgeMinutesAgo": "{count, plural, =0{0 minutes ago} =1{1 minute ago} one{1 minute ago} other{{count} minutes ago}}",
+  "@knowledgeMinutesAgo": {
+    "description": "Knowledge strings slice 3: knowledgeMinutesAgo",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "knowledgeHoursAgo": "{count, plural, =0{0 hours ago} =1{1 hour ago} one{1 hour ago} other{{count} hours ago}}",
+  "@knowledgeHoursAgo": {
+    "description": "Knowledge strings slice 3: knowledgeHoursAgo",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "knowledgeDaysAgo": "{count, plural, =0{0 days ago} =1{1 day ago} one{1 day ago} other{{count} days ago}}",
+  "@knowledgeDaysAgo": {
+    "description": "Knowledge strings slice 3: knowledgeDaysAgo",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "knowledgeSortBy": "Sort by",
+  "knowledgeFileType": "File type",
+  "knowledgeAddedOn": "Added on",
+  "knowledgeUnavailableHere": "Not available here",
+  "knowledgePreviewUnavailable": "Preview could not load",
+  "knowledgeProSection": "Pro",
+  "knowledgeIdLabel": "ID",
+  "knowledgeHashLabel": "SHA-256",
+  "knowledgeDetailNotFound": "This item no longer exists",
+  "knowledgeLoadMore": "Load more",
+  "knowledgeShowingCount": "Showing {visible} of {total}",
+  "@knowledgeShowingCount": {
+    "description": "Knowledge strings slice 3: knowledgeShowingCount",
+    "placeholders": {
+      "visible": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "knowledgeStaleCache": "Saved copy from {time} may be out of date",
+  "@knowledgeStaleCache": {
+    "description": "Knowledge strings slice 3: knowledgeStaleCache",
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  }
 }

@@ -85,8 +85,7 @@
         "type": "String"
       }
     }
-  }
-,
+  },
   "activityOverviewTitle": "Genel bakış",
   "activityTimelineTitle": "Zaman çizelgesi",
   "activityMentionsTitle": "Bahsedilmeler",
@@ -226,5 +225,113 @@
       }
     }
   },
-  "knowledgeFilterAll": "Tümü"
+  "knowledgeFilterAll": "Tümü",
+  "knowledgeFilterMine": "Dosyalarım",
+  "knowledgeFilterStatus": "Durum dosyaları",
+  "knowledgeFilterDeliveries": "Teslimatlar",
+  "knowledgeFilterImages": "Görseller",
+  "knowledgeFilterLinksNotes": "Bağlantılar ve notlar",
+  "knowledgeSortNewest": "Son değiştirilenler",
+  "knowledgeSortName": "Ad A–Z",
+  "knowledgeSortLargest": "Önce en büyük",
+  "knowledgeSortOldest": "Önce en eski",
+  "knowledgeShowAll": "Tümünü göster",
+  "knowledgeUpdatesAvailable": "Güncellemeler mevcut",
+  "knowledgeNoPermission": "Bu öğeyi açma izniniz yok",
+  "knowledgeCancelUpload": "Yüklemeyi iptal et",
+  "knowledgeRemoveLocal": "Yerel listeden kaldır",
+  "knowledgeTooLargeToPreview": "Burada önizleme için çok büyük",
+  "knowledgeSearchResultsCount": "{count, plural, =0{0 sonuç} =1{1 sonuç} one{1 sonuç} other{{count} sonuç}}",
+  "@knowledgeSearchResultsCount": {
+    "description": "Knowledge strings slice 2: knowledgeSearchResultsCount",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "knowledgeNoNew": "Yeni bir şey yok",
+  "knowledgeFilterEmpty": "Bu filtrede öğe yok",
+  "knowledgeOpenExternal": "Dış bağlantıyı aç: {host}",
+  "@knowledgeOpenExternal": {
+    "description": "Knowledge strings slice 2: knowledgeOpenExternal",
+    "placeholders": {
+      "host": {
+        "type": "String"
+      }
+    }
+  },
+  "knowledgeView": "Görüntüle",
+  "knowledgeRefresh": "Yenile",
+  "knowledgeCachedError": "Yenilenemedi: {reason} — {time} tarihli kayıtlı kopya gösteriliyor",
+  "@knowledgeCachedError": {
+    "description": "Knowledge strings slice 3: knowledgeCachedError",
+    "placeholders": {
+      "reason": {
+        "type": "String"
+      },
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "knowledgeJustNow": "Az önce",
+  "knowledgeMinutesAgo": "{count, plural, =0{0 dakika önce} =1{1 dakika önce} one{1 dakika önce} other{{count} dakika önce}}",
+  "@knowledgeMinutesAgo": {
+    "description": "Knowledge strings slice 3: knowledgeMinutesAgo",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "knowledgeHoursAgo": "{count, plural, =0{0 saat önce} =1{1 saat önce} one{1 saat önce} other{{count} saat önce}}",
+  "@knowledgeHoursAgo": {
+    "description": "Knowledge strings slice 3: knowledgeHoursAgo",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "knowledgeDaysAgo": "{count, plural, =0{0 gün önce} =1{1 gün önce} one{1 gün önce} other{{count} gün önce}}",
+  "@knowledgeDaysAgo": {
+    "description": "Knowledge strings slice 3: knowledgeDaysAgo",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "knowledgeSortBy": "Sıralama ölçütü",
+  "knowledgeFileType": "Dosya türü",
+  "knowledgeAddedOn": "Eklenme tarihi",
+  "knowledgeUnavailableHere": "Burada kullanılamıyor",
+  "knowledgePreviewUnavailable": "Önizleme yüklenemedi",
+  "knowledgeProSection": "Pro",
+  "knowledgeIdLabel": "ID",
+  "knowledgeHashLabel": "SHA-256",
+  "knowledgeDetailNotFound": "Bu öğe artık yok",
+  "knowledgeLoadMore": "Daha fazla yükle",
+  "knowledgeShowingCount": "{total} öğeden {visible} tanesi gösteriliyor",
+  "@knowledgeShowingCount": {
+    "description": "Knowledge strings slice 3: knowledgeShowingCount",
+    "placeholders": {
+      "visible": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "knowledgeStaleCache": "{time} tarihli kayıtlı kopya güncel olmayabilir",
+  "@knowledgeStaleCache": {
+    "description": "Knowledge strings slice 3: knowledgeStaleCache",
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  }
 }

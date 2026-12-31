@@ -463,4 +463,162 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get knowledgeFilterAll => 'All';
+
+  @override
+  String get knowledgeFilterMine => 'My files';
+
+  @override
+  String get knowledgeFilterStatus => 'Status files';
+
+  @override
+  String get knowledgeFilterDeliveries => 'Deliveries';
+
+  @override
+  String get knowledgeFilterImages => 'Images';
+
+  @override
+  String get knowledgeFilterLinksNotes => 'Links & notes';
+
+  @override
+  String get knowledgeSortNewest => 'Recently changed';
+
+  @override
+  String get knowledgeSortName => 'Name A–Z';
+
+  @override
+  String get knowledgeSortLargest => 'Largest first';
+
+  @override
+  String get knowledgeSortOldest => 'Oldest first';
+
+  @override
+  String get knowledgeShowAll => 'Show all';
+
+  @override
+  String get knowledgeUpdatesAvailable => 'Updates available';
+
+  @override
+  String get knowledgeNoPermission => 'No permission to open this item';
+
+  @override
+  String get knowledgeCancelUpload => 'Cancel upload';
+
+  @override
+  String get knowledgeRemoveLocal => 'Remove from local list';
+
+  @override
+  String get knowledgeTooLargeToPreview => 'Too large to preview here';
+
+  @override
+  String knowledgeSearchResultsCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count results',
+      one: '1 result',
+      zero: '0 results',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get knowledgeNoNew => 'Nothing new';
+
+  @override
+  String get knowledgeFilterEmpty => 'No items in this filter';
+
+  @override
+  String knowledgeOpenExternal(String host) {
+    return 'Open external link: $host';
+  }
+
+  @override
+  String get knowledgeView => 'View';
+
+  @override
+  String get knowledgeRefresh => 'Refresh';
+
+  @override
+  String knowledgeCachedError(String reason, String time) {
+    return 'Could not refresh: $reason — showing saved copy from $time';
+  }
+
+  @override
+  String get knowledgeJustNow => 'Just now';
+
+  @override
+  String knowledgeMinutesAgo(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count minutes ago',
+      one: '1 minute ago',
+      zero: '0 minutes ago',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String knowledgeHoursAgo(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count hours ago',
+      one: '1 hour ago',
+      zero: '0 hours ago',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String knowledgeDaysAgo(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count days ago',
+      one: '1 day ago',
+      zero: '0 days ago',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get knowledgeSortBy => 'Sort by';
+
+  @override
+  String get knowledgeFileType => 'File type';
+
+  @override
+  String get knowledgeAddedOn => 'Added on';
+
+  @override
+  String get knowledgeUnavailableHere => 'Not available here';
+
+  @override
+  String get knowledgePreviewUnavailable => 'Preview could not load';
+
+  @override
+  String get knowledgeProSection => 'Pro';
+
+  @override
+  String get knowledgeIdLabel => 'ID';
+
+  @override
+  String get knowledgeHashLabel => 'SHA-256';
+
+  @override
+  String get knowledgeDetailNotFound => 'This item no longer exists';
+
+  @override
+  String get knowledgeLoadMore => 'Load more';
+
+  @override
+  String knowledgeShowingCount(int visible, int total) {
+    return 'Showing $visible of $total';
+  }
+
+  @override
+  String knowledgeStaleCache(String time) {
+    return 'Saved copy from $time may be out of date';
+  }
 }

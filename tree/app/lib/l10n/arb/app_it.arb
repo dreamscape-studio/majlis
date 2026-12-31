@@ -85,8 +85,7 @@
         "type": "String"
       }
     }
-  }
-,
+  },
   "activityOverviewTitle": "Panoramica",
   "activityTimelineTitle": "Cronologia",
   "activityMentionsTitle": "Menzioni",
@@ -226,5 +225,113 @@
       }
     }
   },
-  "knowledgeFilterAll": "Tutti"
+  "knowledgeFilterAll": "Tutti",
+  "knowledgeFilterMine": "I miei file",
+  "knowledgeFilterStatus": "File di stato",
+  "knowledgeFilterDeliveries": "Consegne",
+  "knowledgeFilterImages": "Immagini",
+  "knowledgeFilterLinksNotes": "Link e note",
+  "knowledgeSortNewest": "Modificati di recente",
+  "knowledgeSortName": "Nome A–Z",
+  "knowledgeSortLargest": "Più grandi prima",
+  "knowledgeSortOldest": "Più vecchi prima",
+  "knowledgeShowAll": "Mostra tutto",
+  "knowledgeUpdatesAvailable": "Aggiornamenti disponibili",
+  "knowledgeNoPermission": "Nessun permesso per aprire questo elemento",
+  "knowledgeCancelUpload": "Annulla caricamento",
+  "knowledgeRemoveLocal": "Rimuovi dall'elenco locale",
+  "knowledgeTooLargeToPreview": "Troppo grande per l'anteprima qui",
+  "knowledgeSearchResultsCount": "{count, plural, =0{0 risultati} =1{1 risultato} one{1 risultato} many{{count} risultati} other{{count} risultati}}",
+  "@knowledgeSearchResultsCount": {
+    "description": "Knowledge strings slice 2: knowledgeSearchResultsCount",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "knowledgeNoNew": "Niente di nuovo",
+  "knowledgeFilterEmpty": "Nessun elemento in questo filtro",
+  "knowledgeOpenExternal": "Apri link esterno: {host}",
+  "@knowledgeOpenExternal": {
+    "description": "Knowledge strings slice 2: knowledgeOpenExternal",
+    "placeholders": {
+      "host": {
+        "type": "String"
+      }
+    }
+  },
+  "knowledgeView": "Visualizza",
+  "knowledgeRefresh": "Aggiorna",
+  "knowledgeCachedError": "Aggiornamento non riuscito: {reason} — viene mostrata la copia salvata di {time}",
+  "@knowledgeCachedError": {
+    "description": "Knowledge strings slice 3: knowledgeCachedError",
+    "placeholders": {
+      "reason": {
+        "type": "String"
+      },
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "knowledgeJustNow": "Proprio ora",
+  "knowledgeMinutesAgo": "{count, plural, =0{0 minuti fa} =1{1 minuto fa} one{1 minuto fa} many{{count} minuti fa} other{{count} minuti fa}}",
+  "@knowledgeMinutesAgo": {
+    "description": "Knowledge strings slice 3: knowledgeMinutesAgo",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "knowledgeHoursAgo": "{count, plural, =0{0 ore fa} =1{1 ora fa} one{1 ora fa} many{{count} ore fa} other{{count} ore fa}}",
+  "@knowledgeHoursAgo": {
+    "description": "Knowledge strings slice 3: knowledgeHoursAgo",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "knowledgeDaysAgo": "{count, plural, =0{0 giorni fa} =1{1 giorno fa} one{1 giorno fa} many{{count} giorni fa} other{{count} giorni fa}}",
+  "@knowledgeDaysAgo": {
+    "description": "Knowledge strings slice 3: knowledgeDaysAgo",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "knowledgeSortBy": "Ordina per",
+  "knowledgeFileType": "Tipo di file",
+  "knowledgeAddedOn": "Aggiunto il",
+  "knowledgeUnavailableHere": "Non disponibile qui",
+  "knowledgePreviewUnavailable": "Impossibile caricare l'anteprima",
+  "knowledgeProSection": "Pro",
+  "knowledgeIdLabel": "ID",
+  "knowledgeHashLabel": "SHA-256",
+  "knowledgeDetailNotFound": "Questo elemento non esiste più",
+  "knowledgeLoadMore": "Carica altro",
+  "knowledgeShowingCount": "Visualizzazione di {visible} di {total}",
+  "@knowledgeShowingCount": {
+    "description": "Knowledge strings slice 3: knowledgeShowingCount",
+    "placeholders": {
+      "visible": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "knowledgeStaleCache": "La copia salvata di {time} potrebbe non essere aggiornata",
+  "@knowledgeStaleCache": {
+    "description": "Knowledge strings slice 3: knowledgeStaleCache",
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  }
 }

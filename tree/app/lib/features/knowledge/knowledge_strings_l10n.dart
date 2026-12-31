@@ -1,13 +1,10 @@
 import '../../l10n/generated/app_localizations.dart';
 import 'knowledge_strings.dart';
 
-/// Knowledge strings backed by the ARB catalogs (slice 1 of the
-/// knowledge_strings extraction, 2026-12-31): the first 20 members
-/// (title..filterAll, in interface order) plus retry/cancel — which
-/// reuse the existing catalog keys — resolve from [AppLocalizations]
-/// in all 14 locales, no locale falls back for them. The remaining
-/// 38 members still delegate to the bundled ar/en strings (Arabic
-/// for the ar locale, English otherwise) until the next slices land;
+/// Knowledge strings backed by the ARB catalogs (slices 1-3 of the
+/// knowledge_strings extraction, 2026-12-31): all 58 members plus
+/// retry/cancel — which reuse the existing catalog keys — resolve
+/// from [AppLocalizations] in all 14 locales, no locale falls back;
 /// screens keep reading through [KnowledgeStrings] unchanged.
 class AppLocalizationsKnowledgeStrings implements KnowledgeStrings {
   AppLocalizationsKnowledgeStrings(this.l10n, {KnowledgeStrings? fallback})
@@ -18,7 +15,8 @@ class AppLocalizationsKnowledgeStrings implements KnowledgeStrings {
 
   final AppLocalizations l10n;
 
-  /// Bundled ar/en strings for members not yet in the catalogs.
+  /// Retained for constructor compatibility; no member delegates to it
+  /// since slice 3 completed the extraction.
   final KnowledgeStrings fallback;
 
   // --- Slice 1: catalog-backed (20 new keys + retry/cancel reuse) ---
@@ -67,83 +65,85 @@ class AppLocalizationsKnowledgeStrings implements KnowledgeStrings {
   @override
   String get cancel => l10n.cancel;
 
-  // --- Not yet extracted: bundled ar/en until the next slices ---
+  // --- Slice 2: catalog-backed (20 new keys) ---
   @override
-  String get filterMine => fallback.filterMine;
+  String get filterMine => l10n.knowledgeFilterMine;
   @override
-  String get filterStatus => fallback.filterStatus;
+  String get filterStatus => l10n.knowledgeFilterStatus;
   @override
-  String get filterDeliveries => fallback.filterDeliveries;
+  String get filterDeliveries => l10n.knowledgeFilterDeliveries;
   @override
-  String get filterImages => fallback.filterImages;
+  String get filterImages => l10n.knowledgeFilterImages;
   @override
-  String get filterLinksNotes => fallback.filterLinksNotes;
+  String get filterLinksNotes => l10n.knowledgeFilterLinksNotes;
   @override
-  String get sortNewest => fallback.sortNewest;
+  String get sortNewest => l10n.knowledgeSortNewest;
   @override
-  String get sortName => fallback.sortName;
+  String get sortName => l10n.knowledgeSortName;
   @override
-  String get sortLargest => fallback.sortLargest;
+  String get sortLargest => l10n.knowledgeSortLargest;
   @override
-  String get sortOldest => fallback.sortOldest;
+  String get sortOldest => l10n.knowledgeSortOldest;
   @override
-  String get showAll => fallback.showAll;
+  String get showAll => l10n.knowledgeShowAll;
   @override
-  String get updatesAvailable => fallback.updatesAvailable;
+  String get updatesAvailable => l10n.knowledgeUpdatesAvailable;
   @override
-  String get noPermission => fallback.noPermission;
+  String get noPermission => l10n.knowledgeNoPermission;
   @override
-  String get cancelUpload => fallback.cancelUpload;
+  String get cancelUpload => l10n.knowledgeCancelUpload;
   @override
-  String get removeLocal => fallback.removeLocal;
+  String get removeLocal => l10n.knowledgeRemoveLocal;
   @override
-  String get tooLargeToPreview => fallback.tooLargeToPreview;
+  String get tooLargeToPreview => l10n.knowledgeTooLargeToPreview;
   @override
-  String searchResultsCount(int count) => fallback.searchResultsCount(count);
+  String searchResultsCount(int count) =>
+      l10n.knowledgeSearchResultsCount(count);
   @override
-  String get noNew => fallback.noNew;
+  String get noNew => l10n.knowledgeNoNew;
   @override
-  String get filterEmpty => fallback.filterEmpty;
+  String get filterEmpty => l10n.knowledgeFilterEmpty;
   @override
-  String openExternal(String host) => fallback.openExternal(host);
+  String openExternal(String host) => l10n.knowledgeOpenExternal(host);
   @override
-  String get view => fallback.view;
+  String get view => l10n.knowledgeView;
+  // --- Slice 3: catalog-backed (18 new keys, extraction complete) ---
   @override
-  String get refresh => fallback.refresh;
+  String get refresh => l10n.knowledgeRefresh;
   @override
   String cachedError(String reason, String time) =>
-      fallback.cachedError(reason, time);
+      l10n.knowledgeCachedError(reason, time);
   @override
-  String get justNow => fallback.justNow;
+  String get justNow => l10n.knowledgeJustNow;
   @override
-  String minutesAgo(int count) => fallback.minutesAgo(count);
+  String minutesAgo(int count) => l10n.knowledgeMinutesAgo(count);
   @override
-  String hoursAgo(int count) => fallback.hoursAgo(count);
+  String hoursAgo(int count) => l10n.knowledgeHoursAgo(count);
   @override
-  String daysAgo(int count) => fallback.daysAgo(count);
+  String daysAgo(int count) => l10n.knowledgeDaysAgo(count);
   @override
-  String get sortBy => fallback.sortBy;
+  String get sortBy => l10n.knowledgeSortBy;
   @override
-  String get fileType => fallback.fileType;
+  String get fileType => l10n.knowledgeFileType;
   @override
-  String get addedOn => fallback.addedOn;
+  String get addedOn => l10n.knowledgeAddedOn;
   @override
-  String get unavailableHere => fallback.unavailableHere;
+  String get unavailableHere => l10n.knowledgeUnavailableHere;
   @override
-  String get previewUnavailable => fallback.previewUnavailable;
+  String get previewUnavailable => l10n.knowledgePreviewUnavailable;
   @override
-  String get proSection => fallback.proSection;
+  String get proSection => l10n.knowledgeProSection;
   @override
-  String get idLabel => fallback.idLabel;
+  String get idLabel => l10n.knowledgeIdLabel;
   @override
-  String get hashLabel => fallback.hashLabel;
+  String get hashLabel => l10n.knowledgeHashLabel;
   @override
-  String get detailNotFound => fallback.detailNotFound;
+  String get detailNotFound => l10n.knowledgeDetailNotFound;
   @override
-  String get loadMore => fallback.loadMore;
+  String get loadMore => l10n.knowledgeLoadMore;
   @override
   String showingCount(int visible, int total) =>
-      fallback.showingCount(visible, total);
+      l10n.knowledgeShowingCount(visible, total);
   @override
-  String staleCache(String time) => fallback.staleCache(time);
+  String staleCache(String time) => l10n.knowledgeStaleCache(time);
 }

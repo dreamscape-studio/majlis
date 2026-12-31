@@ -958,6 +958,234 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'All'**
   String get knowledgeFilterAll;
+
+  /// No description provided for @knowledgeFilterMine.
+  ///
+  /// In en, this message translates to:
+  /// **'My files'**
+  String get knowledgeFilterMine;
+
+  /// No description provided for @knowledgeFilterStatus.
+  ///
+  /// In en, this message translates to:
+  /// **'Status files'**
+  String get knowledgeFilterStatus;
+
+  /// No description provided for @knowledgeFilterDeliveries.
+  ///
+  /// In en, this message translates to:
+  /// **'Deliveries'**
+  String get knowledgeFilterDeliveries;
+
+  /// No description provided for @knowledgeFilterImages.
+  ///
+  /// In en, this message translates to:
+  /// **'Images'**
+  String get knowledgeFilterImages;
+
+  /// No description provided for @knowledgeFilterLinksNotes.
+  ///
+  /// In en, this message translates to:
+  /// **'Links & notes'**
+  String get knowledgeFilterLinksNotes;
+
+  /// No description provided for @knowledgeSortNewest.
+  ///
+  /// In en, this message translates to:
+  /// **'Recently changed'**
+  String get knowledgeSortNewest;
+
+  /// No description provided for @knowledgeSortName.
+  ///
+  /// In en, this message translates to:
+  /// **'Name A–Z'**
+  String get knowledgeSortName;
+
+  /// No description provided for @knowledgeSortLargest.
+  ///
+  /// In en, this message translates to:
+  /// **'Largest first'**
+  String get knowledgeSortLargest;
+
+  /// No description provided for @knowledgeSortOldest.
+  ///
+  /// In en, this message translates to:
+  /// **'Oldest first'**
+  String get knowledgeSortOldest;
+
+  /// No description provided for @knowledgeShowAll.
+  ///
+  /// In en, this message translates to:
+  /// **'Show all'**
+  String get knowledgeShowAll;
+
+  /// No description provided for @knowledgeUpdatesAvailable.
+  ///
+  /// In en, this message translates to:
+  /// **'Updates available'**
+  String get knowledgeUpdatesAvailable;
+
+  /// No description provided for @knowledgeNoPermission.
+  ///
+  /// In en, this message translates to:
+  /// **'No permission to open this item'**
+  String get knowledgeNoPermission;
+
+  /// No description provided for @knowledgeCancelUpload.
+  ///
+  /// In en, this message translates to:
+  /// **'Cancel upload'**
+  String get knowledgeCancelUpload;
+
+  /// No description provided for @knowledgeRemoveLocal.
+  ///
+  /// In en, this message translates to:
+  /// **'Remove from local list'**
+  String get knowledgeRemoveLocal;
+
+  /// No description provided for @knowledgeTooLargeToPreview.
+  ///
+  /// In en, this message translates to:
+  /// **'Too large to preview here'**
+  String get knowledgeTooLargeToPreview;
+
+  /// Knowledge strings slice 2: knowledgeSearchResultsCount
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, =0{0 results} =1{1 result} one{1 result} other{{count} results}}'**
+  String knowledgeSearchResultsCount(int count);
+
+  /// No description provided for @knowledgeNoNew.
+  ///
+  /// In en, this message translates to:
+  /// **'Nothing new'**
+  String get knowledgeNoNew;
+
+  /// No description provided for @knowledgeFilterEmpty.
+  ///
+  /// In en, this message translates to:
+  /// **'No items in this filter'**
+  String get knowledgeFilterEmpty;
+
+  /// Knowledge strings slice 2: knowledgeOpenExternal
+  ///
+  /// In en, this message translates to:
+  /// **'Open external link: {host}'**
+  String knowledgeOpenExternal(String host);
+
+  /// No description provided for @knowledgeView.
+  ///
+  /// In en, this message translates to:
+  /// **'View'**
+  String get knowledgeView;
+
+  /// No description provided for @knowledgeRefresh.
+  ///
+  /// In en, this message translates to:
+  /// **'Refresh'**
+  String get knowledgeRefresh;
+
+  /// Knowledge strings slice 3: knowledgeCachedError
+  ///
+  /// In en, this message translates to:
+  /// **'Could not refresh: {reason} — showing saved copy from {time}'**
+  String knowledgeCachedError(String reason, String time);
+
+  /// No description provided for @knowledgeJustNow.
+  ///
+  /// In en, this message translates to:
+  /// **'Just now'**
+  String get knowledgeJustNow;
+
+  /// Knowledge strings slice 3: knowledgeMinutesAgo
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, =0{0 minutes ago} =1{1 minute ago} zero{{count} minutes ago} one{1 minute ago} other{{count} minutes ago}}'**
+  String knowledgeMinutesAgo(int count);
+
+  /// Knowledge strings slice 3: knowledgeHoursAgo
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, =0{0 hours ago} =1{1 hour ago} zero{{count} hours ago} one{1 hour ago} other{{count} hours ago}}'**
+  String knowledgeHoursAgo(int count);
+
+  /// Knowledge strings slice 3: knowledgeDaysAgo
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, =0{0 days ago} =1{1 day ago} zero{{count} days ago} one{1 day ago} other{{count} days ago}}'**
+  String knowledgeDaysAgo(int count);
+
+  /// No description provided for @knowledgeSortBy.
+  ///
+  /// In en, this message translates to:
+  /// **'Sort by'**
+  String get knowledgeSortBy;
+
+  /// No description provided for @knowledgeFileType.
+  ///
+  /// In en, this message translates to:
+  /// **'File type'**
+  String get knowledgeFileType;
+
+  /// No description provided for @knowledgeAddedOn.
+  ///
+  /// In en, this message translates to:
+  /// **'Added on'**
+  String get knowledgeAddedOn;
+
+  /// No description provided for @knowledgeUnavailableHere.
+  ///
+  /// In en, this message translates to:
+  /// **'Not available here'**
+  String get knowledgeUnavailableHere;
+
+  /// No description provided for @knowledgePreviewUnavailable.
+  ///
+  /// In en, this message translates to:
+  /// **'Preview could not load'**
+  String get knowledgePreviewUnavailable;
+
+  /// No description provided for @knowledgeProSection.
+  ///
+  /// In en, this message translates to:
+  /// **'Pro'**
+  String get knowledgeProSection;
+
+  /// No description provided for @knowledgeIdLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'ID'**
+  String get knowledgeIdLabel;
+
+  /// No description provided for @knowledgeHashLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'SHA-256'**
+  String get knowledgeHashLabel;
+
+  /// No description provided for @knowledgeDetailNotFound.
+  ///
+  /// In en, this message translates to:
+  /// **'This item no longer exists'**
+  String get knowledgeDetailNotFound;
+
+  /// No description provided for @knowledgeLoadMore.
+  ///
+  /// In en, this message translates to:
+  /// **'Load more'**
+  String get knowledgeLoadMore;
+
+  /// Knowledge strings slice 3: knowledgeShowingCount
+  ///
+  /// In en, this message translates to:
+  /// **'Showing {visible} of {total}'**
+  String knowledgeShowingCount(int visible, int total);
+
+  /// Knowledge strings slice 3: knowledgeStaleCache
+  ///
+  /// In en, this message translates to:
+  /// **'Saved copy from {time} may be out of date'**
+  String knowledgeStaleCache(String time);
 }
 
 class _AppLocalizationsDelegate

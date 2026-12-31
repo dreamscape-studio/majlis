@@ -467,4 +467,170 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get knowledgeFilterAll => 'Все';
+
+  @override
+  String get knowledgeFilterMine => 'Мои файлы';
+
+  @override
+  String get knowledgeFilterStatus => 'Файлы состояния';
+
+  @override
+  String get knowledgeFilterDeliveries => 'Доставки';
+
+  @override
+  String get knowledgeFilterImages => 'Изображения';
+
+  @override
+  String get knowledgeFilterLinksNotes => 'Ссылки и заметки';
+
+  @override
+  String get knowledgeSortNewest => 'Недавно изменённые';
+
+  @override
+  String get knowledgeSortName => 'Имя А–Я';
+
+  @override
+  String get knowledgeSortLargest => 'Сначала крупные';
+
+  @override
+  String get knowledgeSortOldest => 'Сначала старые';
+
+  @override
+  String get knowledgeShowAll => 'Показать все';
+
+  @override
+  String get knowledgeUpdatesAvailable => 'Доступны обновления';
+
+  @override
+  String get knowledgeNoPermission => 'Нет разрешения открыть этот элемент';
+
+  @override
+  String get knowledgeCancelUpload => 'Отменить загрузку';
+
+  @override
+  String get knowledgeRemoveLocal => 'Убрать из локального списка';
+
+  @override
+  String get knowledgeTooLargeToPreview => 'Слишком большой для предпросмотра здесь';
+
+  @override
+  String knowledgeSearchResultsCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count результата',
+      one: '$count результат',
+      many: '$count результатов',
+      few: '$count результата',
+      zero: '0 результатов',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get knowledgeNoNew => 'Ничего нового';
+
+  @override
+  String get knowledgeFilterEmpty => 'Нет элементов в этом фильтре';
+
+  @override
+  String knowledgeOpenExternal(String host) {
+    return 'Открыть внешнюю ссылку: $host';
+  }
+
+  @override
+  String get knowledgeView => 'Просмотр';
+
+  @override
+  String get knowledgeRefresh => 'Обновить';
+
+  @override
+  String knowledgeCachedError(String reason, String time) {
+    return 'Не удалось обновить: $reason — показана сохранённая копия от $time';
+  }
+
+  @override
+  String get knowledgeJustNow => 'Только что';
+
+  @override
+  String knowledgeMinutesAgo(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count минуты назад',
+      one: '$count минуту назад',
+      zero: '0 минут назад',
+      many: '$count минут назад',
+      few: '$count минуты назад',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String knowledgeHoursAgo(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count часа назад',
+      one: '$count час назад',
+      zero: '0 часов назад',
+      many: '$count часов назад',
+      few: '$count часа назад',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String knowledgeDaysAgo(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count дня назад',
+      one: '$count день назад',
+      zero: '0 дней назад',
+      many: '$count дней назад',
+      few: '$count дня назад',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get knowledgeSortBy => 'Сортировать по';
+
+  @override
+  String get knowledgeFileType => 'Тип файла';
+
+  @override
+  String get knowledgeAddedOn => 'Добавлено';
+
+  @override
+  String get knowledgeUnavailableHere => 'Здесь недоступно';
+
+  @override
+  String get knowledgePreviewUnavailable => 'Не удалось загрузить предварительный просмотр';
+
+  @override
+  String get knowledgeProSection => 'Pro';
+
+  @override
+  String get knowledgeIdLabel => 'ID';
+
+  @override
+  String get knowledgeHashLabel => 'SHA-256';
+
+  @override
+  String get knowledgeDetailNotFound => 'Этот элемент больше не существует';
+
+  @override
+  String get knowledgeLoadMore => 'Загрузить ещё';
+
+  @override
+  String knowledgeShowingCount(int visible, int total) {
+    return 'Показано $visible из $total';
+  }
+
+  @override
+  String knowledgeStaleCache(String time) {
+    return 'Сохранённая копия от $time может быть устаревшей';
+  }
 }

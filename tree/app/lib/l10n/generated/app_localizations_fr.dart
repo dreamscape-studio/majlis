@@ -465,4 +465,166 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get knowledgeFilterAll => 'Tous';
+
+  @override
+  String get knowledgeFilterMine => 'Mes fichiers';
+
+  @override
+  String get knowledgeFilterStatus => 'Fichiers de statut';
+
+  @override
+  String get knowledgeFilterDeliveries => 'Livraisons';
+
+  @override
+  String get knowledgeFilterImages => 'Images';
+
+  @override
+  String get knowledgeFilterLinksNotes => 'Liens et notes';
+
+  @override
+  String get knowledgeSortNewest => 'Récemment modifiés';
+
+  @override
+  String get knowledgeSortName => 'Nom A–Z';
+
+  @override
+  String get knowledgeSortLargest => 'Plus grands d\'abord';
+
+  @override
+  String get knowledgeSortOldest => 'Plus anciens d\'abord';
+
+  @override
+  String get knowledgeShowAll => 'Tout afficher';
+
+  @override
+  String get knowledgeUpdatesAvailable => 'Mises à jour disponibles';
+
+  @override
+  String get knowledgeNoPermission => 'Aucune autorisation d\'ouvrir cet élément';
+
+  @override
+  String get knowledgeCancelUpload => 'Annuler l\'envoi';
+
+  @override
+  String get knowledgeRemoveLocal => 'Retirer de la liste locale';
+
+  @override
+  String get knowledgeTooLargeToPreview => 'Trop volumineux pour l\'aperçu ici';
+
+  @override
+  String knowledgeSearchResultsCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count résultats',
+      many: '$count résultats',
+      one: '1 résultat',
+      zero: '0 résultat',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get knowledgeNoNew => 'Rien de nouveau';
+
+  @override
+  String get knowledgeFilterEmpty => 'Aucun élément dans ce filtre';
+
+  @override
+  String knowledgeOpenExternal(String host) {
+    return 'Ouvrir le lien externe : $host';
+  }
+
+  @override
+  String get knowledgeView => 'Voir';
+
+  @override
+  String get knowledgeRefresh => 'Actualiser';
+
+  @override
+  String knowledgeCachedError(String reason, String time) {
+    return 'Actualisation impossible : $reason — affichage de la copie enregistrée de $time';
+  }
+
+  @override
+  String get knowledgeJustNow => 'À l\'instant';
+
+  @override
+  String knowledgeMinutesAgo(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'Il y a $count minutes',
+      one: 'Il y a 1 minute',
+      zero: 'Il y a 0 minutes',
+      many: 'Il y a $count minutes',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String knowledgeHoursAgo(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'Il y a $count heures',
+      one: 'Il y a 1 heure',
+      zero: 'Il y a 0 heures',
+      many: 'Il y a $count heures',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String knowledgeDaysAgo(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'Il y a $count jours',
+      one: 'Il y a 1 jour',
+      zero: 'Il y a 0 jours',
+      many: 'Il y a $count jours',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get knowledgeSortBy => 'Trier par';
+
+  @override
+  String get knowledgeFileType => 'Type de fichier';
+
+  @override
+  String get knowledgeAddedOn => 'Ajouté le';
+
+  @override
+  String get knowledgeUnavailableHere => 'Non disponible ici';
+
+  @override
+  String get knowledgePreviewUnavailable => 'L\'aperçu n\'a pas pu se charger';
+
+  @override
+  String get knowledgeProSection => 'Pro';
+
+  @override
+  String get knowledgeIdLabel => 'ID';
+
+  @override
+  String get knowledgeHashLabel => 'SHA-256';
+
+  @override
+  String get knowledgeDetailNotFound => 'Cet élément n\'existe plus';
+
+  @override
+  String get knowledgeLoadMore => 'Charger plus';
+
+  @override
+  String knowledgeShowingCount(int visible, int total) {
+    return 'Affichage de $visible sur $total';
+  }
+
+  @override
+  String knowledgeStaleCache(String time) {
+    return 'La copie enregistrée de $time est peut-être obsolète';
+  }
 }

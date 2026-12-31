@@ -85,8 +85,7 @@
         "type": "String"
       }
     }
-  }
-,
+  },
   "activityOverviewTitle": "概要",
   "activityTimelineTitle": "タイムライン",
   "activityMentionsTitle": "メンション",
@@ -226,5 +225,113 @@
       }
     }
   },
-  "knowledgeFilterAll": "すべて"
+  "knowledgeFilterAll": "すべて",
+  "knowledgeFilterMine": "マイファイル",
+  "knowledgeFilterStatus": "ステータスファイル",
+  "knowledgeFilterDeliveries": "納品物",
+  "knowledgeFilterImages": "画像",
+  "knowledgeFilterLinksNotes": "リンクとメモ",
+  "knowledgeSortNewest": "最近変更",
+  "knowledgeSortName": "名前 A–Z",
+  "knowledgeSortLargest": "大きい順",
+  "knowledgeSortOldest": "古い順",
+  "knowledgeShowAll": "すべて表示",
+  "knowledgeUpdatesAvailable": "更新があります",
+  "knowledgeNoPermission": "この項目を開く権限がありません",
+  "knowledgeCancelUpload": "アップロードをキャンセル",
+  "knowledgeRemoveLocal": "ローカルリストから削除",
+  "knowledgeTooLargeToPreview": "ここでプレビューするには大きすぎます",
+  "knowledgeSearchResultsCount": "{count, plural, =0{0 件の結果} =1{1 件の結果} other{{count} 件の結果}}",
+  "@knowledgeSearchResultsCount": {
+    "description": "Knowledge strings slice 2: knowledgeSearchResultsCount",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "knowledgeNoNew": "新しいものはありません",
+  "knowledgeFilterEmpty": "このフィルターに項目がありません",
+  "knowledgeOpenExternal": "外部リンクを開く: {host}",
+  "@knowledgeOpenExternal": {
+    "description": "Knowledge strings slice 2: knowledgeOpenExternal",
+    "placeholders": {
+      "host": {
+        "type": "String"
+      }
+    }
+  },
+  "knowledgeView": "表示",
+  "knowledgeRefresh": "更新",
+  "knowledgeCachedError": "更新できませんでした: {reason} — {time} の保存済みコピーを表示しています",
+  "@knowledgeCachedError": {
+    "description": "Knowledge strings slice 3: knowledgeCachedError",
+    "placeholders": {
+      "reason": {
+        "type": "String"
+      },
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "knowledgeJustNow": "たった今",
+  "knowledgeMinutesAgo": "{count, plural, =0{0 分前} =1{1 分前} other{{count} 分前}}",
+  "@knowledgeMinutesAgo": {
+    "description": "Knowledge strings slice 3: knowledgeMinutesAgo",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "knowledgeHoursAgo": "{count, plural, =0{0 時間前} =1{1 時間前} other{{count} 時間前}}",
+  "@knowledgeHoursAgo": {
+    "description": "Knowledge strings slice 3: knowledgeHoursAgo",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "knowledgeDaysAgo": "{count, plural, =0{0 日前} =1{1 日前} other{{count} 日前}}",
+  "@knowledgeDaysAgo": {
+    "description": "Knowledge strings slice 3: knowledgeDaysAgo",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "knowledgeSortBy": "並び替え",
+  "knowledgeFileType": "ファイルの種類",
+  "knowledgeAddedOn": "追加日",
+  "knowledgeUnavailableHere": "ここでは利用できません",
+  "knowledgePreviewUnavailable": "プレビューを読み込めませんでした",
+  "knowledgeProSection": "Pro",
+  "knowledgeIdLabel": "ID",
+  "knowledgeHashLabel": "SHA-256",
+  "knowledgeDetailNotFound": "この項目はもう存在しません",
+  "knowledgeLoadMore": "さらに読み込む",
+  "knowledgeShowingCount": "{total} 件中 {visible} 件を表示",
+  "@knowledgeShowingCount": {
+    "description": "Knowledge strings slice 3: knowledgeShowingCount",
+    "placeholders": {
+      "visible": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "knowledgeStaleCache": "{time} の保存済みコピーは古い可能性があります",
+  "@knowledgeStaleCache": {
+    "description": "Knowledge strings slice 3: knowledgeStaleCache",
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  }
 }

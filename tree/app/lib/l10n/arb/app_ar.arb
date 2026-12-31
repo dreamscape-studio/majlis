@@ -85,8 +85,7 @@
         "type": "String"
       }
     }
-  }
-,
+  },
   "activityOverviewTitle": "نظرة عامة",
   "activityTimelineTitle": "الخط الزمني",
   "activityMentionsTitle": "الإشارات",
@@ -226,5 +225,113 @@
       }
     }
   },
-  "knowledgeFilterAll": "الكل"
+  "knowledgeFilterAll": "الكل",
+  "knowledgeFilterMine": "ملفاتي",
+  "knowledgeFilterStatus": "ملفات الحالة",
+  "knowledgeFilterDeliveries": "التسليمات",
+  "knowledgeFilterImages": "الصور",
+  "knowledgeFilterLinksNotes": "الروابط والملاحظات",
+  "knowledgeSortNewest": "الأحدث تغييرًا",
+  "knowledgeSortName": "الاسم أ–ي",
+  "knowledgeSortLargest": "الحجم الأكبر",
+  "knowledgeSortOldest": "الأقدم",
+  "knowledgeShowAll": "عرض الكل",
+  "knowledgeUpdatesAvailable": "توجد تحديثات جديدة",
+  "knowledgeNoPermission": "لا صلاحية لفتح هذا البند",
+  "knowledgeCancelUpload": "إلغاء الرفع",
+  "knowledgeRemoveLocal": "إزالة من القائمة المحلية",
+  "knowledgeTooLargeToPreview": "ملف ضخم لا يُعاين هنا",
+  "knowledgeSearchResultsCount": "{count, plural, =0{0 نتيجة} =1{1 نتيجة} zero{0 نتيجة} one{1 نتيجة} two{2 نتيجة} few{{count} نتيجة} many{{count} نتيجة} other{{count} نتيجة}}",
+  "@knowledgeSearchResultsCount": {
+    "description": "Knowledge strings slice 2: knowledgeSearchResultsCount",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "knowledgeNoNew": "لا جديد",
+  "knowledgeFilterEmpty": "لا بنود في هذا المرشح",
+  "knowledgeOpenExternal": "فتح رابط خارجي: {host}",
+  "@knowledgeOpenExternal": {
+    "description": "Knowledge strings slice 2: knowledgeOpenExternal",
+    "placeholders": {
+      "host": {
+        "type": "String"
+      }
+    }
+  },
+  "knowledgeView": "عرض",
+  "knowledgeRefresh": "تحديث",
+  "knowledgeCachedError": "تعذر التحديث: {reason} — تُعرض نسخة محفوظة من {time}",
+  "@knowledgeCachedError": {
+    "description": "Knowledge strings slice 3: knowledgeCachedError",
+    "placeholders": {
+      "reason": {
+        "type": "String"
+      },
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "knowledgeJustNow": "الآن",
+  "knowledgeMinutesAgo": "{count, plural, =0{قبل 0 دقائق} =1{قبل دقيقة} zero{قبل {count} دقائق} one{قبل دقيقة} two{قبل دقيقتين} few{قبل {count} دقائق} many{قبل {count} دقيقة} other{قبل {count} دقيقة}}",
+  "@knowledgeMinutesAgo": {
+    "description": "Knowledge strings slice 3: knowledgeMinutesAgo",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "knowledgeHoursAgo": "{count, plural, =0{قبل 0 ساعات} =1{قبل ساعة} zero{قبل {count} ساعات} one{قبل ساعة} two{قبل ساعتين} few{قبل {count} ساعات} many{قبل {count} ساعة} other{قبل {count} ساعة}}",
+  "@knowledgeHoursAgo": {
+    "description": "Knowledge strings slice 3: knowledgeHoursAgo",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "knowledgeDaysAgo": "{count, plural, =0{قبل 0 أيام} =1{قبل يوم} zero{قبل {count} أيام} one{قبل يوم} two{قبل يومين} few{قبل {count} أيام} many{قبل {count} يومًا} other{قبل {count} يومًا}}",
+  "@knowledgeDaysAgo": {
+    "description": "Knowledge strings slice 3: knowledgeDaysAgo",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "knowledgeSortBy": "ترتيب حسب",
+  "knowledgeFileType": "نوع الملف",
+  "knowledgeAddedOn": "أُضيف في",
+  "knowledgeUnavailableHere": "غير متاح هنا",
+  "knowledgePreviewUnavailable": "تعذر تحميل المعاينة",
+  "knowledgeProSection": "Pro",
+  "knowledgeIdLabel": "ID",
+  "knowledgeHashLabel": "SHA-256",
+  "knowledgeDetailNotFound": "هذا البند لم يعد موجودًا",
+  "knowledgeLoadMore": "عرض المزيد",
+  "knowledgeShowingCount": "يُعرض {visible} من {total}",
+  "@knowledgeShowingCount": {
+    "description": "Knowledge strings slice 3: knowledgeShowingCount",
+    "placeholders": {
+      "visible": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "knowledgeStaleCache": "نسخة محفوظة قديمة من {time} — قد لا تكون الأحدث",
+  "@knowledgeStaleCache": {
+    "description": "Knowledge strings slice 3: knowledgeStaleCache",
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  }
 }

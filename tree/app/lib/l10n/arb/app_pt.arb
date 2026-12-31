@@ -85,8 +85,7 @@
         "type": "String"
       }
     }
-  }
-,
+  },
   "activityOverviewTitle": "Visão geral",
   "activityTimelineTitle": "Cronologia",
   "activityMentionsTitle": "Menções",
@@ -226,5 +225,113 @@
       }
     }
   },
-  "knowledgeFilterAll": "Todos"
+  "knowledgeFilterAll": "Todos",
+  "knowledgeFilterMine": "Os meus ficheiros",
+  "knowledgeFilterStatus": "Ficheiros de estado",
+  "knowledgeFilterDeliveries": "Entregas",
+  "knowledgeFilterImages": "Imagens",
+  "knowledgeFilterLinksNotes": "Ligações e notas",
+  "knowledgeSortNewest": "Alterados recentemente",
+  "knowledgeSortName": "Nome A–Z",
+  "knowledgeSortLargest": "Maiores primeiro",
+  "knowledgeSortOldest": "Mais antigos primeiro",
+  "knowledgeShowAll": "Mostrar tudo",
+  "knowledgeUpdatesAvailable": "Atualizações disponíveis",
+  "knowledgeNoPermission": "Sem permissão para abrir este item",
+  "knowledgeCancelUpload": "Cancelar envio",
+  "knowledgeRemoveLocal": "Remover da lista local",
+  "knowledgeTooLargeToPreview": "Demasiado grande para pré-visualizar aqui",
+  "knowledgeSearchResultsCount": "{count, plural, =0{0 resultados} =1{1 resultado} one{1 resultado} many{{count} resultados} other{{count} resultados}}",
+  "@knowledgeSearchResultsCount": {
+    "description": "Knowledge strings slice 2: knowledgeSearchResultsCount",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "knowledgeNoNew": "Nada de novo",
+  "knowledgeFilterEmpty": "Sem itens neste filtro",
+  "knowledgeOpenExternal": "Abrir ligação externa: {host}",
+  "@knowledgeOpenExternal": {
+    "description": "Knowledge strings slice 2: knowledgeOpenExternal",
+    "placeholders": {
+      "host": {
+        "type": "String"
+      }
+    }
+  },
+  "knowledgeView": "Ver",
+  "knowledgeRefresh": "Atualizar",
+  "knowledgeCachedError": "Não foi possível atualizar: {reason} — a mostrar a cópia guardada de {time}",
+  "@knowledgeCachedError": {
+    "description": "Knowledge strings slice 3: knowledgeCachedError",
+    "placeholders": {
+      "reason": {
+        "type": "String"
+      },
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "knowledgeJustNow": "Agora mesmo",
+  "knowledgeMinutesAgo": "{count, plural, =0{Há 0 minutos} =1{Há 1 minuto} one{Há 1 minuto} many{Há {count} minutos} other{Há {count} minutos}}",
+  "@knowledgeMinutesAgo": {
+    "description": "Knowledge strings slice 3: knowledgeMinutesAgo",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "knowledgeHoursAgo": "{count, plural, =0{Há 0 horas} =1{Há 1 hora} one{Há 1 hora} many{Há {count} horas} other{Há {count} horas}}",
+  "@knowledgeHoursAgo": {
+    "description": "Knowledge strings slice 3: knowledgeHoursAgo",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "knowledgeDaysAgo": "{count, plural, =0{Há 0 dias} =1{Há 1 dia} one{Há 1 dia} many{Há {count} dias} other{Há {count} dias}}",
+  "@knowledgeDaysAgo": {
+    "description": "Knowledge strings slice 3: knowledgeDaysAgo",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "knowledgeSortBy": "Ordenar por",
+  "knowledgeFileType": "Tipo de ficheiro",
+  "knowledgeAddedOn": "Adicionado em",
+  "knowledgeUnavailableHere": "Não disponível aqui",
+  "knowledgePreviewUnavailable": "Não foi possível carregar a pré-visualização",
+  "knowledgeProSection": "Pro",
+  "knowledgeIdLabel": "ID",
+  "knowledgeHashLabel": "SHA-256",
+  "knowledgeDetailNotFound": "Este item já não existe",
+  "knowledgeLoadMore": "Carregar mais",
+  "knowledgeShowingCount": "A mostrar {visible} de {total}",
+  "@knowledgeShowingCount": {
+    "description": "Knowledge strings slice 3: knowledgeShowingCount",
+    "placeholders": {
+      "visible": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "knowledgeStaleCache": "A cópia guardada de {time} pode estar desatualizada",
+  "@knowledgeStaleCache": {
+    "description": "Knowledge strings slice 3: knowledgeStaleCache",
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  }
 }

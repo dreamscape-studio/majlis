@@ -462,4 +462,162 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get knowledgeFilterAll => '全部';
+
+  @override
+  String get knowledgeFilterMine => '我的文件';
+
+  @override
+  String get knowledgeFilterStatus => '状态文件';
+
+  @override
+  String get knowledgeFilterDeliveries => '交付';
+
+  @override
+  String get knowledgeFilterImages => '图片';
+
+  @override
+  String get knowledgeFilterLinksNotes => '链接与笔记';
+
+  @override
+  String get knowledgeSortNewest => '最近更改';
+
+  @override
+  String get knowledgeSortName => '名称 A–Z';
+
+  @override
+  String get knowledgeSortLargest => '最大优先';
+
+  @override
+  String get knowledgeSortOldest => '最旧优先';
+
+  @override
+  String get knowledgeShowAll => '显示全部';
+
+  @override
+  String get knowledgeUpdatesAvailable => '有可用更新';
+
+  @override
+  String get knowledgeNoPermission => '无权打开此项';
+
+  @override
+  String get knowledgeCancelUpload => '取消上传';
+
+  @override
+  String get knowledgeRemoveLocal => '从本地列表移除';
+
+  @override
+  String get knowledgeTooLargeToPreview => '文件过大，无法在此预览';
+
+  @override
+  String knowledgeSearchResultsCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count 条结果',
+      one: '1 条结果',
+      zero: '0 条结果',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get knowledgeNoNew => '没有新内容';
+
+  @override
+  String get knowledgeFilterEmpty => '此筛选器中没有项目';
+
+  @override
+  String knowledgeOpenExternal(String host) {
+    return '打开外部链接：$host';
+  }
+
+  @override
+  String get knowledgeView => '查看';
+
+  @override
+  String get knowledgeRefresh => '刷新';
+
+  @override
+  String knowledgeCachedError(String reason, String time) {
+    return '无法刷新：$reason — 正在显示 $time 的已保存副本';
+  }
+
+  @override
+  String get knowledgeJustNow => '刚刚';
+
+  @override
+  String knowledgeMinutesAgo(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count 分钟前',
+      one: '$count 分钟前',
+      zero: '0 分钟前',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String knowledgeHoursAgo(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count 小时前',
+      one: '$count 小时前',
+      zero: '0 小时前',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String knowledgeDaysAgo(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count 天前',
+      one: '$count 天前',
+      zero: '0 天前',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get knowledgeSortBy => '排序方式';
+
+  @override
+  String get knowledgeFileType => '文件类型';
+
+  @override
+  String get knowledgeAddedOn => '添加于';
+
+  @override
+  String get knowledgeUnavailableHere => '此处不可用';
+
+  @override
+  String get knowledgePreviewUnavailable => '预览无法加载';
+
+  @override
+  String get knowledgeProSection => 'Pro';
+
+  @override
+  String get knowledgeIdLabel => 'ID';
+
+  @override
+  String get knowledgeHashLabel => 'SHA-256';
+
+  @override
+  String get knowledgeDetailNotFound => '此项目已不存在';
+
+  @override
+  String get knowledgeLoadMore => '加载更多';
+
+  @override
+  String knowledgeShowingCount(int visible, int total) {
+    return '正在显示 $total 项中的 $visible 项';
+  }
+
+  @override
+  String knowledgeStaleCache(String time) {
+    return '$time 的已保存副本可能已过期';
+  }
 }

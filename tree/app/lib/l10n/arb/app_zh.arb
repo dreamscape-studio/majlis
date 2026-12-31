@@ -85,8 +85,7 @@
         "type": "String"
       }
     }
-  }
-,
+  },
   "activityOverviewTitle": "概览",
   "activityTimelineTitle": "时间线",
   "activityMentionsTitle": "提及",
@@ -226,5 +225,113 @@
       }
     }
   },
-  "knowledgeFilterAll": "全部"
+  "knowledgeFilterAll": "全部",
+  "knowledgeFilterMine": "我的文件",
+  "knowledgeFilterStatus": "状态文件",
+  "knowledgeFilterDeliveries": "交付",
+  "knowledgeFilterImages": "图片",
+  "knowledgeFilterLinksNotes": "链接与笔记",
+  "knowledgeSortNewest": "最近更改",
+  "knowledgeSortName": "名称 A–Z",
+  "knowledgeSortLargest": "最大优先",
+  "knowledgeSortOldest": "最旧优先",
+  "knowledgeShowAll": "显示全部",
+  "knowledgeUpdatesAvailable": "有可用更新",
+  "knowledgeNoPermission": "无权打开此项",
+  "knowledgeCancelUpload": "取消上传",
+  "knowledgeRemoveLocal": "从本地列表移除",
+  "knowledgeTooLargeToPreview": "文件过大，无法在此预览",
+  "knowledgeSearchResultsCount": "{count, plural, =0{0 条结果} =1{1 条结果} other{{count} 条结果}}",
+  "@knowledgeSearchResultsCount": {
+    "description": "Knowledge strings slice 2: knowledgeSearchResultsCount",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "knowledgeNoNew": "没有新内容",
+  "knowledgeFilterEmpty": "此筛选器中没有项目",
+  "knowledgeOpenExternal": "打开外部链接：{host}",
+  "@knowledgeOpenExternal": {
+    "description": "Knowledge strings slice 2: knowledgeOpenExternal",
+    "placeholders": {
+      "host": {
+        "type": "String"
+      }
+    }
+  },
+  "knowledgeView": "查看",
+  "knowledgeRefresh": "刷新",
+  "knowledgeCachedError": "无法刷新：{reason} — 正在显示 {time} 的已保存副本",
+  "@knowledgeCachedError": {
+    "description": "Knowledge strings slice 3: knowledgeCachedError",
+    "placeholders": {
+      "reason": {
+        "type": "String"
+      },
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "knowledgeJustNow": "刚刚",
+  "knowledgeMinutesAgo": "{count, plural, =0{0 分钟前} =1{1 分钟前} other{{count} 分钟前}}",
+  "@knowledgeMinutesAgo": {
+    "description": "Knowledge strings slice 3: knowledgeMinutesAgo",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "knowledgeHoursAgo": "{count, plural, =0{0 小时前} =1{1 小时前} other{{count} 小时前}}",
+  "@knowledgeHoursAgo": {
+    "description": "Knowledge strings slice 3: knowledgeHoursAgo",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "knowledgeDaysAgo": "{count, plural, =0{0 天前} =1{1 天前} other{{count} 天前}}",
+  "@knowledgeDaysAgo": {
+    "description": "Knowledge strings slice 3: knowledgeDaysAgo",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "knowledgeSortBy": "排序方式",
+  "knowledgeFileType": "文件类型",
+  "knowledgeAddedOn": "添加于",
+  "knowledgeUnavailableHere": "此处不可用",
+  "knowledgePreviewUnavailable": "预览无法加载",
+  "knowledgeProSection": "Pro",
+  "knowledgeIdLabel": "ID",
+  "knowledgeHashLabel": "SHA-256",
+  "knowledgeDetailNotFound": "此项目已不存在",
+  "knowledgeLoadMore": "加载更多",
+  "knowledgeShowingCount": "正在显示 {total} 项中的 {visible} 项",
+  "@knowledgeShowingCount": {
+    "description": "Knowledge strings slice 3: knowledgeShowingCount",
+    "placeholders": {
+      "visible": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "knowledgeStaleCache": "{time} 的已保存副本可能已过期",
+  "@knowledgeStaleCache": {
+    "description": "Knowledge strings slice 3: knowledgeStaleCache",
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  }
 }

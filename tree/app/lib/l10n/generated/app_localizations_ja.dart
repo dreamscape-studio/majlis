@@ -463,4 +463,162 @@ class AppLocalizationsJa extends AppLocalizations {
 
   @override
   String get knowledgeFilterAll => 'すべて';
+
+  @override
+  String get knowledgeFilterMine => 'マイファイル';
+
+  @override
+  String get knowledgeFilterStatus => 'ステータスファイル';
+
+  @override
+  String get knowledgeFilterDeliveries => '納品物';
+
+  @override
+  String get knowledgeFilterImages => '画像';
+
+  @override
+  String get knowledgeFilterLinksNotes => 'リンクとメモ';
+
+  @override
+  String get knowledgeSortNewest => '最近変更';
+
+  @override
+  String get knowledgeSortName => '名前 A–Z';
+
+  @override
+  String get knowledgeSortLargest => '大きい順';
+
+  @override
+  String get knowledgeSortOldest => '古い順';
+
+  @override
+  String get knowledgeShowAll => 'すべて表示';
+
+  @override
+  String get knowledgeUpdatesAvailable => '更新があります';
+
+  @override
+  String get knowledgeNoPermission => 'この項目を開く権限がありません';
+
+  @override
+  String get knowledgeCancelUpload => 'アップロードをキャンセル';
+
+  @override
+  String get knowledgeRemoveLocal => 'ローカルリストから削除';
+
+  @override
+  String get knowledgeTooLargeToPreview => 'ここでプレビューするには大きすぎます';
+
+  @override
+  String knowledgeSearchResultsCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count 件の結果',
+      one: '1 件の結果',
+      zero: '0 件の結果',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get knowledgeNoNew => '新しいものはありません';
+
+  @override
+  String get knowledgeFilterEmpty => 'このフィルターに項目がありません';
+
+  @override
+  String knowledgeOpenExternal(String host) {
+    return '外部リンクを開く: $host';
+  }
+
+  @override
+  String get knowledgeView => '表示';
+
+  @override
+  String get knowledgeRefresh => '更新';
+
+  @override
+  String knowledgeCachedError(String reason, String time) {
+    return '更新できませんでした: $reason — $time の保存済みコピーを表示しています';
+  }
+
+  @override
+  String get knowledgeJustNow => 'たった今';
+
+  @override
+  String knowledgeMinutesAgo(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count 分前',
+      one: '$count 分前',
+      zero: '0 分前',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String knowledgeHoursAgo(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count 時間前',
+      one: '$count 時間前',
+      zero: '0 時間前',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String knowledgeDaysAgo(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count 日前',
+      one: '$count 日前',
+      zero: '0 日前',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get knowledgeSortBy => '並び替え';
+
+  @override
+  String get knowledgeFileType => 'ファイルの種類';
+
+  @override
+  String get knowledgeAddedOn => '追加日';
+
+  @override
+  String get knowledgeUnavailableHere => 'ここでは利用できません';
+
+  @override
+  String get knowledgePreviewUnavailable => 'プレビューを読み込めませんでした';
+
+  @override
+  String get knowledgeProSection => 'Pro';
+
+  @override
+  String get knowledgeIdLabel => 'ID';
+
+  @override
+  String get knowledgeHashLabel => 'SHA-256';
+
+  @override
+  String get knowledgeDetailNotFound => 'この項目はもう存在しません';
+
+  @override
+  String get knowledgeLoadMore => 'さらに読み込む';
+
+  @override
+  String knowledgeShowingCount(int visible, int total) {
+    return '$total 件中 $visible 件を表示';
+  }
+
+  @override
+  String knowledgeStaleCache(String time) {
+    return '$time の保存済みコピーは古い可能性があります';
+  }
 }

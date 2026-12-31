@@ -85,8 +85,7 @@
         "type": "String"
       }
     }
-  }
-,
+  },
   "activityOverviewTitle": "Обзор",
   "activityTimelineTitle": "Хронология",
   "activityMentionsTitle": "Упоминания",
@@ -226,5 +225,113 @@
       }
     }
   },
-  "knowledgeFilterAll": "Все"
+  "knowledgeFilterAll": "Все",
+  "knowledgeFilterMine": "Мои файлы",
+  "knowledgeFilterStatus": "Файлы состояния",
+  "knowledgeFilterDeliveries": "Доставки",
+  "knowledgeFilterImages": "Изображения",
+  "knowledgeFilterLinksNotes": "Ссылки и заметки",
+  "knowledgeSortNewest": "Недавно изменённые",
+  "knowledgeSortName": "Имя А–Я",
+  "knowledgeSortLargest": "Сначала крупные",
+  "knowledgeSortOldest": "Сначала старые",
+  "knowledgeShowAll": "Показать все",
+  "knowledgeUpdatesAvailable": "Доступны обновления",
+  "knowledgeNoPermission": "Нет разрешения открыть этот элемент",
+  "knowledgeCancelUpload": "Отменить загрузку",
+  "knowledgeRemoveLocal": "Убрать из локального списка",
+  "knowledgeTooLargeToPreview": "Слишком большой для предпросмотра здесь",
+  "knowledgeSearchResultsCount": "{count, plural, =0{0 результатов} =1{1 результат} one{{count} результат} few{{count} результата} many{{count} результатов} other{{count} результата}}",
+  "@knowledgeSearchResultsCount": {
+    "description": "Knowledge strings slice 2: knowledgeSearchResultsCount",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "knowledgeNoNew": "Ничего нового",
+  "knowledgeFilterEmpty": "Нет элементов в этом фильтре",
+  "knowledgeOpenExternal": "Открыть внешнюю ссылку: {host}",
+  "@knowledgeOpenExternal": {
+    "description": "Knowledge strings slice 2: knowledgeOpenExternal",
+    "placeholders": {
+      "host": {
+        "type": "String"
+      }
+    }
+  },
+  "knowledgeView": "Просмотр",
+  "knowledgeRefresh": "Обновить",
+  "knowledgeCachedError": "Не удалось обновить: {reason} — показана сохранённая копия от {time}",
+  "@knowledgeCachedError": {
+    "description": "Knowledge strings slice 3: knowledgeCachedError",
+    "placeholders": {
+      "reason": {
+        "type": "String"
+      },
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "knowledgeJustNow": "Только что",
+  "knowledgeMinutesAgo": "{count, plural, =0{0 минут назад} =1{1 минуту назад} one{{count} минуту назад} few{{count} минуты назад} many{{count} минут назад} other{{count} минуты назад}}",
+  "@knowledgeMinutesAgo": {
+    "description": "Knowledge strings slice 3: knowledgeMinutesAgo",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "knowledgeHoursAgo": "{count, plural, =0{0 часов назад} =1{1 час назад} one{{count} час назад} few{{count} часа назад} many{{count} часов назад} other{{count} часа назад}}",
+  "@knowledgeHoursAgo": {
+    "description": "Knowledge strings slice 3: knowledgeHoursAgo",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "knowledgeDaysAgo": "{count, plural, =0{0 дней назад} =1{1 день назад} one{{count} день назад} few{{count} дня назад} many{{count} дней назад} other{{count} дня назад}}",
+  "@knowledgeDaysAgo": {
+    "description": "Knowledge strings slice 3: knowledgeDaysAgo",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "knowledgeSortBy": "Сортировать по",
+  "knowledgeFileType": "Тип файла",
+  "knowledgeAddedOn": "Добавлено",
+  "knowledgeUnavailableHere": "Здесь недоступно",
+  "knowledgePreviewUnavailable": "Не удалось загрузить предварительный просмотр",
+  "knowledgeProSection": "Pro",
+  "knowledgeIdLabel": "ID",
+  "knowledgeHashLabel": "SHA-256",
+  "knowledgeDetailNotFound": "Этот элемент больше не существует",
+  "knowledgeLoadMore": "Загрузить ещё",
+  "knowledgeShowingCount": "Показано {visible} из {total}",
+  "@knowledgeShowingCount": {
+    "description": "Knowledge strings slice 3: knowledgeShowingCount",
+    "placeholders": {
+      "visible": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "knowledgeStaleCache": "Сохранённая копия от {time} может быть устаревшей",
+  "@knowledgeStaleCache": {
+    "description": "Knowledge strings slice 3: knowledgeStaleCache",
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  }
 }

@@ -85,8 +85,7 @@
         "type": "String"
       }
     }
-  }
-,
+  },
   "activityOverviewTitle": "نمای کلی",
   "activityTimelineTitle": "خط زمانی",
   "activityMentionsTitle": "اشاره‌ها",
@@ -226,5 +225,113 @@
       }
     }
   },
-  "knowledgeFilterAll": "همه"
+  "knowledgeFilterAll": "همه",
+  "knowledgeFilterMine": "پرونده‌های من",
+  "knowledgeFilterStatus": "پرونده‌های وضعیت",
+  "knowledgeFilterDeliveries": "تحویل‌ها",
+  "knowledgeFilterImages": "تصاویر",
+  "knowledgeFilterLinksNotes": "پیوندها و یادداشت‌ها",
+  "knowledgeSortNewest": "اخیراً تغییرکرده",
+  "knowledgeSortName": "نام الف–ی",
+  "knowledgeSortLargest": "بزرگ‌ترین اول",
+  "knowledgeSortOldest": "قدیمی‌ترین اول",
+  "knowledgeShowAll": "نمایش همه",
+  "knowledgeUpdatesAvailable": "به‌روزرسانی موجود است",
+  "knowledgeNoPermission": "اجازه باز کردن این مورد را ندارید",
+  "knowledgeCancelUpload": "لغو بارگذاری",
+  "knowledgeRemoveLocal": "حذف از فهرست محلی",
+  "knowledgeTooLargeToPreview": "برای پیش‌نمایش اینجا خیلی بزرگ است",
+  "knowledgeSearchResultsCount": "{count, plural, =0{0 نتیجه} =1{1 نتیجه} one{1 نتیجه} other{{count} نتیجه}}",
+  "@knowledgeSearchResultsCount": {
+    "description": "Knowledge strings slice 2: knowledgeSearchResultsCount",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "knowledgeNoNew": "چیز جدیدی نیست",
+  "knowledgeFilterEmpty": "موردی در این پالایه نیست",
+  "knowledgeOpenExternal": "باز کردن پیوند خارجی: {host}",
+  "@knowledgeOpenExternal": {
+    "description": "Knowledge strings slice 2: knowledgeOpenExternal",
+    "placeholders": {
+      "host": {
+        "type": "String"
+      }
+    }
+  },
+  "knowledgeView": "مشاهده",
+  "knowledgeRefresh": "به‌روزرسانی",
+  "knowledgeCachedError": "به‌روزرسانی ممکن نشد: {reason} — نسخهٔ ذخیره‌شده از {time} نمایش داده می‌شود",
+  "@knowledgeCachedError": {
+    "description": "Knowledge strings slice 3: knowledgeCachedError",
+    "placeholders": {
+      "reason": {
+        "type": "String"
+      },
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "knowledgeJustNow": "همین حالا",
+  "knowledgeMinutesAgo": "{count, plural, =0{0 دقیقه پیش} =1{1 دقیقه پیش} one{1 دقیقه پیش} other{{count} دقیقه پیش}}",
+  "@knowledgeMinutesAgo": {
+    "description": "Knowledge strings slice 3: knowledgeMinutesAgo",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "knowledgeHoursAgo": "{count, plural, =0{0 ساعت پیش} =1{1 ساعت پیش} one{1 ساعت پیش} other{{count} ساعت پیش}}",
+  "@knowledgeHoursAgo": {
+    "description": "Knowledge strings slice 3: knowledgeHoursAgo",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "knowledgeDaysAgo": "{count, plural, =0{0 روز پیش} =1{1 روز پیش} one{1 روز پیش} other{{count} روز پیش}}",
+  "@knowledgeDaysAgo": {
+    "description": "Knowledge strings slice 3: knowledgeDaysAgo",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "knowledgeSortBy": "مرتب‌سازی بر اساس",
+  "knowledgeFileType": "نوع پرونده",
+  "knowledgeAddedOn": "افزوده‌شده در",
+  "knowledgeUnavailableHere": "اینجا در دسترس نیست",
+  "knowledgePreviewUnavailable": "پیش‌نمایش بارگیری نشد",
+  "knowledgeProSection": "Pro",
+  "knowledgeIdLabel": "ID",
+  "knowledgeHashLabel": "SHA-256",
+  "knowledgeDetailNotFound": "این مورد دیگر وجود ندارد",
+  "knowledgeLoadMore": "بارگیری بیشتر",
+  "knowledgeShowingCount": "نمایش {visible} از {total}",
+  "@knowledgeShowingCount": {
+    "description": "Knowledge strings slice 3: knowledgeShowingCount",
+    "placeholders": {
+      "visible": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "knowledgeStaleCache": "نسخهٔ ذخیره‌شده از {time} ممکن است به‌روز نباشد",
+  "@knowledgeStaleCache": {
+    "description": "Knowledge strings slice 3: knowledgeStaleCache",
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  }
 }

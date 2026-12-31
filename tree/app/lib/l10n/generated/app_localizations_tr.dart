@@ -463,4 +463,162 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get knowledgeFilterAll => 'Tümü';
+
+  @override
+  String get knowledgeFilterMine => 'Dosyalarım';
+
+  @override
+  String get knowledgeFilterStatus => 'Durum dosyaları';
+
+  @override
+  String get knowledgeFilterDeliveries => 'Teslimatlar';
+
+  @override
+  String get knowledgeFilterImages => 'Görseller';
+
+  @override
+  String get knowledgeFilterLinksNotes => 'Bağlantılar ve notlar';
+
+  @override
+  String get knowledgeSortNewest => 'Son değiştirilenler';
+
+  @override
+  String get knowledgeSortName => 'Ad A–Z';
+
+  @override
+  String get knowledgeSortLargest => 'Önce en büyük';
+
+  @override
+  String get knowledgeSortOldest => 'Önce en eski';
+
+  @override
+  String get knowledgeShowAll => 'Tümünü göster';
+
+  @override
+  String get knowledgeUpdatesAvailable => 'Güncellemeler mevcut';
+
+  @override
+  String get knowledgeNoPermission => 'Bu öğeyi açma izniniz yok';
+
+  @override
+  String get knowledgeCancelUpload => 'Yüklemeyi iptal et';
+
+  @override
+  String get knowledgeRemoveLocal => 'Yerel listeden kaldır';
+
+  @override
+  String get knowledgeTooLargeToPreview => 'Burada önizleme için çok büyük';
+
+  @override
+  String knowledgeSearchResultsCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count sonuç',
+      one: '1 sonuç',
+      zero: '0 sonuç',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get knowledgeNoNew => 'Yeni bir şey yok';
+
+  @override
+  String get knowledgeFilterEmpty => 'Bu filtrede öğe yok';
+
+  @override
+  String knowledgeOpenExternal(String host) {
+    return 'Dış bağlantıyı aç: $host';
+  }
+
+  @override
+  String get knowledgeView => 'Görüntüle';
+
+  @override
+  String get knowledgeRefresh => 'Yenile';
+
+  @override
+  String knowledgeCachedError(String reason, String time) {
+    return 'Yenilenemedi: $reason — $time tarihli kayıtlı kopya gösteriliyor';
+  }
+
+  @override
+  String get knowledgeJustNow => 'Az önce';
+
+  @override
+  String knowledgeMinutesAgo(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count dakika önce',
+      one: '1 dakika önce',
+      zero: '0 dakika önce',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String knowledgeHoursAgo(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count saat önce',
+      one: '1 saat önce',
+      zero: '0 saat önce',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String knowledgeDaysAgo(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count gün önce',
+      one: '1 gün önce',
+      zero: '0 gün önce',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get knowledgeSortBy => 'Sıralama ölçütü';
+
+  @override
+  String get knowledgeFileType => 'Dosya türü';
+
+  @override
+  String get knowledgeAddedOn => 'Eklenme tarihi';
+
+  @override
+  String get knowledgeUnavailableHere => 'Burada kullanılamıyor';
+
+  @override
+  String get knowledgePreviewUnavailable => 'Önizleme yüklenemedi';
+
+  @override
+  String get knowledgeProSection => 'Pro';
+
+  @override
+  String get knowledgeIdLabel => 'ID';
+
+  @override
+  String get knowledgeHashLabel => 'SHA-256';
+
+  @override
+  String get knowledgeDetailNotFound => 'Bu öğe artık yok';
+
+  @override
+  String get knowledgeLoadMore => 'Daha fazla yükle';
+
+  @override
+  String knowledgeShowingCount(int visible, int total) {
+    return '$total öğeden $visible tanesi gösteriliyor';
+  }
+
+  @override
+  String knowledgeStaleCache(String time) {
+    return '$time tarihli kayıtlı kopya güncel olmayabilir';
+  }
 }

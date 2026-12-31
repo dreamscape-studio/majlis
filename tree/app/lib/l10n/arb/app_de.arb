@@ -85,8 +85,7 @@
         "type": "String"
       }
     }
-  }
-,
+  },
   "activityOverviewTitle": "Übersicht",
   "activityTimelineTitle": "Zeitverlauf",
   "activityMentionsTitle": "Erwähnungen",
@@ -226,5 +225,113 @@
       }
     }
   },
-  "knowledgeFilterAll": "Alle"
+  "knowledgeFilterAll": "Alle",
+  "knowledgeFilterMine": "Meine Dateien",
+  "knowledgeFilterStatus": "Statusdateien",
+  "knowledgeFilterDeliveries": "Lieferungen",
+  "knowledgeFilterImages": "Bilder",
+  "knowledgeFilterLinksNotes": "Links & Notizen",
+  "knowledgeSortNewest": "Zuletzt geändert",
+  "knowledgeSortName": "Name A–Z",
+  "knowledgeSortLargest": "Größte zuerst",
+  "knowledgeSortOldest": "Älteste zuerst",
+  "knowledgeShowAll": "Alle anzeigen",
+  "knowledgeUpdatesAvailable": "Updates verfügbar",
+  "knowledgeNoPermission": "Keine Berechtigung, dieses Element zu öffnen",
+  "knowledgeCancelUpload": "Upload abbrechen",
+  "knowledgeRemoveLocal": "Aus lokaler Liste entfernen",
+  "knowledgeTooLargeToPreview": "Zu groß für Vorschau hier",
+  "knowledgeSearchResultsCount": "{count, plural, =0{0 Ergebnisse} =1{1 Ergebnis} one{1 Ergebnis} other{{count} Ergebnisse}}",
+  "@knowledgeSearchResultsCount": {
+    "description": "Knowledge strings slice 2: knowledgeSearchResultsCount",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "knowledgeNoNew": "Nichts Neues",
+  "knowledgeFilterEmpty": "Keine Elemente in diesem Filter",
+  "knowledgeOpenExternal": "Externen Link öffnen: {host}",
+  "@knowledgeOpenExternal": {
+    "description": "Knowledge strings slice 2: knowledgeOpenExternal",
+    "placeholders": {
+      "host": {
+        "type": "String"
+      }
+    }
+  },
+  "knowledgeView": "Ansehen",
+  "knowledgeRefresh": "Aktualisieren",
+  "knowledgeCachedError": "Aktualisierung fehlgeschlagen: {reason} — gespeicherte Kopie von {time} wird angezeigt",
+  "@knowledgeCachedError": {
+    "description": "Knowledge strings slice 3: knowledgeCachedError",
+    "placeholders": {
+      "reason": {
+        "type": "String"
+      },
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "knowledgeJustNow": "Gerade eben",
+  "knowledgeMinutesAgo": "{count, plural, =0{Vor 0 Minuten} =1{Vor 1 Minute} one{Vor 1 Minute} other{Vor {count} Minuten}}",
+  "@knowledgeMinutesAgo": {
+    "description": "Knowledge strings slice 3: knowledgeMinutesAgo",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "knowledgeHoursAgo": "{count, plural, =0{Vor 0 Stunden} =1{Vor 1 Stunde} one{Vor 1 Stunde} other{Vor {count} Stunden}}",
+  "@knowledgeHoursAgo": {
+    "description": "Knowledge strings slice 3: knowledgeHoursAgo",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "knowledgeDaysAgo": "{count, plural, =0{Vor 0 Tagen} =1{Vor 1 Tag} one{Vor 1 Tag} other{Vor {count} Tagen}}",
+  "@knowledgeDaysAgo": {
+    "description": "Knowledge strings slice 3: knowledgeDaysAgo",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "knowledgeSortBy": "Sortieren nach",
+  "knowledgeFileType": "Dateityp",
+  "knowledgeAddedOn": "Hinzugefügt am",
+  "knowledgeUnavailableHere": "Hier nicht verfügbar",
+  "knowledgePreviewUnavailable": "Vorschau konnte nicht geladen werden",
+  "knowledgeProSection": "Pro",
+  "knowledgeIdLabel": "ID",
+  "knowledgeHashLabel": "SHA-256",
+  "knowledgeDetailNotFound": "Dieses Element existiert nicht mehr",
+  "knowledgeLoadMore": "Mehr laden",
+  "knowledgeShowingCount": "{visible} von {total} werden angezeigt",
+  "@knowledgeShowingCount": {
+    "description": "Knowledge strings slice 3: knowledgeShowingCount",
+    "placeholders": {
+      "visible": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "knowledgeStaleCache": "Gespeicherte Kopie von {time} ist möglicherweise veraltet",
+  "@knowledgeStaleCache": {
+    "description": "Knowledge strings slice 3: knowledgeStaleCache",
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  }
 }
