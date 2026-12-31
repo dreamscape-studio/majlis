@@ -252,4 +252,67 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get activityExportsTitle => 'التصدير';
+
+  @override
+  String get activityOverviewSubtitle => 'ملخص نشاط الفريق';
+
+  @override
+  String get activityTimelineSubtitle => 'كل الأحداث بالترتيب';
+
+  @override
+  String get activityMentionsSubtitle => 'من ذكرك ومتى';
+
+  @override
+  String get activityTasksSubtitle => 'مهامك وحالتها';
+
+  @override
+  String get activityApprovalsSubtitle => 'طلبات تحتاج قرارك';
+
+  @override
+  String get activityFilesSubtitle => 'ملفات تغيرت مؤخرًا';
+
+  @override
+  String get activityAgentsSubtitle => 'حالة كل وكيل';
+
+  @override
+  String get activityRunsSubtitle => 'تشغيلات حديثة ونتائجها';
+
+  @override
+  String get activityMessagesSubtitle => 'رسائل الفريق الأخيرة';
+
+  @override
+  String get activityNotificationsSubtitle => 'تنبيهات تحتاج انتباهك';
+
+  @override
+  String get activitySearchSubtitle => 'ابحث في كل النشاط';
+
+  @override
+  String get activitySavedSubtitle => 'عناصر حفظتها للرجوع';
+
+  @override
+  String get activityHelpSubtitle => 'شرح كل شاشة بلغة بسيطة';
+
+  @override
+  String get activityAccessibilitySubtitle => 'تكبير وتباين وقارئ شاشة';
+
+  @override
+  String get activityDiagnosticsSubtitle => 'صحة النظام بالتفصيل';
+
+  @override
+  String get activityAuditLogSubtitle => 'من فعل ماذا ومتى';
+
+  @override
+  String get activityRelayActivitySubtitle => 'حالة الاتصال والترحيل';
+
+  @override
+  String get activityTokenUsageSubtitle => 'استهلاك كل وكيل';
+
+  @override
+  String get activityMergeQueueSubtitle => 'شرائح تنتظر الدمج';
+
+  @override
+  String get activityGatesSubtitle => 'نتائج بوابات الجودة';
+
+  @override
+  String get activityExportsSubtitle => 'تصدير النشاط والتقارير';
 }

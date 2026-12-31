@@ -568,6 +568,132 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Exports'**
   String get activityExportsTitle;
+
+  /// No description provided for @activityOverviewSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Summary of team activity'**
+  String get activityOverviewSubtitle;
+
+  /// No description provided for @activityTimelineSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'All events in order'**
+  String get activityTimelineSubtitle;
+
+  /// No description provided for @activityMentionsSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Who mentioned you and when'**
+  String get activityMentionsSubtitle;
+
+  /// No description provided for @activityTasksSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Your tasks and their status'**
+  String get activityTasksSubtitle;
+
+  /// No description provided for @activityApprovalsSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Requests needing your decision'**
+  String get activityApprovalsSubtitle;
+
+  /// No description provided for @activityFilesSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Recently changed files'**
+  String get activityFilesSubtitle;
+
+  /// No description provided for @activityAgentsSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Status of each agent'**
+  String get activityAgentsSubtitle;
+
+  /// No description provided for @activityRunsSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Recent runs and their results'**
+  String get activityRunsSubtitle;
+
+  /// No description provided for @activityMessagesSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Latest team messages'**
+  String get activityMessagesSubtitle;
+
+  /// No description provided for @activityNotificationsSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Alerts needing your attention'**
+  String get activityNotificationsSubtitle;
+
+  /// No description provided for @activitySearchSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Search all activity'**
+  String get activitySearchSubtitle;
+
+  /// No description provided for @activitySavedSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Items you saved to revisit'**
+  String get activitySavedSubtitle;
+
+  /// No description provided for @activityHelpSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Every screen explained in plain language'**
+  String get activityHelpSubtitle;
+
+  /// No description provided for @activityAccessibilitySubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Zoom, contrast and screen reader'**
+  String get activityAccessibilitySubtitle;
+
+  /// No description provided for @activityDiagnosticsSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Detailed system health'**
+  String get activityDiagnosticsSubtitle;
+
+  /// No description provided for @activityAuditLogSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Who did what and when'**
+  String get activityAuditLogSubtitle;
+
+  /// No description provided for @activityRelayActivitySubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Connection and relay status'**
+  String get activityRelayActivitySubtitle;
+
+  /// No description provided for @activityTokenUsageSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Usage by each agent'**
+  String get activityTokenUsageSubtitle;
+
+  /// No description provided for @activityMergeQueueSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Slices waiting to merge'**
+  String get activityMergeQueueSubtitle;
+
+  /// No description provided for @activityGatesSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Quality gate results'**
+  String get activityGatesSubtitle;
+
+  /// No description provided for @activityExportsSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Export activity and reports'**
+  String get activityExportsSubtitle;
 }
 
 class _AppLocalizationsDelegate

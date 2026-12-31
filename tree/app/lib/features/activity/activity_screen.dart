@@ -8,8 +8,8 @@ import 'activity_titles.dart';
 /// One widget renders all 21 Activity screens from the catalog spec
 /// (dedupe single-source: no per-screen widget copies). Screen chrome
 /// strings via AppLocalizations (activity* keys, Q05 slice) and
-/// catalog titles via activity_titles.dart (Q08); subtitles still
-/// Arabic from the catalog pending their own slice.
+/// catalog titles/subtitles via activity_titles.dart (Q08 +
+/// subtitles slice).
 class ActivityScreen extends StatelessWidget {
   const ActivityScreen({
     super.key,
@@ -43,7 +43,7 @@ class ActivityScreen extends StatelessWidget {
                 children: [
                   Icon(spec.icon, size: 48),
                   const SizedBox(height: 12),
-                  Text(spec.subtitle),
+                  Text(spec.localizedSubtitle(l10n)),
                   const SizedBox(height: 8),
                   Text(l10n.activityEmpty),
                 ],
@@ -92,7 +92,7 @@ class ActivityIndexScreen extends StatelessWidget {
           return ListTile(
             leading: Icon(s.icon),
             title: Text(s.localizedTitle(l10n)),
-            subtitle: Text(s.subtitle),
+            subtitle: Text(s.localizedSubtitle(l10n)),
             onTap: () => onOpen(s),
           );
         },

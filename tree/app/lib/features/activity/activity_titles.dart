@@ -1,12 +1,13 @@
 import '../../l10n/generated/app_localizations.dart';
 import 'activity_catalog.dart';
 
-/// Localized Activity catalog titles (Q08): one ARB key per catalog
-/// screen id (`activity<Screen>Title`), present in all 14 catalogs —
-/// no locale falls back for titles. Subtitles/help/semantics
-/// fragments are still Arabic in the catalog/accessibility files
-/// (next slice, not silently half-claimed here).
-extension ActivityScreenTitle on ActivityScreenSpec {
+/// Localized Activity catalog titles (Q08) and subtitles: one ARB
+/// key per catalog screen id (`activity<Screen>Title` /
+/// `activity<Screen>Subtitle`), present in all 14 catalogs — no
+/// locale falls back for titles or subtitles. Help bodies and
+/// tier/position semantics fragments are still Arabic in the
+/// accessibility file (next slice, not silently half-claimed here).
+extension ActivityScreenLocalization on ActivityScreenSpec {
   String localizedTitle(AppLocalizations l10n) => switch (id) {
     'overview' => l10n.activityOverviewTitle,
     'timeline' => l10n.activityTimelineTitle,
@@ -30,5 +31,30 @@ extension ActivityScreenTitle on ActivityScreenSpec {
     'gates' => l10n.activityGatesTitle,
     'exports' => l10n.activityExportsTitle,
     _ => throw StateError('No localized title for activity screen "$id"'),
+  };
+
+  String localizedSubtitle(AppLocalizations l10n) => switch (id) {
+    'overview' => l10n.activityOverviewSubtitle,
+    'timeline' => l10n.activityTimelineSubtitle,
+    'mentions' => l10n.activityMentionsSubtitle,
+    'tasks' => l10n.activityTasksSubtitle,
+    'approvals' => l10n.activityApprovalsSubtitle,
+    'files' => l10n.activityFilesSubtitle,
+    'agents' => l10n.activityAgentsSubtitle,
+    'runs' => l10n.activityRunsSubtitle,
+    'messages' => l10n.activityMessagesSubtitle,
+    'notifications' => l10n.activityNotificationsSubtitle,
+    'search' => l10n.activitySearchSubtitle,
+    'saved' => l10n.activitySavedSubtitle,
+    'help' => l10n.activityHelpSubtitle,
+    'accessibility' => l10n.activityAccessibilitySubtitle,
+    'diagnostics' => l10n.activityDiagnosticsSubtitle,
+    'audit_log' => l10n.activityAuditLogSubtitle,
+    'relay_activity' => l10n.activityRelayActivitySubtitle,
+    'token_usage' => l10n.activityTokenUsageSubtitle,
+    'merge_queue' => l10n.activityMergeQueueSubtitle,
+    'gates' => l10n.activityGatesSubtitle,
+    'exports' => l10n.activityExportsSubtitle,
+    _ => throw StateError('No localized subtitle for activity screen "$id"'),
   };
 }

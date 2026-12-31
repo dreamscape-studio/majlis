@@ -251,4 +251,67 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get activityExportsTitle => 'Экспорт';
+
+  @override
+  String get activityOverviewSubtitle => 'Сводка активности команды';
+
+  @override
+  String get activityTimelineSubtitle => 'Все события по порядку';
+
+  @override
+  String get activityMentionsSubtitle => 'Кто упомянул вас и когда';
+
+  @override
+  String get activityTasksSubtitle => 'Ваши задачи и их статус';
+
+  @override
+  String get activityApprovalsSubtitle => 'Запросы, требующие вашего решения';
+
+  @override
+  String get activityFilesSubtitle => 'Недавно изменённые файлы';
+
+  @override
+  String get activityAgentsSubtitle => 'Статус каждого агента';
+
+  @override
+  String get activityRunsSubtitle => 'Недавние запуски и их результаты';
+
+  @override
+  String get activityMessagesSubtitle => 'Последние сообщения команды';
+
+  @override
+  String get activityNotificationsSubtitle => 'Оповещения, требующие внимания';
+
+  @override
+  String get activitySearchSubtitle => 'Поиск по всей активности';
+
+  @override
+  String get activitySavedSubtitle => 'Сохранённые элементы для возврата';
+
+  @override
+  String get activityHelpSubtitle => 'Каждый экран простым языком';
+
+  @override
+  String get activityAccessibilitySubtitle => 'Масштаб, контраст и экранный диктор';
+
+  @override
+  String get activityDiagnosticsSubtitle => 'Подробное состояние системы';
+
+  @override
+  String get activityAuditLogSubtitle => 'Кто что сделал и когда';
+
+  @override
+  String get activityRelayActivitySubtitle => 'Статус соединения и ретрансляции';
+
+  @override
+  String get activityTokenUsageSubtitle => 'Использование по каждому агенту';
+
+  @override
+  String get activityMergeQueueSubtitle => 'Срезы, ожидающие слияния';
+
+  @override
+  String get activityGatesSubtitle => 'Результаты проверок качества';
+
+  @override
+  String get activityExportsSubtitle => 'Экспорт активности и отчётов';
 }

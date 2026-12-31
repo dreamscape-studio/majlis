@@ -250,4 +250,67 @@ class AppLocalizationsDe extends AppLocalizations {
 
   @override
   String get activityExportsTitle => 'Exporte';
+
+  @override
+  String get activityOverviewSubtitle => 'Zusammenfassung der Teamaktivität';
+
+  @override
+  String get activityTimelineSubtitle => 'Alle Ereignisse in Reihenfolge';
+
+  @override
+  String get activityMentionsSubtitle => 'Wer dich erwähnt hat und wann';
+
+  @override
+  String get activityTasksSubtitle => 'Deine Aufgaben und ihr Status';
+
+  @override
+  String get activityApprovalsSubtitle => 'Anfragen, die deine Entscheidung brauchen';
+
+  @override
+  String get activityFilesSubtitle => 'Kürzlich geänderte Dateien';
+
+  @override
+  String get activityAgentsSubtitle => 'Status jedes Agenten';
+
+  @override
+  String get activityRunsSubtitle => 'Letzte Läufe und ihre Ergebnisse';
+
+  @override
+  String get activityMessagesSubtitle => 'Neueste Teamnachrichten';
+
+  @override
+  String get activityNotificationsSubtitle => 'Hinweise, die deine Aufmerksamkeit brauchen';
+
+  @override
+  String get activitySearchSubtitle => 'Gesamte Aktivität durchsuchen';
+
+  @override
+  String get activitySavedSubtitle => 'Gespeicherte Elemente zum Wiederfinden';
+
+  @override
+  String get activityHelpSubtitle => 'Jeder Bildschirm einfach erklärt';
+
+  @override
+  String get activityAccessibilitySubtitle => 'Zoom, Kontrast und Screenreader';
+
+  @override
+  String get activityDiagnosticsSubtitle => 'Detaillierter Systemzustand';
+
+  @override
+  String get activityAuditLogSubtitle => 'Wer hat was wann getan';
+
+  @override
+  String get activityRelayActivitySubtitle => 'Verbindungs- und Relay-Status';
+
+  @override
+  String get activityTokenUsageSubtitle => 'Nutzung pro Agent';
+
+  @override
+  String get activityMergeQueueSubtitle => 'Slices, die auf das Mergen warten';
+
+  @override
+  String get activityGatesSubtitle => 'Ergebnisse der Quality Gates';
+
+  @override
+  String get activityExportsSubtitle => 'Aktivität und Berichte exportieren';
 }

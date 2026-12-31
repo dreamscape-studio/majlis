@@ -250,4 +250,67 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String get activityExportsTitle => 'Exportações';
+
+  @override
+  String get activityOverviewSubtitle => 'Resumo da atividade da equipa';
+
+  @override
+  String get activityTimelineSubtitle => 'Todos os eventos por ordem';
+
+  @override
+  String get activityMentionsSubtitle => 'Quem o mencionou e quando';
+
+  @override
+  String get activityTasksSubtitle => 'As suas tarefas e o respetivo estado';
+
+  @override
+  String get activityApprovalsSubtitle => 'Pedidos que precisam da sua decisão';
+
+  @override
+  String get activityFilesSubtitle => 'Ficheiros alterados recentemente';
+
+  @override
+  String get activityAgentsSubtitle => 'Estado de cada agente';
+
+  @override
+  String get activityRunsSubtitle => 'Execuções recentes e os respetivos resultados';
+
+  @override
+  String get activityMessagesSubtitle => 'Mensagens recentes da equipa';
+
+  @override
+  String get activityNotificationsSubtitle => 'Alertas que precisam da sua atenção';
+
+  @override
+  String get activitySearchSubtitle => 'Pesquisar em toda a atividade';
+
+  @override
+  String get activitySavedSubtitle => 'Itens guardados para rever';
+
+  @override
+  String get activityHelpSubtitle => 'Cada ecrã explicado em linguagem simples';
+
+  @override
+  String get activityAccessibilitySubtitle => 'Zoom, contraste e leitor de ecrã';
+
+  @override
+  String get activityDiagnosticsSubtitle => 'Saúde detalhada do sistema';
+
+  @override
+  String get activityAuditLogSubtitle => 'Quem fez o quê e quando';
+
+  @override
+  String get activityRelayActivitySubtitle => 'Estado da ligação e do relay';
+
+  @override
+  String get activityTokenUsageSubtitle => 'Utilização de cada agente';
+
+  @override
+  String get activityMergeQueueSubtitle => 'Fatias à espera de fusão';
+
+  @override
+  String get activityGatesSubtitle => 'Resultados das portas de qualidade';
+
+  @override
+  String get activityExportsSubtitle => 'Exportar atividade e relatórios';
 }

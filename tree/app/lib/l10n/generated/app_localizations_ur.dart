@@ -249,4 +249,67 @@ class AppLocalizationsUr extends AppLocalizations {
 
   @override
   String get activityExportsTitle => 'برآمدات';
+
+  @override
+  String get activityOverviewSubtitle => 'ٹیم کی سرگرمی کا خلاصہ';
+
+  @override
+  String get activityTimelineSubtitle => 'تمام واقعات ترتیب سے';
+
+  @override
+  String get activityMentionsSubtitle => 'کس نے کب آپ کا ذکر کیا';
+
+  @override
+  String get activityTasksSubtitle => 'آپ کے کام اور ان کی حالت';
+
+  @override
+  String get activityApprovalsSubtitle => 'درخواستیں جنہیں آپ کے فیصلے کی ضرورت ہے';
+
+  @override
+  String get activityFilesSubtitle => 'حال ہی میں تبدیل شدہ فائلیں';
+
+  @override
+  String get activityAgentsSubtitle => 'ہر ایجنٹ کی حالت';
+
+  @override
+  String get activityRunsSubtitle => 'حالیہ رنز اور ان کے نتائج';
+
+  @override
+  String get activityMessagesSubtitle => 'ٹیم کے تازہ ترین پیغامات';
+
+  @override
+  String get activityNotificationsSubtitle => 'انتباہات جنہیں آپ کی توجہ چاہیے';
+
+  @override
+  String get activitySearchSubtitle => 'تمام سرگرمی میں تلاش کریں';
+
+  @override
+  String get activitySavedSubtitle => 'واپسی کے لیے محفوظ کردہ اشیاء';
+
+  @override
+  String get activityHelpSubtitle => 'ہر اسکرین آسان زبان میں سمجھائی گئی';
+
+  @override
+  String get activityAccessibilitySubtitle => 'زوم، تضاد اور اسکرین ریڈر';
+
+  @override
+  String get activityDiagnosticsSubtitle => 'نظام کی تفصیلی صحت';
+
+  @override
+  String get activityAuditLogSubtitle => 'کس نے کیا اور کب کیا';
+
+  @override
+  String get activityRelayActivitySubtitle => 'کنکشن اور ریلے کی حالت';
+
+  @override
+  String get activityTokenUsageSubtitle => 'ہر ایجنٹ کا استعمال';
+
+  @override
+  String get activityMergeQueueSubtitle => 'ضم کے منتظر حصے';
+
+  @override
+  String get activityGatesSubtitle => 'معیار کے گیٹس کے نتائج';
+
+  @override
+  String get activityExportsSubtitle => 'سرگرمی اور رپورٹس برآمد کریں';
 }

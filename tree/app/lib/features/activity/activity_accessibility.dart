@@ -6,8 +6,8 @@ import 'activity_titles.dart';
 
 /// FD3 CA2DX4 layer: catalog-driven accessibility semantics.
 /// Every Activity screen announces its localized title (Q08) +
-/// tier + position; subtitle/tier fragments are still Arabic
-/// pending their slice. HELP and ACCESSIBILITY stay ungated and
+/// localized subtitle + tier + position; tier/position fragments
+/// are still Arabic pending their slice. HELP and ACCESSIBILITY stay ungated and
 /// reachable with large text and screen readers in Simple mode.
 class ActivitySemantics extends StatelessWidget {
   const ActivitySemantics({
@@ -22,7 +22,7 @@ class ActivitySemantics extends StatelessWidget {
   String label(AppLocalizations l10n) {
     final index = ActivityCatalog.screens.indexOf(spec) + 1;
     final tier = spec.isPro ? 'محترفين' : 'بسيط';
-    return '${spec.localizedTitle(l10n)}. ${spec.subtitle}. '
+    return '${spec.localizedTitle(l10n)}. ${spec.localizedSubtitle(l10n)}. '
         'شاشة $index من 21. وضع $tier.';
   }
 

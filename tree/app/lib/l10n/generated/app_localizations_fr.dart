@@ -250,4 +250,67 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get activityExportsTitle => 'Exportations';
+
+  @override
+  String get activityOverviewSubtitle => 'Résumé de l\'activité de l\'équipe';
+
+  @override
+  String get activityTimelineSubtitle => 'Tous les événements dans l\'ordre';
+
+  @override
+  String get activityMentionsSubtitle => 'Qui vous a mentionné et quand';
+
+  @override
+  String get activityTasksSubtitle => 'Vos tâches et leur état';
+
+  @override
+  String get activityApprovalsSubtitle => 'Demandes en attente de votre décision';
+
+  @override
+  String get activityFilesSubtitle => 'Fichiers modifiés récemment';
+
+  @override
+  String get activityAgentsSubtitle => 'État de chaque agent';
+
+  @override
+  String get activityRunsSubtitle => 'Exécutions récentes et leurs résultats';
+
+  @override
+  String get activityMessagesSubtitle => 'Derniers messages de l\'équipe';
+
+  @override
+  String get activityNotificationsSubtitle => 'Alertes nécessitant votre attention';
+
+  @override
+  String get activitySearchSubtitle => 'Rechercher dans toute l\'activité';
+
+  @override
+  String get activitySavedSubtitle => 'Éléments enregistrés pour y revenir';
+
+  @override
+  String get activityHelpSubtitle => 'Chaque écran expliqué simplement';
+
+  @override
+  String get activityAccessibilitySubtitle => 'Zoom, contraste et lecteur d\'écran';
+
+  @override
+  String get activityDiagnosticsSubtitle => 'État détaillé du système';
+
+  @override
+  String get activityAuditLogSubtitle => 'Qui a fait quoi et quand';
+
+  @override
+  String get activityRelayActivitySubtitle => 'État de la connexion et du relais';
+
+  @override
+  String get activityTokenUsageSubtitle => 'Utilisation par agent';
+
+  @override
+  String get activityMergeQueueSubtitle => 'Tranches en attente de fusion';
+
+  @override
+  String get activityGatesSubtitle => 'Résultats des contrôles qualité';
+
+  @override
+  String get activityExportsSubtitle => 'Exporter l\'activité et les rapports';
 }

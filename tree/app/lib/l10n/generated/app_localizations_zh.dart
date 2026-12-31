@@ -248,4 +248,67 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get activityExportsTitle => '导出';
+
+  @override
+  String get activityOverviewSubtitle => '团队活动摘要';
+
+  @override
+  String get activityTimelineSubtitle => '所有事件按顺序排列';
+
+  @override
+  String get activityMentionsSubtitle => '谁在何时提到了你';
+
+  @override
+  String get activityTasksSubtitle => '你的任务及其状态';
+
+  @override
+  String get activityApprovalsSubtitle => '需要你决定的请求';
+
+  @override
+  String get activityFilesSubtitle => '最近更改的文件';
+
+  @override
+  String get activityAgentsSubtitle => '每个代理的状态';
+
+  @override
+  String get activityRunsSubtitle => '最近的运行及其结果';
+
+  @override
+  String get activityMessagesSubtitle => '团队最新消息';
+
+  @override
+  String get activityNotificationsSubtitle => '需要你注意的提醒';
+
+  @override
+  String get activitySearchSubtitle => '搜索全部活动';
+
+  @override
+  String get activitySavedSubtitle => '你保存以便回看的项目';
+
+  @override
+  String get activityHelpSubtitle => '用通俗语言讲解每个屏幕';
+
+  @override
+  String get activityAccessibilitySubtitle => '缩放、对比度和屏幕阅读器';
+
+  @override
+  String get activityDiagnosticsSubtitle => '系统健康详情';
+
+  @override
+  String get activityAuditLogSubtitle => '谁在何时做了什么';
+
+  @override
+  String get activityRelayActivitySubtitle => '连接与中继状态';
+
+  @override
+  String get activityTokenUsageSubtitle => '每个代理的用量';
+
+  @override
+  String get activityMergeQueueSubtitle => '等待合并的切片';
+
+  @override
+  String get activityGatesSubtitle => '质量门结果';
+
+  @override
+  String get activityExportsSubtitle => '导出活动与报告';
 }

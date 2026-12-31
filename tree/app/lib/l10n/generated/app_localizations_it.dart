@@ -250,4 +250,67 @@ class AppLocalizationsIt extends AppLocalizations {
 
   @override
   String get activityExportsTitle => 'Esportazioni';
+
+  @override
+  String get activityOverviewSubtitle => 'Riepilogo dell\'attività del team';
+
+  @override
+  String get activityTimelineSubtitle => 'Tutti gli eventi in ordine';
+
+  @override
+  String get activityMentionsSubtitle => 'Chi ti ha menzionato e quando';
+
+  @override
+  String get activityTasksSubtitle => 'Le tue attività e il loro stato';
+
+  @override
+  String get activityApprovalsSubtitle => 'Richieste che richiedono la tua decisione';
+
+  @override
+  String get activityFilesSubtitle => 'File modificati di recente';
+
+  @override
+  String get activityAgentsSubtitle => 'Stato di ogni agente';
+
+  @override
+  String get activityRunsSubtitle => 'Esecuzioni recenti e i loro risultati';
+
+  @override
+  String get activityMessagesSubtitle => 'Ultimi messaggi del team';
+
+  @override
+  String get activityNotificationsSubtitle => 'Avvisi che richiedono la tua attenzione';
+
+  @override
+  String get activitySearchSubtitle => 'Cerca in tutta l\'attività';
+
+  @override
+  String get activitySavedSubtitle => 'Elementi salvati da rivedere';
+
+  @override
+  String get activityHelpSubtitle => 'Ogni schermata spiegata in linguaggio semplice';
+
+  @override
+  String get activityAccessibilitySubtitle => 'Zoom, contrasto e lettore di schermo';
+
+  @override
+  String get activityDiagnosticsSubtitle => 'Salute dettagliata del sistema';
+
+  @override
+  String get activityAuditLogSubtitle => 'Chi ha fatto cosa e quando';
+
+  @override
+  String get activityRelayActivitySubtitle => 'Stato della connessione e del relay';
+
+  @override
+  String get activityTokenUsageSubtitle => 'Utilizzo di ogni agente';
+
+  @override
+  String get activityMergeQueueSubtitle => 'Slice in attesa di merge';
+
+  @override
+  String get activityGatesSubtitle => 'Risultati dei gate di qualità';
+
+  @override
+  String get activityExportsSubtitle => 'Esporta attività e report';
 }

@@ -249,4 +249,67 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get activityExportsTitle => 'Exports';
+
+  @override
+  String get activityOverviewSubtitle => 'Summary of team activity';
+
+  @override
+  String get activityTimelineSubtitle => 'All events in order';
+
+  @override
+  String get activityMentionsSubtitle => 'Who mentioned you and when';
+
+  @override
+  String get activityTasksSubtitle => 'Your tasks and their status';
+
+  @override
+  String get activityApprovalsSubtitle => 'Requests needing your decision';
+
+  @override
+  String get activityFilesSubtitle => 'Recently changed files';
+
+  @override
+  String get activityAgentsSubtitle => 'Status of each agent';
+
+  @override
+  String get activityRunsSubtitle => 'Recent runs and their results';
+
+  @override
+  String get activityMessagesSubtitle => 'Latest team messages';
+
+  @override
+  String get activityNotificationsSubtitle => 'Alerts needing your attention';
+
+  @override
+  String get activitySearchSubtitle => 'Search all activity';
+
+  @override
+  String get activitySavedSubtitle => 'Items you saved to revisit';
+
+  @override
+  String get activityHelpSubtitle => 'Every screen explained in plain language';
+
+  @override
+  String get activityAccessibilitySubtitle => 'Zoom, contrast and screen reader';
+
+  @override
+  String get activityDiagnosticsSubtitle => 'Detailed system health';
+
+  @override
+  String get activityAuditLogSubtitle => 'Who did what and when';
+
+  @override
+  String get activityRelayActivitySubtitle => 'Connection and relay status';
+
+  @override
+  String get activityTokenUsageSubtitle => 'Usage by each agent';
+
+  @override
+  String get activityMergeQueueSubtitle => 'Slices waiting to merge';
+
+  @override
+  String get activityGatesSubtitle => 'Quality gate results';
+
+  @override
+  String get activityExportsSubtitle => 'Export activity and reports';
 }

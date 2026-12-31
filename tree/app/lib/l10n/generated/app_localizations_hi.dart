@@ -249,4 +249,67 @@ class AppLocalizationsHi extends AppLocalizations {
 
   @override
   String get activityExportsTitle => 'निर्यात';
+
+  @override
+  String get activityOverviewSubtitle => 'टीम गतिविधि का सारांश';
+
+  @override
+  String get activityTimelineSubtitle => 'सभी घटनाएँ क्रम में';
+
+  @override
+  String get activityMentionsSubtitle => 'किसने आपको कब उल्लेख किया';
+
+  @override
+  String get activityTasksSubtitle => 'आपके कार्य और उनकी स्थिति';
+
+  @override
+  String get activityApprovalsSubtitle => 'आपके निर्णय की प्रतीक्षा करते अनुरोध';
+
+  @override
+  String get activityFilesSubtitle => 'हाल में बदली फ़ाइलें';
+
+  @override
+  String get activityAgentsSubtitle => 'प्रत्येक एजेंट की स्थिति';
+
+  @override
+  String get activityRunsSubtitle => 'हाल के रन और उनके परिणाम';
+
+  @override
+  String get activityMessagesSubtitle => 'टीम के नवीनतम संदेश';
+
+  @override
+  String get activityNotificationsSubtitle => 'आपका ध्यान चाहने वाले अलर्ट';
+
+  @override
+  String get activitySearchSubtitle => 'सभी गतिविधि में खोजें';
+
+  @override
+  String get activitySavedSubtitle => 'वापस देखने के लिए सहेजी गई वस्तुएँ';
+
+  @override
+  String get activityHelpSubtitle => 'हर स्क्रीन सरल भाषा में समझाई गई';
+
+  @override
+  String get activityAccessibilitySubtitle => 'ज़ूम, कंट्रास्ट और स्क्रीन रीडर';
+
+  @override
+  String get activityDiagnosticsSubtitle => 'सिस्टम की विस्तृत स्थिति';
+
+  @override
+  String get activityAuditLogSubtitle => 'किसने क्या और कब किया';
+
+  @override
+  String get activityRelayActivitySubtitle => 'कनेक्शन और रिले की स्थिति';
+
+  @override
+  String get activityTokenUsageSubtitle => 'प्रत्येक एजेंट का उपयोग';
+
+  @override
+  String get activityMergeQueueSubtitle => 'मर्ज की प्रतीक्षा करते स्लाइस';
+
+  @override
+  String get activityGatesSubtitle => 'गुणवत्ता गेट के परिणाम';
+
+  @override
+  String get activityExportsSubtitle => 'गतिविधि और रिपोर्ट निर्यात करें';
 }

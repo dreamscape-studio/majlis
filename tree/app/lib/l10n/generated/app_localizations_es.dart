@@ -250,4 +250,67 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get activityExportsTitle => 'Exportaciones';
+
+  @override
+  String get activityOverviewSubtitle => 'Resumen de la actividad del equipo';
+
+  @override
+  String get activityTimelineSubtitle => 'Todos los eventos en orden';
+
+  @override
+  String get activityMentionsSubtitle => 'Quién te mencionó y cuándo';
+
+  @override
+  String get activityTasksSubtitle => 'Tus tareas y su estado';
+
+  @override
+  String get activityApprovalsSubtitle => 'Solicitudes que necesitan tu decisión';
+
+  @override
+  String get activityFilesSubtitle => 'Archivos modificados recientemente';
+
+  @override
+  String get activityAgentsSubtitle => 'Estado de cada agente';
+
+  @override
+  String get activityRunsSubtitle => 'Ejecuciones recientes y sus resultados';
+
+  @override
+  String get activityMessagesSubtitle => 'Últimos mensajes del equipo';
+
+  @override
+  String get activityNotificationsSubtitle => 'Alertas que necesitan tu atención';
+
+  @override
+  String get activitySearchSubtitle => 'Busca en toda la actividad';
+
+  @override
+  String get activitySavedSubtitle => 'Elementos guardados para volver';
+
+  @override
+  String get activityHelpSubtitle => 'Cada pantalla explicada en lenguaje sencillo';
+
+  @override
+  String get activityAccessibilitySubtitle => 'Zoom, contraste y lector de pantalla';
+
+  @override
+  String get activityDiagnosticsSubtitle => 'Salud detallada del sistema';
+
+  @override
+  String get activityAuditLogSubtitle => 'Quién hizo qué y cuándo';
+
+  @override
+  String get activityRelayActivitySubtitle => 'Estado de la conexión y el relé';
+
+  @override
+  String get activityTokenUsageSubtitle => 'Uso de cada agente';
+
+  @override
+  String get activityMergeQueueSubtitle => 'Partes en espera de fusión';
+
+  @override
+  String get activityGatesSubtitle => 'Resultados de las puertas de calidad';
+
+  @override
+  String get activityExportsSubtitle => 'Exporta la actividad y los informes';
 }
