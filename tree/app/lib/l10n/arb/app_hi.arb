@@ -373,5 +373,9 @@
   "routerProTools": "प्रो टूल",
   "routerProToolsBody": "गहराई वाली स्क्रीन अपने हिस्सों के साथ आएँगी",
   "routerNotFound": "यह पेज मौजूद नहीं है",
-  "routerBackToTeam": "टीम पर वापस जाएँ"
+  "routerBackToTeam": "टीम पर वापस जाएँ",
+  "homeLeaderInitial": "न",
+  "homeStateWorking": "कार्यरत",
+  "homeStateThinking": "सोच रहा",
+  "homeStateWaiting": "प्रतीक्षारत"
 }

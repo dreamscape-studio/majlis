@@ -679,4 +679,16 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get routerBackToTeam => 'بازگشت به تیم';
+
+  @override
+  String get homeLeaderInitial => 'ر';
+
+  @override
+  String get homeStateWorking => 'در حال اجرا';
+
+  @override
+  String get homeStateThinking => 'در حال فکر';
+
+  @override
+  String get homeStateWaiting => 'منتظر';
 }

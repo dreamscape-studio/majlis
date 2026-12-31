@@ -691,4 +691,16 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get routerBackToTeam => 'Назад к команде';
+
+  @override
+  String get homeLeaderInitial => 'Л';
+
+  @override
+  String get homeStateWorking => 'Выполняет';
+
+  @override
+  String get homeStateThinking => 'Думает';
+
+  @override
+  String get homeStateWaiting => 'Ожидает';
 }

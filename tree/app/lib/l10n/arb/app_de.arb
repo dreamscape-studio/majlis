@@ -373,5 +373,9 @@
   "routerProTools": "Pro-Werkzeuge",
   "routerProToolsBody": "Die Tiefen-Bildschirme kommen mit ihren Scheiben",
   "routerNotFound": "Diese Seite existiert nicht",
-  "routerBackToTeam": "Zurück zum Team"
+  "routerBackToTeam": "Zurück zum Team",
+  "homeLeaderInitial": "L",
+  "homeStateWorking": "Führt aus",
+  "homeStateThinking": "Denkt nach",
+  "homeStateWaiting": "Wartend"
 }

@@ -373,5 +373,9 @@
   "routerProTools": "プロツール",
   "routerProToolsBody": "深さの画面はそのスライスと一緒に届きます",
   "routerNotFound": "このページは存在しません",
-  "routerBackToTeam": "チームに戻る"
+  "routerBackToTeam": "チームに戻る",
+  "homeLeaderInitial": "リ",
+  "homeStateWorking": "実行中",
+  "homeStateThinking": "思考中",
+  "homeStateWaiting": "待機中"
 }

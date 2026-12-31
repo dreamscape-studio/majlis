@@ -373,5 +373,9 @@
   "routerProTools": "Pro araçları",
   "routerProToolsBody": "Derinlik ekranları dilimleriyle birlikte geliyor",
   "routerNotFound": "Bu sayfa yok",
-  "routerBackToTeam": "Ekibe geri dön"
+  "routerBackToTeam": "Ekibe geri dön",
+  "homeLeaderInitial": "L",
+  "homeStateWorking": "Yürütüyor",
+  "homeStateThinking": "Düşünüyor",
+  "homeStateWaiting": "Bekliyor"
 }

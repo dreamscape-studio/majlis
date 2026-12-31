@@ -679,4 +679,16 @@ class AppLocalizationsHi extends AppLocalizations {
 
   @override
   String get routerBackToTeam => 'टीम पर वापस जाएँ';
+
+  @override
+  String get homeLeaderInitial => 'न';
+
+  @override
+  String get homeStateWorking => 'कार्यरत';
+
+  @override
+  String get homeStateThinking => 'सोच रहा';
+
+  @override
+  String get homeStateWaiting => 'प्रतीक्षारत';
 }

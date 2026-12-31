@@ -373,5 +373,9 @@
   "routerProTools": "ابزارهای حرفه‌ای",
   "routerProToolsBody": "صفحه‌های عمق با بخش‌هایشان می‌رسند",
   "routerNotFound": "این صفحه وجود ندارد",
-  "routerBackToTeam": "بازگشت به تیم"
+  "routerBackToTeam": "بازگشت به تیم",
+  "homeLeaderInitial": "ر",
+  "homeStateWorking": "در حال اجرا",
+  "homeStateThinking": "در حال فکر",
+  "homeStateWaiting": "منتظر"
 }

@@ -679,4 +679,16 @@ class AppLocalizationsUr extends AppLocalizations {
 
   @override
   String get routerBackToTeam => 'ٹیم کی طرف واپس';
+
+  @override
+  String get homeLeaderInitial => 'ل';
+
+  @override
+  String get homeStateWorking => 'عمل جاری';
+
+  @override
+  String get homeStateThinking => 'سوچ میں';
+
+  @override
+  String get homeStateWaiting => 'منتظر';
 }

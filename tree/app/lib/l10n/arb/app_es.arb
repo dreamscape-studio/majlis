@@ -373,5 +373,9 @@
   "routerProTools": "Herramientas Pro",
   "routerProToolsBody": "Las pantallas de profundidad llegan con sus partes",
   "routerNotFound": "Esta página no existe",
-  "routerBackToTeam": "Volver al equipo"
+  "routerBackToTeam": "Volver al equipo",
+  "homeLeaderInitial": "L",
+  "homeStateWorking": "Ejecutando",
+  "homeStateThinking": "Pensando",
+  "homeStateWaiting": "Esperando"
 }

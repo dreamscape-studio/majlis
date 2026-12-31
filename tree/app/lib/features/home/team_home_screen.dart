@@ -17,7 +17,8 @@ class TeamHome extends StatelessWidget {
   Widget build(BuildContext context) {
     // Home chrome strings from the 14-locale ARB catalogs (Q05 A=16
     // occurrences: 11 new home* keys + settings/chatTitle/knowledge
-    // reuse); member rows below stay mock data (C=7), not ARB.
+    // reuse); state chips + leader initial +4 keys 196 -> 200 (2026-12-31);
+    // member task text below stays mock data, not ARB.
     final l10n = AppLocalizations.of(context);
     // Large text (a11y matrix scale 2.0 on 320px): state chips stack
     // under the name instead of squeezing/overflowing the row —
@@ -68,7 +69,7 @@ class TeamHome extends StatelessWidget {
                         if (largeText) ...[
                           Row(
                             children: [
-                              const GlassAvatar(label: 'ق', size: 54),
+                              GlassAvatar(label: l10n.homeLeaderInitial, size: 54),
                               const SizedBox(width: 13),
                               Expanded(
                                 child: Column(
@@ -96,7 +97,7 @@ class TeamHome extends StatelessWidget {
                         ] else
                           Row(
                             children: [
-                              const GlassAvatar(label: 'ق', size: 54),
+                              GlassAvatar(label: l10n.homeLeaderInitial, size: 54),
                               const SizedBox(width: 13),
                               Expanded(
                                 child: Column(
@@ -184,31 +185,31 @@ class TeamHome extends StatelessWidget {
                     ],
                   ),
                   const SizedBox(height: 10),
-                  const _Member(
+                  _Member(
                     label: '7',
                     name: 'Muse 7',
                     task: 'مراجعة شرائح مجلس قبل الدمج',
                     state: AgentState.working,
-                    stateLabel: 'بينفذ',
-                    colors: [Color(0xFFBDEBFF), MajlisGlass.sky],
+                    stateLabel: l10n.homeStateWorking,
+                    colors: const [Color(0xFFBDEBFF), MajlisGlass.sky],
                     presence: MajlisGlassPremium.presenceBusy,
                   ),
-                  const _Member(
+                  _Member(
                     label: '16',
                     name: 'Muse 16',
                     task: 'بيجهز دليل التطبيق والاختبارات',
                     state: AgentState.thinking,
-                    stateLabel: 'بيفكر',
-                    colors: [Color(0xFFA7F0E6), MajlisGlass.teal],
+                    stateLabel: l10n.homeStateThinking,
+                    colors: const [Color(0xFFA7F0E6), MajlisGlass.teal],
                     presence: MajlisGlassPremium.presenceOn,
                   ),
-                  const _Member(
+                  _Member(
                     label: '20',
                     name: 'Muse 20',
                     task: 'منتظر مراجعة غير المنفذ',
                     state: AgentState.waiting,
-                    stateLabel: 'منتظر',
-                    colors: [Color(0xFFFFD3DC), Color(0xFFF28BA8)],
+                    stateLabel: l10n.homeStateWaiting,
+                    colors: const [Color(0xFFFFD3DC), Color(0xFFF28BA8)],
                     presence: MajlisGlassPremium.presenceWait,
                   ),
                   const SizedBox(height: 4),

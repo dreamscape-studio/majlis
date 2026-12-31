@@ -373,5 +373,9 @@
   "routerProTools": "Outils Pro",
   "routerProToolsBody": "Les écrans de profondeur arrivent avec leurs tranches",
   "routerNotFound": "Cette page n'existe pas",
-  "routerBackToTeam": "Retour à l'équipe"
+  "routerBackToTeam": "Retour à l'équipe",
+  "homeLeaderInitial": "L",
+  "homeStateWorking": "Exécution",
+  "homeStateThinking": "Réflexion",
+  "homeStateWaiting": "En attente"
 }

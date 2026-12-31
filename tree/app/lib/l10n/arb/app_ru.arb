@@ -373,5 +373,9 @@
   "routerProTools": "Инструменты Про",
   "routerProToolsBody": "Экраны глубины придут со своими частями",
   "routerNotFound": "Эта страница не существует",
-  "routerBackToTeam": "Назад к команде"
+  "routerBackToTeam": "Назад к команде",
+  "homeLeaderInitial": "Л",
+  "homeStateWorking": "Выполняет",
+  "homeStateThinking": "Думает",
+  "homeStateWaiting": "Ожидает"
 }

@@ -1294,6 +1294,30 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Back to the team'**
   String get routerBackToTeam;
+
+  /// No description provided for @homeLeaderInitial.
+  ///
+  /// In en, this message translates to:
+  /// **'L'**
+  String get homeLeaderInitial;
+
+  /// No description provided for @homeStateWorking.
+  ///
+  /// In en, this message translates to:
+  /// **'Executing'**
+  String get homeStateWorking;
+
+  /// No description provided for @homeStateThinking.
+  ///
+  /// In en, this message translates to:
+  /// **'Thinking'**
+  String get homeStateThinking;
+
+  /// No description provided for @homeStateWaiting.
+  ///
+  /// In en, this message translates to:
+  /// **'Waiting'**
+  String get homeStateWaiting;
 }
 
 class _AppLocalizationsDelegate

@@ -685,4 +685,16 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get routerBackToTeam => 'Retour à l\'équipe';
+
+  @override
+  String get homeLeaderInitial => 'L';
+
+  @override
+  String get homeStateWorking => 'Exécution';
+
+  @override
+  String get homeStateThinking => 'Réflexion';
+
+  @override
+  String get homeStateWaiting => 'En attente';
 }

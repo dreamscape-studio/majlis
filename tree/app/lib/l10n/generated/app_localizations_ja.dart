@@ -679,4 +679,16 @@ class AppLocalizationsJa extends AppLocalizations {
 
   @override
   String get routerBackToTeam => 'チームに戻る';
+
+  @override
+  String get homeLeaderInitial => 'リ';
+
+  @override
+  String get homeStateWorking => '実行中';
+
+  @override
+  String get homeStateThinking => '思考中';
+
+  @override
+  String get homeStateWaiting => '待機中';
 }

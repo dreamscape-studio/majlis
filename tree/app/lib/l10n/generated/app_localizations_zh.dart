@@ -678,4 +678,16 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get routerBackToTeam => '返回团队';
+
+  @override
+  String get homeLeaderInitial => '负';
+
+  @override
+  String get homeStateWorking => '执行中';
+
+  @override
+  String get homeStateThinking => '思考中';
+
+  @override
+  String get homeStateWaiting => '等候中';
 }

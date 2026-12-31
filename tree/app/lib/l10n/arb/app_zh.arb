@@ -373,5 +373,9 @@
   "routerProTools": "专业工具",
   "routerProToolsBody": "深度屏幕将随其切片一同到来",
   "routerNotFound": "此页面不存在",
-  "routerBackToTeam": "返回团队"
+  "routerBackToTeam": "返回团队",
+  "homeLeaderInitial": "负",
+  "homeStateWorking": "执行中",
+  "homeStateThinking": "思考中",
+  "homeStateWaiting": "等候中"
 }

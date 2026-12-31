@@ -697,4 +697,16 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get routerBackToTeam => 'رجوع للفريق';
+
+  @override
+  String get homeLeaderInitial => 'ق';
+
+  @override
+  String get homeStateWorking => 'بينفذ';
+
+  @override
+  String get homeStateThinking => 'بيفكر';
+
+  @override
+  String get homeStateWaiting => 'منتظر';
 }

@@ -373,5 +373,9 @@
   "routerProTools": "أدوات المحترفين",
   "routerProToolsBody": "شاشات العمق تصل مع شرائحها",
   "routerNotFound": "الصفحة دي مش موجودة",
-  "routerBackToTeam": "رجوع للفريق"
+  "routerBackToTeam": "رجوع للفريق",
+  "homeLeaderInitial": "ق",
+  "homeStateWorking": "بينفذ",
+  "homeStateThinking": "بيفكر",
+  "homeStateWaiting": "منتظر"
 }
