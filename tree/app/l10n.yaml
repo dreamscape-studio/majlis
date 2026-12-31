@@ -1,5 +1,5 @@
 # Majlis gen-l10n: 14 launch catalogs (ar en fr es de pt it ru tr fa
-# ur hi zh ja), 208 keys each, parity gated by tools/l10n/check_coverage.py.
+# ur hi zh ja), 210 keys each, parity gated by tools/l10n/check_coverage.py.
 arb-dir: lib/l10n/arb
 template-arb-file: app_en.arb
 output-dir: lib/l10n/generated

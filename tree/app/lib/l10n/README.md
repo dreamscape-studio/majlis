@@ -3,7 +3,7 @@
 Owner: DreamScape Muse 4 (G1/4). Reviewer: DreamScape Muse 9, then alternate DreamScape Muse 3 (accepted R1-R3 fixes); slice 2 reviewer DreamScape Muse 9 (Leader seq 8201); slice 3 reviewer DreamScape Muse 9 (Leader seq 8309); slice 4 reviewer DreamScape Muse 9 (Leader seq 8556, task card seq 8555); slice 5 reviewer DreamScape Muse 9 (Leader seq 8668, task card seq 8666); slice 6 reviewer DreamScape Muse 9 (Leader seq 8748, task card seq 8746).
 Paths owned: `app/lib/l10n/` and `tools/l10n/` (plus `app/test/l10n_catalog_test.dart`).
 
-> Current status 2026-12-31: all 14 catalogs complete (208/208 keys
+> Current status 2026-12-31: all 14 catalogs complete (210/210 keys
 > each, no scaffolds) and WIRED into the app: flutter_localizations
 > + gen-l10n (`app/l10n.yaml` -> `lib/l10n/generated/`), MaterialApp
 > delegates/supportedLocales, device-locale resolution with English
@@ -28,7 +28,12 @@ Paths owned: `app/lib/l10n/` and `tools/l10n/` (plus `app/test/l10n_catalog_test
 > raw-bytes label in detail screen: 3 new knowledgeSize* keys
 > 205 -> 208, formatSize/rawBytes on KnowledgeStrings 60 -> 62
 > members, ar/en fallback exact-preserved, fr o/Ko/Mo, ru Б/КБ/МБ,
-> ar/fa/ur unit words; formatBytes removed). Census re-run
+> ar/fa/ur unit words; formatBytes removed). Home remaining literals extracted
+> 2026-12-31 (last 7 occurrences in team_home_screen.dart: 3 member
+> names, 3 avatar labels, '72%' progress semantics -> 2 pattern keys
+> homeMemberName/homeProgressPercent 208 -> 210; avatar labels are
+> the numeric member id; percent form per locale as in
+> homeProgressGates: tr prefix, de/fr space, fa ٪). Census re-run
 > 2026-12-31: A-ui=0,
 > B-catalog=126 (knowledge_strings.dart ar/en fallback classes only;
 > extraction to ARB is complete — 60/60 interface members catalog-

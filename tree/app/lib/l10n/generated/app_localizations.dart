@@ -1366,6 +1366,18 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'{value} MB'**
   String knowledgeSizeMegabytes(String value);
+
+  /// Home remaining strings: homeMemberName
+  ///
+  /// In en, this message translates to:
+  /// **'Muse {number}'**
+  String homeMemberName(int number);
+
+  /// Home remaining strings: homeProgressPercent
+  ///
+  /// In en, this message translates to:
+  /// **'{percent}%'**
+  String homeProgressPercent(int percent);
 }
 
 class _AppLocalizationsDelegate

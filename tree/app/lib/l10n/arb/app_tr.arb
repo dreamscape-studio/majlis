@@ -409,5 +409,23 @@
         "type": "String"
       }
     }
+  },
+  "homeMemberName": "Muse {number}",
+  "@homeMemberName": {
+    "description": "Home remaining strings: homeMemberName",
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "homeProgressPercent": "%{percent}",
+  "@homeProgressPercent": {
+    "description": "Home remaining strings: homeProgressPercent",
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
   }
 }

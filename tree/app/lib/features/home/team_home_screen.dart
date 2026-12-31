@@ -18,7 +18,10 @@ class TeamHome extends StatelessWidget {
     // Home chrome strings from the 14-locale ARB catalogs (Q05 A=16
     // occurrences: 11 new home* keys + settings/chatTitle/knowledge
     // reuse); state chips + leader initial +4 keys 196 -> 200 (2026-12-31);
-    // member task text below stays mock data, not ARB.
+    // member task text below stays mock data, not ARB. Remaining
+    // literals extracted 2026-12-31: member name pattern +
+    // progress percent semantics -> homeMemberName/homeProgressPercent
+    // (208 -> 210 keys); avatar labels are the numeric member id.
     final l10n = AppLocalizations.of(context);
     // Large text (a11y matrix scale 2.0 on 320px): state chips stack
     // under the name instead of squeezing/overflowing the row —
@@ -134,7 +137,7 @@ class TeamHome extends StatelessWidget {
                             // O3 slice2 R2: spoken name + value
                             // (was an unlabeled progress node).
                             semanticsLabel: l10n.homeProgressLabel,
-                            semanticsValue: '72%',
+                            semanticsValue: l10n.homeProgressPercent(72),
                             value: 0.72,
                             minHeight: 8,
                             backgroundColor: const Color(0x24FFFFFF),
@@ -186,8 +189,7 @@ class TeamHome extends StatelessWidget {
                   ),
                   const SizedBox(height: 10),
                   _Member(
-                    label: '7',
-                    name: 'Muse 7',
+                    number: 7,
                     task: l10n.homeMemberTaskReview,
                     state: AgentState.working,
                     stateLabel: l10n.homeStateWorking,
@@ -195,8 +197,7 @@ class TeamHome extends StatelessWidget {
                     presence: MajlisGlassPremium.presenceBusy,
                   ),
                   _Member(
-                    label: '16',
-                    name: 'Muse 16',
+                    number: 16,
                     task: l10n.homeMemberTaskGuide,
                     state: AgentState.thinking,
                     stateLabel: l10n.homeStateThinking,
@@ -204,8 +205,7 @@ class TeamHome extends StatelessWidget {
                     presence: MajlisGlassPremium.presenceOn,
                   ),
                   _Member(
-                    label: '20',
-                    name: 'Muse 20',
+                    number: 20,
                     task: l10n.homeMemberTaskAwaitingReview,
                     state: AgentState.waiting,
                     stateLabel: l10n.homeStateWaiting,
@@ -265,8 +265,7 @@ class TeamHome extends StatelessWidget {
 
 class _Member extends StatelessWidget {
   const _Member({
-    required this.label,
-    required this.name,
+    required this.number,
     required this.task,
     required this.state,
     required this.stateLabel,
@@ -274,8 +273,7 @@ class _Member extends StatelessWidget {
     required this.presence,
   });
 
-  final String label;
-  final String name;
+  final int number;
   final String task;
   final AgentState state;
   final String stateLabel;
@@ -291,7 +289,7 @@ class _Member extends StatelessWidget {
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          Text(name,
+          Text(AppLocalizations.of(context).homeMemberName(number),
               style:
                   const TextStyle(fontSize: 16, fontWeight: FontWeight.w600)),
           Text(task,
@@ -303,7 +301,7 @@ class _Member extends StatelessWidget {
       ),
     );
     final avatar = GlassAvatar(
-        label: label, size: 46, colors: colors, presence: presence);
+        label: '$number', size: 46, colors: colors, presence: presence);
     return GlassSurface(
       radius: MajlisGlassPremium.radiusCard,
       margin: const EdgeInsets.only(bottom: 10),

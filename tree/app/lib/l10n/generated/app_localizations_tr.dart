@@ -721,4 +721,14 @@ class AppLocalizationsTr extends AppLocalizations {
   String knowledgeSizeMegabytes(String value) {
     return '$value MB';
   }
+  @override
+  String homeMemberName(int number) {
+    return 'Muse $number';
+  }
+
+  @override
+  String homeProgressPercent(int percent) {
+    return '%$percent';
+  }
+
 }
