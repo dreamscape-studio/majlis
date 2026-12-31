@@ -1,6 +1,6 @@
 # Majlis shipped SBOM
 
-Generated 2026-12-31T15:34:29Z from the final tree only (SBOM inputs clean vs git HEAD `403113a7b543375683d4de730c73a818ea13c7b7`); inputs unmodified. Shipped = pub packages reachable from `majlis_app` direct-main roots in `app/.dart_tool/package_graph.json` (validated: graph set == `pubspec.lock` set + root), plus first-party components. Versions and SHA-256 are copied from the current `app/pubspec.lock`; licences only where the final tree states them (`docs/THIRD-PARTY-LICENCES.md`), otherwise `NOASSERTION`.
+Generated 2026-12-31T16:20:03Z from the final tree only (SBOM inputs clean vs git HEAD `f0ed56260b619b96de76e7721a04cefd55d564f2`); inputs unmodified. Shipped = pub packages reachable from `majlis_app` direct-main roots in `app/.dart_tool/package_graph.json` (validated: graph set == `pubspec.lock` set + root), plus first-party components. Versions and SHA-256 are copied from the current `app/pubspec.lock`; licences only where the final tree states them (`docs/THIRD-PARTY-LICENCES.md`), otherwise `NOASSERTION`.
 
 SDK constraints in lock: `{"dart": ">=3.14.4 <4.0.0", "flutter": ">=3.47.0"}`.
 
@@ -94,7 +94,7 @@ SDK constraints in lock: `{"dart": ">=3.14.4 <4.0.0", "flutter": ">=3.47.0"}`.
 | `tree/core-rust/Cargo.toml` | 92227f917a40aa9cd616dbac3b48bf6c465199b163bf044b968beee736521639 |
 | `tree/core-rust/Cargo.lock` | 4a854451c3b65049b95fde7360a3b825dae4e5c8388a32038ddacac0b88f52c1 |
 | `tree/docs/THIRD-PARTY-LICENCES.md` | 922b1a524a6575907d66d9b8dc190d8a396ee61cf7621dcf18bcd8a2bb35391a |
-| `tree/BUILD-FACTS.md` | 961f517ab1d72c6585d7f8f07ece749ef87c9b3244ea76206aa52c5ed963d7fc |
+| `tree/BUILD-FACTS.md` | 0a05bb887891252410ada8f681ed377fac1235dffbdd57488213712513ccc04b |
 
 ## NOT TESTED / limits
 

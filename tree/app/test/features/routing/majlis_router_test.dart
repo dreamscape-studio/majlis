@@ -1,3 +1,5 @@
+import 'dart:async';
+
 import 'package:flutter/material.dart';
 import 'package:flutter_localizations/flutter_localizations.dart';
 import 'package:flutter_test/flutter_test.dart';
@@ -154,44 +156,162 @@ void main() {
     expect(find.text('كل شيء منجز'), findsOneWidget);
   });
 
-  ActivityRepository approvalsRepo() => InMemoryActivityRepository({
-        'approvals': [
-          ActivityEvent(
-            id: 'a1',
-            screenId: 'approvals',
-            kind: ActivityKind.approval,
-            title: 'اعتماد خطة الدمج',
-            actor: 'القائد',
-            at: DateTime(2026, 12, 31),
-            detail: 'جاهزة للدمج',
-          ),
-          ActivityEvent(
-            id: 's1',
-            screenId: 'approvals',
-            kind: ActivityKind.system,
-            title: 'حدث نظام',
-            actor: 'مجلس',
-            at: DateTime(2026, 12, 31, 1),
-          ),
-        ],
-      });
+  List<ActivityEvent> approvalsEvents() => [
+        ActivityEvent(
+          id: 'a1',
+          screenId: 'approvals',
+          kind: ActivityKind.approval,
+          title: 'اعتماد خطة الدمج',
+          actor: 'القائد',
+          at: DateTime(2026, 12, 31),
+          detail: 'جاهزة للدمج',
+        ),
+        ActivityEvent(
+          id: 's1',
+          screenId: 'approvals',
+          kind: ActivityKind.system,
+          title: 'حدث نظام',
+          actor: 'مجلس',
+          at: DateTime(2026, 12, 31, 1),
+        ),
+      ];
+
+  InMemoryActivityRepository approvalsRepo() =>
+      InMemoryActivityRepository({'approvals': approvalsEvents()});
 
   testWidgets(
-      'approvals route queues approval events only; unresolved '
-      'approve keeps the decision queued', (tester) async {
+      'approvals route queues approval events only; load-only '
+      'repository approve keeps the decision queued', (tester) async {
     await _pump(
       tester,
       initialLocation: '/activity/approvals',
-      activityRepository: approvalsRepo(),
+      activityRepository: _LoadOnlyActivityRepository(approvalsEvents()),
     );
     expect(find.text('اعتماد خطة الدمج'), findsOneWidget);
     expect(find.text('حدث نظام'), findsNothing);
-    // No resolve-capable repository wired: default resolver reports
-    // false, so tapping approve must not remove the decision.
+    // No resolve-capable repository and no explicit resolver: the
+    // default resolver reports false, so tapping approve must not
+    // remove the decision (no fake resolution).
     await tester.tap(find.byKey(const ValueKey('decision-approve-a1')));
     await tester.pumpAndSettle();
     expect(find.text('اعتماد خطة الدمج'), findsOneWidget);
     expect(find.text('كل شيء منجز'), findsNothing);
+  });
+
+  // Q69: an injected DecisionActivityRepository auto-supplies the
+  // approve/reject resolvers when none are passed explicitly.
+  testWidgets(
+      'injected decision repository auto-supplies approve: removal '
+      'only after it reports true', (tester) async {
+    final repository = approvalsRepo();
+    await _pump(
+      tester,
+      initialLocation: '/activity/approvals',
+      activityRepository: repository,
+    );
+    await tester.tap(find.byKey(const ValueKey('decision-approve-a1')));
+    await tester.pumpAndSettle();
+    expect(find.text('اعتماد خطة الدمج'), findsNothing);
+    expect(find.text('كل شيء منجز'), findsOneWidget);
+    // The repository really settled it, not just the screen.
+    expect(repository.outcomeOf('a1'), DecisionOutcome.approved);
+    final remaining = await repository.load('approvals');
+    expect(remaining.map((event) => event.id), ['s1']);
+  });
+
+  testWidgets('injected decision repository auto-supplies reject',
+      (tester) async {
+    final repository = approvalsRepo();
+    await _pump(
+      tester,
+      initialLocation: '/activity/approvals',
+      activityRepository: repository,
+    );
+    await tester.tap(find.byKey(const ValueKey('decision-reject-a1')));
+    await tester.pumpAndSettle();
+    expect(find.text('اعتماد خطة الدمج'), findsNothing);
+    expect(find.text('كل شيء منجز'), findsOneWidget);
+    expect(repository.outcomeOf('a1'), DecisionOutcome.rejected);
+  });
+
+  testWidgets(
+      'auto-supplied resolver keeps decision queued while the '
+      'repository has not yet reported true', (tester) async {
+    final gate = Completer<bool>();
+    final repository = _FakeDecisionActivityRepository(
+      events: approvalsEvents(),
+      onResolve: (_) => gate.future,
+    );
+    await _pump(
+      tester,
+      initialLocation: '/activity/approvals',
+      activityRepository: repository,
+    );
+    await tester.tap(find.byKey(const ValueKey('decision-approve-a1')));
+    await tester.pump();
+    // Still in flight: no optimistic removal.
+    expect(find.text('اعتماد خطة الدمج'), findsOneWidget);
+    expect(repository.resolveCalls, [DecisionOutcome.approved]);
+    gate.complete(true);
+    await tester.pumpAndSettle();
+    expect(find.text('اعتماد خطة الدمج'), findsNothing);
+    expect(find.text('كل شيء منجز'), findsOneWidget);
+  });
+
+  testWidgets(
+      'auto-supplied resolver reporting false keeps the decision '
+      'queued', (tester) async {
+    final repository = _FakeDecisionActivityRepository(
+      events: approvalsEvents(),
+      onResolve: (_) async => false,
+    );
+    await _pump(
+      tester,
+      initialLocation: '/activity/approvals',
+      activityRepository: repository,
+    );
+    await tester.tap(find.byKey(const ValueKey('decision-approve-a1')));
+    await tester.pumpAndSettle();
+    expect(repository.resolveCalls, [DecisionOutcome.approved]);
+    expect(find.text('اعتماد خطة الدمج'), findsOneWidget);
+    expect(find.text('كل شيء منجز'), findsNothing);
+    expect(repository.outcomeOf('a1'), isNull);
+  });
+
+  testWidgets(
+      'auto-supplied resolver throwing keeps the decision queued',
+      (tester) async {
+    final repository = _FakeDecisionActivityRepository(
+      events: approvalsEvents(),
+      onResolve: (_) async => throw StateError('relay down'),
+    );
+    await _pump(
+      tester,
+      initialLocation: '/activity/approvals',
+      activityRepository: repository,
+    );
+    await tester.tap(find.byKey(const ValueKey('decision-reject-a1')));
+    await tester.pumpAndSettle();
+    expect(repository.resolveCalls, [DecisionOutcome.rejected]);
+    expect(find.text('اعتماد خطة الدمج'), findsOneWidget);
+    expect(find.text('كل شيء منجز'), findsNothing);
+    expect(repository.outcomeOf('a1'), isNull);
+  });
+
+  testWidgets('explicit resolver wins over the auto-supplied one',
+      (tester) async {
+    final repository = approvalsRepo();
+    await _pump(
+      tester,
+      initialLocation: '/activity/approvals',
+      activityRepository: repository,
+      onApproveDecision: (_) async => false,
+    );
+    await tester.tap(find.byKey(const ValueKey('decision-approve-a1')));
+    await tester.pumpAndSettle();
+    // Explicit false keeps it queued and the repository is untouched.
+    expect(find.text('اعتماد خطة الدمج'), findsOneWidget);
+    expect(repository.outcomeOf('a1'), isNull);
   });
 
   testWidgets('approvals route removes decision after resolver success',
@@ -214,4 +334,46 @@ void main() {
     expect(find.byType(ActivityScreen), findsOneWidget);
     expect(find.byType(DecisionInboxScreen), findsNothing);
   });
+}
+
+/// Load-only source: deliberately not a [DecisionActivityRepository],
+/// so the router must not auto-supply resolvers for it (Q69).
+class _LoadOnlyActivityRepository implements ActivityRepository {
+  const _LoadOnlyActivityRepository(this.events);
+
+  final List<ActivityEvent> events;
+
+  @override
+  Future<List<ActivityEvent>> load(String screenId) async => events;
+}
+
+/// Resolve-capable fake whose settlement is scripted per test
+/// (true / false / throw / gated); records every outcome asked for
+/// and never records an outcome itself.
+class _FakeDecisionActivityRepository
+    implements DecisionActivityRepository {
+  _FakeDecisionActivityRepository({
+    required this.events,
+    required this.onResolve,
+  });
+
+  final List<ActivityEvent> events;
+  final Future<bool> Function(DecisionOutcome outcome) onResolve;
+  final List<DecisionOutcome> resolveCalls = [];
+
+  @override
+  Future<List<ActivityEvent>> load(String screenId) async => events;
+
+  @override
+  Future<bool> resolveDecision({
+    required String screenId,
+    required String decisionId,
+    required DecisionOutcome outcome,
+  }) {
+    resolveCalls.add(outcome);
+    return onResolve(outcome);
+  }
+
+  @override
+  DecisionOutcome? outcomeOf(String decisionId) => null;
 }

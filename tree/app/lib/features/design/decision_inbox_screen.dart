@@ -19,9 +19,11 @@
 // Q51) resolve through DecisionInboxStrings.fromLocalizations.
 // No string is hard-coded here. Routed at /activity/approvals
 // since Q54; a resolve-capable repository exists since Q61
-// (DecisionActivityRepository), but the shipped default is still
-// the load-only stub, so the router resolvers report false and
-// decisions stay queued until a real source is wired as default.
+// (DecisionActivityRepository) and, when injected, auto-supplies
+// the router's approve/reject resolvers since Q69. The shipped
+// default is still the load-only stub, so its resolvers report
+// false and decisions stay queued until a real source is wired
+// as default — never a fake resolution.
 //
 // Data surface: pending approvals are ActivityEvents of kind
 // approval on the Activity approvals screen (catalog id

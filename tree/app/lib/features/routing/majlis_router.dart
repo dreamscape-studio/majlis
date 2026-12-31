@@ -61,17 +61,38 @@ GoRouter createMajlisRouter({
   // Null (the app default) uses the labelled StubActivityRepository
   // below; tests may inject a fixed ActivityRepository.
   ActivityRepository? activityRepository,
-  // Decision resolvers for the approvals inbox. Null means no
-  // resolve-capable repository is wired yet, so resolution reports
-  // false and the decision stays queued — the inbox never claims a
-  // decision was handled when it was not (Q54 remainder).
+  // Decision resolvers for the approvals inbox. An explicit
+  // resolver wins; otherwise (Q69) an injected
+  // DecisionActivityRepository auto-supplies one that settles the
+  // decision in that repository. With neither — the shipped
+  // load-only stub default — resolution reports false and the
+  // decision stays queued: the inbox never claims a decision was
+  // handled when it was not.
   DecisionResolver? onApproveDecision,
   DecisionResolver? onRejectDecision,
   String initialLocation = MajlisRoutes.home,
 }) {
   Future<bool> unresolved(MajlisDecision _) async => false;
-  final approveDecision = onApproveDecision ?? unresolved;
-  final rejectDecision = onRejectDecision ?? unresolved;
+  // Auto-supplied resolver (Q69): removal is earned only by the
+  // repository reporting true; its false or throw propagates to
+  // DecisionInboxScreen, which keeps the decision queued. The
+  // screen id matches the approvals loader below ('approvals').
+  DecisionResolver? autoResolver(DecisionOutcome outcome) {
+    final repository = activityRepository;
+    if (repository is! DecisionActivityRepository) return null;
+    return (decision) => repository.resolveDecision(
+          screenId: 'approvals',
+          decisionId: decision.id,
+          outcome: outcome,
+        );
+  }
+
+  final approveDecision = onApproveDecision ??
+      autoResolver(DecisionOutcome.approved) ??
+      unresolved;
+  final rejectDecision = onRejectDecision ??
+      autoResolver(DecisionOutcome.rejected) ??
+      unresolved;
   // Shipped chat is the labelled local loopback until peer pairing and
   // a real relay endpoint land; tests inject their own controller.
   final chat = chatController ?? ChatController.loopbackSelf();

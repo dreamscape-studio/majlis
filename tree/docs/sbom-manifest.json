@@ -31,21 +31,21 @@
     "vm_service",
     "webdriver"
   ],
-  "generated_utc": "2026-12-31T15:34:29Z",
-  "git_head": "403113a7b543375683d4de730c73a818ea13c7b7",
+  "generated_utc": "2026-12-31T16:20:03Z",
+  "git_head": "f0ed56260b619b96de76e7721a04cefd55d564f2",
   "lane": "Q2 in-repo SBOM",
   "not_tested": [
     "platform binary contents (no build run)",
     "transitive licence texts (not stated in final tree)"
   ],
   "outputs_sha256": {
-    "SBOM.md": "a3ad731131dcccdcce9c78e651aa80a19558f9b73a54dd262e302ba0e999a6da",
-    "sbom.cdx.json": "c5aade9cb375fa1f60a5ab9b69fe454bac3a024bb66e7c9c5aeca53ceb90b6f6",
-    "sbom.spdx.json": "ec66e5115e6eefce97e2ced80a1e73ffe88dae7ddd05e92a985ab7605c0e0d56"
+    "SBOM.md": "3d43709baab02f6951e55aa9116df34a8037118729dbad82af880a3fb4f7ab39",
+    "sbom.cdx.json": "6006004072369d437136ccb634008d26b542aa1f987c3ba5f5f376c088573b6c",
+    "sbom.spdx.json": "702f8ee0d3c2689c03fd49b587e61ec5b45a2c09f70e676159530afc76c3551f"
   },
-  "serial_uuid": "8846d727-3769-52f2-9b29-ce5f26313d9c",
+  "serial_uuid": "975d4dd6-5867-56fa-b74f-fcfdcf2061cf",
   "source_sha256": {
-    "tree/BUILD-FACTS.md": "961f517ab1d72c6585d7f8f07ece749ef87c9b3244ea76206aa52c5ed963d7fc",
+    "tree/BUILD-FACTS.md": "0a05bb887891252410ada8f681ed377fac1235dffbdd57488213712513ccc04b",
     "tree/app/.dart_tool/package_graph.json": "a7377fa9d1e25d149b789c239f7e4e4208b066f986e6a76a51045dec616f3d7b",
     "tree/app/pubspec.lock": "a25bdf8e55c0c51eaff368f2a9d900ffc3450cfd857b8adb9636e5cb5aee734a",
     "tree/app/pubspec.yaml": "7579446fced431a2299e82c3d8fffc48f3bc6fd44eeb12d7b6fddee97205de33",
