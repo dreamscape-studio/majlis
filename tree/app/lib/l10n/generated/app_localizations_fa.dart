@@ -172,4 +172,15 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get chatProEnvelope => 'پاکت مهرشده';
+
+  @override
+  String get activityTitle => 'فعالیت';
+
+  @override
+  String get activityEmpty => 'هنوز فعالیتی اینجا نیست';
+
+  @override
+  String activityError(String error) {
+    return 'خطایی رخ داد: $error';
+  }
 }

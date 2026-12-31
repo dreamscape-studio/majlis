@@ -172,4 +172,15 @@ class AppLocalizationsJa extends AppLocalizations {
 
   @override
   String get chatProEnvelope => '封印された封筒';
+
+  @override
+  String get activityTitle => 'アクティビティ';
+
+  @override
+  String get activityEmpty => 'ここにはまだアクティビティがありません';
+
+  @override
+  String activityError(String error) {
+    return 'エラーが発生しました：$error';
+  }
 }

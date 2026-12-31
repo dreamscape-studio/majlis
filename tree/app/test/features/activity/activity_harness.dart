@@ -1,6 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:flutter_localizations/flutter_localizations.dart';
 import 'package:majlis_app/features/activity/activity.dart';
+import 'package:majlis_app/l10n/generated/app_localizations.dart';
 
 /// Test harness: one pump helper + deterministic events for every
 /// Activity suite. No suite builds its own fixtures (dedupe).
@@ -25,6 +27,14 @@ Future<ActivityController> pumpActivity(
   await controller.load(spec.id);
   await tester.pumpWidget(
     MaterialApp(
+      locale: const Locale('ar'),
+      supportedLocales: AppLocalizations.supportedLocales,
+      localizationsDelegates: const [
+        AppLocalizations.delegate,
+        GlobalMaterialLocalizations.delegate,
+        GlobalWidgetsLocalizations.delegate,
+        GlobalCupertinoLocalizations.delegate,
+      ],
       home: Directionality(
         textDirection: TextDirection.rtl,
         child: ActivityScreen(spec: spec, controller: controller),
@@ -46,6 +56,14 @@ Future<void> pumpIndex(
   addTearDown(tester.view.reset);
   await tester.pumpWidget(
     MaterialApp(
+      locale: const Locale('ar'),
+      supportedLocales: AppLocalizations.supportedLocales,
+      localizationsDelegates: const [
+        AppLocalizations.delegate,
+        GlobalMaterialLocalizations.delegate,
+        GlobalWidgetsLocalizations.delegate,
+        GlobalCupertinoLocalizations.delegate,
+      ],
       home: Directionality(
         textDirection: TextDirection.rtl,
         child: ActivityIndexScreen(

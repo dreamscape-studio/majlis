@@ -73,5 +73,16 @@
   "chatRefresh": "تحديث",
   "chatSendFailed": "تعذر الإرسال",
   "chatFailedToOpen": "رسائل تعذر فتحها",
-  "chatProEnvelope": "المغلّف المختوم"
+  "chatProEnvelope": "المغلّف المختوم",
+  "activityTitle": "النشاط",
+  "activityEmpty": "لسا مفيش نشاط هنا",
+  "activityError": "حصل خطأ: {error}",
+  "@activityError": {
+    "description": "Activity load failure with error detail",
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  }
 }

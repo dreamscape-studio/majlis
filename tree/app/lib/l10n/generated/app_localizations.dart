@@ -418,6 +418,24 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Sealed envelope'**
   String get chatProEnvelope;
+
+  /// No description provided for @activityTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Activity'**
+  String get activityTitle;
+
+  /// No description provided for @activityEmpty.
+  ///
+  /// In en, this message translates to:
+  /// **'No activity here yet'**
+  String get activityEmpty;
+
+  /// Activity load failure with error detail
+  ///
+  /// In en, this message translates to:
+  /// **'An error occurred: {error}'**
+  String activityError(String error);
 }
 
 class _AppLocalizationsDelegate

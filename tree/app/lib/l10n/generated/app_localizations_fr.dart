@@ -173,4 +173,15 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get chatProEnvelope => 'Enveloppe scellée';
+
+  @override
+  String get activityTitle => 'Activité';
+
+  @override
+  String get activityEmpty => 'Aucune activité ici pour le moment';
+
+  @override
+  String activityError(String error) {
+    return 'Une erreur s\'est produite : $error';
+  }
 }

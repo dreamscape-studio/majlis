@@ -73,5 +73,16 @@
   "chatRefresh": "刷新",
   "chatSendFailed": "发送失败",
   "chatFailedToOpen": "无法打开的消息",
-  "chatProEnvelope": "密封信封"
+  "chatProEnvelope": "密封信封",
+  "activityTitle": "活动",
+  "activityEmpty": "这里暂无活动",
+  "activityError": "发生错误：{error}",
+  "@activityError": {
+    "description": "Activity load failure with error detail",
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  }
 }

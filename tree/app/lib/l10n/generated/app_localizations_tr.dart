@@ -172,4 +172,15 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get chatProEnvelope => 'Mühürlü zarf';
+
+  @override
+  String get activityTitle => 'Etkinlik';
+
+  @override
+  String get activityEmpty => 'Burada henüz etkinlik yok';
+
+  @override
+  String activityError(String error) {
+    return 'Bir hata oluştu: $error';
+  }
 }

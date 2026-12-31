@@ -73,5 +73,16 @@
   "chatRefresh": "تازہ کریں",
   "chatSendFailed": "بھیجا نہیں جا سکا",
   "chatFailedToOpen": "وہ پیغامات جو کھل نہیں سکے",
-  "chatProEnvelope": "مہر بند لفافہ"
+  "chatProEnvelope": "مہر بند لفافہ",
+  "activityTitle": "سرگرمی",
+  "activityEmpty": "یہاں ابھی کوئی سرگرمی نہیں",
+  "activityError": "خرابی پیش آئی: {error}",
+  "@activityError": {
+    "description": "Activity load failure with error detail",
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  }
 }

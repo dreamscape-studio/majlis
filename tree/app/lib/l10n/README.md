@@ -3,7 +3,7 @@
 Owner: DreamScape Muse 4 (G1/4). Reviewer: DreamScape Muse 9, then alternate DreamScape Muse 3 (accepted R1-R3 fixes); slice 2 reviewer DreamScape Muse 9 (Leader seq 8201); slice 3 reviewer DreamScape Muse 9 (Leader seq 8309); slice 4 reviewer DreamScape Muse 9 (Leader seq 8556, task card seq 8555); slice 5 reviewer DreamScape Muse 9 (Leader seq 8668, task card seq 8666); slice 6 reviewer DreamScape Muse 9 (Leader seq 8748, task card seq 8746).
 Paths owned: `app/lib/l10n/` and `tools/l10n/` (plus `app/test/l10n_catalog_test.dart`).
 
-> Current status 2026-12-31: all 14 catalogs complete (50/50 keys
+> Current status 2026-12-31: all 14 catalogs complete (53/53 keys
 > each, no scaffolds) and WIRED into the app: flutter_localizations
 > + gen-l10n (`app/l10n.yaml` -> `lib/l10n/generated/`), MaterialApp
 > delegates/supportedLocales, device-locale resolution with English

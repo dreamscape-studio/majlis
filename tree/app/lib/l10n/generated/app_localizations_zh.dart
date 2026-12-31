@@ -171,4 +171,15 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get chatProEnvelope => '密封信封';
+
+  @override
+  String get activityTitle => '活动';
+
+  @override
+  String get activityEmpty => '这里暂无活动';
+
+  @override
+  String activityError(String error) {
+    return '发生错误：$error';
+  }
 }

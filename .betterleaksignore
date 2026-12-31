@@ -1,14 +1,46 @@
+# Majlis Betterleaks value-fingerprint allowlist — ONE mechanism only.
+# Each line is sha256(exact fixture value); a NEW secret value anywhere,
+# including inside these same qa files, still fails the gate. (The earlier
+# exact-path prefilter in .betterleaks.toml was dropped for that reason:
+# it would have waved through any new secret in the 10 listed files.)
+# Passed explicitly via --ignore-file in .github/workflows/secret-scan.yml;
+# never auto-loaded. Enumerated 2026-12-31 (lane Q08) with pinned
+# Betterleaks 2.0.3: 15 baseline findings in tree/tools (12 low + 3 high)
+# plus 1 nested finding that surfaces after ignoring (see last entry):
+# 14 unique values, 0 in .github or tree/app/lib. All are intentional
+# synthetic/planted fixtures of the named qa guards. Never add a real
+# credential; add entries only for triaged fixtures with path/rule here.
+# Detection only: never --validate/--analyze/revoke; always --redact.
+
+# tree/tools/qa/i224_log_redaction_guard/test_guard.py:23 generic-credential-uri (low)
 f9e86556b81fb67a45915a929efcf635363e8786c1bcd8bf6aa127a750943e3a
+# tree/tools/qa/i224_log_redaction_guard/test_guard.py:27 jwt (high)
 0ed1bb8c4d701c6afffe128ccfd9f704e43da38bef281ca6f4df5fe17e80b00f
+# tree/tools/qa/i224_log_redaction_guard/test_guard.py:31 private-key (high)
 2985bd4f97687fc6eaca1c805872e9d3557ecf96e8eb2641a1dcfc073c5ac84b
+# tree/tools/qa/i224_log_redaction_guard/test_guard.py:75 private-key (high)
 db098fa2191a73946c7fc42e427e920933216362819a14351d129d31f3a4d180
+# tree/tools/qa/i359_secret_pattern_scan/samples/planted_dummy.txt:4 generic-password (low)
+# tree/tools/qa/i359_secret_pattern_scan/test_secret_pattern_scan.py:28 generic-password (low)
 76880d60191af3b3f803a656b7716f0179928357fc32421ced973ed265e15718
+# tree/tools/qa/i408_relay_setup_guard/test_relay_setup_guard.py:54 generic-credential-uri (low)
+# tree/tools/qa/i473_secret_scan_guard/test_secret_scan_guard.py:33 generic-credential-uri (low)
 fce551da8fd8dc2398fa0974f52423ebbd732b3dc91b4e39ec93769da638aacf
+# tree/tools/qa/i408_relay_setup_guard/test_relay_setup_guard.py:109 generic-password (low)
 da6c2195916f072b2dc510f8c430913536c26e249f22a426120e541ebf7b2a6b
+# tree/tools/qa/i437_chat_archive_receipt_guard/test_chat_archive_receipt_guard.py:89 generic-password (low)
 2f22de86cfcbec4e4401c4c8a97b7bc4247386d6de64cb44cfdb76c647c0394a
+# tree/tools/qa/i442_knowledge_import_receipt_guard/test_knowledge_import_receipt_guard.py:37 generic-password (low)
 4ba78f7004cd03d3e505838b594ffa8a9df60207a384cba22d871e32bf6696b8
+# tree/tools/qa/i473_secret_scan_guard/clean_sample.txt:4 generic-password (low)
 7fbe492d7707687274232f58e6593d83496be2f471a71ae07d2019115b97095d
+# tree/tools/qa/i532_delivery_secret_leak_guard/samples/planted.md:2 generic-api-key (low)
 c6c1131514cdcd4ebc828b89acffa7cd2d23e2089840d3f1a5c78acf0ae91069
+# tree/tools/qa/i532_delivery_secret_leak_guard/samples/planted.md:6 generic-api-key (low)
 feb8f4f458602ebef64bd98f9bca8d91e043fb5ca69559e9ccf961992cbb90f6
+# tree/tools/qa/i532_delivery_secret_leak_guard/test_delivery_secret_leak_guard.py:94 generic-credential-uri (low)
 77341c82053407ba957dc252345f69dd85e5cdd4254819890fb975e0315176f3
+# tree/tools/qa/i224_log_redaction_guard/test_guard.py:61 generic-password (low)
+# nested inside the line-31 private-key fixture; only surfaces once that
+# value is fingerprint-ignored (overlap suppression in baseline scan).
 5ccefdc7743291dfc5bb3825925c70d480198650b125db3ef9e7ccdf38a2e016

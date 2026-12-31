@@ -73,5 +73,16 @@
   "chatRefresh": "Обновить",
   "chatSendFailed": "Не удалось отправить",
   "chatFailedToOpen": "Сообщения, которые не удалось открыть",
-  "chatProEnvelope": "Запечатанный конверт"
+  "chatProEnvelope": "Запечатанный конверт",
+  "activityTitle": "Активность",
+  "activityEmpty": "Здесь пока нет активности",
+  "activityError": "Произошла ошибка: {error}",
+  "@activityError": {
+    "description": "Activity load failure with error detail",
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  }
 }

@@ -73,5 +73,16 @@
   "chatRefresh": "Actualiser",
   "chatSendFailed": "Échec de l'envoi",
   "chatFailedToOpen": "Messages impossibles à ouvrir",
-  "chatProEnvelope": "Enveloppe scellée"
+  "chatProEnvelope": "Enveloppe scellée",
+  "activityTitle": "Activité",
+  "activityEmpty": "Aucune activité ici pour le moment",
+  "activityError": "Une erreur s'est produite : {error}",
+  "@activityError": {
+    "description": "Activity load failure with error detail",
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  }
 }

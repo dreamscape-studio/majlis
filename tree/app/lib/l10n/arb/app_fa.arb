@@ -73,5 +73,16 @@
   "chatRefresh": "تازه‌سازی",
   "chatSendFailed": "ارسال نشد",
   "chatFailedToOpen": "پیام‌هایی که باز نشدند",
-  "chatProEnvelope": "پاکت مهرشده"
+  "chatProEnvelope": "پاکت مهرشده",
+  "activityTitle": "فعالیت",
+  "activityEmpty": "هنوز فعالیتی اینجا نیست",
+  "activityError": "خطایی رخ داد: {error}",
+  "@activityError": {
+    "description": "Activity load failure with error detail",
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  }
 }

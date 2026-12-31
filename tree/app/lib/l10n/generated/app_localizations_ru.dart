@@ -174,4 +174,15 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get chatProEnvelope => 'Запечатанный конверт';
+
+  @override
+  String get activityTitle => 'Активность';
+
+  @override
+  String get activityEmpty => 'Здесь пока нет активности';
+
+  @override
+  String activityError(String error) {
+    return 'Произошла ошибка: $error';
+  }
 }

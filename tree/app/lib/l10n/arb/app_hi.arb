@@ -73,5 +73,16 @@
   "chatRefresh": "ताज़ा करें",
   "chatSendFailed": "भेजा नहीं जा सका",
   "chatFailedToOpen": "जो संदेश खोले नहीं जा सके",
-  "chatProEnvelope": "सीलबंद लिफ़ाफ़ा"
+  "chatProEnvelope": "सीलबंद लिफ़ाफ़ा",
+  "activityTitle": "गतिविधि",
+  "activityEmpty": "यहाँ अभी कोई गतिविधि नहीं है",
+  "activityError": "एक त्रुटि हुई: {error}",
+  "@activityError": {
+    "description": "Activity load failure with error detail",
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  }
 }

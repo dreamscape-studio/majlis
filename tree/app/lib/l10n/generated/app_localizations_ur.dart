@@ -172,4 +172,15 @@ class AppLocalizationsUr extends AppLocalizations {
 
   @override
   String get chatProEnvelope => 'مہر بند لفافہ';
+
+  @override
+  String get activityTitle => 'سرگرمی';
+
+  @override
+  String get activityEmpty => 'یہاں ابھی کوئی سرگرمی نہیں';
+
+  @override
+  String activityError(String error) {
+    return 'خرابی پیش آئی: $error';
+  }
 }

@@ -173,4 +173,15 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String get chatProEnvelope => 'Envelope selado';
+
+  @override
+  String get activityTitle => 'Atividade';
+
+  @override
+  String get activityEmpty => 'Ainda não há atividade aqui';
+
+  @override
+  String activityError(String error) {
+    return 'Ocorreu um erro: $error';
+  }
 }

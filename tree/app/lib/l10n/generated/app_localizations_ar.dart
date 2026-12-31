@@ -175,4 +175,15 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get chatProEnvelope => 'المغلّف المختوم';
+
+  @override
+  String get activityTitle => 'النشاط';
+
+  @override
+  String get activityEmpty => 'لسا مفيش نشاط هنا';
+
+  @override
+  String activityError(String error) {
+    return 'حصل خطأ: $error';
+  }
 }

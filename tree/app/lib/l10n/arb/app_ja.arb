@@ -73,5 +73,16 @@
   "chatRefresh": "更新",
   "chatSendFailed": "送信できませんでした",
   "chatFailedToOpen": "開けなかったメッセージ",
-  "chatProEnvelope": "封印された封筒"
+  "chatProEnvelope": "封印された封筒",
+  "activityTitle": "アクティビティ",
+  "activityEmpty": "ここにはまだアクティビティがありません",
+  "activityError": "エラーが発生しました：{error}",
+  "@activityError": {
+    "description": "Activity load failure with error detail",
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  }
 }

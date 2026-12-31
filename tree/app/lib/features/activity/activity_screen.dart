@@ -1,10 +1,13 @@
 import 'package:flutter/material.dart';
 
+import '../../l10n/generated/app_localizations.dart';
 import 'activity_catalog.dart';
 import 'activity_controller.dart';
 
 /// One widget renders all 21 Activity screens from the catalog spec
-/// (dedupe single-source: no per-screen widget copies).
+/// (dedupe single-source: no per-screen widget copies). Screen chrome
+/// strings via AppLocalizations (activity* keys, Q05 slice); catalog
+/// title/subtitle extraction is the next slice (see staging report).
 class ActivityScreen extends StatelessWidget {
   const ActivityScreen({
     super.key,
@@ -26,7 +29,9 @@ class ActivityScreen extends StatelessWidget {
             return const Center(child: CircularProgressIndicator());
           }
           if (controller.error != null) {
-            return Center(child: Text('حصل خطأ: ${controller.error}'));
+            return Center(
+              child: Text(AppLocalizations.of(context)
+                  .activityError('${controller.error}')));
           }
           final events = controller.events;
           if (events.isEmpty) {
@@ -38,7 +43,7 @@ class ActivityScreen extends StatelessWidget {
                   const SizedBox(height: 12),
                   Text(spec.subtitle),
                   const SizedBox(height: 8),
-                  const Text('لسا مفيش نشاط هنا'),
+                  Text(AppLocalizations.of(context).activityEmpty),
                 ],
               ),
             );
@@ -76,7 +81,7 @@ class ActivityIndexScreen extends StatelessWidget {
   Widget build(BuildContext context) {
     final visible = ActivityCatalog.visibleIn(proMode: proMode);
     return Scaffold(
-      appBar: AppBar(title: const Text('النشاط')),
+      appBar: AppBar(title: Text(AppLocalizations.of(context).activityTitle)),
       body: ListView.builder(
         itemCount: visible.length,
         itemBuilder: (context, i) {

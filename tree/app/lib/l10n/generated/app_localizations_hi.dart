@@ -172,4 +172,15 @@ class AppLocalizationsHi extends AppLocalizations {
 
   @override
   String get chatProEnvelope => 'सीलबंद लिफ़ाफ़ा';
+
+  @override
+  String get activityTitle => 'गतिविधि';
+
+  @override
+  String get activityEmpty => 'यहाँ अभी कोई गतिविधि नहीं है';
+
+  @override
+  String activityError(String error) {
+    return 'एक त्रुटि हुई: $error';
+  }
 }
