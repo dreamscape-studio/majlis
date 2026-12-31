@@ -333,5 +333,38 @@
         "type": "String"
       }
     }
-  }
+  },
+  "homeTitle": "Majlis — آپ کی ٹیم",
+  "homeLeader": "لیڈر",
+  "homeLeaderRole": "ٹیم کی قیادت اور جائزہ لیتا ہے",
+  "homeWorkingNow": "ابھی کام کر رہا ہے",
+  "homeLeaderTask": "ہر انداز اور وسیلہ ہمارے کام پر لاگو کر رہا ہے اور ذخیرے کو Majlis میں حقیقی قدر میں بدل رہا ہے۔",
+  "homeProgressLabel": "نفاذ کے کام کی پیش رفت",
+  "homeProgressGates": "{percent}% — جانچیں {passed}/{total}",
+  "@homeProgressGates": {
+    "description": "Home strings: homeProgressGates",
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      },
+      "passed": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "homeTeamMembers": "ٹیم کے ارکان",
+  "homeTeamSummary": "{count} ایجنٹس — سب کے نمبر شدہ کام ہیں",
+  "@homeTeamSummary": {
+    "description": "Home strings: homeTeamSummary",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "homeNewTask": "نیا کام",
+  "homeNavTeam": "ٹیم"
 }

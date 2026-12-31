@@ -1186,6 +1186,72 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Saved copy from {time} may be out of date'**
   String knowledgeStaleCache(String time);
+
+  /// No description provided for @homeTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Majlis — your team'**
+  String get homeTitle;
+
+  /// No description provided for @homeLeader.
+  ///
+  /// In en, this message translates to:
+  /// **'The Leader'**
+  String get homeLeader;
+
+  /// No description provided for @homeLeaderRole.
+  ///
+  /// In en, this message translates to:
+  /// **'Leads the team and reviews'**
+  String get homeLeaderRole;
+
+  /// No description provided for @homeWorkingNow.
+  ///
+  /// In en, this message translates to:
+  /// **'Working now'**
+  String get homeWorkingNow;
+
+  /// No description provided for @homeLeaderTask.
+  ///
+  /// In en, this message translates to:
+  /// **'Applying every style and resource to our work, turning stock into real value in Majlis.'**
+  String get homeLeaderTask;
+
+  /// No description provided for @homeProgressLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Implementation task progress'**
+  String get homeProgressLabel;
+
+  /// Home strings: homeProgressGates
+  ///
+  /// In en, this message translates to:
+  /// **'{percent}% — gates {passed}/{total}'**
+  String homeProgressGates(int percent, int passed, int total);
+
+  /// No description provided for @homeTeamMembers.
+  ///
+  /// In en, this message translates to:
+  /// **'Team members'**
+  String get homeTeamMembers;
+
+  /// Home strings: homeTeamSummary
+  ///
+  /// In en, this message translates to:
+  /// **'{count} agents — all with numbered tasks'**
+  String homeTeamSummary(int count);
+
+  /// No description provided for @homeNewTask.
+  ///
+  /// In en, this message translates to:
+  /// **'New task'**
+  String get homeNewTask;
+
+  /// No description provided for @homeNavTeam.
+  ///
+  /// In en, this message translates to:
+  /// **'Team'**
+  String get homeNavTeam;
 }
 
 class _AppLocalizationsDelegate

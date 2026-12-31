@@ -333,5 +333,38 @@
         "type": "String"
       }
     }
-  }
+  },
+  "homeTitle": "Majlis — ваша команда",
+  "homeLeader": "Лидер",
+  "homeLeaderRole": "Ведёт команду и проверяет",
+  "homeWorkingNow": "Работает сейчас",
+  "homeLeaderTask": "Применяет каждый стиль и ресурс к нашей работе и превращает запасы в реальную пользу в Majlis.",
+  "homeProgressLabel": "Прогресс задачи внедрения",
+  "homeProgressGates": "{percent}% — проверки {passed}/{total}",
+  "@homeProgressGates": {
+    "description": "Home strings: homeProgressGates",
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      },
+      "passed": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "homeTeamMembers": "Участники команды",
+  "homeTeamSummary": "{count} агентов — у всех пронумерованные задачи",
+  "@homeTeamSummary": {
+    "description": "Home strings: homeTeamSummary",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "homeNewTask": "Новая задача",
+  "homeNavTeam": "Команда"
 }

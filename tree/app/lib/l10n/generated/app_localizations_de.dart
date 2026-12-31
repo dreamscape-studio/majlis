@@ -622,4 +622,41 @@ class AppLocalizationsDe extends AppLocalizations {
   String knowledgeStaleCache(String time) {
     return 'Gespeicherte Kopie von $time ist möglicherweise veraltet';
   }
+
+  @override
+  String get homeTitle => 'Majlis — dein Team';
+
+  @override
+  String get homeLeader => 'Der Leiter';
+
+  @override
+  String get homeLeaderRole => 'Führt das Team und prüft';
+
+  @override
+  String get homeWorkingNow => 'Arbeitet gerade';
+
+  @override
+  String get homeLeaderTask => 'Wendet jeden Stil und jede Ressource auf unsere Arbeit an und verwandelt Bestand in echten Wert in Majlis.';
+
+  @override
+  String get homeProgressLabel => 'Fortschritt der Umsetzungsaufgabe';
+
+  @override
+  String homeProgressGates(int percent, int passed, int total) {
+    return '$percent % — Prüfungen $passed/$total';
+  }
+
+  @override
+  String get homeTeamMembers => 'Teammitglieder';
+
+  @override
+  String homeTeamSummary(int count) {
+    return '$count Agenten — alle mit nummerierten Aufgaben';
+  }
+
+  @override
+  String get homeNewTask => 'Neue Aufgabe';
+
+  @override
+  String get homeNavTeam => 'Team';
 }

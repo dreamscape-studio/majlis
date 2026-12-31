@@ -620,4 +620,41 @@ class AppLocalizationsZh extends AppLocalizations {
   String knowledgeStaleCache(String time) {
     return '$time 的已保存副本可能已过期';
   }
+
+  @override
+  String get homeTitle => 'Majlis — 你的团队';
+
+  @override
+  String get homeLeader => '负责人';
+
+  @override
+  String get homeLeaderRole => '领导团队并负责审查';
+
+  @override
+  String get homeWorkingNow => '正在工作';
+
+  @override
+  String get homeLeaderTask => '将每种风格和资源应用到我们的工作中，把库存转化为 Majlis 中的实际价值。';
+
+  @override
+  String get homeProgressLabel => '实施任务进度';
+
+  @override
+  String homeProgressGates(int percent, int passed, int total) {
+    return '$percent% — 检查 $passed/$total';
+  }
+
+  @override
+  String get homeTeamMembers => '团队成员';
+
+  @override
+  String homeTeamSummary(int count) {
+    return '$count 个智能体 — 都有编号任务';
+  }
+
+  @override
+  String get homeNewTask => '新建任务';
+
+  @override
+  String get homeNavTeam => '团队';
 }

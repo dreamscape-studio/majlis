@@ -621,4 +621,41 @@ class AppLocalizationsFa extends AppLocalizations {
   String knowledgeStaleCache(String time) {
     return 'نسخهٔ ذخیره‌شده از $time ممکن است به‌روز نباشد';
   }
+
+  @override
+  String get homeTitle => 'Majlis — تیم شما';
+
+  @override
+  String get homeLeader => 'رهبر';
+
+  @override
+  String get homeLeaderRole => 'تیم را رهبری و بازبینی می‌کند';
+
+  @override
+  String get homeWorkingNow => 'هم‌اکنون در حال کار';
+
+  @override
+  String get homeLeaderTask => 'همه سبک‌ها و منابع را روی کارمان اعمال می‌کند و موجودی را در Majlis به ارزش واقعی تبدیل می‌کند.';
+
+  @override
+  String get homeProgressLabel => 'پیشرفت وظیفه پیاده‌سازی';
+
+  @override
+  String homeProgressGates(int percent, int passed, int total) {
+    return '$percent٪ — بررسی‌ها $passed/$total';
+  }
+
+  @override
+  String get homeTeamMembers => 'اعضای تیم';
+
+  @override
+  String homeTeamSummary(int count) {
+    return '$count عامل — همه با وظیفه‌های شماره‌دار';
+  }
+
+  @override
+  String get homeNewTask => 'وظیفه جدید';
+
+  @override
+  String get homeNavTeam => 'تیم';
 }

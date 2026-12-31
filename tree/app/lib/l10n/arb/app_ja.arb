@@ -333,5 +333,38 @@
         "type": "String"
       }
     }
-  }
+  },
+  "homeTitle": "Majlis — あなたのチーム",
+  "homeLeader": "リーダー",
+  "homeLeaderRole": "チームを率いてレビューします",
+  "homeWorkingNow": "作業中",
+  "homeLeaderTask": "あらゆるスタイルとリソースを私たちの仕事に適用し、在庫を Majlis の実際の価値に変えています。",
+  "homeProgressLabel": "実装タスクの進捗",
+  "homeProgressGates": "{percent}% — チェック {passed}/{total}",
+  "@homeProgressGates": {
+    "description": "Home strings: homeProgressGates",
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      },
+      "passed": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "homeTeamMembers": "チームメンバー",
+  "homeTeamSummary": "{count} エージェント — 全員に番号付きタスク",
+  "@homeTeamSummary": {
+    "description": "Home strings: homeTeamSummary",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "homeNewTask": "新しいタスク",
+  "homeNavTeam": "チーム"
 }

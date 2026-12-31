@@ -333,5 +333,38 @@
         "type": "String"
       }
     }
-  }
+  },
+  "homeTitle": "Majlis — 你的团队",
+  "homeLeader": "负责人",
+  "homeLeaderRole": "领导团队并负责审查",
+  "homeWorkingNow": "正在工作",
+  "homeLeaderTask": "将每种风格和资源应用到我们的工作中，把库存转化为 Majlis 中的实际价值。",
+  "homeProgressLabel": "实施任务进度",
+  "homeProgressGates": "{percent}% — 检查 {passed}/{total}",
+  "@homeProgressGates": {
+    "description": "Home strings: homeProgressGates",
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      },
+      "passed": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "homeTeamMembers": "团队成员",
+  "homeTeamSummary": "{count} 个智能体 — 都有编号任务",
+  "@homeTeamSummary": {
+    "description": "Home strings: homeTeamSummary",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "homeNewTask": "新建任务",
+  "homeNavTeam": "团队"
 }

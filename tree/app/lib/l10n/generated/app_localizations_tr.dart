@@ -621,4 +621,41 @@ class AppLocalizationsTr extends AppLocalizations {
   String knowledgeStaleCache(String time) {
     return '$time tarihli kayıtlı kopya güncel olmayabilir';
   }
+
+  @override
+  String get homeTitle => 'Majlis — ekibiniz';
+
+  @override
+  String get homeLeader => 'Lider';
+
+  @override
+  String get homeLeaderRole => 'Ekibi yönetir ve inceler';
+
+  @override
+  String get homeWorkingNow => 'Şu an çalışıyor';
+
+  @override
+  String get homeLeaderTask => 'Her stili ve kaynağı işimize uyguluyor, envanteri Majlis\'te gerçek değere dönüştürüyor.';
+
+  @override
+  String get homeProgressLabel => 'Uygulama görevinin ilerlemesi';
+
+  @override
+  String homeProgressGates(int percent, int passed, int total) {
+    return '%$percent — kontroller $passed/$total';
+  }
+
+  @override
+  String get homeTeamMembers => 'Ekip üyeleri';
+
+  @override
+  String homeTeamSummary(int count) {
+    return '$count ajan — hepsinin numaralı görevleri var';
+  }
+
+  @override
+  String get homeNewTask => 'Yeni görev';
+
+  @override
+  String get homeNavTeam => 'Ekip';
 }

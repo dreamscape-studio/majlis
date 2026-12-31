@@ -333,5 +333,38 @@
         "type": "String"
       }
     }
-  }
+  },
+  "homeTitle": "مجلس — فريقك",
+  "homeLeader": "القائد",
+  "homeLeaderRole": "يقود الفريق ويراجع",
+  "homeWorkingNow": "شغال الآن",
+  "homeLeaderTask": "بيطبق كل الاستايلات والمصادر على شغلنا، وبيحوّل المخزون لفايدة فعلية في مجلس.",
+  "homeProgressLabel": "تقدم مهمة التطبيق",
+  "homeProgressGates": "{percent}% — بوابات {passed}/{total}",
+  "@homeProgressGates": {
+    "description": "Home strings: homeProgressGates",
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      },
+      "passed": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "homeTeamMembers": "أعضاء الفريق",
+  "homeTeamSummary": "{count} وكيل — الكل بمهام مرقمة",
+  "@homeTeamSummary": {
+    "description": "Home strings: homeTeamSummary",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "homeNewTask": "مهمة جديدة",
+  "homeNavTeam": "الفريق"
 }

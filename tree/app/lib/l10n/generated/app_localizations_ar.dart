@@ -639,4 +639,41 @@ class AppLocalizationsAr extends AppLocalizations {
   String knowledgeStaleCache(String time) {
     return 'نسخة محفوظة قديمة من $time — قد لا تكون الأحدث';
   }
+
+  @override
+  String get homeTitle => 'مجلس — فريقك';
+
+  @override
+  String get homeLeader => 'القائد';
+
+  @override
+  String get homeLeaderRole => 'يقود الفريق ويراجع';
+
+  @override
+  String get homeWorkingNow => 'شغال الآن';
+
+  @override
+  String get homeLeaderTask => 'بيطبق كل الاستايلات والمصادر على شغلنا، وبيحوّل المخزون لفايدة فعلية في مجلس.';
+
+  @override
+  String get homeProgressLabel => 'تقدم مهمة التطبيق';
+
+  @override
+  String homeProgressGates(int percent, int passed, int total) {
+    return '$percent% — بوابات $passed/$total';
+  }
+
+  @override
+  String get homeTeamMembers => 'أعضاء الفريق';
+
+  @override
+  String homeTeamSummary(int count) {
+    return '$count وكيل — الكل بمهام مرقمة';
+  }
+
+  @override
+  String get homeNewTask => 'مهمة جديدة';
+
+  @override
+  String get homeNavTeam => 'الفريق';
 }

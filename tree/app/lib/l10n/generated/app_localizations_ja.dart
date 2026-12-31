@@ -621,4 +621,41 @@ class AppLocalizationsJa extends AppLocalizations {
   String knowledgeStaleCache(String time) {
     return '$time の保存済みコピーは古い可能性があります';
   }
+
+  @override
+  String get homeTitle => 'Majlis — あなたのチーム';
+
+  @override
+  String get homeLeader => 'リーダー';
+
+  @override
+  String get homeLeaderRole => 'チームを率いてレビューします';
+
+  @override
+  String get homeWorkingNow => '作業中';
+
+  @override
+  String get homeLeaderTask => 'あらゆるスタイルとリソースを私たちの仕事に適用し、在庫を Majlis の実際の価値に変えています。';
+
+  @override
+  String get homeProgressLabel => '実装タスクの進捗';
+
+  @override
+  String homeProgressGates(int percent, int passed, int total) {
+    return '$percent% — チェック $passed/$total';
+  }
+
+  @override
+  String get homeTeamMembers => 'チームメンバー';
+
+  @override
+  String homeTeamSummary(int count) {
+    return '$count エージェント — 全員に番号付きタスク';
+  }
+
+  @override
+  String get homeNewTask => '新しいタスク';
+
+  @override
+  String get homeNavTeam => 'チーム';
 }

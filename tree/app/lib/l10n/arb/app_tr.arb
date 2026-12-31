@@ -333,5 +333,38 @@
         "type": "String"
       }
     }
-  }
+  },
+  "homeTitle": "Majlis — ekibiniz",
+  "homeLeader": "Lider",
+  "homeLeaderRole": "Ekibi yönetir ve inceler",
+  "homeWorkingNow": "Şu an çalışıyor",
+  "homeLeaderTask": "Her stili ve kaynağı işimize uyguluyor, envanteri Majlis'te gerçek değere dönüştürüyor.",
+  "homeProgressLabel": "Uygulama görevinin ilerlemesi",
+  "homeProgressGates": "%{percent} — kontroller {passed}/{total}",
+  "@homeProgressGates": {
+    "description": "Home strings: homeProgressGates",
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      },
+      "passed": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "homeTeamMembers": "Ekip üyeleri",
+  "homeTeamSummary": "{count} ajan — hepsinin numaralı görevleri var",
+  "@homeTeamSummary": {
+    "description": "Home strings: homeTeamSummary",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "homeNewTask": "Yeni görev",
+  "homeNavTeam": "Ekip"
 }

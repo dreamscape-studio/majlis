@@ -621,4 +621,41 @@ class AppLocalizationsUr extends AppLocalizations {
   String knowledgeStaleCache(String time) {
     return '$time کی محفوظ نقل پرانی ہو سکتی ہے';
   }
+
+  @override
+  String get homeTitle => 'Majlis — آپ کی ٹیم';
+
+  @override
+  String get homeLeader => 'لیڈر';
+
+  @override
+  String get homeLeaderRole => 'ٹیم کی قیادت اور جائزہ لیتا ہے';
+
+  @override
+  String get homeWorkingNow => 'ابھی کام کر رہا ہے';
+
+  @override
+  String get homeLeaderTask => 'ہر انداز اور وسیلہ ہمارے کام پر لاگو کر رہا ہے اور ذخیرے کو Majlis میں حقیقی قدر میں بدل رہا ہے۔';
+
+  @override
+  String get homeProgressLabel => 'نفاذ کے کام کی پیش رفت';
+
+  @override
+  String homeProgressGates(int percent, int passed, int total) {
+    return '$percent% — جانچیں $passed/$total';
+  }
+
+  @override
+  String get homeTeamMembers => 'ٹیم کے ارکان';
+
+  @override
+  String homeTeamSummary(int count) {
+    return '$count ایجنٹس — سب کے نمبر شدہ کام ہیں';
+  }
+
+  @override
+  String get homeNewTask => 'نیا کام';
+
+  @override
+  String get homeNavTeam => 'ٹیم';
 }

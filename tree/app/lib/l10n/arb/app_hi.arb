@@ -333,5 +333,38 @@
         "type": "String"
       }
     }
-  }
+  },
+  "homeTitle": "Majlis — आपकी टीम",
+  "homeLeader": "नेता",
+  "homeLeaderRole": "टीम का नेतृत्व और समीक्षा करता है",
+  "homeWorkingNow": "अभी कार्यरत",
+  "homeLeaderTask": "हर शैली और संसाधन को हमारे काम पर लागू कर रहा है और भंडार को Majlis में वास्तविक मूल्य में बदल रहा है।",
+  "homeProgressLabel": "कार्यान्वयन कार्य की प्रगति",
+  "homeProgressGates": "{percent}% — जाँचें {passed}/{total}",
+  "@homeProgressGates": {
+    "description": "Home strings: homeProgressGates",
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      },
+      "passed": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "homeTeamMembers": "टीम के सदस्य",
+  "homeTeamSummary": "{count} एजेंट — सभी के पास क्रमांकित कार्य हैं",
+  "@homeTeamSummary": {
+    "description": "Home strings: homeTeamSummary",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "homeNewTask": "नया कार्य",
+  "homeNavTeam": "टीम"
 }

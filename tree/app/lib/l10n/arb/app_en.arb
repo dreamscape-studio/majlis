@@ -333,5 +333,38 @@
         "type": "String"
       }
     }
-  }
+  },
+  "homeTitle": "Majlis — your team",
+  "homeLeader": "The Leader",
+  "homeLeaderRole": "Leads the team and reviews",
+  "homeWorkingNow": "Working now",
+  "homeLeaderTask": "Applying every style and resource to our work, turning stock into real value in Majlis.",
+  "homeProgressLabel": "Implementation task progress",
+  "homeProgressGates": "{percent}% — gates {passed}/{total}",
+  "@homeProgressGates": {
+    "description": "Home strings: homeProgressGates",
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      },
+      "passed": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "homeTeamMembers": "Team members",
+  "homeTeamSummary": "{count} agents — all with numbered tasks",
+  "@homeTeamSummary": {
+    "description": "Home strings: homeTeamSummary",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "homeNewTask": "New task",
+  "homeNavTeam": "Team"
 }

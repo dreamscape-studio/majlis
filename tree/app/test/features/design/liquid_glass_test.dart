@@ -1,9 +1,11 @@
 // Liquid-glass layer must be present in the shipped screens, not
 // only in the style library (Nero, 2026-12-30).
 import 'package:flutter/material.dart';
+import 'package:flutter_localizations/flutter_localizations.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:majlis_app/features/design/liquid_glass.dart';
 import 'package:majlis_app/features/home/team_home_screen.dart';
+import 'package:majlis_app/l10n/generated/app_localizations.dart';
 
 void main() {
   test('tokens keep navy-gold identity under glass', () {
@@ -17,6 +19,15 @@ void main() {
       (tester) async {
     await tester.pumpWidget(
       const MaterialApp(
+        // Home chrome resolves through AppLocalizations now.
+        locale: Locale('ar'),
+        supportedLocales: AppLocalizations.supportedLocales,
+        localizationsDelegates: [
+          AppLocalizations.delegate,
+          GlobalMaterialLocalizations.delegate,
+          GlobalWidgetsLocalizations.delegate,
+          GlobalCupertinoLocalizations.delegate,
+        ],
         home: Directionality(
           textDirection: TextDirection.rtl,
           child: TeamHome(),

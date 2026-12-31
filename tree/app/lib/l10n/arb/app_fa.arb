@@ -333,5 +333,38 @@
         "type": "String"
       }
     }
-  }
+  },
+  "homeTitle": "Majlis — تیم شما",
+  "homeLeader": "رهبر",
+  "homeLeaderRole": "تیم را رهبری و بازبینی می‌کند",
+  "homeWorkingNow": "هم‌اکنون در حال کار",
+  "homeLeaderTask": "همه سبک‌ها و منابع را روی کارمان اعمال می‌کند و موجودی را در Majlis به ارزش واقعی تبدیل می‌کند.",
+  "homeProgressLabel": "پیشرفت وظیفه پیاده‌سازی",
+  "homeProgressGates": "{percent}٪ — بررسی‌ها {passed}/{total}",
+  "@homeProgressGates": {
+    "description": "Home strings: homeProgressGates",
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      },
+      "passed": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "homeTeamMembers": "اعضای تیم",
+  "homeTeamSummary": "{count} عامل — همه با وظیفه‌های شماره‌دار",
+  "@homeTeamSummary": {
+    "description": "Home strings: homeTeamSummary",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "homeNewTask": "وظیفه جدید",
+  "homeNavTeam": "تیم"
 }
