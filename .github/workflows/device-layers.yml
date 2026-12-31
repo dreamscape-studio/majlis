@@ -13,12 +13,14 @@ on:
       - "tree/app/**"
       - "tree/tools/android_emulator_smoke.sh"
       - "tree/tools/check_screenshot.py"
+      - "tree/tools/web_screenshot.mjs"
       - ".github/workflows/device-layers.yml"
   pull_request:
     paths:
       - "tree/app/**"
       - "tree/tools/android_emulator_smoke.sh"
       - "tree/tools/check_screenshot.py"
+      - "tree/tools/web_screenshot.mjs"
       - ".github/workflows/device-layers.yml"
   schedule:
     # Weekly, Monday 03:17 UTC. Full matrix incl. iOS simulator.
@@ -112,15 +114,20 @@ jobs:
           flutter pub get
           flutter build web --release 2>&1 | tee web-build.log
           ls -l build/web/index.html
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
       - name: Screenshot with headless Chrome (asserted non-blank)
         run: |
           mkdir -p ../../device-artifacts
           python3 -m http.server 8765 --directory build/web >/dev/null 2>&1 &
           sleep 3
-          # CanvasKit needs WebGL: swiftshader, NOT --disable-gpu
-          # (measured blank grey 5290-byte frame, run 52967422604).
-          google-chrome --headless=new --no-sandbox --use-gl=angle --use-angle=swiftshader --enable-unsafe-swiftshader --window-size=1280,900 --virtual-time-budget=30000 --screenshot=../../device-artifacts/web-home.png http://127.0.0.1:8765/
-          google-chrome --headless=new --no-sandbox --use-gl=angle --use-angle=swiftshader --enable-unsafe-swiftshader --virtual-time-budget=30000 --dump-dom http://127.0.0.1:8765/ > ../../device-artifacts/web-dom.html
+          # CDP real-time wait for the CanvasKit scene, then capture.
+          # --screenshot --virtual-time-budget measured blank grey
+          # 5290-byte frame in runs 52967422604 AND 52971543621
+          # (swiftshader flags alone did not fix it: virtual clock
+          # races wasm compile; DOM had flutter-view, no canvas).
+          node ../tools/web_screenshot.mjs http://127.0.0.1:8765/ ../../device-artifacts/web-home.png ../../device-artifacts/web-dom.html
           grep -q "flutter-view" ../../device-artifacts/web-dom.html
           python3 ../tools/check_screenshot.py ../../device-artifacts/web-home.png
       - name: Upload web artifacts

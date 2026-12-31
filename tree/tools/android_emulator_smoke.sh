@@ -21,19 +21,47 @@ adb wait-for-device
 adb install -r "$APK"
 adb logcat -c || true
 
-# -W waits for launch and reports Status; a crash-on-start shows here.
-adb shell am start -W -n "$APP_ID/.MainActivity" \
-  | tee "$ARTIFACTS/android-launch.txt"
-grep -q "Status: ok" "$ARTIFACTS/android-launch.txt"
+# Launch + assert alive AND focused, polling in real time.
+# `am start -W` Status is recorded but is not the verdict: measured
+# run 52971543621 cold launch reported "Status: timeout"
+# (WaitTime 11457) while the app was still starting on the
+# swiftshader emulator, and the old grep killed the job before any
+# real assertion ran. A hard launch Error still fails immediately;
+# ok/timeout both proceed to pidof + focused-window polls, and the
+# screenshot/logcat/integration gates below remain mandatory — a
+# hung or crashed app fails those, not silently passes.
+launch_and_assert() {
+  local out="$1"
+  adb shell am start -W -n "$APP_ID/.MainActivity" | tee "$out"
+  if grep -q "^Error" "$out"; then
+    echo "FAIL: am start reported an error (see $out)"
+    exit 1
+  fi
+  grep -E "Status: (ok|timeout)" "$out"
+  for _ in $(seq 1 60); do
+    if adb shell pidof "$APP_ID" >/dev/null 2>&1; then break; fi
+    sleep 1
+  done
+  adb shell pidof "$APP_ID"
+  local focused=0
+  for _ in $(seq 1 60); do
+    adb shell dumpsys window windows > "$ARTIFACTS/android-window.txt" || true
+    if grep -E "mCurrentFocus|mFocusedApp" "$ARTIFACTS/android-window.txt" \
+        | grep -q "$APP_ID"; then
+      focused=1
+      break
+    fi
+    sleep 1
+  done
+  if [ "$focused" != 1 ]; then
+    echo "FAIL: $APP_ID never became the focused window"
+    grep -E "mCurrentFocus|mFocusedApp" "$ARTIFACTS/android-window.txt" || true
+    exit 1
+  fi
+  echo "launch asserted: pidof + focused window ($APP_ID)"
+}
 
-# Process must be alive and the app must be the focused window.
-for _ in $(seq 1 30); do
-  if adb shell pidof "$APP_ID" >/dev/null 2>&1; then break; fi
-  sleep 1
-done
-adb shell pidof "$APP_ID"
-adb shell dumpsys window windows > "$ARTIFACTS/android-window.txt" || true
-grep -q "$APP_ID" "$ARTIFACTS/android-window.txt"
+launch_and_assert "$ARTIFACTS/android-launch.txt"
 
 sleep 5
 # screencap via device file + pull (exec-out streaming died in CI).
@@ -63,10 +91,7 @@ test -d integration_test
 flutter test integration_test -d emulator-5554 \
   2>&1 | tee "$ARTIFACTS/android-integration-test.log"
 
-# Integration test reinstalls the app; relaunch and re-assert alive.
-adb shell am start -W -n "$APP_ID/.MainActivity" \
-  | tee "$ARTIFACTS/android-relaunch.txt"
-grep -q "Status: ok" "$ARTIFACTS/android-relaunch.txt"
-sleep 3
-adb shell pidof "$APP_ID"
+# Integration test reinstalls the app; relaunch and re-assert
+# alive + focused (same launch_and_assert gate as first launch).
+launch_and_assert "$ARTIFACTS/android-relaunch.txt"
 echo "android emulator smoke: PASS ($APP_ID)"
