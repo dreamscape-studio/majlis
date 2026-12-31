@@ -163,5 +163,68 @@
     }
   },
   "activitySimpleModeSemantics": "Basit mod",
-  "activityProModeSemantics": "Pro modu"
+  "activityProModeSemantics": "Pro modu",
+  "knowledgeTitle": "Bilgi ve dosyalar",
+  "knowledgeSearchHint": "Ada, sahibine veya görev numarasına göre ara",
+  "knowledgeEmpty": "Henüz dosya yok",
+  "knowledgeNoResults": "«{query}» için sonuç yok",
+  "@knowledgeNoResults": {
+    "description": "Knowledge strings slice 1: knowledgeNoResults",
+    "placeholders": {
+      "query": {
+        "type": "String"
+      }
+    }
+  },
+  "knowledgeClearSearch": "Aramayı temizle",
+  "knowledgeLoading": "Bilgi yükleniyor…",
+  "knowledgeOffline": "Çevrimdışı — son kaydedilen kopya: {time}",
+  "@knowledgeOffline": {
+    "description": "Knowledge strings slice 1: knowledgeOffline",
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "knowledgeUpdated": "{count, plural, =0{Güncellendi, 0 öğe} =1{Güncellendi, 1 öğe} one{Güncellendi, 1 öğe} other{Güncellendi, {count} öğe}}",
+  "@knowledgeUpdated": {
+    "description": "Knowledge strings slice 1: knowledgeUpdated",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "knowledgeReplaced": "Değiştirildi",
+  "knowledgeNew": "Yeni",
+  "knowledgeUploading": "Yükleniyor %{percent}",
+  "@knowledgeUploading": {
+    "description": "Knowledge strings slice 1: knowledgeUploading",
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "knowledgeUploadFailed": "Yükleme başarısız",
+  "knowledgeDownload": "İndir",
+  "knowledgeCopyName": "Adı kopyala",
+  "knowledgeCopyId": "Kimliği kopyala",
+  "knowledgeCopied": "Kopyalandı",
+  "knowledgeNewerVersion": "Bu dosya daha yeni bir sürümle değiştirildi",
+  "knowledgeReload": "Yeniden yükle",
+  "knowledgeUsage": "{used} / {total}",
+  "@knowledgeUsage": {
+    "description": "Knowledge strings slice 1: knowledgeUsage",
+    "placeholders": {
+      "used": {
+        "type": "String"
+      },
+      "total": {
+        "type": "String"
+      }
+    }
+  },
+  "knowledgeFilterAll": "Tümü"
 }

@@ -389,4 +389,84 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get activityProModeSemantics => 'وضع محترفين';
+
+  @override
+  String get knowledgeTitle => 'المعرفة والملفات';
+
+  @override
+  String get knowledgeSearchHint => 'ابحث بالاسم أو المالك أو رقم المهمة';
+
+  @override
+  String get knowledgeEmpty => 'لا ملفات بعد';
+
+  @override
+  String knowledgeNoResults(String query) {
+    return 'لا نتائج عن «$query»';
+  }
+
+  @override
+  String get knowledgeClearSearch => 'مسح البحث';
+
+  @override
+  String get knowledgeLoading => 'جارٍ تحميل المعرفة…';
+
+  @override
+  String knowledgeOffline(String time) {
+    return 'غير متصل — آخر نسخة محفوظة من $time';
+  }
+
+  @override
+  String knowledgeUpdated(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'تم التحديث، $count بندًا',
+      two: 'تم التحديث، 2 بندًا',
+      one: 'تم التحديث، 1 بندًا',
+      zero: 'تم التحديث، 0 بندًا',
+      many: 'تم التحديث، $count بندًا',
+      few: 'تم التحديث، $count بندًا',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get knowledgeReplaced => 'مستبدل';
+
+  @override
+  String get knowledgeNew => 'جديد';
+
+  @override
+  String knowledgeUploading(int percent) {
+    return 'جارٍ الرفع $percent%';
+  }
+
+  @override
+  String get knowledgeUploadFailed => 'فشل الرفع';
+
+  @override
+  String get knowledgeDownload => 'تنزيل';
+
+  @override
+  String get knowledgeCopyName => 'نسخ الاسم';
+
+  @override
+  String get knowledgeCopyId => 'نسخ المعرّف';
+
+  @override
+  String get knowledgeCopied => 'تم النسخ';
+
+  @override
+  String get knowledgeNewerVersion => 'استُبدل هذا الملف بنسخة أحدث';
+
+  @override
+  String get knowledgeReload => 'إعادة تحميل';
+
+  @override
+  String knowledgeUsage(String used, String total) {
+    return '$used من $total';
+  }
+
+  @override
+  String get knowledgeFilterAll => 'الكل';
 }

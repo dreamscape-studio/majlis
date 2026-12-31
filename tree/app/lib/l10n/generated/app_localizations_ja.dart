@@ -386,4 +386,81 @@ class AppLocalizationsJa extends AppLocalizations {
 
   @override
   String get activityProModeSemantics => 'プロモード';
+
+  @override
+  String get knowledgeTitle => 'ナレッジとファイル';
+
+  @override
+  String get knowledgeSearchHint => '名前、所有者、タスク番号で検索';
+
+  @override
+  String get knowledgeEmpty => 'ファイルはまだありません';
+
+  @override
+  String knowledgeNoResults(String query) {
+    return '「$query」の結果はありません';
+  }
+
+  @override
+  String get knowledgeClearSearch => '検索をクリア';
+
+  @override
+  String get knowledgeLoading => 'ナレッジを読み込み中…';
+
+  @override
+  String knowledgeOffline(String time) {
+    return 'オフライン — $time の最後に保存されたコピー';
+  }
+
+  @override
+  String knowledgeUpdated(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '更新しました、$count 件',
+      one: '更新しました、1 件',
+      zero: '更新しました、0 件',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get knowledgeReplaced => '置き換え済み';
+
+  @override
+  String get knowledgeNew => '新規';
+
+  @override
+  String knowledgeUploading(int percent) {
+    return 'アップロード中 $percent%';
+  }
+
+  @override
+  String get knowledgeUploadFailed => 'アップロードに失敗しました';
+
+  @override
+  String get knowledgeDownload => 'ダウンロード';
+
+  @override
+  String get knowledgeCopyName => '名前をコピー';
+
+  @override
+  String get knowledgeCopyId => 'IDをコピー';
+
+  @override
+  String get knowledgeCopied => 'コピーしました';
+
+  @override
+  String get knowledgeNewerVersion => 'このファイルは新しいバージョンに置き換えられました';
+
+  @override
+  String get knowledgeReload => '再読み込み';
+
+  @override
+  String knowledgeUsage(String used, String total) {
+    return '$used / $total';
+  }
+
+  @override
+  String get knowledgeFilterAll => 'すべて';
 }

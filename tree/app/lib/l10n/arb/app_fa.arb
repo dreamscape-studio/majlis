@@ -163,5 +163,68 @@
     }
   },
   "activitySimpleModeSemantics": "حالت ساده",
-  "activityProModeSemantics": "حالت حرفه‌ای"
+  "activityProModeSemantics": "حالت حرفه‌ای",
+  "knowledgeTitle": "دانش و پرونده‌ها",
+  "knowledgeSearchHint": "جستجو بر اساس نام، مالک یا شماره وظیفه",
+  "knowledgeEmpty": "هنوز پرونده‌ای نیست",
+  "knowledgeNoResults": "نتیجه‌ای برای «{query}» نیست",
+  "@knowledgeNoResults": {
+    "description": "Knowledge strings slice 1: knowledgeNoResults",
+    "placeholders": {
+      "query": {
+        "type": "String"
+      }
+    }
+  },
+  "knowledgeClearSearch": "پاک کردن جستجو",
+  "knowledgeLoading": "در حال بارگذاری دانش…",
+  "knowledgeOffline": "آفلاین — آخرین نسخه ذخیره‌شده از {time}",
+  "@knowledgeOffline": {
+    "description": "Knowledge strings slice 1: knowledgeOffline",
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "knowledgeUpdated": "{count, plural, =0{به‌روزرسانی شد، 0 مورد} =1{به‌روزرسانی شد، 1 مورد} one{به‌روزرسانی شد، 1 مورد} other{به‌روزرسانی شد، {count} مورد}}",
+  "@knowledgeUpdated": {
+    "description": "Knowledge strings slice 1: knowledgeUpdated",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "knowledgeReplaced": "جایگزین شد",
+  "knowledgeNew": "جدید",
+  "knowledgeUploading": "در حال ارسال {percent}٪",
+  "@knowledgeUploading": {
+    "description": "Knowledge strings slice 1: knowledgeUploading",
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "knowledgeUploadFailed": "ارسال ناموفق بود",
+  "knowledgeDownload": "دانلود",
+  "knowledgeCopyName": "کپی نام",
+  "knowledgeCopyId": "کپی شناسه",
+  "knowledgeCopied": "کپی شد",
+  "knowledgeNewerVersion": "این پرونده با نسخه جدیدتری جایگزین شد",
+  "knowledgeReload": "بارگذاری دوباره",
+  "knowledgeUsage": "{used} از {total}",
+  "@knowledgeUsage": {
+    "description": "Knowledge strings slice 1: knowledgeUsage",
+    "placeholders": {
+      "used": {
+        "type": "String"
+      },
+      "total": {
+        "type": "String"
+      }
+    }
+  },
+  "knowledgeFilterAll": "همه"
 }

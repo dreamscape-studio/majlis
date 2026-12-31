@@ -163,5 +163,68 @@
     }
   },
   "activitySimpleModeSemantics": "Modo simples",
-  "activityProModeSemantics": "Modo pro"
+  "activityProModeSemantics": "Modo pro",
+  "knowledgeTitle": "Conhecimento e ficheiros",
+  "knowledgeSearchHint": "Pesquisar por nome, proprietário ou número da tarefa",
+  "knowledgeEmpty": "Ainda não há ficheiros",
+  "knowledgeNoResults": "Sem resultados para «{query}»",
+  "@knowledgeNoResults": {
+    "description": "Knowledge strings slice 1: knowledgeNoResults",
+    "placeholders": {
+      "query": {
+        "type": "String"
+      }
+    }
+  },
+  "knowledgeClearSearch": "Limpar pesquisa",
+  "knowledgeLoading": "A carregar conhecimento…",
+  "knowledgeOffline": "Offline — última cópia guardada de {time}",
+  "@knowledgeOffline": {
+    "description": "Knowledge strings slice 1: knowledgeOffline",
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "knowledgeUpdated": "{count, plural, =0{Atualizado, 0 itens} =1{Atualizado, 1 item} one{Atualizado, 1 item} many{Atualizado, {count} itens} other{Atualizado, {count} itens}}",
+  "@knowledgeUpdated": {
+    "description": "Knowledge strings slice 1: knowledgeUpdated",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "knowledgeReplaced": "Substituído",
+  "knowledgeNew": "Novo",
+  "knowledgeUploading": "A enviar {percent}%",
+  "@knowledgeUploading": {
+    "description": "Knowledge strings slice 1: knowledgeUploading",
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "knowledgeUploadFailed": "Falha no envio",
+  "knowledgeDownload": "Transferir",
+  "knowledgeCopyName": "Copiar nome",
+  "knowledgeCopyId": "Copiar ID",
+  "knowledgeCopied": "Copiado",
+  "knowledgeNewerVersion": "Este ficheiro foi substituído por uma versão mais recente",
+  "knowledgeReload": "Recarregar",
+  "knowledgeUsage": "{used} de {total}",
+  "@knowledgeUsage": {
+    "description": "Knowledge strings slice 1: knowledgeUsage",
+    "placeholders": {
+      "used": {
+        "type": "String"
+      },
+      "total": {
+        "type": "String"
+      }
+    }
+  },
+  "knowledgeFilterAll": "Todos"
 }

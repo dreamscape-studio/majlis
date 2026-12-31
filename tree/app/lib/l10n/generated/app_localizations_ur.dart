@@ -386,4 +386,81 @@ class AppLocalizationsUr extends AppLocalizations {
 
   @override
   String get activityProModeSemantics => 'پرو موڈ';
+
+  @override
+  String get knowledgeTitle => 'علم اور فائلیں';
+
+  @override
+  String get knowledgeSearchHint => 'نام، مالک یا کام کے نمبر سے تلاش کریں';
+
+  @override
+  String get knowledgeEmpty => 'ابھی کوئی فائل نہیں';
+
+  @override
+  String knowledgeNoResults(String query) {
+    return '«$query» کے لیے کوئی نتیجہ نہیں';
+  }
+
+  @override
+  String get knowledgeClearSearch => 'تلاش صاف کریں';
+
+  @override
+  String get knowledgeLoading => 'علم لوڈ ہو رہا ہے…';
+
+  @override
+  String knowledgeOffline(String time) {
+    return 'آف لائن — آخری محفوظ نقل $time سے';
+  }
+
+  @override
+  String knowledgeUpdated(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'اپ ڈیٹ ہو گیا، $count اشیا',
+      one: 'اپ ڈیٹ ہو گیا، 1 شے',
+      zero: 'اپ ڈیٹ ہو گیا، 0 اشیا',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get knowledgeReplaced => 'تبدیل کر دیا گیا';
+
+  @override
+  String get knowledgeNew => 'نیا';
+
+  @override
+  String knowledgeUploading(int percent) {
+    return 'اپ لوڈ ہو رہا ہے $percent%';
+  }
+
+  @override
+  String get knowledgeUploadFailed => 'اپ لوڈ ناکام';
+
+  @override
+  String get knowledgeDownload => 'ڈاؤن لوڈ کریں';
+
+  @override
+  String get knowledgeCopyName => 'نام کاپی کریں';
+
+  @override
+  String get knowledgeCopyId => 'شناخت کاپی کریں';
+
+  @override
+  String get knowledgeCopied => 'کاپی ہو گیا';
+
+  @override
+  String get knowledgeNewerVersion => 'یہ فائل نئے ورژن سے تبدیل کر دی گئی ہے';
+
+  @override
+  String get knowledgeReload => 'دوبارہ لوڈ کریں';
+
+  @override
+  String knowledgeUsage(String used, String total) {
+    return '$total میں سے $used';
+  }
+
+  @override
+  String get knowledgeFilterAll => 'سب';
 }

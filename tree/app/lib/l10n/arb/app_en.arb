@@ -163,5 +163,68 @@
     }
   },
   "activitySimpleModeSemantics": "Simple mode",
-  "activityProModeSemantics": "Pro mode"
+  "activityProModeSemantics": "Pro mode",
+  "knowledgeTitle": "Knowledge & files",
+  "knowledgeSearchHint": "Search by name, owner, or task number",
+  "knowledgeEmpty": "No files yet",
+  "knowledgeNoResults": "No results for \"{query}\"",
+  "@knowledgeNoResults": {
+    "description": "Knowledge strings slice 1: knowledgeNoResults",
+    "placeholders": {
+      "query": {
+        "type": "String"
+      }
+    }
+  },
+  "knowledgeClearSearch": "Clear search",
+  "knowledgeLoading": "Loading knowledge…",
+  "knowledgeOffline": "Offline — last saved copy from {time}",
+  "@knowledgeOffline": {
+    "description": "Knowledge strings slice 1: knowledgeOffline",
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "knowledgeUpdated": "{count, plural, =0{Updated, 0 items} =1{Updated, 1 item} one{Updated, 1 item} other{Updated, {count} items}}",
+  "@knowledgeUpdated": {
+    "description": "Knowledge strings slice 1: knowledgeUpdated",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "knowledgeReplaced": "Replaced",
+  "knowledgeNew": "New",
+  "knowledgeUploading": "Uploading {percent}%",
+  "@knowledgeUploading": {
+    "description": "Knowledge strings slice 1: knowledgeUploading",
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "knowledgeUploadFailed": "Upload failed",
+  "knowledgeDownload": "Download",
+  "knowledgeCopyName": "Copy name",
+  "knowledgeCopyId": "Copy ID",
+  "knowledgeCopied": "Copied",
+  "knowledgeNewerVersion": "This file was replaced by a newer version",
+  "knowledgeReload": "Reload",
+  "knowledgeUsage": "{used} of {total}",
+  "@knowledgeUsage": {
+    "description": "Knowledge strings slice 1: knowledgeUsage",
+    "placeholders": {
+      "used": {
+        "type": "String"
+      },
+      "total": {
+        "type": "String"
+      }
+    }
+  },
+  "knowledgeFilterAll": "All"
 }

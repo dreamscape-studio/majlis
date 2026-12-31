@@ -163,5 +163,68 @@
     }
   },
   "activitySimpleModeSemantics": "Mode simple",
-  "activityProModeSemantics": "Mode pro"
+  "activityProModeSemantics": "Mode pro",
+  "knowledgeTitle": "Connaissances et fichiers",
+  "knowledgeSearchHint": "Rechercher par nom, propriétaire ou numéro de tâche",
+  "knowledgeEmpty": "Aucun fichier pour le moment",
+  "knowledgeNoResults": "Aucun résultat pour « {query} »",
+  "@knowledgeNoResults": {
+    "description": "Knowledge strings slice 1: knowledgeNoResults",
+    "placeholders": {
+      "query": {
+        "type": "String"
+      }
+    }
+  },
+  "knowledgeClearSearch": "Effacer la recherche",
+  "knowledgeLoading": "Chargement des connaissances…",
+  "knowledgeOffline": "Hors ligne — dernière copie enregistrée de {time}",
+  "@knowledgeOffline": {
+    "description": "Knowledge strings slice 1: knowledgeOffline",
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "knowledgeUpdated": "{count, plural, =0{Mis à jour, 0 élément} =1{Mis à jour, 1 élément} one{Mis à jour, 1 élément} many{Mis à jour, {count} éléments} other{Mis à jour, {count} éléments}}",
+  "@knowledgeUpdated": {
+    "description": "Knowledge strings slice 1: knowledgeUpdated",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "knowledgeReplaced": "Remplacé",
+  "knowledgeNew": "Nouveau",
+  "knowledgeUploading": "Envoi {percent} %",
+  "@knowledgeUploading": {
+    "description": "Knowledge strings slice 1: knowledgeUploading",
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "knowledgeUploadFailed": "Échec de l'envoi",
+  "knowledgeDownload": "Télécharger",
+  "knowledgeCopyName": "Copier le nom",
+  "knowledgeCopyId": "Copier l'ID",
+  "knowledgeCopied": "Copié",
+  "knowledgeNewerVersion": "Ce fichier a été remplacé par une version plus récente",
+  "knowledgeReload": "Recharger",
+  "knowledgeUsage": "{used} sur {total}",
+  "@knowledgeUsage": {
+    "description": "Knowledge strings slice 1: knowledgeUsage",
+    "placeholders": {
+      "used": {
+        "type": "String"
+      },
+      "total": {
+        "type": "String"
+      }
+    }
+  },
+  "knowledgeFilterAll": "Tous"
 }

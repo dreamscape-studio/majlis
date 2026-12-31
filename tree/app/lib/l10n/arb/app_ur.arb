@@ -163,5 +163,68 @@
     }
   },
   "activitySimpleModeSemantics": "سادہ موڈ",
-  "activityProModeSemantics": "پرو موڈ"
+  "activityProModeSemantics": "پرو موڈ",
+  "knowledgeTitle": "علم اور فائلیں",
+  "knowledgeSearchHint": "نام، مالک یا کام کے نمبر سے تلاش کریں",
+  "knowledgeEmpty": "ابھی کوئی فائل نہیں",
+  "knowledgeNoResults": "«{query}» کے لیے کوئی نتیجہ نہیں",
+  "@knowledgeNoResults": {
+    "description": "Knowledge strings slice 1: knowledgeNoResults",
+    "placeholders": {
+      "query": {
+        "type": "String"
+      }
+    }
+  },
+  "knowledgeClearSearch": "تلاش صاف کریں",
+  "knowledgeLoading": "علم لوڈ ہو رہا ہے…",
+  "knowledgeOffline": "آف لائن — آخری محفوظ نقل {time} سے",
+  "@knowledgeOffline": {
+    "description": "Knowledge strings slice 1: knowledgeOffline",
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "knowledgeUpdated": "{count, plural, =0{اپ ڈیٹ ہو گیا، 0 اشیا} =1{اپ ڈیٹ ہو گیا، 1 شے} one{اپ ڈیٹ ہو گیا، 1 شے} other{اپ ڈیٹ ہو گیا، {count} اشیا}}",
+  "@knowledgeUpdated": {
+    "description": "Knowledge strings slice 1: knowledgeUpdated",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "knowledgeReplaced": "تبدیل کر دیا گیا",
+  "knowledgeNew": "نیا",
+  "knowledgeUploading": "اپ لوڈ ہو رہا ہے {percent}%",
+  "@knowledgeUploading": {
+    "description": "Knowledge strings slice 1: knowledgeUploading",
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "knowledgeUploadFailed": "اپ لوڈ ناکام",
+  "knowledgeDownload": "ڈاؤن لوڈ کریں",
+  "knowledgeCopyName": "نام کاپی کریں",
+  "knowledgeCopyId": "شناخت کاپی کریں",
+  "knowledgeCopied": "کاپی ہو گیا",
+  "knowledgeNewerVersion": "یہ فائل نئے ورژن سے تبدیل کر دی گئی ہے",
+  "knowledgeReload": "دوبارہ لوڈ کریں",
+  "knowledgeUsage": "{total} میں سے {used}",
+  "@knowledgeUsage": {
+    "description": "Knowledge strings slice 1: knowledgeUsage",
+    "placeholders": {
+      "used": {
+        "type": "String"
+      },
+      "total": {
+        "type": "String"
+      }
+    }
+  },
+  "knowledgeFilterAll": "سب"
 }

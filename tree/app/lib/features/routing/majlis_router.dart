@@ -23,6 +23,7 @@ import '../knowledge/knowledge_list_screen.dart';
 import '../knowledge/knowledge_models.dart';
 import '../knowledge/knowledge_repository.dart';
 import '../knowledge/knowledge_strings.dart';
+import '../knowledge/knowledge_strings_l10n.dart';
 import '../../l10n/generated/app_localizations.dart';
 
 /// Canonical paths. Screens navigate through these constants only —
@@ -48,7 +49,10 @@ enum AppMode { simple, pro }
 
 GoRouter createMajlisRouter({
   required KnowledgeRepository knowledgeRepository,
-  KnowledgeStrings knowledgeStrings = const ArabicKnowledgeStrings(),
+  // Null (the app default) resolves Knowledge strings from the
+  // device-locale AppLocalizations in the route builders below;
+  // tests may inject a fixed KnowledgeStrings override.
+  KnowledgeStrings? knowledgeStrings,
   ValueNotifier<AppMode>? mode,
   ChatController? chatController,
   String initialLocation = MajlisRoutes.home,
@@ -84,7 +88,9 @@ GoRouter createMajlisRouter({
         path: MajlisRoutes.knowledge,
         builder: (context, state) => KnowledgeListScreen(
           repository: knowledgeRepository,
-          strings: knowledgeStrings,
+          strings: knowledgeStrings ??
+              AppLocalizationsKnowledgeStrings(
+                  AppLocalizations.of(context)),
         ),
         routes: [
           GoRoute(
@@ -92,7 +98,9 @@ GoRouter createMajlisRouter({
             builder: (context, state) => _KnowledgeDetailLoader(
               itemId: state.pathParameters['itemId'] ?? '',
               repository: knowledgeRepository,
-              strings: knowledgeStrings,
+              strings: knowledgeStrings ??
+                  AppLocalizationsKnowledgeStrings(
+                      AppLocalizations.of(context)),
             ),
           ),
         ],
@@ -160,8 +168,11 @@ class _KnowledgeDetailLoader extends StatelessWidget {
       future: repository.load(),
       builder: (context, snapshot) {
         if (snapshot.connectionState != ConnectionState.done) {
-          return const Scaffold(
-            body: Center(child: CircularProgressIndicator()),
+          return Scaffold(
+            body: Center(
+              child: CircularProgressIndicator(
+                  semanticsLabel: strings.loading),
+            ),
           );
         }
         final items = snapshot.data?.items ?? const <KnowledgeItem>[];
@@ -197,16 +208,25 @@ class _SettingsScreen extends StatelessWidget {
             padding: const EdgeInsets.all(16),
             children: [
               Card(
-                child: SwitchListTile(
-                  title: const Text('وضع المحترفين'),
-                  subtitle: Text(
-                    isPro
-                        ? 'الشاشات العميقة مفتوحة'
-                        : 'السطح البسيط فقط — فعّله للشاشات العميقة',
+                // O3-04: one labelled toggle node (SwitchListTile alone
+                // produced two toggle stops, the second unlabelled).
+                child: Semantics(
+                  toggled: isPro,
+                  label: 'وضع المحترفين',
+                  onTap: () =>
+                      mode.value = isPro ? AppMode.simple : AppMode.pro,
+                  excludeSemantics: true,
+                  child: SwitchListTile(
+                    title: const Text('وضع المحترفين'),
+                    subtitle: Text(
+                      isPro
+                          ? 'الشاشات العميقة مفتوحة'
+                          : 'السطح البسيط فقط — فعّله للشاشات العميقة',
+                    ),
+                    value: isPro,
+                    onChanged: (on) =>
+                        mode.value = on ? AppMode.pro : AppMode.simple,
                   ),
-                  value: isPro,
-                  onChanged: (on) =>
-                      mode.value = on ? AppMode.pro : AppMode.simple,
                 ),
               ),
               if (isPro) ...[

@@ -386,4 +386,81 @@ class AppLocalizationsHi extends AppLocalizations {
 
   @override
   String get activityProModeSemantics => 'प्रो मोड';
+
+  @override
+  String get knowledgeTitle => 'ज्ञान और फ़ाइलें';
+
+  @override
+  String get knowledgeSearchHint => 'नाम, स्वामी या कार्य संख्या से खोजें';
+
+  @override
+  String get knowledgeEmpty => 'अभी कोई फ़ाइल नहीं';
+
+  @override
+  String knowledgeNoResults(String query) {
+    return '«$query» के लिए कोई परिणाम नहीं';
+  }
+
+  @override
+  String get knowledgeClearSearch => 'खोज साफ़ करें';
+
+  @override
+  String get knowledgeLoading => 'ज्ञान लोड हो रहा है…';
+
+  @override
+  String knowledgeOffline(String time) {
+    return 'ऑफ़लाइन — $time की अंतिम सहेजी प्रति';
+  }
+
+  @override
+  String knowledgeUpdated(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'अपडेट हुआ, $count आइटम',
+      one: 'अपडेट हुआ, 1 आइटम',
+      zero: 'अपडेट हुआ, 0 आइटम',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get knowledgeReplaced => 'बदला गया';
+
+  @override
+  String get knowledgeNew => 'नया';
+
+  @override
+  String knowledgeUploading(int percent) {
+    return 'अपलोड हो रहा है $percent%';
+  }
+
+  @override
+  String get knowledgeUploadFailed => 'अपलोड विफल';
+
+  @override
+  String get knowledgeDownload => 'डाउनलोड करें';
+
+  @override
+  String get knowledgeCopyName => 'नाम कॉपी करें';
+
+  @override
+  String get knowledgeCopyId => 'ID कॉपी करें';
+
+  @override
+  String get knowledgeCopied => 'कॉपी हो गया';
+
+  @override
+  String get knowledgeNewerVersion => 'यह फ़ाइल नए संस्करण से बदल दी गई है';
+
+  @override
+  String get knowledgeReload => 'फिर से लोड करें';
+
+  @override
+  String knowledgeUsage(String used, String total) {
+    return '$total में से $used';
+  }
+
+  @override
+  String get knowledgeFilterAll => 'सभी';
 }

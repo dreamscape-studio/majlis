@@ -838,6 +838,126 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Pro mode'**
   String get activityProModeSemantics;
+
+  /// No description provided for @knowledgeTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Knowledge & files'**
+  String get knowledgeTitle;
+
+  /// No description provided for @knowledgeSearchHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Search by name, owner, or task number'**
+  String get knowledgeSearchHint;
+
+  /// No description provided for @knowledgeEmpty.
+  ///
+  /// In en, this message translates to:
+  /// **'No files yet'**
+  String get knowledgeEmpty;
+
+  /// Knowledge strings slice 1: knowledgeNoResults
+  ///
+  /// In en, this message translates to:
+  /// **'No results for "{query}"'**
+  String knowledgeNoResults(String query);
+
+  /// No description provided for @knowledgeClearSearch.
+  ///
+  /// In en, this message translates to:
+  /// **'Clear search'**
+  String get knowledgeClearSearch;
+
+  /// No description provided for @knowledgeLoading.
+  ///
+  /// In en, this message translates to:
+  /// **'Loading knowledge…'**
+  String get knowledgeLoading;
+
+  /// Knowledge strings slice 1: knowledgeOffline
+  ///
+  /// In en, this message translates to:
+  /// **'Offline — last saved copy from {time}'**
+  String knowledgeOffline(String time);
+
+  /// Knowledge strings slice 1: knowledgeUpdated
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, =0{Updated, 0 items} =1{Updated, 1 item} one{Updated, 1 item} other{Updated, {count} items}}'**
+  String knowledgeUpdated(int count);
+
+  /// No description provided for @knowledgeReplaced.
+  ///
+  /// In en, this message translates to:
+  /// **'Replaced'**
+  String get knowledgeReplaced;
+
+  /// No description provided for @knowledgeNew.
+  ///
+  /// In en, this message translates to:
+  /// **'New'**
+  String get knowledgeNew;
+
+  /// Knowledge strings slice 1: knowledgeUploading
+  ///
+  /// In en, this message translates to:
+  /// **'Uploading {percent}%'**
+  String knowledgeUploading(int percent);
+
+  /// No description provided for @knowledgeUploadFailed.
+  ///
+  /// In en, this message translates to:
+  /// **'Upload failed'**
+  String get knowledgeUploadFailed;
+
+  /// No description provided for @knowledgeDownload.
+  ///
+  /// In en, this message translates to:
+  /// **'Download'**
+  String get knowledgeDownload;
+
+  /// No description provided for @knowledgeCopyName.
+  ///
+  /// In en, this message translates to:
+  /// **'Copy name'**
+  String get knowledgeCopyName;
+
+  /// No description provided for @knowledgeCopyId.
+  ///
+  /// In en, this message translates to:
+  /// **'Copy ID'**
+  String get knowledgeCopyId;
+
+  /// No description provided for @knowledgeCopied.
+  ///
+  /// In en, this message translates to:
+  /// **'Copied'**
+  String get knowledgeCopied;
+
+  /// No description provided for @knowledgeNewerVersion.
+  ///
+  /// In en, this message translates to:
+  /// **'This file was replaced by a newer version'**
+  String get knowledgeNewerVersion;
+
+  /// No description provided for @knowledgeReload.
+  ///
+  /// In en, this message translates to:
+  /// **'Reload'**
+  String get knowledgeReload;
+
+  /// Knowledge strings slice 1: knowledgeUsage
+  ///
+  /// In en, this message translates to:
+  /// **'{used} of {total}'**
+  String knowledgeUsage(String used, String total);
+
+  /// No description provided for @knowledgeFilterAll.
+  ///
+  /// In en, this message translates to:
+  /// **'All'**
+  String get knowledgeFilterAll;
 }
 
 class _AppLocalizationsDelegate

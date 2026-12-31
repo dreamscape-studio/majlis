@@ -388,4 +388,83 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get activityProModeSemantics => 'Режим «Про»';
+
+  @override
+  String get knowledgeTitle => 'Знания и файлы';
+
+  @override
+  String get knowledgeSearchHint => 'Поиск по названию, владельцу или номеру задачи';
+
+  @override
+  String get knowledgeEmpty => 'Файлов пока нет';
+
+  @override
+  String knowledgeNoResults(String query) {
+    return 'Нет результатов по запросу «$query»';
+  }
+
+  @override
+  String get knowledgeClearSearch => 'Очистить поиск';
+
+  @override
+  String get knowledgeLoading => 'Загрузка знаний…';
+
+  @override
+  String knowledgeOffline(String time) {
+    return 'Офлайн — последняя сохранённая копия от $time';
+  }
+
+  @override
+  String knowledgeUpdated(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'Обновлено, $count элемента',
+      one: 'Обновлено, $count элемент',
+      many: 'Обновлено, $count элементов',
+      few: 'Обновлено, $count элемента',
+      zero: 'Обновлено, 0 элементов',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get knowledgeReplaced => 'Заменено';
+
+  @override
+  String get knowledgeNew => 'Новое';
+
+  @override
+  String knowledgeUploading(int percent) {
+    return 'Отправка $percent%';
+  }
+
+  @override
+  String get knowledgeUploadFailed => 'Не удалось отправить';
+
+  @override
+  String get knowledgeDownload => 'Скачать';
+
+  @override
+  String get knowledgeCopyName => 'Копировать название';
+
+  @override
+  String get knowledgeCopyId => 'Копировать ID';
+
+  @override
+  String get knowledgeCopied => 'Скопировано';
+
+  @override
+  String get knowledgeNewerVersion => 'Этот файл заменён более новой версией';
+
+  @override
+  String get knowledgeReload => 'Перезагрузить';
+
+  @override
+  String knowledgeUsage(String used, String total) {
+    return '$used из $total';
+  }
+
+  @override
+  String get knowledgeFilterAll => 'Все';
 }

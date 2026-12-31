@@ -386,4 +386,81 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get activityProModeSemantics => 'حالت حرفه‌ای';
+
+  @override
+  String get knowledgeTitle => 'دانش و پرونده‌ها';
+
+  @override
+  String get knowledgeSearchHint => 'جستجو بر اساس نام، مالک یا شماره وظیفه';
+
+  @override
+  String get knowledgeEmpty => 'هنوز پرونده‌ای نیست';
+
+  @override
+  String knowledgeNoResults(String query) {
+    return 'نتیجه‌ای برای «$query» نیست';
+  }
+
+  @override
+  String get knowledgeClearSearch => 'پاک کردن جستجو';
+
+  @override
+  String get knowledgeLoading => 'در حال بارگذاری دانش…';
+
+  @override
+  String knowledgeOffline(String time) {
+    return 'آفلاین — آخرین نسخه ذخیره‌شده از $time';
+  }
+
+  @override
+  String knowledgeUpdated(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'به‌روزرسانی شد، $count مورد',
+      one: 'به‌روزرسانی شد، 1 مورد',
+      zero: 'به‌روزرسانی شد، 0 مورد',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get knowledgeReplaced => 'جایگزین شد';
+
+  @override
+  String get knowledgeNew => 'جدید';
+
+  @override
+  String knowledgeUploading(int percent) {
+    return 'در حال ارسال $percent٪';
+  }
+
+  @override
+  String get knowledgeUploadFailed => 'ارسال ناموفق بود';
+
+  @override
+  String get knowledgeDownload => 'دانلود';
+
+  @override
+  String get knowledgeCopyName => 'کپی نام';
+
+  @override
+  String get knowledgeCopyId => 'کپی شناسه';
+
+  @override
+  String get knowledgeCopied => 'کپی شد';
+
+  @override
+  String get knowledgeNewerVersion => 'این پرونده با نسخه جدیدتری جایگزین شد';
+
+  @override
+  String get knowledgeReload => 'بارگذاری دوباره';
+
+  @override
+  String knowledgeUsage(String used, String total) {
+    return '$used از $total';
+  }
+
+  @override
+  String get knowledgeFilterAll => 'همه';
 }

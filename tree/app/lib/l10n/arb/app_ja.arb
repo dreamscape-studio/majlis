@@ -163,5 +163,68 @@
     }
   },
   "activitySimpleModeSemantics": "シンプルモード",
-  "activityProModeSemantics": "プロモード"
+  "activityProModeSemantics": "プロモード",
+  "knowledgeTitle": "ナレッジとファイル",
+  "knowledgeSearchHint": "名前、所有者、タスク番号で検索",
+  "knowledgeEmpty": "ファイルはまだありません",
+  "knowledgeNoResults": "「{query}」の結果はありません",
+  "@knowledgeNoResults": {
+    "description": "Knowledge strings slice 1: knowledgeNoResults",
+    "placeholders": {
+      "query": {
+        "type": "String"
+      }
+    }
+  },
+  "knowledgeClearSearch": "検索をクリア",
+  "knowledgeLoading": "ナレッジを読み込み中…",
+  "knowledgeOffline": "オフライン — {time} の最後に保存されたコピー",
+  "@knowledgeOffline": {
+    "description": "Knowledge strings slice 1: knowledgeOffline",
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "knowledgeUpdated": "{count, plural, =0{更新しました、0 件} =1{更新しました、1 件} other{更新しました、{count} 件}}",
+  "@knowledgeUpdated": {
+    "description": "Knowledge strings slice 1: knowledgeUpdated",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "knowledgeReplaced": "置き換え済み",
+  "knowledgeNew": "新規",
+  "knowledgeUploading": "アップロード中 {percent}%",
+  "@knowledgeUploading": {
+    "description": "Knowledge strings slice 1: knowledgeUploading",
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "knowledgeUploadFailed": "アップロードに失敗しました",
+  "knowledgeDownload": "ダウンロード",
+  "knowledgeCopyName": "名前をコピー",
+  "knowledgeCopyId": "IDをコピー",
+  "knowledgeCopied": "コピーしました",
+  "knowledgeNewerVersion": "このファイルは新しいバージョンに置き換えられました",
+  "knowledgeReload": "再読み込み",
+  "knowledgeUsage": "{used} / {total}",
+  "@knowledgeUsage": {
+    "description": "Knowledge strings slice 1: knowledgeUsage",
+    "placeholders": {
+      "used": {
+        "type": "String"
+      },
+      "total": {
+        "type": "String"
+      }
+    }
+  },
+  "knowledgeFilterAll": "すべて"
 }

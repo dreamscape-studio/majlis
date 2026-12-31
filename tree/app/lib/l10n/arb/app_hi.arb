@@ -163,5 +163,68 @@
     }
   },
   "activitySimpleModeSemantics": "सरल मोड",
-  "activityProModeSemantics": "प्रो मोड"
+  "activityProModeSemantics": "प्रो मोड",
+  "knowledgeTitle": "ज्ञान और फ़ाइलें",
+  "knowledgeSearchHint": "नाम, स्वामी या कार्य संख्या से खोजें",
+  "knowledgeEmpty": "अभी कोई फ़ाइल नहीं",
+  "knowledgeNoResults": "«{query}» के लिए कोई परिणाम नहीं",
+  "@knowledgeNoResults": {
+    "description": "Knowledge strings slice 1: knowledgeNoResults",
+    "placeholders": {
+      "query": {
+        "type": "String"
+      }
+    }
+  },
+  "knowledgeClearSearch": "खोज साफ़ करें",
+  "knowledgeLoading": "ज्ञान लोड हो रहा है…",
+  "knowledgeOffline": "ऑफ़लाइन — {time} की अंतिम सहेजी प्रति",
+  "@knowledgeOffline": {
+    "description": "Knowledge strings slice 1: knowledgeOffline",
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "knowledgeUpdated": "{count, plural, =0{अपडेट हुआ, 0 आइटम} =1{अपडेट हुआ, 1 आइटम} one{अपडेट हुआ, 1 आइटम} other{अपडेट हुआ, {count} आइटम}}",
+  "@knowledgeUpdated": {
+    "description": "Knowledge strings slice 1: knowledgeUpdated",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "knowledgeReplaced": "बदला गया",
+  "knowledgeNew": "नया",
+  "knowledgeUploading": "अपलोड हो रहा है {percent}%",
+  "@knowledgeUploading": {
+    "description": "Knowledge strings slice 1: knowledgeUploading",
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "knowledgeUploadFailed": "अपलोड विफल",
+  "knowledgeDownload": "डाउनलोड करें",
+  "knowledgeCopyName": "नाम कॉपी करें",
+  "knowledgeCopyId": "ID कॉपी करें",
+  "knowledgeCopied": "कॉपी हो गया",
+  "knowledgeNewerVersion": "यह फ़ाइल नए संस्करण से बदल दी गई है",
+  "knowledgeReload": "फिर से लोड करें",
+  "knowledgeUsage": "{total} में से {used}",
+  "@knowledgeUsage": {
+    "description": "Knowledge strings slice 1: knowledgeUsage",
+    "placeholders": {
+      "used": {
+        "type": "String"
+      },
+      "total": {
+        "type": "String"
+      }
+    }
+  },
+  "knowledgeFilterAll": "सभी"
 }

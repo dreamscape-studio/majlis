@@ -163,5 +163,68 @@
     }
   },
   "activitySimpleModeSemantics": "وضع بسيط",
-  "activityProModeSemantics": "وضع محترفين"
+  "activityProModeSemantics": "وضع محترفين",
+  "knowledgeTitle": "المعرفة والملفات",
+  "knowledgeSearchHint": "ابحث بالاسم أو المالك أو رقم المهمة",
+  "knowledgeEmpty": "لا ملفات بعد",
+  "knowledgeNoResults": "لا نتائج عن «{query}»",
+  "@knowledgeNoResults": {
+    "description": "Knowledge strings slice 1: knowledgeNoResults",
+    "placeholders": {
+      "query": {
+        "type": "String"
+      }
+    }
+  },
+  "knowledgeClearSearch": "مسح البحث",
+  "knowledgeLoading": "جارٍ تحميل المعرفة…",
+  "knowledgeOffline": "غير متصل — آخر نسخة محفوظة من {time}",
+  "@knowledgeOffline": {
+    "description": "Knowledge strings slice 1: knowledgeOffline",
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "knowledgeUpdated": "{count, plural, =0{تم التحديث، 0 بندًا} =1{تم التحديث، 1 بندًا} zero{تم التحديث، 0 بندًا} one{تم التحديث، 1 بندًا} two{تم التحديث، 2 بندًا} few{تم التحديث، {count} بندًا} many{تم التحديث، {count} بندًا} other{تم التحديث، {count} بندًا}}",
+  "@knowledgeUpdated": {
+    "description": "Knowledge strings slice 1: knowledgeUpdated",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "knowledgeReplaced": "مستبدل",
+  "knowledgeNew": "جديد",
+  "knowledgeUploading": "جارٍ الرفع {percent}%",
+  "@knowledgeUploading": {
+    "description": "Knowledge strings slice 1: knowledgeUploading",
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "knowledgeUploadFailed": "فشل الرفع",
+  "knowledgeDownload": "تنزيل",
+  "knowledgeCopyName": "نسخ الاسم",
+  "knowledgeCopyId": "نسخ المعرّف",
+  "knowledgeCopied": "تم النسخ",
+  "knowledgeNewerVersion": "استُبدل هذا الملف بنسخة أحدث",
+  "knowledgeReload": "إعادة تحميل",
+  "knowledgeUsage": "{used} من {total}",
+  "@knowledgeUsage": {
+    "description": "Knowledge strings slice 1: knowledgeUsage",
+    "placeholders": {
+      "used": {
+        "type": "String"
+      },
+      "total": {
+        "type": "String"
+      }
+    }
+  },
+  "knowledgeFilterAll": "الكل"
 }

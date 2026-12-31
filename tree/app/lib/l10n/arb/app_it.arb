@@ -163,5 +163,68 @@
     }
   },
   "activitySimpleModeSemantics": "Modalità semplice",
-  "activityProModeSemantics": "Modalità pro"
+  "activityProModeSemantics": "Modalità pro",
+  "knowledgeTitle": "Conoscenza e file",
+  "knowledgeSearchHint": "Cerca per nome, proprietario o numero di attività",
+  "knowledgeEmpty": "Nessun file ancora",
+  "knowledgeNoResults": "Nessun risultato per «{query}»",
+  "@knowledgeNoResults": {
+    "description": "Knowledge strings slice 1: knowledgeNoResults",
+    "placeholders": {
+      "query": {
+        "type": "String"
+      }
+    }
+  },
+  "knowledgeClearSearch": "Cancella ricerca",
+  "knowledgeLoading": "Caricamento conoscenza…",
+  "knowledgeOffline": "Offline — ultima copia salvata: {time}",
+  "@knowledgeOffline": {
+    "description": "Knowledge strings slice 1: knowledgeOffline",
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "knowledgeUpdated": "{count, plural, =0{Aggiornato, 0 elementi} =1{Aggiornato, 1 elemento} one{Aggiornato, 1 elemento} many{Aggiornato, {count} elementi} other{Aggiornato, {count} elementi}}",
+  "@knowledgeUpdated": {
+    "description": "Knowledge strings slice 1: knowledgeUpdated",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "knowledgeReplaced": "Sostituito",
+  "knowledgeNew": "Nuovo",
+  "knowledgeUploading": "Invio {percent}%",
+  "@knowledgeUploading": {
+    "description": "Knowledge strings slice 1: knowledgeUploading",
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "knowledgeUploadFailed": "Invio non riuscito",
+  "knowledgeDownload": "Scarica",
+  "knowledgeCopyName": "Copia nome",
+  "knowledgeCopyId": "Copia ID",
+  "knowledgeCopied": "Copiato",
+  "knowledgeNewerVersion": "Questo file è stato sostituito da una versione più recente",
+  "knowledgeReload": "Ricarica",
+  "knowledgeUsage": "{used} di {total}",
+  "@knowledgeUsage": {
+    "description": "Knowledge strings slice 1: knowledgeUsage",
+    "placeholders": {
+      "used": {
+        "type": "String"
+      },
+      "total": {
+        "type": "String"
+      }
+    }
+  },
+  "knowledgeFilterAll": "Tutti"
 }

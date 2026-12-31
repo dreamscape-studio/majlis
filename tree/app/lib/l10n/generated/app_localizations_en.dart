@@ -386,4 +386,81 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get activityProModeSemantics => 'Pro mode';
+
+  @override
+  String get knowledgeTitle => 'Knowledge & files';
+
+  @override
+  String get knowledgeSearchHint => 'Search by name, owner, or task number';
+
+  @override
+  String get knowledgeEmpty => 'No files yet';
+
+  @override
+  String knowledgeNoResults(String query) {
+    return 'No results for "$query"';
+  }
+
+  @override
+  String get knowledgeClearSearch => 'Clear search';
+
+  @override
+  String get knowledgeLoading => 'Loading knowledge…';
+
+  @override
+  String knowledgeOffline(String time) {
+    return 'Offline — last saved copy from $time';
+  }
+
+  @override
+  String knowledgeUpdated(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'Updated, $count items',
+      one: 'Updated, 1 item',
+      zero: 'Updated, 0 items',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get knowledgeReplaced => 'Replaced';
+
+  @override
+  String get knowledgeNew => 'New';
+
+  @override
+  String knowledgeUploading(int percent) {
+    return 'Uploading $percent%';
+  }
+
+  @override
+  String get knowledgeUploadFailed => 'Upload failed';
+
+  @override
+  String get knowledgeDownload => 'Download';
+
+  @override
+  String get knowledgeCopyName => 'Copy name';
+
+  @override
+  String get knowledgeCopyId => 'Copy ID';
+
+  @override
+  String get knowledgeCopied => 'Copied';
+
+  @override
+  String get knowledgeNewerVersion => 'This file was replaced by a newer version';
+
+  @override
+  String get knowledgeReload => 'Reload';
+
+  @override
+  String knowledgeUsage(String used, String total) {
+    return '$used of $total';
+  }
+
+  @override
+  String get knowledgeFilterAll => 'All';
 }

@@ -163,5 +163,68 @@
     }
   },
   "activitySimpleModeSemantics": "简单模式",
-  "activityProModeSemantics": "专业模式"
+  "activityProModeSemantics": "专业模式",
+  "knowledgeTitle": "知识与文件",
+  "knowledgeSearchHint": "按名称、所有者或任务编号搜索",
+  "knowledgeEmpty": "暂无文件",
+  "knowledgeNoResults": "没有“{query}”的结果",
+  "@knowledgeNoResults": {
+    "description": "Knowledge strings slice 1: knowledgeNoResults",
+    "placeholders": {
+      "query": {
+        "type": "String"
+      }
+    }
+  },
+  "knowledgeClearSearch": "清除搜索",
+  "knowledgeLoading": "正在加载知识…",
+  "knowledgeOffline": "离线 — 上次保存的副本来自 {time}",
+  "@knowledgeOffline": {
+    "description": "Knowledge strings slice 1: knowledgeOffline",
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "knowledgeUpdated": "{count, plural, =0{已更新，0 项} =1{已更新，1 项} other{已更新，{count} 项}}",
+  "@knowledgeUpdated": {
+    "description": "Knowledge strings slice 1: knowledgeUpdated",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "knowledgeReplaced": "已替换",
+  "knowledgeNew": "新",
+  "knowledgeUploading": "正在上传 {percent}%",
+  "@knowledgeUploading": {
+    "description": "Knowledge strings slice 1: knowledgeUploading",
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "knowledgeUploadFailed": "上传失败",
+  "knowledgeDownload": "下载",
+  "knowledgeCopyName": "复制名称",
+  "knowledgeCopyId": "复制 ID",
+  "knowledgeCopied": "已复制",
+  "knowledgeNewerVersion": "此文件已被较新版本替换",
+  "knowledgeReload": "重新加载",
+  "knowledgeUsage": "{used} / {total}",
+  "@knowledgeUsage": {
+    "description": "Knowledge strings slice 1: knowledgeUsage",
+    "placeholders": {
+      "used": {
+        "type": "String"
+      },
+      "total": {
+        "type": "String"
+      }
+    }
+  },
+  "knowledgeFilterAll": "全部"
 }

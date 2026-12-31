@@ -385,4 +385,81 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get activityProModeSemantics => '专业模式';
+
+  @override
+  String get knowledgeTitle => '知识与文件';
+
+  @override
+  String get knowledgeSearchHint => '按名称、所有者或任务编号搜索';
+
+  @override
+  String get knowledgeEmpty => '暂无文件';
+
+  @override
+  String knowledgeNoResults(String query) {
+    return '没有“$query”的结果';
+  }
+
+  @override
+  String get knowledgeClearSearch => '清除搜索';
+
+  @override
+  String get knowledgeLoading => '正在加载知识…';
+
+  @override
+  String knowledgeOffline(String time) {
+    return '离线 — 上次保存的副本来自 $time';
+  }
+
+  @override
+  String knowledgeUpdated(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '已更新，$count 项',
+      one: '已更新，1 项',
+      zero: '已更新，0 项',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get knowledgeReplaced => '已替换';
+
+  @override
+  String get knowledgeNew => '新';
+
+  @override
+  String knowledgeUploading(int percent) {
+    return '正在上传 $percent%';
+  }
+
+  @override
+  String get knowledgeUploadFailed => '上传失败';
+
+  @override
+  String get knowledgeDownload => '下载';
+
+  @override
+  String get knowledgeCopyName => '复制名称';
+
+  @override
+  String get knowledgeCopyId => '复制 ID';
+
+  @override
+  String get knowledgeCopied => '已复制';
+
+  @override
+  String get knowledgeNewerVersion => '此文件已被较新版本替换';
+
+  @override
+  String get knowledgeReload => '重新加载';
+
+  @override
+  String knowledgeUsage(String used, String total) {
+    return '$used / $total';
+  }
+
+  @override
+  String get knowledgeFilterAll => '全部';
 }

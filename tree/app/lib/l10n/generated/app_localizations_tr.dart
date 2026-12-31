@@ -386,4 +386,81 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get activityProModeSemantics => 'Pro modu';
+
+  @override
+  String get knowledgeTitle => 'Bilgi ve dosyalar';
+
+  @override
+  String get knowledgeSearchHint => 'Ada, sahibine veya görev numarasına göre ara';
+
+  @override
+  String get knowledgeEmpty => 'Henüz dosya yok';
+
+  @override
+  String knowledgeNoResults(String query) {
+    return '«$query» için sonuç yok';
+  }
+
+  @override
+  String get knowledgeClearSearch => 'Aramayı temizle';
+
+  @override
+  String get knowledgeLoading => 'Bilgi yükleniyor…';
+
+  @override
+  String knowledgeOffline(String time) {
+    return 'Çevrimdışı — son kaydedilen kopya: $time';
+  }
+
+  @override
+  String knowledgeUpdated(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'Güncellendi, $count öğe',
+      one: 'Güncellendi, 1 öğe',
+      zero: 'Güncellendi, 0 öğe',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get knowledgeReplaced => 'Değiştirildi';
+
+  @override
+  String get knowledgeNew => 'Yeni';
+
+  @override
+  String knowledgeUploading(int percent) {
+    return 'Yükleniyor %$percent';
+  }
+
+  @override
+  String get knowledgeUploadFailed => 'Yükleme başarısız';
+
+  @override
+  String get knowledgeDownload => 'İndir';
+
+  @override
+  String get knowledgeCopyName => 'Adı kopyala';
+
+  @override
+  String get knowledgeCopyId => 'Kimliği kopyala';
+
+  @override
+  String get knowledgeCopied => 'Kopyalandı';
+
+  @override
+  String get knowledgeNewerVersion => 'Bu dosya daha yeni bir sürümle değiştirildi';
+
+  @override
+  String get knowledgeReload => 'Yeniden yükle';
+
+  @override
+  String knowledgeUsage(String used, String total) {
+    return '$used / $total';
+  }
+
+  @override
+  String get knowledgeFilterAll => 'Tümü';
 }

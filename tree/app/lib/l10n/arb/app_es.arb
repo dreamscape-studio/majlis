@@ -163,5 +163,68 @@
     }
   },
   "activitySimpleModeSemantics": "Modo simple",
-  "activityProModeSemantics": "Modo pro"
+  "activityProModeSemantics": "Modo pro",
+  "knowledgeTitle": "Conocimiento y archivos",
+  "knowledgeSearchHint": "Buscar por nombre, propietario o número de tarea",
+  "knowledgeEmpty": "Aún no hay archivos",
+  "knowledgeNoResults": "Sin resultados para «{query}»",
+  "@knowledgeNoResults": {
+    "description": "Knowledge strings slice 1: knowledgeNoResults",
+    "placeholders": {
+      "query": {
+        "type": "String"
+      }
+    }
+  },
+  "knowledgeClearSearch": "Borrar búsqueda",
+  "knowledgeLoading": "Cargando conocimiento…",
+  "knowledgeOffline": "Sin conexión — última copia guardada de {time}",
+  "@knowledgeOffline": {
+    "description": "Knowledge strings slice 1: knowledgeOffline",
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "knowledgeUpdated": "{count, plural, =0{Actualizado, 0 elementos} =1{Actualizado, 1 elemento} one{Actualizado, 1 elemento} many{Actualizado, {count} elementos} other{Actualizado, {count} elementos}}",
+  "@knowledgeUpdated": {
+    "description": "Knowledge strings slice 1: knowledgeUpdated",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "knowledgeReplaced": "Reemplazado",
+  "knowledgeNew": "Nuevo",
+  "knowledgeUploading": "Subiendo {percent}%",
+  "@knowledgeUploading": {
+    "description": "Knowledge strings slice 1: knowledgeUploading",
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "knowledgeUploadFailed": "Error al subir",
+  "knowledgeDownload": "Descargar",
+  "knowledgeCopyName": "Copiar nombre",
+  "knowledgeCopyId": "Copiar ID",
+  "knowledgeCopied": "Copiado",
+  "knowledgeNewerVersion": "Este archivo fue reemplazado por una versión más reciente",
+  "knowledgeReload": "Recargar",
+  "knowledgeUsage": "{used} de {total}",
+  "@knowledgeUsage": {
+    "description": "Knowledge strings slice 1: knowledgeUsage",
+    "placeholders": {
+      "used": {
+        "type": "String"
+      },
+      "total": {
+        "type": "String"
+      }
+    }
+  },
+  "knowledgeFilterAll": "Todos"
 }

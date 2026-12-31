@@ -163,5 +163,68 @@
     }
   },
   "activitySimpleModeSemantics": "Простой режим",
-  "activityProModeSemantics": "Режим «Про»"
+  "activityProModeSemantics": "Режим «Про»",
+  "knowledgeTitle": "Знания и файлы",
+  "knowledgeSearchHint": "Поиск по названию, владельцу или номеру задачи",
+  "knowledgeEmpty": "Файлов пока нет",
+  "knowledgeNoResults": "Нет результатов по запросу «{query}»",
+  "@knowledgeNoResults": {
+    "description": "Knowledge strings slice 1: knowledgeNoResults",
+    "placeholders": {
+      "query": {
+        "type": "String"
+      }
+    }
+  },
+  "knowledgeClearSearch": "Очистить поиск",
+  "knowledgeLoading": "Загрузка знаний…",
+  "knowledgeOffline": "Офлайн — последняя сохранённая копия от {time}",
+  "@knowledgeOffline": {
+    "description": "Knowledge strings slice 1: knowledgeOffline",
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "knowledgeUpdated": "{count, plural, =0{Обновлено, 0 элементов} =1{Обновлено, 1 элемент} one{Обновлено, {count} элемент} few{Обновлено, {count} элемента} many{Обновлено, {count} элементов} other{Обновлено, {count} элемента}}",
+  "@knowledgeUpdated": {
+    "description": "Knowledge strings slice 1: knowledgeUpdated",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "knowledgeReplaced": "Заменено",
+  "knowledgeNew": "Новое",
+  "knowledgeUploading": "Отправка {percent}%",
+  "@knowledgeUploading": {
+    "description": "Knowledge strings slice 1: knowledgeUploading",
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "knowledgeUploadFailed": "Не удалось отправить",
+  "knowledgeDownload": "Скачать",
+  "knowledgeCopyName": "Копировать название",
+  "knowledgeCopyId": "Копировать ID",
+  "knowledgeCopied": "Скопировано",
+  "knowledgeNewerVersion": "Этот файл заменён более новой версией",
+  "knowledgeReload": "Перезагрузить",
+  "knowledgeUsage": "{used} из {total}",
+  "@knowledgeUsage": {
+    "description": "Knowledge strings slice 1: knowledgeUsage",
+    "placeholders": {
+      "used": {
+        "type": "String"
+      },
+      "total": {
+        "type": "String"
+      }
+    }
+  },
+  "knowledgeFilterAll": "Все"
 }
