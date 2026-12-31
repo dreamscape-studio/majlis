@@ -186,4 +186,67 @@ class AppLocalizationsTr extends AppLocalizations {
   String activityError(String error) {
     return 'Bir hata oluştu: $error';
   }
+
+  @override
+  String get activityOverviewTitle => 'Genel bakış';
+
+  @override
+  String get activityTimelineTitle => 'Zaman çizelgesi';
+
+  @override
+  String get activityMentionsTitle => 'Bahsedilmeler';
+
+  @override
+  String get activityTasksTitle => 'Görevler';
+
+  @override
+  String get activityApprovalsTitle => 'Onaylar';
+
+  @override
+  String get activityFilesTitle => 'Dosyalar';
+
+  @override
+  String get activityAgentsTitle => 'Ajanlar';
+
+  @override
+  String get activityRunsTitle => 'Çalıştırmalar';
+
+  @override
+  String get activityMessagesTitle => 'Mesajlar';
+
+  @override
+  String get activityNotificationsTitle => 'Bildirimler';
+
+  @override
+  String get activitySearchTitle => 'Etkinlikte ara';
+
+  @override
+  String get activitySavedTitle => 'Kaydedilenler';
+
+  @override
+  String get activityHelpTitle => 'Yardım';
+
+  @override
+  String get activityAccessibilityTitle => 'Erişilebilirlik';
+
+  @override
+  String get activityDiagnosticsTitle => 'Tanılama';
+
+  @override
+  String get activityAuditLogTitle => 'Denetim günlüğü';
+
+  @override
+  String get activityRelayActivityTitle => 'Aktarıcı etkinliği';
+
+  @override
+  String get activityTokenUsageTitle => 'Token kullanımı';
+
+  @override
+  String get activityMergeQueueTitle => 'Birleştirme kuyruğu';
+
+  @override
+  String get activityGatesTitle => 'Kalite kapıları';
+
+  @override
+  String get activityExportsTitle => 'Dışa aktarımlar';
 }

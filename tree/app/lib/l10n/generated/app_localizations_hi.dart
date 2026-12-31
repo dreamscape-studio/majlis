@@ -186,4 +186,67 @@ class AppLocalizationsHi extends AppLocalizations {
   String activityError(String error) {
     return 'एक त्रुटि हुई: $error';
   }
+
+  @override
+  String get activityOverviewTitle => 'अवलोकन';
+
+  @override
+  String get activityTimelineTitle => 'समयरेखा';
+
+  @override
+  String get activityMentionsTitle => 'उल्लेख';
+
+  @override
+  String get activityTasksTitle => 'कार्य';
+
+  @override
+  String get activityApprovalsTitle => 'अनुमोदन';
+
+  @override
+  String get activityFilesTitle => 'फ़ाइलें';
+
+  @override
+  String get activityAgentsTitle => 'एजेंट';
+
+  @override
+  String get activityRunsTitle => 'निष्पादन';
+
+  @override
+  String get activityMessagesTitle => 'संदेश';
+
+  @override
+  String get activityNotificationsTitle => 'सूचनाएँ';
+
+  @override
+  String get activitySearchTitle => 'गतिविधि खोजें';
+
+  @override
+  String get activitySavedTitle => 'सहेजे गए';
+
+  @override
+  String get activityHelpTitle => 'सहायता';
+
+  @override
+  String get activityAccessibilityTitle => 'अभिगम्यता';
+
+  @override
+  String get activityDiagnosticsTitle => 'निदान';
+
+  @override
+  String get activityAuditLogTitle => 'ऑडिट लॉग';
+
+  @override
+  String get activityRelayActivityTitle => 'रिले गतिविधि';
+
+  @override
+  String get activityTokenUsageTitle => 'टोकन उपयोग';
+
+  @override
+  String get activityMergeQueueTitle => 'मर्ज कतार';
+
+  @override
+  String get activityGatesTitle => 'गुणवत्ता द्वार';
+
+  @override
+  String get activityExportsTitle => 'निर्यात';
 }

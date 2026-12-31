@@ -86,4 +86,26 @@
       }
     }
   }
+,
+  "activityOverviewTitle": "نظرة عامة",
+  "activityTimelineTitle": "الخط الزمني",
+  "activityMentionsTitle": "الإشارات",
+  "activityTasksTitle": "المهام",
+  "activityApprovalsTitle": "الموافقات",
+  "activityFilesTitle": "الملفات",
+  "activityAgentsTitle": "الوكلاء",
+  "activityRunsTitle": "التشغيلات",
+  "activityMessagesTitle": "الرسائل",
+  "activityNotificationsTitle": "الإشعارات",
+  "activitySearchTitle": "بحث النشاط",
+  "activitySavedTitle": "المحفوظات",
+  "activityHelpTitle": "المساعدة",
+  "activityAccessibilityTitle": "إمكانية الوصول",
+  "activityDiagnosticsTitle": "التشخيصات",
+  "activityAuditLogTitle": "سجل التدقيق",
+  "activityRelayActivityTitle": "نشاط المرحل",
+  "activityTokenUsageTitle": "استهلاك الرموز",
+  "activityMergeQueueTitle": "قائمة الدمج",
+  "activityGatesTitle": "البوابات",
+  "activityExportsTitle": "التصدير"
 }

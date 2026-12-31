@@ -185,4 +185,67 @@ class AppLocalizationsZh extends AppLocalizations {
   String activityError(String error) {
     return '发生错误：$error';
   }
+
+  @override
+  String get activityOverviewTitle => '概览';
+
+  @override
+  String get activityTimelineTitle => '时间线';
+
+  @override
+  String get activityMentionsTitle => '提及';
+
+  @override
+  String get activityTasksTitle => '任务';
+
+  @override
+  String get activityApprovalsTitle => '审批';
+
+  @override
+  String get activityFilesTitle => '文件';
+
+  @override
+  String get activityAgentsTitle => '智能体';
+
+  @override
+  String get activityRunsTitle => '运行记录';
+
+  @override
+  String get activityMessagesTitle => '消息';
+
+  @override
+  String get activityNotificationsTitle => '通知';
+
+  @override
+  String get activitySearchTitle => '搜索活动';
+
+  @override
+  String get activitySavedTitle => '已保存';
+
+  @override
+  String get activityHelpTitle => '帮助';
+
+  @override
+  String get activityAccessibilityTitle => '无障碍';
+
+  @override
+  String get activityDiagnosticsTitle => '诊断';
+
+  @override
+  String get activityAuditLogTitle => '审计日志';
+
+  @override
+  String get activityRelayActivityTitle => '中继活动';
+
+  @override
+  String get activityTokenUsageTitle => '令牌用量';
+
+  @override
+  String get activityMergeQueueTitle => '合并队列';
+
+  @override
+  String get activityGatesTitle => '质量门禁';
+
+  @override
+  String get activityExportsTitle => '导出';
 }

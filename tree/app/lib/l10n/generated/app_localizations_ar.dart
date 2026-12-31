@@ -189,4 +189,67 @@ class AppLocalizationsAr extends AppLocalizations {
   String activityError(String error) {
     return 'حصل خطأ: $error';
   }
+
+  @override
+  String get activityOverviewTitle => 'نظرة عامة';
+
+  @override
+  String get activityTimelineTitle => 'الخط الزمني';
+
+  @override
+  String get activityMentionsTitle => 'الإشارات';
+
+  @override
+  String get activityTasksTitle => 'المهام';
+
+  @override
+  String get activityApprovalsTitle => 'الموافقات';
+
+  @override
+  String get activityFilesTitle => 'الملفات';
+
+  @override
+  String get activityAgentsTitle => 'الوكلاء';
+
+  @override
+  String get activityRunsTitle => 'التشغيلات';
+
+  @override
+  String get activityMessagesTitle => 'الرسائل';
+
+  @override
+  String get activityNotificationsTitle => 'الإشعارات';
+
+  @override
+  String get activitySearchTitle => 'بحث النشاط';
+
+  @override
+  String get activitySavedTitle => 'المحفوظات';
+
+  @override
+  String get activityHelpTitle => 'المساعدة';
+
+  @override
+  String get activityAccessibilityTitle => 'إمكانية الوصول';
+
+  @override
+  String get activityDiagnosticsTitle => 'التشخيصات';
+
+  @override
+  String get activityAuditLogTitle => 'سجل التدقيق';
+
+  @override
+  String get activityRelayActivityTitle => 'نشاط المرحل';
+
+  @override
+  String get activityTokenUsageTitle => 'استهلاك الرموز';
+
+  @override
+  String get activityMergeQueueTitle => 'قائمة الدمج';
+
+  @override
+  String get activityGatesTitle => 'البوابات';
+
+  @override
+  String get activityExportsTitle => 'التصدير';
 }

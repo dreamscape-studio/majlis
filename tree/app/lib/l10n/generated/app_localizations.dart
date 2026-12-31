@@ -442,6 +442,132 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'An error occurred: {error}'**
   String activityError(String error);
+
+  /// No description provided for @activityOverviewTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Overview'**
+  String get activityOverviewTitle;
+
+  /// No description provided for @activityTimelineTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Timeline'**
+  String get activityTimelineTitle;
+
+  /// No description provided for @activityMentionsTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Mentions'**
+  String get activityMentionsTitle;
+
+  /// No description provided for @activityTasksTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Tasks'**
+  String get activityTasksTitle;
+
+  /// No description provided for @activityApprovalsTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Approvals'**
+  String get activityApprovalsTitle;
+
+  /// No description provided for @activityFilesTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Files'**
+  String get activityFilesTitle;
+
+  /// No description provided for @activityAgentsTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Agents'**
+  String get activityAgentsTitle;
+
+  /// No description provided for @activityRunsTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Runs'**
+  String get activityRunsTitle;
+
+  /// No description provided for @activityMessagesTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Messages'**
+  String get activityMessagesTitle;
+
+  /// No description provided for @activityNotificationsTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Notifications'**
+  String get activityNotificationsTitle;
+
+  /// No description provided for @activitySearchTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Search activity'**
+  String get activitySearchTitle;
+
+  /// No description provided for @activitySavedTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Saved'**
+  String get activitySavedTitle;
+
+  /// No description provided for @activityHelpTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Help'**
+  String get activityHelpTitle;
+
+  /// No description provided for @activityAccessibilityTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Accessibility'**
+  String get activityAccessibilityTitle;
+
+  /// No description provided for @activityDiagnosticsTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Diagnostics'**
+  String get activityDiagnosticsTitle;
+
+  /// No description provided for @activityAuditLogTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Audit log'**
+  String get activityAuditLogTitle;
+
+  /// No description provided for @activityRelayActivityTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Relay activity'**
+  String get activityRelayActivityTitle;
+
+  /// No description provided for @activityTokenUsageTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Token usage'**
+  String get activityTokenUsageTitle;
+
+  /// No description provided for @activityMergeQueueTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Merge queue'**
+  String get activityMergeQueueTitle;
+
+  /// No description provided for @activityGatesTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Gates'**
+  String get activityGatesTitle;
+
+  /// No description provided for @activityExportsTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Exports'**
+  String get activityExportsTitle;
 }
 
 class _AppLocalizationsDelegate

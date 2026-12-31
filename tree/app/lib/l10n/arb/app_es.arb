@@ -86,4 +86,26 @@
       }
     }
   }
+,
+  "activityOverviewTitle": "Vista general",
+  "activityTimelineTitle": "Cronología",
+  "activityMentionsTitle": "Menciones",
+  "activityTasksTitle": "Tareas",
+  "activityApprovalsTitle": "Aprobaciones",
+  "activityFilesTitle": "Archivos",
+  "activityAgentsTitle": "Agentes",
+  "activityRunsTitle": "Ejecuciones",
+  "activityMessagesTitle": "Mensajes",
+  "activityNotificationsTitle": "Notificaciones",
+  "activitySearchTitle": "Buscar actividad",
+  "activitySavedTitle": "Guardados",
+  "activityHelpTitle": "Ayuda",
+  "activityAccessibilityTitle": "Accesibilidad",
+  "activityDiagnosticsTitle": "Diagnósticos",
+  "activityAuditLogTitle": "Registro de auditoría",
+  "activityRelayActivityTitle": "Actividad del relé",
+  "activityTokenUsageTitle": "Uso de tokens",
+  "activityMergeQueueTitle": "Cola de fusión",
+  "activityGatesTitle": "Controles de calidad",
+  "activityExportsTitle": "Exportaciones"
 }

@@ -86,4 +86,26 @@
       }
     }
   }
+,
+  "activityOverviewTitle": "Genel bakış",
+  "activityTimelineTitle": "Zaman çizelgesi",
+  "activityMentionsTitle": "Bahsedilmeler",
+  "activityTasksTitle": "Görevler",
+  "activityApprovalsTitle": "Onaylar",
+  "activityFilesTitle": "Dosyalar",
+  "activityAgentsTitle": "Ajanlar",
+  "activityRunsTitle": "Çalıştırmalar",
+  "activityMessagesTitle": "Mesajlar",
+  "activityNotificationsTitle": "Bildirimler",
+  "activitySearchTitle": "Etkinlikte ara",
+  "activitySavedTitle": "Kaydedilenler",
+  "activityHelpTitle": "Yardım",
+  "activityAccessibilityTitle": "Erişilebilirlik",
+  "activityDiagnosticsTitle": "Tanılama",
+  "activityAuditLogTitle": "Denetim günlüğü",
+  "activityRelayActivityTitle": "Aktarıcı etkinliği",
+  "activityTokenUsageTitle": "Token kullanımı",
+  "activityMergeQueueTitle": "Birleştirme kuyruğu",
+  "activityGatesTitle": "Kalite kapıları",
+  "activityExportsTitle": "Dışa aktarımlar"
 }

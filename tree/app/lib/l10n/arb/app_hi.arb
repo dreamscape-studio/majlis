@@ -86,4 +86,26 @@
       }
     }
   }
+,
+  "activityOverviewTitle": "अवलोकन",
+  "activityTimelineTitle": "समयरेखा",
+  "activityMentionsTitle": "उल्लेख",
+  "activityTasksTitle": "कार्य",
+  "activityApprovalsTitle": "अनुमोदन",
+  "activityFilesTitle": "फ़ाइलें",
+  "activityAgentsTitle": "एजेंट",
+  "activityRunsTitle": "निष्पादन",
+  "activityMessagesTitle": "संदेश",
+  "activityNotificationsTitle": "सूचनाएँ",
+  "activitySearchTitle": "गतिविधि खोजें",
+  "activitySavedTitle": "सहेजे गए",
+  "activityHelpTitle": "सहायता",
+  "activityAccessibilityTitle": "अभिगम्यता",
+  "activityDiagnosticsTitle": "निदान",
+  "activityAuditLogTitle": "ऑडिट लॉग",
+  "activityRelayActivityTitle": "रिले गतिविधि",
+  "activityTokenUsageTitle": "टोकन उपयोग",
+  "activityMergeQueueTitle": "मर्ज कतार",
+  "activityGatesTitle": "गुणवत्ता द्वार",
+  "activityExportsTitle": "निर्यात"
 }

@@ -1,6 +1,8 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_localizations/flutter_localizations.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:majlis_app/features/activity/activity.dart';
+import 'package:majlis_app/l10n/generated/app_localizations.dart';
 
 import 'activity_harness.dart';
 
@@ -28,6 +30,14 @@ void main() {
       final spec = ActivityCatalog.byId('accessibility')!;
       await tester.pumpWidget(
         MaterialApp(
+          locale: const Locale('ar'),
+          supportedLocales: AppLocalizations.supportedLocales,
+          localizationsDelegates: const [
+            AppLocalizations.delegate,
+            GlobalMaterialLocalizations.delegate,
+            GlobalWidgetsLocalizations.delegate,
+            GlobalCupertinoLocalizations.delegate,
+          ],
           home: ActivitySemantics(
             spec: spec,
             child: const Text('x'),

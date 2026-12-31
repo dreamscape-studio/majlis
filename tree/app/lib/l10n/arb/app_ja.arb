@@ -86,4 +86,26 @@
       }
     }
   }
+,
+  "activityOverviewTitle": "概要",
+  "activityTimelineTitle": "タイムライン",
+  "activityMentionsTitle": "メンション",
+  "activityTasksTitle": "タスク",
+  "activityApprovalsTitle": "承認",
+  "activityFilesTitle": "ファイル",
+  "activityAgentsTitle": "エージェント",
+  "activityRunsTitle": "実行",
+  "activityMessagesTitle": "メッセージ",
+  "activityNotificationsTitle": "通知",
+  "activitySearchTitle": "アクティビティ検索",
+  "activitySavedTitle": "保存済み",
+  "activityHelpTitle": "ヘルプ",
+  "activityAccessibilityTitle": "アクセシビリティ",
+  "activityDiagnosticsTitle": "診断",
+  "activityAuditLogTitle": "監査ログ",
+  "activityRelayActivityTitle": "リレーアクティビティ",
+  "activityTokenUsageTitle": "トークン使用量",
+  "activityMergeQueueTitle": "マージキュー",
+  "activityGatesTitle": "品質ゲート",
+  "activityExportsTitle": "エクスポート"
 }

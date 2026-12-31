@@ -86,4 +86,26 @@
       }
     }
   }
+,
+  "activityOverviewTitle": "Обзор",
+  "activityTimelineTitle": "Хронология",
+  "activityMentionsTitle": "Упоминания",
+  "activityTasksTitle": "Задачи",
+  "activityApprovalsTitle": "Согласования",
+  "activityFilesTitle": "Файлы",
+  "activityAgentsTitle": "Агенты",
+  "activityRunsTitle": "Запуски",
+  "activityMessagesTitle": "Сообщения",
+  "activityNotificationsTitle": "Уведомления",
+  "activitySearchTitle": "Поиск активности",
+  "activitySavedTitle": "Сохранённое",
+  "activityHelpTitle": "Справка",
+  "activityAccessibilityTitle": "Доступность",
+  "activityDiagnosticsTitle": "Диагностика",
+  "activityAuditLogTitle": "Журнал аудита",
+  "activityRelayActivityTitle": "Активность ретранслятора",
+  "activityTokenUsageTitle": "Использование токенов",
+  "activityMergeQueueTitle": "Очередь слияния",
+  "activityGatesTitle": "Проверки качества",
+  "activityExportsTitle": "Экспорт"
 }

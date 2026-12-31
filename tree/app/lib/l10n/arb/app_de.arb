@@ -86,4 +86,26 @@
       }
     }
   }
+,
+  "activityOverviewTitle": "Übersicht",
+  "activityTimelineTitle": "Zeitverlauf",
+  "activityMentionsTitle": "Erwähnungen",
+  "activityTasksTitle": "Aufgaben",
+  "activityApprovalsTitle": "Genehmigungen",
+  "activityFilesTitle": "Dateien",
+  "activityAgentsTitle": "Agenten",
+  "activityRunsTitle": "Läufe",
+  "activityMessagesTitle": "Nachrichten",
+  "activityNotificationsTitle": "Benachrichtigungen",
+  "activitySearchTitle": "Aktivität suchen",
+  "activitySavedTitle": "Gespeichert",
+  "activityHelpTitle": "Hilfe",
+  "activityAccessibilityTitle": "Barrierefreiheit",
+  "activityDiagnosticsTitle": "Diagnose",
+  "activityAuditLogTitle": "Prüfprotokoll",
+  "activityRelayActivityTitle": "Relay-Aktivität",
+  "activityTokenUsageTitle": "Tokenverbrauch",
+  "activityMergeQueueTitle": "Merge-Warteschlange",
+  "activityGatesTitle": "Qualitätstore",
+  "activityExportsTitle": "Exporte"
 }

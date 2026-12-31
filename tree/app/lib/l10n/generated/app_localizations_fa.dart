@@ -186,4 +186,67 @@ class AppLocalizationsFa extends AppLocalizations {
   String activityError(String error) {
     return 'خطایی رخ داد: $error';
   }
+
+  @override
+  String get activityOverviewTitle => 'نمای کلی';
+
+  @override
+  String get activityTimelineTitle => 'خط زمانی';
+
+  @override
+  String get activityMentionsTitle => 'اشاره‌ها';
+
+  @override
+  String get activityTasksTitle => 'وظایف';
+
+  @override
+  String get activityApprovalsTitle => 'تأییدها';
+
+  @override
+  String get activityFilesTitle => 'پرونده‌ها';
+
+  @override
+  String get activityAgentsTitle => 'عامل‌ها';
+
+  @override
+  String get activityRunsTitle => 'اجراها';
+
+  @override
+  String get activityMessagesTitle => 'پیام‌ها';
+
+  @override
+  String get activityNotificationsTitle => 'اعلان‌ها';
+
+  @override
+  String get activitySearchTitle => 'جستجوی فعالیت';
+
+  @override
+  String get activitySavedTitle => 'ذخیره‌شده‌ها';
+
+  @override
+  String get activityHelpTitle => 'راهنما';
+
+  @override
+  String get activityAccessibilityTitle => 'دسترس‌پذیری';
+
+  @override
+  String get activityDiagnosticsTitle => 'عیب‌یابی';
+
+  @override
+  String get activityAuditLogTitle => 'گزارش ممیزی';
+
+  @override
+  String get activityRelayActivityTitle => 'فعالیت رله';
+
+  @override
+  String get activityTokenUsageTitle => 'مصرف توکن';
+
+  @override
+  String get activityMergeQueueTitle => 'صف ادغام';
+
+  @override
+  String get activityGatesTitle => 'دروازه‌های کیفیت';
+
+  @override
+  String get activityExportsTitle => 'خروجی‌ها';
 }

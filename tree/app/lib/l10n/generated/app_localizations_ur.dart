@@ -186,4 +186,67 @@ class AppLocalizationsUr extends AppLocalizations {
   String activityError(String error) {
     return 'خرابی پیش آئی: $error';
   }
+
+  @override
+  String get activityOverviewTitle => 'عمومی جائزہ';
+
+  @override
+  String get activityTimelineTitle => 'ٹائم لائن';
+
+  @override
+  String get activityMentionsTitle => 'تذکرے';
+
+  @override
+  String get activityTasksTitle => 'کام';
+
+  @override
+  String get activityApprovalsTitle => 'منظوریاں';
+
+  @override
+  String get activityFilesTitle => 'فائلیں';
+
+  @override
+  String get activityAgentsTitle => 'ایجنٹس';
+
+  @override
+  String get activityRunsTitle => 'رنز';
+
+  @override
+  String get activityMessagesTitle => 'پیغامات';
+
+  @override
+  String get activityNotificationsTitle => 'اطلاعات';
+
+  @override
+  String get activitySearchTitle => 'سرگرمی کی تلاش';
+
+  @override
+  String get activitySavedTitle => 'محفوظ شدہ';
+
+  @override
+  String get activityHelpTitle => 'مدد';
+
+  @override
+  String get activityAccessibilityTitle => 'رسائی';
+
+  @override
+  String get activityDiagnosticsTitle => 'تشخیصات';
+
+  @override
+  String get activityAuditLogTitle => 'آڈٹ لاگ';
+
+  @override
+  String get activityRelayActivityTitle => 'ریلے سرگرمی';
+
+  @override
+  String get activityTokenUsageTitle => 'ٹوکن کا استعمال';
+
+  @override
+  String get activityMergeQueueTitle => 'ضم کی قطار';
+
+  @override
+  String get activityGatesTitle => 'معیار کے دروازے';
+
+  @override
+  String get activityExportsTitle => 'برآمدات';
 }

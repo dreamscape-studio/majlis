@@ -1,10 +1,13 @@
 import 'package:flutter/material.dart';
 
+import '../../l10n/generated/app_localizations.dart';
 import 'activity_catalog.dart';
+import 'activity_titles.dart';
 
 /// FD3 CA2DX4 layer: catalog-driven accessibility semantics.
-/// Every Activity screen announces title + tier + position from the
-/// single catalog source; HELP and ACCESSIBILITY stay ungated and
+/// Every Activity screen announces its localized title (Q08) +
+/// tier + position; subtitle/tier fragments are still Arabic
+/// pending their slice. HELP and ACCESSIBILITY stay ungated and
 /// reachable with large text and screen readers in Simple mode.
 class ActivitySemantics extends StatelessWidget {
   const ActivitySemantics({
@@ -16,10 +19,10 @@ class ActivitySemantics extends StatelessWidget {
   final ActivityScreenSpec spec;
   final Widget child;
 
-  String get label {
+  String label(AppLocalizations l10n) {
     final index = ActivityCatalog.screens.indexOf(spec) + 1;
     final tier = spec.isPro ? 'محترفين' : 'بسيط';
-    return '${spec.title}. ${spec.subtitle}. '
+    return '${spec.localizedTitle(l10n)}. ${spec.subtitle}. '
         'شاشة $index من 21. وضع $tier.';
   }
 
@@ -27,7 +30,7 @@ class ActivitySemantics extends StatelessWidget {
   Widget build(BuildContext context) {
     return Semantics(
       container: true,
-      label: label,
+      label: label(AppLocalizations.of(context)),
       child: ExcludeSemantics(child: child),
     );
   }

@@ -187,4 +187,67 @@ class AppLocalizationsFr extends AppLocalizations {
   String activityError(String error) {
     return 'Une erreur s\'est produite : $error';
   }
+
+  @override
+  String get activityOverviewTitle => 'Vue d\'ensemble';
+
+  @override
+  String get activityTimelineTitle => 'Chronologie';
+
+  @override
+  String get activityMentionsTitle => 'Mentions';
+
+  @override
+  String get activityTasksTitle => 'Tâches';
+
+  @override
+  String get activityApprovalsTitle => 'Approbations';
+
+  @override
+  String get activityFilesTitle => 'Fichiers';
+
+  @override
+  String get activityAgentsTitle => 'Agents';
+
+  @override
+  String get activityRunsTitle => 'Exécutions';
+
+  @override
+  String get activityMessagesTitle => 'Messages';
+
+  @override
+  String get activityNotificationsTitle => 'Notifications';
+
+  @override
+  String get activitySearchTitle => 'Recherche d\'activité';
+
+  @override
+  String get activitySavedTitle => 'Enregistrés';
+
+  @override
+  String get activityHelpTitle => 'Aide';
+
+  @override
+  String get activityAccessibilityTitle => 'Accessibilité';
+
+  @override
+  String get activityDiagnosticsTitle => 'Diagnostics';
+
+  @override
+  String get activityAuditLogTitle => 'Journal d\'audit';
+
+  @override
+  String get activityRelayActivityTitle => 'Activité du relais';
+
+  @override
+  String get activityTokenUsageTitle => 'Utilisation des jetons';
+
+  @override
+  String get activityMergeQueueTitle => 'File de fusion';
+
+  @override
+  String get activityGatesTitle => 'Contrôles qualité';
+
+  @override
+  String get activityExportsTitle => 'Exportations';
 }

@@ -86,4 +86,26 @@
       }
     }
   }
+,
+  "activityOverviewTitle": "عمومی جائزہ",
+  "activityTimelineTitle": "ٹائم لائن",
+  "activityMentionsTitle": "تذکرے",
+  "activityTasksTitle": "کام",
+  "activityApprovalsTitle": "منظوریاں",
+  "activityFilesTitle": "فائلیں",
+  "activityAgentsTitle": "ایجنٹس",
+  "activityRunsTitle": "رنز",
+  "activityMessagesTitle": "پیغامات",
+  "activityNotificationsTitle": "اطلاعات",
+  "activitySearchTitle": "سرگرمی کی تلاش",
+  "activitySavedTitle": "محفوظ شدہ",
+  "activityHelpTitle": "مدد",
+  "activityAccessibilityTitle": "رسائی",
+  "activityDiagnosticsTitle": "تشخیصات",
+  "activityAuditLogTitle": "آڈٹ لاگ",
+  "activityRelayActivityTitle": "ریلے سرگرمی",
+  "activityTokenUsageTitle": "ٹوکن کا استعمال",
+  "activityMergeQueueTitle": "ضم کی قطار",
+  "activityGatesTitle": "معیار کے دروازے",
+  "activityExportsTitle": "برآمدات"
 }

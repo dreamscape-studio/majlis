@@ -3,11 +3,13 @@ import 'package:flutter/material.dart';
 import '../../l10n/generated/app_localizations.dart';
 import 'activity_catalog.dart';
 import 'activity_controller.dart';
+import 'activity_titles.dart';
 
 /// One widget renders all 21 Activity screens from the catalog spec
 /// (dedupe single-source: no per-screen widget copies). Screen chrome
-/// strings via AppLocalizations (activity* keys, Q05 slice); catalog
-/// title/subtitle extraction is the next slice (see staging report).
+/// strings via AppLocalizations (activity* keys, Q05 slice) and
+/// catalog titles via activity_titles.dart (Q08); subtitles still
+/// Arabic from the catalog pending their own slice.
 class ActivityScreen extends StatelessWidget {
   const ActivityScreen({
     super.key,
@@ -20,8 +22,9 @@ class ActivityScreen extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    final l10n = AppLocalizations.of(context);
     return Scaffold(
-      appBar: AppBar(title: Text(spec.title)),
+      appBar: AppBar(title: Text(spec.localizedTitle(l10n))),
       body: ListenableBuilder(
         listenable: controller,
         builder: (context, _) {
@@ -30,8 +33,7 @@ class ActivityScreen extends StatelessWidget {
           }
           if (controller.error != null) {
             return Center(
-              child: Text(AppLocalizations.of(context)
-                  .activityError('${controller.error}')));
+              child: Text(l10n.activityError('${controller.error}')));
           }
           final events = controller.events;
           if (events.isEmpty) {
@@ -43,7 +45,7 @@ class ActivityScreen extends StatelessWidget {
                   const SizedBox(height: 12),
                   Text(spec.subtitle),
                   const SizedBox(height: 8),
-                  Text(AppLocalizations.of(context).activityEmpty),
+                  Text(l10n.activityEmpty),
                 ],
               ),
             );
@@ -80,15 +82,16 @@ class ActivityIndexScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final visible = ActivityCatalog.visibleIn(proMode: proMode);
+    final l10n = AppLocalizations.of(context);
     return Scaffold(
-      appBar: AppBar(title: Text(AppLocalizations.of(context).activityTitle)),
+      appBar: AppBar(title: Text(l10n.activityTitle)),
       body: ListView.builder(
         itemCount: visible.length,
         itemBuilder: (context, i) {
           final s = visible[i];
           return ListTile(
             leading: Icon(s.icon),
-            title: Text(s.title),
+            title: Text(s.localizedTitle(l10n)),
             subtitle: Text(s.subtitle),
             onTap: () => onOpen(s),
           );

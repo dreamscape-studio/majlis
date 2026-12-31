@@ -187,4 +187,67 @@ class AppLocalizationsIt extends AppLocalizations {
   String activityError(String error) {
     return 'Si è verificato un errore: $error';
   }
+
+  @override
+  String get activityOverviewTitle => 'Panoramica';
+
+  @override
+  String get activityTimelineTitle => 'Cronologia';
+
+  @override
+  String get activityMentionsTitle => 'Menzioni';
+
+  @override
+  String get activityTasksTitle => 'Attività';
+
+  @override
+  String get activityApprovalsTitle => 'Approvazioni';
+
+  @override
+  String get activityFilesTitle => 'File';
+
+  @override
+  String get activityAgentsTitle => 'Agenti';
+
+  @override
+  String get activityRunsTitle => 'Esecuzioni';
+
+  @override
+  String get activityMessagesTitle => 'Messaggi';
+
+  @override
+  String get activityNotificationsTitle => 'Notifiche';
+
+  @override
+  String get activitySearchTitle => 'Cerca attività';
+
+  @override
+  String get activitySavedTitle => 'Salvati';
+
+  @override
+  String get activityHelpTitle => 'Aiuto';
+
+  @override
+  String get activityAccessibilityTitle => 'Accessibilità';
+
+  @override
+  String get activityDiagnosticsTitle => 'Diagnostica';
+
+  @override
+  String get activityAuditLogTitle => 'Registro di audit';
+
+  @override
+  String get activityRelayActivityTitle => 'Attività del relay';
+
+  @override
+  String get activityTokenUsageTitle => 'Utilizzo dei token';
+
+  @override
+  String get activityMergeQueueTitle => 'Coda di merge';
+
+  @override
+  String get activityGatesTitle => 'Controlli di qualità';
+
+  @override
+  String get activityExportsTitle => 'Esportazioni';
 }

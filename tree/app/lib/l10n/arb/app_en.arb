@@ -86,4 +86,26 @@
       }
     }
   }
+,
+  "activityOverviewTitle": "Overview",
+  "activityTimelineTitle": "Timeline",
+  "activityMentionsTitle": "Mentions",
+  "activityTasksTitle": "Tasks",
+  "activityApprovalsTitle": "Approvals",
+  "activityFilesTitle": "Files",
+  "activityAgentsTitle": "Agents",
+  "activityRunsTitle": "Runs",
+  "activityMessagesTitle": "Messages",
+  "activityNotificationsTitle": "Notifications",
+  "activitySearchTitle": "Search activity",
+  "activitySavedTitle": "Saved",
+  "activityHelpTitle": "Help",
+  "activityAccessibilityTitle": "Accessibility",
+  "activityDiagnosticsTitle": "Diagnostics",
+  "activityAuditLogTitle": "Audit log",
+  "activityRelayActivityTitle": "Relay activity",
+  "activityTokenUsageTitle": "Token usage",
+  "activityMergeQueueTitle": "Merge queue",
+  "activityGatesTitle": "Gates",
+  "activityExportsTitle": "Exports"
 }

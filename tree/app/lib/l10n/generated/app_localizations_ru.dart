@@ -188,4 +188,67 @@ class AppLocalizationsRu extends AppLocalizations {
   String activityError(String error) {
     return 'Произошла ошибка: $error';
   }
+
+  @override
+  String get activityOverviewTitle => 'Обзор';
+
+  @override
+  String get activityTimelineTitle => 'Хронология';
+
+  @override
+  String get activityMentionsTitle => 'Упоминания';
+
+  @override
+  String get activityTasksTitle => 'Задачи';
+
+  @override
+  String get activityApprovalsTitle => 'Согласования';
+
+  @override
+  String get activityFilesTitle => 'Файлы';
+
+  @override
+  String get activityAgentsTitle => 'Агенты';
+
+  @override
+  String get activityRunsTitle => 'Запуски';
+
+  @override
+  String get activityMessagesTitle => 'Сообщения';
+
+  @override
+  String get activityNotificationsTitle => 'Уведомления';
+
+  @override
+  String get activitySearchTitle => 'Поиск активности';
+
+  @override
+  String get activitySavedTitle => 'Сохранённое';
+
+  @override
+  String get activityHelpTitle => 'Справка';
+
+  @override
+  String get activityAccessibilityTitle => 'Доступность';
+
+  @override
+  String get activityDiagnosticsTitle => 'Диагностика';
+
+  @override
+  String get activityAuditLogTitle => 'Журнал аудита';
+
+  @override
+  String get activityRelayActivityTitle => 'Активность ретранслятора';
+
+  @override
+  String get activityTokenUsageTitle => 'Использование токенов';
+
+  @override
+  String get activityMergeQueueTitle => 'Очередь слияния';
+
+  @override
+  String get activityGatesTitle => 'Проверки качества';
+
+  @override
+  String get activityExportsTitle => 'Экспорт';
 }

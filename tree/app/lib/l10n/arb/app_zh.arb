@@ -86,4 +86,26 @@
       }
     }
   }
+,
+  "activityOverviewTitle": "概览",
+  "activityTimelineTitle": "时间线",
+  "activityMentionsTitle": "提及",
+  "activityTasksTitle": "任务",
+  "activityApprovalsTitle": "审批",
+  "activityFilesTitle": "文件",
+  "activityAgentsTitle": "智能体",
+  "activityRunsTitle": "运行记录",
+  "activityMessagesTitle": "消息",
+  "activityNotificationsTitle": "通知",
+  "activitySearchTitle": "搜索活动",
+  "activitySavedTitle": "已保存",
+  "activityHelpTitle": "帮助",
+  "activityAccessibilityTitle": "无障碍",
+  "activityDiagnosticsTitle": "诊断",
+  "activityAuditLogTitle": "审计日志",
+  "activityRelayActivityTitle": "中继活动",
+  "activityTokenUsageTitle": "令牌用量",
+  "activityMergeQueueTitle": "合并队列",
+  "activityGatesTitle": "质量门禁",
+  "activityExportsTitle": "导出"
 }

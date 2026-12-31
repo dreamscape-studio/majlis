@@ -186,4 +186,67 @@ class AppLocalizationsEn extends AppLocalizations {
   String activityError(String error) {
     return 'An error occurred: $error';
   }
+
+  @override
+  String get activityOverviewTitle => 'Overview';
+
+  @override
+  String get activityTimelineTitle => 'Timeline';
+
+  @override
+  String get activityMentionsTitle => 'Mentions';
+
+  @override
+  String get activityTasksTitle => 'Tasks';
+
+  @override
+  String get activityApprovalsTitle => 'Approvals';
+
+  @override
+  String get activityFilesTitle => 'Files';
+
+  @override
+  String get activityAgentsTitle => 'Agents';
+
+  @override
+  String get activityRunsTitle => 'Runs';
+
+  @override
+  String get activityMessagesTitle => 'Messages';
+
+  @override
+  String get activityNotificationsTitle => 'Notifications';
+
+  @override
+  String get activitySearchTitle => 'Search activity';
+
+  @override
+  String get activitySavedTitle => 'Saved';
+
+  @override
+  String get activityHelpTitle => 'Help';
+
+  @override
+  String get activityAccessibilityTitle => 'Accessibility';
+
+  @override
+  String get activityDiagnosticsTitle => 'Diagnostics';
+
+  @override
+  String get activityAuditLogTitle => 'Audit log';
+
+  @override
+  String get activityRelayActivityTitle => 'Relay activity';
+
+  @override
+  String get activityTokenUsageTitle => 'Token usage';
+
+  @override
+  String get activityMergeQueueTitle => 'Merge queue';
+
+  @override
+  String get activityGatesTitle => 'Gates';
+
+  @override
+  String get activityExportsTitle => 'Exports';
 }

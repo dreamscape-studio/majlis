@@ -186,4 +186,67 @@ class AppLocalizationsJa extends AppLocalizations {
   String activityError(String error) {
     return 'エラーが発生しました：$error';
   }
+
+  @override
+  String get activityOverviewTitle => '概要';
+
+  @override
+  String get activityTimelineTitle => 'タイムライン';
+
+  @override
+  String get activityMentionsTitle => 'メンション';
+
+  @override
+  String get activityTasksTitle => 'タスク';
+
+  @override
+  String get activityApprovalsTitle => '承認';
+
+  @override
+  String get activityFilesTitle => 'ファイル';
+
+  @override
+  String get activityAgentsTitle => 'エージェント';
+
+  @override
+  String get activityRunsTitle => '実行';
+
+  @override
+  String get activityMessagesTitle => 'メッセージ';
+
+  @override
+  String get activityNotificationsTitle => '通知';
+
+  @override
+  String get activitySearchTitle => 'アクティビティ検索';
+
+  @override
+  String get activitySavedTitle => '保存済み';
+
+  @override
+  String get activityHelpTitle => 'ヘルプ';
+
+  @override
+  String get activityAccessibilityTitle => 'アクセシビリティ';
+
+  @override
+  String get activityDiagnosticsTitle => '診断';
+
+  @override
+  String get activityAuditLogTitle => '監査ログ';
+
+  @override
+  String get activityRelayActivityTitle => 'リレーアクティビティ';
+
+  @override
+  String get activityTokenUsageTitle => 'トークン使用量';
+
+  @override
+  String get activityMergeQueueTitle => 'マージキュー';
+
+  @override
+  String get activityGatesTitle => '品質ゲート';
+
+  @override
+  String get activityExportsTitle => 'エクスポート';
 }

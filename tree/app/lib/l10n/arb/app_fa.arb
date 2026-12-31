@@ -86,4 +86,26 @@
       }
     }
   }
+,
+  "activityOverviewTitle": "نمای کلی",
+  "activityTimelineTitle": "خط زمانی",
+  "activityMentionsTitle": "اشاره‌ها",
+  "activityTasksTitle": "وظایف",
+  "activityApprovalsTitle": "تأییدها",
+  "activityFilesTitle": "پرونده‌ها",
+  "activityAgentsTitle": "عامل‌ها",
+  "activityRunsTitle": "اجراها",
+  "activityMessagesTitle": "پیام‌ها",
+  "activityNotificationsTitle": "اعلان‌ها",
+  "activitySearchTitle": "جستجوی فعالیت",
+  "activitySavedTitle": "ذخیره‌شده‌ها",
+  "activityHelpTitle": "راهنما",
+  "activityAccessibilityTitle": "دسترس‌پذیری",
+  "activityDiagnosticsTitle": "عیب‌یابی",
+  "activityAuditLogTitle": "گزارش ممیزی",
+  "activityRelayActivityTitle": "فعالیت رله",
+  "activityTokenUsageTitle": "مصرف توکن",
+  "activityMergeQueueTitle": "صف ادغام",
+  "activityGatesTitle": "دروازه‌های کیفیت",
+  "activityExportsTitle": "خروجی‌ها"
 }
