@@ -187,14 +187,23 @@ class MajlisOdometerCounter extends StatelessWidget {
           width: width,
           height: height,
           child: ClipRect(
-            child: Transform.translate(
-              offset: Offset(0, -fraction * height),
-              child: Column(
-                mainAxisSize: MainAxisSize.min,
-                children: [
-                  _glyph(floor % 10, style, height),
-                  _glyph((floor + 1) % 10, style, height),
-                ],
+            // The two-glyph column is 2*height tall by design; the
+            // OverflowBox gives it that room inside the 1*height
+            // cell so the flex never reports an overflow (Q06 fix:
+            // all 6 odometer tests failed on the overflow).
+            child: OverflowBox(
+              alignment: Alignment.topCenter,
+              minHeight: height * 2,
+              maxHeight: height * 2,
+              child: Transform.translate(
+                offset: Offset(0, -fraction * height),
+                child: Column(
+                  mainAxisSize: MainAxisSize.min,
+                  children: [
+                    _glyph(floor % 10, style, height),
+                    _glyph((floor + 1) % 10, style, height),
+                  ],
+                ),
               ),
             ),
           ),

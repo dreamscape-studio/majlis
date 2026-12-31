@@ -14,6 +14,10 @@ class TeamHome extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    // Large text (a11y matrix scale 2.0 on 320px): state chips stack
+    // under the name instead of squeezing/overflowing the row —
+    // measured RenderFlex overflow 89px in run 52967422604.
+    final largeText = MediaQuery.textScalerOf(context).scale(1) > 1.5;
     return Scaffold(
       body: GlassBackground(
         child: SafeArea(
@@ -51,30 +55,59 @@ class TeamHome extends StatelessWidget {
                     child: Column(
                       crossAxisAlignment: CrossAxisAlignment.start,
                       children: [
-                        Row(
-                          children: [
-                            const GlassAvatar(label: 'ق', size: 54),
-                            const SizedBox(width: 13),
-                            const Expanded(
-                              child: Column(
-                                crossAxisAlignment: CrossAxisAlignment.start,
-                                children: [
-                                  Text('القائد',
-                                      style: TextStyle(
-                                          fontSize: 20,
-                                          fontWeight: FontWeight.w700)),
-                                  Text('يقود الفريق ويراجع',
-                                      style: TextStyle(
-                                          fontSize: 13.5,
-                                          color:
-                                              MajlisGlassPremium.textMuted)),
-                                ],
+                        if (largeText) ...[
+                          const Row(
+                            children: [
+                              GlassAvatar(label: 'ق', size: 54),
+                              SizedBox(width: 13),
+                              Expanded(
+                                child: Column(
+                                  crossAxisAlignment:
+                                      CrossAxisAlignment.start,
+                                  children: [
+                                    Text('القائد',
+                                        style: TextStyle(
+                                            fontSize: 20,
+                                            fontWeight: FontWeight.w700)),
+                                    Text('يقود الفريق ويراجع',
+                                        style: TextStyle(
+                                            fontSize: 13.5,
+                                            color:
+                                                MajlisGlassPremium.textMuted)),
+                                  ],
+                                ),
                               ),
-                            ),
-                            const AgentStateChip(
-                                state: AgentState.done, label: 'شغال الآن'),
-                          ],
-                        ),
+                            ],
+                          ),
+                          const SizedBox(height: 10),
+                          const AgentStateChip(
+                              state: AgentState.done, label: 'شغال الآن'),
+                        ] else
+                          const Row(
+                            children: [
+                              GlassAvatar(label: 'ق', size: 54),
+                              SizedBox(width: 13),
+                              Expanded(
+                                child: Column(
+                                  crossAxisAlignment:
+                                      CrossAxisAlignment.start,
+                                  children: [
+                                    Text('القائد',
+                                        style: TextStyle(
+                                            fontSize: 20,
+                                            fontWeight: FontWeight.w700)),
+                                    Text('يقود الفريق ويراجع',
+                                        style: TextStyle(
+                                            fontSize: 13.5,
+                                            color:
+                                                MajlisGlassPremium.textMuted)),
+                                  ],
+                                ),
+                              ),
+                              AgentStateChip(
+                                  state: AgentState.done, label: 'شغال الآن'),
+                            ],
+                          ),
                         const SizedBox(height: 13),
                         const Text(
                           'بيطبق كل الاستايلات والمصادر على شغلنا، وبيحوّل المخزون لفايدة فعلية في مجلس.',
@@ -228,34 +261,51 @@ class _Member extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    // Same large-text rule as the leader hero: chip stacks under the
+    // name/task instead of squeezing them into a sliver.
+    final largeText = MediaQuery.textScalerOf(context).scale(1) > 1.5;
+    final nameTask = Expanded(
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Text(name,
+              style:
+                  const TextStyle(fontSize: 16, fontWeight: FontWeight.w600)),
+          Text(task,
+              maxLines: 1,
+              overflow: TextOverflow.ellipsis,
+              style: const TextStyle(
+                  fontSize: 13.5, color: MajlisGlassPremium.textMuted)),
+        ],
+      ),
+    );
+    final avatar = GlassAvatar(
+        label: label, size: 46, colors: colors, presence: presence);
     return GlassSurface(
       radius: MajlisGlassPremium.radiusCard,
       margin: const EdgeInsets.only(bottom: 10),
       padding: const EdgeInsets.symmetric(horizontal: 15, vertical: 11),
-      child: Row(
-        children: [
-          GlassAvatar(
-              label: label, size: 46, colors: colors, presence: presence),
-          const SizedBox(width: 12),
-          Expanded(
-            child: Column(
+      child: largeText
+          ? Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                Text(name,
-                    style: const TextStyle(
-                        fontSize: 16, fontWeight: FontWeight.w600)),
-                Text(task,
-                    maxLines: 1,
-                    overflow: TextOverflow.ellipsis,
-                    style: const TextStyle(
-                        fontSize: 13.5,
-                        color: MajlisGlassPremium.textMuted)),
+                Row(children: [
+                  avatar,
+                  const SizedBox(width: 12),
+                  nameTask,
+                ]),
+                const SizedBox(height: 8),
+                AgentStateChip(state: state, label: stateLabel),
+              ],
+            )
+          : Row(
+              children: [
+                avatar,
+                const SizedBox(width: 12),
+                nameTask,
+                AgentStateChip(state: state, label: stateLabel),
               ],
             ),
-          ),
-          AgentStateChip(state: state, label: stateLabel),
-        ],
-      ),
     );
   }
 }

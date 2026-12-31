@@ -233,19 +233,36 @@ class AgentStateChip extends StatelessWidget {
         borderRadius: BorderRadius.circular(999),
         border: Border.all(color: color.withValues(alpha: 0.42)),
       ),
-      child: Row(
-        mainAxisSize: MainAxisSize.min,
-        children: [
-          Container(
+      // Bounded width (e.g. stacked under the leader name at large
+      // text scale): the label wraps instead of overflowing the row
+      // (a11y matrix 320x568 scale 2.0 overflowed by 89px). Unbounded
+      // width (chip beside a name): intrinsic size, no flex child —
+      // a Flexible in an unbounded Row is itself an error.
+      child: LayoutBuilder(
+        builder: (context, constraints) {
+          final dot = Container(
             width: 7,
             height: 7,
             decoration: BoxDecoration(color: color, shape: BoxShape.circle),
-          ),
-          const SizedBox(width: 6),
-          Text(label,
+          );
+          final text = Text(label,
               style: TextStyle(
-                  fontSize: 12.5, fontWeight: FontWeight.w600, color: color)),
-        ],
+                  fontSize: 12.5, fontWeight: FontWeight.w600, color: color));
+          if (!constraints.hasBoundedWidth) {
+            return Row(
+              mainAxisSize: MainAxisSize.min,
+              children: [dot, const SizedBox(width: 6), text],
+            );
+          }
+          return Row(
+            mainAxisSize: MainAxisSize.min,
+            children: [
+              dot,
+              const SizedBox(width: 6),
+              Flexible(child: text),
+            ],
+          );
+        },
       ),
     );
   }
@@ -368,11 +385,16 @@ class GoldAction extends StatelessWidget {
               children: [
                 Icon(icon, color: MajlisGlassPremium.ink, size: 20),
                 const SizedBox(width: 9),
-                Text(label,
-                    style: const TextStyle(
-                        fontSize: 16.5,
-                        fontWeight: FontWeight.w700,
-                        color: MajlisGlassPremium.ink)),
+                // Flexible + wrap: at textScale 2.0 on a 320px phone
+                // the label alone is wider than the button.
+                Flexible(
+                  child: Text(label,
+                      textAlign: TextAlign.center,
+                      style: const TextStyle(
+                          fontSize: 16.5,
+                          fontWeight: FontWeight.w700,
+                          color: MajlisGlassPremium.ink)),
+                ),
               ],
             ),
           ),
