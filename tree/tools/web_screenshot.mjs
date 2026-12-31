@@ -26,6 +26,12 @@ const chrome = spawn('google-chrome', [
   // CanvasKit needs WebGL: swiftshader, NOT --disable-gpu.
   '--use-angle=swiftshader',
   '--enable-unsafe-swiftshader',
+  // Headless compositor must actually produce frames or Flutter's
+  // rAF-driven first frame never happens (measured: WebGL +
+  // canvaskit.wasm load fine, scene never appears, no error).
+  '--run-all-compositor-stages-before-draw',
+  '--disable-frame-rate-limit',
+  '--disable-gpu-vsync',
   `--remote-debugging-port=${PORT}`,
   '--window-size=1280,900',
   'about:blank',
@@ -112,7 +118,15 @@ try {
     return ext ? String(ctx.getParameter(ext.UNMASKED_RENDERER_WEBGL)) : 'webgl ok (renderer hidden)';
   })()`);
   console.error(`[webgl probe] ${gl}`);
+  await send(ws, 'Page.bringToFront');
+  await send(ws, 'Emulation.setFocusEmulationEnabled', { enabled: true });
   await send(ws, 'Page.navigate', { url });
+  await sleep(3000);
+  const frameProbe = await evaluate(ws, `Promise.race([
+    new Promise((r) => requestAnimationFrame(() => r('raf-ok'))),
+    new Promise((r) => setTimeout(() => r('raf-timeout'), 3000)),
+  ]).then((raf) => raf + ' visibility=' + document.visibilityState)`);
+  console.error(`[frame probe] ${frameProbe}`);
 
   // Real-time wait for the Flutter scene (CanvasKit wasm compile +
   // first frame). 90s ceiling; a blank app fails here, loudly.
