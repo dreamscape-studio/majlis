@@ -15,6 +15,8 @@ import 'dart:ui';
 
 import 'package:flutter/material.dart';
 
+import 'motion_tokens.dart';
+
 abstract final class MajlisGlass {
   // Locked identity (unchanged).
   static const navy = Color(0xFF0A1628);
@@ -118,6 +120,14 @@ class GlassSurface extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    // O3 slice2 R7: honour platform accessibility settings —
+    // reduce-motion / accessible navigation (TalkBack, Switch
+    // Access) swap blur for the solid navy surface, wiring the
+    // previously dead reducedTransparency flag.
+    final mq = MediaQuery.maybeOf(context);
+    final reduced = MajlisGlass.reducedTransparency ||
+        (mq?.disableAnimations ?? false) ||
+        (mq?.accessibleNavigation ?? false);
     final borderRadius = BorderRadius.circular(radius);
     final content = Container(
       padding: padding,
@@ -161,7 +171,7 @@ class GlassSurface extends StatelessWidget {
       margin: margin,
       child: ClipRRect(
         borderRadius: borderRadius,
-        child: MajlisGlass.reducedTransparency
+        child: reduced
             ? ColoredBox(color: MajlisGlass.navySurface, child: content)
             : BackdropFilter(
                 filter: ImageFilter.blur(
@@ -212,7 +222,11 @@ class AgentStateChip extends StatelessWidget {
       AgentState.waiting => MajlisGlassPremium.presenceWait,
       AgentState.done => MajlisGlass.gold,
     };
-    return Container(
+    // State colour eases between agent states on MajlisMotion
+    // tokens; snaps instantly under reduced motion.
+    return AnimatedContainer(
+      duration: MajlisMotion.duration(context, MajlisMotion.base),
+      curve: MajlisMotion.premium,
       padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 6),
       decoration: BoxDecoration(
         color: color.withValues(alpha: 0.15),
@@ -337,7 +351,14 @@ class GoldAction extends StatelessWidget {
       ),
       child: Material(
         color: Colors.transparent,
-        child: InkWell(
+        // O3-02: primary action announces as a button (was
+        // focusable+tap only, no button role for TalkBack).
+        child: Semantics(
+          button: onPressed != null,
+          label: label,
+          onTap: onPressed,
+          excludeSemantics: true,
+          child: InkWell(
           borderRadius: BorderRadius.circular(20),
           onTap: onPressed,
           child: Padding(
@@ -354,6 +375,7 @@ class GoldAction extends StatelessWidget {
                         color: MajlisGlassPremium.ink)),
               ],
             ),
+          ),
           ),
         ),
       ),
