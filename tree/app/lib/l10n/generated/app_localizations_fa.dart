@@ -149,6 +149,9 @@ class AppLocalizationsFa extends AppLocalizations {
   String get chatTitle => 'گفتگو';
 
   @override
+  String get chatMessages => 'پیام‌ها';
+
+  @override
   String get chatLoopbackNotice =>
       'گفتگوی محلی آزمایشی: پیام‌ها روی همین دستگاه از راه رلهٔ محلی مهر و باز می‌شوند';
 
@@ -183,4 +186,130 @@ class AppLocalizationsFa extends AppLocalizations {
   String activityError(String error) {
     return 'خطایی رخ داد: $error';
   }
+
+  @override
+  String get activityOverviewTitle => 'نمای کلی';
+
+  @override
+  String get activityTimelineTitle => 'خط زمانی';
+
+  @override
+  String get activityMentionsTitle => 'اشاره‌ها';
+
+  @override
+  String get activityTasksTitle => 'وظایف';
+
+  @override
+  String get activityApprovalsTitle => 'تأییدها';
+
+  @override
+  String get activityFilesTitle => 'پرونده‌ها';
+
+  @override
+  String get activityAgentsTitle => 'عامل‌ها';
+
+  @override
+  String get activityRunsTitle => 'اجراها';
+
+  @override
+  String get activityMessagesTitle => 'پیام‌ها';
+
+  @override
+  String get activityNotificationsTitle => 'اعلان‌ها';
+
+  @override
+  String get activitySearchTitle => 'جستجوی فعالیت';
+
+  @override
+  String get activitySavedTitle => 'ذخیره‌شده‌ها';
+
+  @override
+  String get activityHelpTitle => 'راهنما';
+
+  @override
+  String get activityAccessibilityTitle => 'دسترس‌پذیری';
+
+  @override
+  String get activityDiagnosticsTitle => 'عیب‌یابی';
+
+  @override
+  String get activityAuditLogTitle => 'گزارش ممیزی';
+
+  @override
+  String get activityRelayActivityTitle => 'فعالیت رله';
+
+  @override
+  String get activityTokenUsageTitle => 'مصرف توکن';
+
+  @override
+  String get activityMergeQueueTitle => 'صف ادغام';
+
+  @override
+  String get activityGatesTitle => 'دروازه‌های کیفیت';
+
+  @override
+  String get activityExportsTitle => 'خروجی‌ها';
+
+  @override
+  String get activityOverviewSubtitle => 'خلاصه فعالیت تیم';
+
+  @override
+  String get activityTimelineSubtitle => 'همه رویدادها به ترتیب';
+
+  @override
+  String get activityMentionsSubtitle => 'چه کسی و چه زمانی از شما نام برد';
+
+  @override
+  String get activityTasksSubtitle => 'کارهای شما و وضعیت آن‌ها';
+
+  @override
+  String get activityApprovalsSubtitle => 'درخواست‌هایی که به تصمیم شما نیاز دارند';
+
+  @override
+  String get activityFilesSubtitle => 'پرونده‌های اخیراً تغییرکرده';
+
+  @override
+  String get activityAgentsSubtitle => 'وضعیت هر عامل';
+
+  @override
+  String get activityRunsSubtitle => 'اجراهای اخیر و نتایج آن‌ها';
+
+  @override
+  String get activityMessagesSubtitle => 'آخرین پیام‌های تیم';
+
+  @override
+  String get activityNotificationsSubtitle => 'هشدارهایی که به توجه شما نیاز دارند';
+
+  @override
+  String get activitySearchSubtitle => 'جستجو در همه فعالیت‌ها';
+
+  @override
+  String get activitySavedSubtitle => 'مواردی که برای بازگشت ذخیره کرده‌اید';
+
+  @override
+  String get activityHelpSubtitle => 'توضیح هر صفحه با زبان ساده';
+
+  @override
+  String get activityAccessibilitySubtitle => 'بزرگ‌نمایی، کنتراست و صفحه‌خوان';
+
+  @override
+  String get activityDiagnosticsSubtitle => 'سلامت دقیق سامانه';
+
+  @override
+  String get activityAuditLogSubtitle => 'چه کسی چه کاری را چه زمانی انجام داد';
+
+  @override
+  String get activityRelayActivitySubtitle => 'وضعیت اتصال و رله';
+
+  @override
+  String get activityTokenUsageSubtitle => 'مصرف هر عامل';
+
+  @override
+  String get activityMergeQueueSubtitle => 'بخش‌های در انتظار ادغام';
+
+  @override
+  String get activityGatesSubtitle => 'نتایج دروازه‌های کیفیت';
+
+  @override
+  String get activityExportsSubtitle => 'برون‌بری فعالیت و گزارش‌ها';
 }

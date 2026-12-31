@@ -149,6 +149,9 @@ class AppLocalizationsHi extends AppLocalizations {
   String get chatTitle => 'चैट';
 
   @override
+  String get chatMessages => 'संदेश';
+
+  @override
   String get chatLoopbackNotice =>
       'स्थानीय लूपबैक चैट: संदेश स्थानीय रिले के माध्यम से इसी डिवाइस पर सील और खोले जाते हैं';
 
@@ -183,4 +186,130 @@ class AppLocalizationsHi extends AppLocalizations {
   String activityError(String error) {
     return 'एक त्रुटि हुई: $error';
   }
+
+  @override
+  String get activityOverviewTitle => 'अवलोकन';
+
+  @override
+  String get activityTimelineTitle => 'समयरेखा';
+
+  @override
+  String get activityMentionsTitle => 'उल्लेख';
+
+  @override
+  String get activityTasksTitle => 'कार्य';
+
+  @override
+  String get activityApprovalsTitle => 'अनुमोदन';
+
+  @override
+  String get activityFilesTitle => 'फ़ाइलें';
+
+  @override
+  String get activityAgentsTitle => 'एजेंट';
+
+  @override
+  String get activityRunsTitle => 'निष्पादन';
+
+  @override
+  String get activityMessagesTitle => 'संदेश';
+
+  @override
+  String get activityNotificationsTitle => 'सूचनाएँ';
+
+  @override
+  String get activitySearchTitle => 'गतिविधि खोजें';
+
+  @override
+  String get activitySavedTitle => 'सहेजे गए';
+
+  @override
+  String get activityHelpTitle => 'सहायता';
+
+  @override
+  String get activityAccessibilityTitle => 'अभिगम्यता';
+
+  @override
+  String get activityDiagnosticsTitle => 'निदान';
+
+  @override
+  String get activityAuditLogTitle => 'ऑडिट लॉग';
+
+  @override
+  String get activityRelayActivityTitle => 'रिले गतिविधि';
+
+  @override
+  String get activityTokenUsageTitle => 'टोकन उपयोग';
+
+  @override
+  String get activityMergeQueueTitle => 'मर्ज कतार';
+
+  @override
+  String get activityGatesTitle => 'गुणवत्ता द्वार';
+
+  @override
+  String get activityExportsTitle => 'निर्यात';
+
+  @override
+  String get activityOverviewSubtitle => 'टीम गतिविधि का सारांश';
+
+  @override
+  String get activityTimelineSubtitle => 'सभी घटनाएँ क्रम में';
+
+  @override
+  String get activityMentionsSubtitle => 'किसने आपको कब उल्लेख किया';
+
+  @override
+  String get activityTasksSubtitle => 'आपके कार्य और उनकी स्थिति';
+
+  @override
+  String get activityApprovalsSubtitle => 'आपके निर्णय की प्रतीक्षा करते अनुरोध';
+
+  @override
+  String get activityFilesSubtitle => 'हाल में बदली फ़ाइलें';
+
+  @override
+  String get activityAgentsSubtitle => 'प्रत्येक एजेंट की स्थिति';
+
+  @override
+  String get activityRunsSubtitle => 'हाल के रन और उनके परिणाम';
+
+  @override
+  String get activityMessagesSubtitle => 'टीम के नवीनतम संदेश';
+
+  @override
+  String get activityNotificationsSubtitle => 'आपका ध्यान चाहने वाले अलर्ट';
+
+  @override
+  String get activitySearchSubtitle => 'सभी गतिविधि में खोजें';
+
+  @override
+  String get activitySavedSubtitle => 'वापस देखने के लिए सहेजी गई वस्तुएँ';
+
+  @override
+  String get activityHelpSubtitle => 'हर स्क्रीन सरल भाषा में समझाई गई';
+
+  @override
+  String get activityAccessibilitySubtitle => 'ज़ूम, कंट्रास्ट और स्क्रीन रीडर';
+
+  @override
+  String get activityDiagnosticsSubtitle => 'सिस्टम की विस्तृत स्थिति';
+
+  @override
+  String get activityAuditLogSubtitle => 'किसने क्या और कब किया';
+
+  @override
+  String get activityRelayActivitySubtitle => 'कनेक्शन और रिले की स्थिति';
+
+  @override
+  String get activityTokenUsageSubtitle => 'प्रत्येक एजेंट का उपयोग';
+
+  @override
+  String get activityMergeQueueSubtitle => 'मर्ज की प्रतीक्षा करते स्लाइस';
+
+  @override
+  String get activityGatesSubtitle => 'गुणवत्ता गेट के परिणाम';
+
+  @override
+  String get activityExportsSubtitle => 'गतिविधि और रिपोर्ट निर्यात करें';
 }

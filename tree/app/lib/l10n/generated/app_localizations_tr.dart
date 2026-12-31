@@ -149,6 +149,9 @@ class AppLocalizationsTr extends AppLocalizations {
   String get chatTitle => 'Sohbet';
 
   @override
+  String get chatMessages => 'Mesajlar';
+
+  @override
   String get chatLoopbackNotice =>
       'Yerel geri döngü sohbeti: mesajlar yerel aktarıcı üzerinden bu cihazda mühürlenir ve açılır';
 
@@ -183,4 +186,130 @@ class AppLocalizationsTr extends AppLocalizations {
   String activityError(String error) {
     return 'Bir hata oluştu: $error';
   }
+
+  @override
+  String get activityOverviewTitle => 'Genel bakış';
+
+  @override
+  String get activityTimelineTitle => 'Zaman çizelgesi';
+
+  @override
+  String get activityMentionsTitle => 'Bahsedilmeler';
+
+  @override
+  String get activityTasksTitle => 'Görevler';
+
+  @override
+  String get activityApprovalsTitle => 'Onaylar';
+
+  @override
+  String get activityFilesTitle => 'Dosyalar';
+
+  @override
+  String get activityAgentsTitle => 'Ajanlar';
+
+  @override
+  String get activityRunsTitle => 'Çalıştırmalar';
+
+  @override
+  String get activityMessagesTitle => 'Mesajlar';
+
+  @override
+  String get activityNotificationsTitle => 'Bildirimler';
+
+  @override
+  String get activitySearchTitle => 'Etkinlikte ara';
+
+  @override
+  String get activitySavedTitle => 'Kaydedilenler';
+
+  @override
+  String get activityHelpTitle => 'Yardım';
+
+  @override
+  String get activityAccessibilityTitle => 'Erişilebilirlik';
+
+  @override
+  String get activityDiagnosticsTitle => 'Tanılama';
+
+  @override
+  String get activityAuditLogTitle => 'Denetim günlüğü';
+
+  @override
+  String get activityRelayActivityTitle => 'Aktarıcı etkinliği';
+
+  @override
+  String get activityTokenUsageTitle => 'Token kullanımı';
+
+  @override
+  String get activityMergeQueueTitle => 'Birleştirme kuyruğu';
+
+  @override
+  String get activityGatesTitle => 'Kalite kapıları';
+
+  @override
+  String get activityExportsTitle => 'Dışa aktarımlar';
+
+  @override
+  String get activityOverviewSubtitle => 'Ekip etkinliğinin özeti';
+
+  @override
+  String get activityTimelineSubtitle => 'Tüm olaylar sırayla';
+
+  @override
+  String get activityMentionsSubtitle => 'Sizi kim, ne zaman andı';
+
+  @override
+  String get activityTasksSubtitle => 'Görevleriniz ve durumları';
+
+  @override
+  String get activityApprovalsSubtitle => 'Kararınızı bekleyen istekler';
+
+  @override
+  String get activityFilesSubtitle => 'Son değişen dosyalar';
+
+  @override
+  String get activityAgentsSubtitle => 'Her ajanın durumu';
+
+  @override
+  String get activityRunsSubtitle => 'Son çalıştırmalar ve sonuçları';
+
+  @override
+  String get activityMessagesSubtitle => 'Ekibin son mesajları';
+
+  @override
+  String get activityNotificationsSubtitle => 'Dikkatinizi gerektiren uyarılar';
+
+  @override
+  String get activitySearchSubtitle => 'Tüm etkinlikte arayın';
+
+  @override
+  String get activitySavedSubtitle => 'Geri dönmek için kaydettikleriniz';
+
+  @override
+  String get activityHelpSubtitle => 'Her ekran sade dille açıklandı';
+
+  @override
+  String get activityAccessibilitySubtitle => 'Yakınlaştırma, kontrast ve ekran okuyucu';
+
+  @override
+  String get activityDiagnosticsSubtitle => 'Ayrıntılı sistem sağlığı';
+
+  @override
+  String get activityAuditLogSubtitle => 'Kim neyi ne zaman yaptı';
+
+  @override
+  String get activityRelayActivitySubtitle => 'Bağlantı ve röle durumu';
+
+  @override
+  String get activityTokenUsageSubtitle => 'Ajan başına kullanım';
+
+  @override
+  String get activityMergeQueueSubtitle => 'Birleşmeyi bekleyen dilimler';
+
+  @override
+  String get activityGatesSubtitle => 'Kalite kapısı sonuçları';
+
+  @override
+  String get activityExportsSubtitle => 'Etkinliği ve raporları dışa aktarın';
 }

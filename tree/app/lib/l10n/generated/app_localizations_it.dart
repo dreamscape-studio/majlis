@@ -150,6 +150,9 @@ class AppLocalizationsIt extends AppLocalizations {
   String get chatTitle => 'Chat';
 
   @override
+  String get chatMessages => 'Messaggi';
+
+  @override
   String get chatLoopbackNotice =>
       'Chat locale in loopback: i messaggi vengono sigillati e aperti su questo dispositivo tramite il relay locale';
 
@@ -184,4 +187,130 @@ class AppLocalizationsIt extends AppLocalizations {
   String activityError(String error) {
     return 'Si è verificato un errore: $error';
   }
+
+  @override
+  String get activityOverviewTitle => 'Panoramica';
+
+  @override
+  String get activityTimelineTitle => 'Cronologia';
+
+  @override
+  String get activityMentionsTitle => 'Menzioni';
+
+  @override
+  String get activityTasksTitle => 'Attività';
+
+  @override
+  String get activityApprovalsTitle => 'Approvazioni';
+
+  @override
+  String get activityFilesTitle => 'File';
+
+  @override
+  String get activityAgentsTitle => 'Agenti';
+
+  @override
+  String get activityRunsTitle => 'Esecuzioni';
+
+  @override
+  String get activityMessagesTitle => 'Messaggi';
+
+  @override
+  String get activityNotificationsTitle => 'Notifiche';
+
+  @override
+  String get activitySearchTitle => 'Cerca attività';
+
+  @override
+  String get activitySavedTitle => 'Salvati';
+
+  @override
+  String get activityHelpTitle => 'Aiuto';
+
+  @override
+  String get activityAccessibilityTitle => 'Accessibilità';
+
+  @override
+  String get activityDiagnosticsTitle => 'Diagnostica';
+
+  @override
+  String get activityAuditLogTitle => 'Registro di audit';
+
+  @override
+  String get activityRelayActivityTitle => 'Attività del relay';
+
+  @override
+  String get activityTokenUsageTitle => 'Utilizzo dei token';
+
+  @override
+  String get activityMergeQueueTitle => 'Coda di merge';
+
+  @override
+  String get activityGatesTitle => 'Controlli di qualità';
+
+  @override
+  String get activityExportsTitle => 'Esportazioni';
+
+  @override
+  String get activityOverviewSubtitle => 'Riepilogo dell\'attività del team';
+
+  @override
+  String get activityTimelineSubtitle => 'Tutti gli eventi in ordine';
+
+  @override
+  String get activityMentionsSubtitle => 'Chi ti ha menzionato e quando';
+
+  @override
+  String get activityTasksSubtitle => 'Le tue attività e il loro stato';
+
+  @override
+  String get activityApprovalsSubtitle => 'Richieste che richiedono la tua decisione';
+
+  @override
+  String get activityFilesSubtitle => 'File modificati di recente';
+
+  @override
+  String get activityAgentsSubtitle => 'Stato di ogni agente';
+
+  @override
+  String get activityRunsSubtitle => 'Esecuzioni recenti e i loro risultati';
+
+  @override
+  String get activityMessagesSubtitle => 'Ultimi messaggi del team';
+
+  @override
+  String get activityNotificationsSubtitle => 'Avvisi che richiedono la tua attenzione';
+
+  @override
+  String get activitySearchSubtitle => 'Cerca in tutta l\'attività';
+
+  @override
+  String get activitySavedSubtitle => 'Elementi salvati da rivedere';
+
+  @override
+  String get activityHelpSubtitle => 'Ogni schermata spiegata in linguaggio semplice';
+
+  @override
+  String get activityAccessibilitySubtitle => 'Zoom, contrasto e lettore di schermo';
+
+  @override
+  String get activityDiagnosticsSubtitle => 'Salute dettagliata del sistema';
+
+  @override
+  String get activityAuditLogSubtitle => 'Chi ha fatto cosa e quando';
+
+  @override
+  String get activityRelayActivitySubtitle => 'Stato della connessione e del relay';
+
+  @override
+  String get activityTokenUsageSubtitle => 'Utilizzo di ogni agente';
+
+  @override
+  String get activityMergeQueueSubtitle => 'Slice in attesa di merge';
+
+  @override
+  String get activityGatesSubtitle => 'Risultati dei gate di qualità';
+
+  @override
+  String get activityExportsSubtitle => 'Esporta attività e report';
 }

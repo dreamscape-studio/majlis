@@ -150,6 +150,9 @@ class AppLocalizationsFr extends AppLocalizations {
   String get chatTitle => 'Discussion';
 
   @override
+  String get chatMessages => 'Messages';
+
+  @override
   String get chatLoopbackNotice =>
       'Discussion locale en boucle : les messages sont scellés et ouverts sur cet appareil via le relais local';
 
@@ -184,4 +187,130 @@ class AppLocalizationsFr extends AppLocalizations {
   String activityError(String error) {
     return 'Une erreur s\'est produite : $error';
   }
+
+  @override
+  String get activityOverviewTitle => 'Vue d\'ensemble';
+
+  @override
+  String get activityTimelineTitle => 'Chronologie';
+
+  @override
+  String get activityMentionsTitle => 'Mentions';
+
+  @override
+  String get activityTasksTitle => 'Tâches';
+
+  @override
+  String get activityApprovalsTitle => 'Approbations';
+
+  @override
+  String get activityFilesTitle => 'Fichiers';
+
+  @override
+  String get activityAgentsTitle => 'Agents';
+
+  @override
+  String get activityRunsTitle => 'Exécutions';
+
+  @override
+  String get activityMessagesTitle => 'Messages';
+
+  @override
+  String get activityNotificationsTitle => 'Notifications';
+
+  @override
+  String get activitySearchTitle => 'Recherche d\'activité';
+
+  @override
+  String get activitySavedTitle => 'Enregistrés';
+
+  @override
+  String get activityHelpTitle => 'Aide';
+
+  @override
+  String get activityAccessibilityTitle => 'Accessibilité';
+
+  @override
+  String get activityDiagnosticsTitle => 'Diagnostics';
+
+  @override
+  String get activityAuditLogTitle => 'Journal d\'audit';
+
+  @override
+  String get activityRelayActivityTitle => 'Activité du relais';
+
+  @override
+  String get activityTokenUsageTitle => 'Utilisation des jetons';
+
+  @override
+  String get activityMergeQueueTitle => 'File de fusion';
+
+  @override
+  String get activityGatesTitle => 'Contrôles qualité';
+
+  @override
+  String get activityExportsTitle => 'Exportations';
+
+  @override
+  String get activityOverviewSubtitle => 'Résumé de l\'activité de l\'équipe';
+
+  @override
+  String get activityTimelineSubtitle => 'Tous les événements dans l\'ordre';
+
+  @override
+  String get activityMentionsSubtitle => 'Qui vous a mentionné et quand';
+
+  @override
+  String get activityTasksSubtitle => 'Vos tâches et leur état';
+
+  @override
+  String get activityApprovalsSubtitle => 'Demandes en attente de votre décision';
+
+  @override
+  String get activityFilesSubtitle => 'Fichiers modifiés récemment';
+
+  @override
+  String get activityAgentsSubtitle => 'État de chaque agent';
+
+  @override
+  String get activityRunsSubtitle => 'Exécutions récentes et leurs résultats';
+
+  @override
+  String get activityMessagesSubtitle => 'Derniers messages de l\'équipe';
+
+  @override
+  String get activityNotificationsSubtitle => 'Alertes nécessitant votre attention';
+
+  @override
+  String get activitySearchSubtitle => 'Rechercher dans toute l\'activité';
+
+  @override
+  String get activitySavedSubtitle => 'Éléments enregistrés pour y revenir';
+
+  @override
+  String get activityHelpSubtitle => 'Chaque écran expliqué simplement';
+
+  @override
+  String get activityAccessibilitySubtitle => 'Zoom, contraste et lecteur d\'écran';
+
+  @override
+  String get activityDiagnosticsSubtitle => 'État détaillé du système';
+
+  @override
+  String get activityAuditLogSubtitle => 'Qui a fait quoi et quand';
+
+  @override
+  String get activityRelayActivitySubtitle => 'État de la connexion et du relais';
+
+  @override
+  String get activityTokenUsageSubtitle => 'Utilisation par agent';
+
+  @override
+  String get activityMergeQueueSubtitle => 'Tranches en attente de fusion';
+
+  @override
+  String get activityGatesSubtitle => 'Résultats des contrôles qualité';
+
+  @override
+  String get activityExportsSubtitle => 'Exporter l\'activité et les rapports';
 }

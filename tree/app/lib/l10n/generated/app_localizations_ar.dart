@@ -152,6 +152,9 @@ class AppLocalizationsAr extends AppLocalizations {
   String get chatTitle => 'المحادثة';
 
   @override
+  String get chatMessages => 'الرسائل';
+
+  @override
   String get chatLoopbackNotice =>
       'محادثة محلية تجريبية: الرسالة تُختم وتُفتح على هذا الجهاز عبر المرحّل المحلي';
 
@@ -186,4 +189,130 @@ class AppLocalizationsAr extends AppLocalizations {
   String activityError(String error) {
     return 'حصل خطأ: $error';
   }
+
+  @override
+  String get activityOverviewTitle => 'نظرة عامة';
+
+  @override
+  String get activityTimelineTitle => 'الخط الزمني';
+
+  @override
+  String get activityMentionsTitle => 'الإشارات';
+
+  @override
+  String get activityTasksTitle => 'المهام';
+
+  @override
+  String get activityApprovalsTitle => 'الموافقات';
+
+  @override
+  String get activityFilesTitle => 'الملفات';
+
+  @override
+  String get activityAgentsTitle => 'الوكلاء';
+
+  @override
+  String get activityRunsTitle => 'التشغيلات';
+
+  @override
+  String get activityMessagesTitle => 'الرسائل';
+
+  @override
+  String get activityNotificationsTitle => 'الإشعارات';
+
+  @override
+  String get activitySearchTitle => 'بحث النشاط';
+
+  @override
+  String get activitySavedTitle => 'المحفوظات';
+
+  @override
+  String get activityHelpTitle => 'المساعدة';
+
+  @override
+  String get activityAccessibilityTitle => 'إمكانية الوصول';
+
+  @override
+  String get activityDiagnosticsTitle => 'التشخيصات';
+
+  @override
+  String get activityAuditLogTitle => 'سجل التدقيق';
+
+  @override
+  String get activityRelayActivityTitle => 'نشاط المرحل';
+
+  @override
+  String get activityTokenUsageTitle => 'استهلاك الرموز';
+
+  @override
+  String get activityMergeQueueTitle => 'قائمة الدمج';
+
+  @override
+  String get activityGatesTitle => 'البوابات';
+
+  @override
+  String get activityExportsTitle => 'التصدير';
+
+  @override
+  String get activityOverviewSubtitle => 'ملخص نشاط الفريق';
+
+  @override
+  String get activityTimelineSubtitle => 'كل الأحداث بالترتيب';
+
+  @override
+  String get activityMentionsSubtitle => 'من ذكرك ومتى';
+
+  @override
+  String get activityTasksSubtitle => 'مهامك وحالتها';
+
+  @override
+  String get activityApprovalsSubtitle => 'طلبات تحتاج قرارك';
+
+  @override
+  String get activityFilesSubtitle => 'ملفات تغيرت مؤخرًا';
+
+  @override
+  String get activityAgentsSubtitle => 'حالة كل وكيل';
+
+  @override
+  String get activityRunsSubtitle => 'تشغيلات حديثة ونتائجها';
+
+  @override
+  String get activityMessagesSubtitle => 'رسائل الفريق الأخيرة';
+
+  @override
+  String get activityNotificationsSubtitle => 'تنبيهات تحتاج انتباهك';
+
+  @override
+  String get activitySearchSubtitle => 'ابحث في كل النشاط';
+
+  @override
+  String get activitySavedSubtitle => 'عناصر حفظتها للرجوع';
+
+  @override
+  String get activityHelpSubtitle => 'شرح كل شاشة بلغة بسيطة';
+
+  @override
+  String get activityAccessibilitySubtitle => 'تكبير وتباين وقارئ شاشة';
+
+  @override
+  String get activityDiagnosticsSubtitle => 'صحة النظام بالتفصيل';
+
+  @override
+  String get activityAuditLogSubtitle => 'من فعل ماذا ومتى';
+
+  @override
+  String get activityRelayActivitySubtitle => 'حالة الاتصال والترحيل';
+
+  @override
+  String get activityTokenUsageSubtitle => 'استهلاك كل وكيل';
+
+  @override
+  String get activityMergeQueueSubtitle => 'شرائح تنتظر الدمج';
+
+  @override
+  String get activityGatesSubtitle => 'نتائج بوابات الجودة';
+
+  @override
+  String get activityExportsSubtitle => 'تصدير النشاط والتقارير';
 }

@@ -149,6 +149,9 @@ class AppLocalizationsEn extends AppLocalizations {
   String get chatTitle => 'Chat';
 
   @override
+  String get chatMessages => 'Messages';
+
+  @override
   String get chatLoopbackNotice =>
       'Local loopback chat: messages are sealed and opened on this device via the local relay';
 
@@ -183,4 +186,130 @@ class AppLocalizationsEn extends AppLocalizations {
   String activityError(String error) {
     return 'An error occurred: $error';
   }
+
+  @override
+  String get activityOverviewTitle => 'Overview';
+
+  @override
+  String get activityTimelineTitle => 'Timeline';
+
+  @override
+  String get activityMentionsTitle => 'Mentions';
+
+  @override
+  String get activityTasksTitle => 'Tasks';
+
+  @override
+  String get activityApprovalsTitle => 'Approvals';
+
+  @override
+  String get activityFilesTitle => 'Files';
+
+  @override
+  String get activityAgentsTitle => 'Agents';
+
+  @override
+  String get activityRunsTitle => 'Runs';
+
+  @override
+  String get activityMessagesTitle => 'Messages';
+
+  @override
+  String get activityNotificationsTitle => 'Notifications';
+
+  @override
+  String get activitySearchTitle => 'Search activity';
+
+  @override
+  String get activitySavedTitle => 'Saved';
+
+  @override
+  String get activityHelpTitle => 'Help';
+
+  @override
+  String get activityAccessibilityTitle => 'Accessibility';
+
+  @override
+  String get activityDiagnosticsTitle => 'Diagnostics';
+
+  @override
+  String get activityAuditLogTitle => 'Audit log';
+
+  @override
+  String get activityRelayActivityTitle => 'Relay activity';
+
+  @override
+  String get activityTokenUsageTitle => 'Token usage';
+
+  @override
+  String get activityMergeQueueTitle => 'Merge queue';
+
+  @override
+  String get activityGatesTitle => 'Gates';
+
+  @override
+  String get activityExportsTitle => 'Exports';
+
+  @override
+  String get activityOverviewSubtitle => 'Summary of team activity';
+
+  @override
+  String get activityTimelineSubtitle => 'All events in order';
+
+  @override
+  String get activityMentionsSubtitle => 'Who mentioned you and when';
+
+  @override
+  String get activityTasksSubtitle => 'Your tasks and their status';
+
+  @override
+  String get activityApprovalsSubtitle => 'Requests needing your decision';
+
+  @override
+  String get activityFilesSubtitle => 'Recently changed files';
+
+  @override
+  String get activityAgentsSubtitle => 'Status of each agent';
+
+  @override
+  String get activityRunsSubtitle => 'Recent runs and their results';
+
+  @override
+  String get activityMessagesSubtitle => 'Latest team messages';
+
+  @override
+  String get activityNotificationsSubtitle => 'Alerts needing your attention';
+
+  @override
+  String get activitySearchSubtitle => 'Search all activity';
+
+  @override
+  String get activitySavedSubtitle => 'Items you saved to revisit';
+
+  @override
+  String get activityHelpSubtitle => 'Every screen explained in plain language';
+
+  @override
+  String get activityAccessibilitySubtitle => 'Zoom, contrast and screen reader';
+
+  @override
+  String get activityDiagnosticsSubtitle => 'Detailed system health';
+
+  @override
+  String get activityAuditLogSubtitle => 'Who did what and when';
+
+  @override
+  String get activityRelayActivitySubtitle => 'Connection and relay status';
+
+  @override
+  String get activityTokenUsageSubtitle => 'Usage by each agent';
+
+  @override
+  String get activityMergeQueueSubtitle => 'Slices waiting to merge';
+
+  @override
+  String get activityGatesSubtitle => 'Quality gate results';
+
+  @override
+  String get activityExportsSubtitle => 'Export activity and reports';
 }

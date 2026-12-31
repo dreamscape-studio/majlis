@@ -149,6 +149,9 @@ class AppLocalizationsZh extends AppLocalizations {
   String get chatTitle => '聊天';
 
   @override
+  String get chatMessages => '消息';
+
+  @override
   String get chatLoopbackNotice => '本地回环聊天：消息通过本地中继在本设备上封存和打开';
 
   @override
@@ -182,4 +185,130 @@ class AppLocalizationsZh extends AppLocalizations {
   String activityError(String error) {
     return '发生错误：$error';
   }
+
+  @override
+  String get activityOverviewTitle => '概览';
+
+  @override
+  String get activityTimelineTitle => '时间线';
+
+  @override
+  String get activityMentionsTitle => '提及';
+
+  @override
+  String get activityTasksTitle => '任务';
+
+  @override
+  String get activityApprovalsTitle => '审批';
+
+  @override
+  String get activityFilesTitle => '文件';
+
+  @override
+  String get activityAgentsTitle => '智能体';
+
+  @override
+  String get activityRunsTitle => '运行记录';
+
+  @override
+  String get activityMessagesTitle => '消息';
+
+  @override
+  String get activityNotificationsTitle => '通知';
+
+  @override
+  String get activitySearchTitle => '搜索活动';
+
+  @override
+  String get activitySavedTitle => '已保存';
+
+  @override
+  String get activityHelpTitle => '帮助';
+
+  @override
+  String get activityAccessibilityTitle => '无障碍';
+
+  @override
+  String get activityDiagnosticsTitle => '诊断';
+
+  @override
+  String get activityAuditLogTitle => '审计日志';
+
+  @override
+  String get activityRelayActivityTitle => '中继活动';
+
+  @override
+  String get activityTokenUsageTitle => '令牌用量';
+
+  @override
+  String get activityMergeQueueTitle => '合并队列';
+
+  @override
+  String get activityGatesTitle => '质量门禁';
+
+  @override
+  String get activityExportsTitle => '导出';
+
+  @override
+  String get activityOverviewSubtitle => '团队活动摘要';
+
+  @override
+  String get activityTimelineSubtitle => '所有事件按顺序排列';
+
+  @override
+  String get activityMentionsSubtitle => '谁在何时提到了你';
+
+  @override
+  String get activityTasksSubtitle => '你的任务及其状态';
+
+  @override
+  String get activityApprovalsSubtitle => '需要你决定的请求';
+
+  @override
+  String get activityFilesSubtitle => '最近更改的文件';
+
+  @override
+  String get activityAgentsSubtitle => '每个代理的状态';
+
+  @override
+  String get activityRunsSubtitle => '最近的运行及其结果';
+
+  @override
+  String get activityMessagesSubtitle => '团队最新消息';
+
+  @override
+  String get activityNotificationsSubtitle => '需要你注意的提醒';
+
+  @override
+  String get activitySearchSubtitle => '搜索全部活动';
+
+  @override
+  String get activitySavedSubtitle => '你保存以便回看的项目';
+
+  @override
+  String get activityHelpSubtitle => '用通俗语言讲解每个屏幕';
+
+  @override
+  String get activityAccessibilitySubtitle => '缩放、对比度和屏幕阅读器';
+
+  @override
+  String get activityDiagnosticsSubtitle => '系统健康详情';
+
+  @override
+  String get activityAuditLogSubtitle => '谁在何时做了什么';
+
+  @override
+  String get activityRelayActivitySubtitle => '连接与中继状态';
+
+  @override
+  String get activityTokenUsageSubtitle => '每个代理的用量';
+
+  @override
+  String get activityMergeQueueSubtitle => '等待合并的切片';
+
+  @override
+  String get activityGatesSubtitle => '质量门结果';
+
+  @override
+  String get activityExportsSubtitle => '导出活动与报告';
 }
