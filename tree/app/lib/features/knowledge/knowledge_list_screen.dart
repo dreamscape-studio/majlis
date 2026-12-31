@@ -281,6 +281,29 @@ class _KnowledgeListScreenState extends State<KnowledgeListScreen> {
 
   @override
   Widget build(BuildContext context) {
+    // O3-01: light surface over the app's dark theme left body text
+    // at 1.17:1 contrast. Wrap the whole screen in a full light
+    // theme (Builder so explicit styles read it) + ink default text.
+    return Theme(
+      data: ThemeData(
+        brightness: Brightness.light,
+        useMaterial3: true,
+        colorScheme: const ColorScheme.light(
+          primary: KnowledgeTokens.navy,
+          surface: KnowledgeTokens.surface,
+          onSurface: KnowledgeTokens.ink,
+        ),
+      ),
+      child: Builder(
+        builder: (context) => DefaultTextStyle.merge(
+          style: const TextStyle(color: KnowledgeTokens.ink),
+          child: _buildScaffold(context),
+        ),
+      ),
+    );
+  }
+
+  Widget _buildScaffold(BuildContext context) {
     return Scaffold(
       backgroundColor: KnowledgeTokens.surface,
       appBar: AppBar(
@@ -298,6 +321,15 @@ class _KnowledgeListScreenState extends State<KnowledgeListScreen> {
               ),
           ],
         ),
+        actions: [
+          // O3 slice2 R9: non-gesture refresh (Switch Access
+          // cannot pull-to-refresh); same path as the pull.
+          IconButton(
+            tooltip: s.refresh,
+            icon: const Icon(Icons.refresh),
+            onPressed: _refresh,
+          ),
+        ],
       ),
       body: Column(
         children: [
@@ -305,15 +337,21 @@ class _KnowledgeListScreenState extends State<KnowledgeListScreen> {
           // silent stale list (spec section 5, review R3).
           if (_error != null && _snapshot != null)
             MaterialBanner(
-              content: Text(s.cachedError(
-                  _error!.message, _formatTime(_snapshot!.fetchedAt))),
+              content: Semantics(
+                liveRegion: true,
+                child: Text(s.cachedError(
+                    _error!.message, _formatTime(_snapshot!.fetchedAt))),
+              ),
               actions: [
                 TextButton(onPressed: _load, child: Text(s.retry)),
               ],
             )
           else if (!widget.isOnline && _snapshot != null)
             MaterialBanner(
-              content: Text(s.offline(_formatTime(_snapshot!.fetchedAt))),
+              content: Semantics(
+                liveRegion: true,
+                child: Text(s.offline(_formatTime(_snapshot!.fetchedAt))),
+              ),
               actions: [
                 TextButton(onPressed: _load, child: Text(s.retry)),
               ],
@@ -326,15 +364,20 @@ class _KnowledgeListScreenState extends State<KnowledgeListScreen> {
               widget.cachePolicy.isStale(_snapshot!, now: widget.now))
             MaterialBanner(
               leading: const Icon(Icons.schedule),
-              content:
-                  Text(s.staleCache(_formatTime(_snapshot!.fetchedAt))),
+              content: Semantics(
+                liveRegion: true,
+                child: Text(s.staleCache(_formatTime(_snapshot!.fetchedAt))),
+              ),
               actions: [
                 TextButton(onPressed: _refresh, child: Text(s.refresh)),
               ],
             ),
           if (_updatesWaiting)
             MaterialBanner(
-              content: Text(s.updatesAvailable),
+              content: Semantics(
+                liveRegion: true,
+                child: Text(s.updatesAvailable),
+              ),
               actions: [
                 TextButton(
                   onPressed: () {
@@ -387,7 +430,7 @@ class _KnowledgeListScreenState extends State<KnowledgeListScreen> {
           if (_adapterController != null &&
               _loading &&
               _snapshot != null)
-            const LinearProgressIndicator(minHeight: 2),
+            LinearProgressIndicator(minHeight: 2, semanticsLabel: s.loading),
           Expanded(child: _body()),
         ],
       ),
@@ -459,18 +502,25 @@ class _KnowledgeListScreenState extends State<KnowledgeListScreen> {
       return Semantics(
         liveRegion: true,
         label: s.loading,
-        child: ListView.builder(
+        // O3-05: skeleton rows are visual only; without this they are
+        // 6 empty TalkBack stops after the loading announcement.
+        child: ExcludeSemantics(
+          child: ListView.builder(
           itemCount: 6,
           itemBuilder: (_, __) => const ListTile(
             leading: SizedBox(width: 40, height: 40, child: ColoredBox(color: Colors.black12)),
             title: SizedBox(height: 14, child: ColoredBox(color: Colors.black12)),
             subtitle: SizedBox(height: 12, child: ColoredBox(color: Colors.black12)),
           ),
+          ),
         ),
       );
     }
     if (_error != null && _snapshot == null) {
-      return _stateMessage(Icons.cloud_off, _error!.message, s.retry, _load);
+      return Semantics(
+        liveRegion: true,
+        child: _stateMessage(Icons.cloud_off, _error!.message, s.retry, _load),
+      );
     }
     final items = _visible;
     if ((_snapshot?.items.isEmpty ?? true)) {
@@ -553,7 +603,11 @@ class _KnowledgeListScreenState extends State<KnowledgeListScreen> {
           children: [
             Icon(icon, size: 48, color: KnowledgeTokens.navy),
             const SizedBox(height: 12),
-            Text(text, textAlign: TextAlign.center),
+            // O3-03: empty/error state title is a heading.
+            Semantics(
+              header: true,
+              child: Text(text, textAlign: TextAlign.center),
+            ),
             const SizedBox(height: 12),
             FilledButton(onPressed: onAction, child: Text(action)),
           ],

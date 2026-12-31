@@ -160,8 +160,11 @@ class _KnowledgeDetailLoader extends StatelessWidget {
       future: repository.load(),
       builder: (context, snapshot) {
         if (snapshot.connectionState != ConnectionState.done) {
-          return const Scaffold(
-            body: Center(child: CircularProgressIndicator()),
+          return Scaffold(
+            body: Center(
+              child: CircularProgressIndicator(
+                  semanticsLabel: strings.loading),
+            ),
           );
         }
         final items = snapshot.data?.items ?? const <KnowledgeItem>[];
@@ -197,16 +200,25 @@ class _SettingsScreen extends StatelessWidget {
             padding: const EdgeInsets.all(16),
             children: [
               Card(
-                child: SwitchListTile(
-                  title: const Text('وضع المحترفين'),
-                  subtitle: Text(
-                    isPro
-                        ? 'الشاشات العميقة مفتوحة'
-                        : 'السطح البسيط فقط — فعّله للشاشات العميقة',
+                // O3-04: one labelled toggle node (SwitchListTile alone
+                // produced two toggle stops, the second unlabelled).
+                child: Semantics(
+                  toggled: isPro,
+                  label: 'وضع المحترفين',
+                  onTap: () =>
+                      mode.value = isPro ? AppMode.simple : AppMode.pro,
+                  excludeSemantics: true,
+                  child: SwitchListTile(
+                    title: const Text('وضع المحترفين'),
+                    subtitle: Text(
+                      isPro
+                          ? 'الشاشات العميقة مفتوحة'
+                          : 'السطح البسيط فقط — فعّله للشاشات العميقة',
+                    ),
+                    value: isPro,
+                    onChanged: (on) =>
+                        mode.value = on ? AppMode.pro : AppMode.simple,
                   ),
-                  value: isPro,
-                  onChanged: (on) =>
-                      mode.value = on ? AppMode.pro : AppMode.simple,
                 ),
               ),
               if (isPro) ...[

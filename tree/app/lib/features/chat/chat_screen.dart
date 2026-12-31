@@ -1,28 +1,26 @@
 // Majlis chat screen: compose/list over ChatController, which seals
 // to the peer, enqueues on the relay, polls and opens. Navy-gold,
-// Arabic RTL (the router wraps every screen RTL), Simple surface by
-// default; Pro mode adds envelope diagnostics under each bubble.
+// Simple surface by default; Pro mode adds envelope diagnostics
+// under each bubble. All UI text via AppLocalizations (chat* keys).
 // The loopback notice is always visible in the shipped self-chat so
 // nobody mistakes it for a paired peer conversation, and nothing here
 // claims a verified sender (envelope v1 has no sender authentication
 // until Nero's signing decision).
 import 'package:flutter/material.dart';
 
+import '../../l10n/generated/app_localizations.dart';
 import '../design/liquid_glass.dart';
 import 'chat_controller.dart';
-import 'chat_strings.dart';
 
 class ChatScreen extends StatefulWidget {
   const ChatScreen({
     super.key,
     required this.controller,
-    this.strings = const ArabicChatStrings(),
     this.proMode = false,
     this.showLoopbackNotice = true,
   });
 
   final ChatController controller;
-  final ChatStrings strings;
 
   /// Pro diagnostics: relay sequence + sealed-envelope size per bubble,
   /// and the failed-to-open count. Simple mode hides all of it.
@@ -36,7 +34,7 @@ class ChatScreen extends StatefulWidget {
 class _ChatScreenState extends State<ChatScreen> {
   final _compose = TextEditingController();
   bool _busy = false;
-  String? _error;
+  bool _sendFailed = false;
 
   @override
   void initState() {
@@ -60,7 +58,7 @@ class _ChatScreenState extends State<ChatScreen> {
     if (text.isEmpty || _busy) return;
     setState(() {
       _busy = true;
-      _error = null;
+      _sendFailed = false;
     });
     try {
       await widget.controller.send(text);
@@ -69,7 +67,7 @@ class _ChatScreenState extends State<ChatScreen> {
       // self-loopback this is the just-sealed envelope, opened here).
       await widget.controller.poll();
     } catch (_) {
-      _error = widget.strings.sendFailed;
+      _sendFailed = true;
     }
     if (mounted) {
       setState(() => _busy = false);
@@ -78,15 +76,15 @@ class _ChatScreenState extends State<ChatScreen> {
 
   @override
   Widget build(BuildContext context) {
-    final strings = widget.strings;
+    final strings = AppLocalizations.of(context);
     final messages = widget.controller.messages;
     return Scaffold(
       appBar: AppBar(
-        title: Text(strings.title),
+        title: Text(strings.chatTitle),
         actions: [
           IconButton(
             icon: const Icon(Icons.refresh),
-            tooltip: strings.refresh,
+            tooltip: strings.chatRefresh,
             onPressed: _busy ? null : _refresh,
           ),
         ],
@@ -108,23 +106,26 @@ class _ChatScreenState extends State<ChatScreen> {
                   ),
                   const SizedBox(width: 8),
                   Expanded(
-                      child: Text(strings.loopbackNotice,
+                      child: Text(strings.chatLoopbackNotice,
                           style: const TextStyle(
                               fontSize: 13, color: Color(0xFFFFE9A8)))),
                 ],
               ),
               ),
             ),
-          if (_error != null)
+          if (_sendFailed)
             Container(
               width: double.infinity,
               color: const Color(0xFF3F1220),
               padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 8),
-              child: Text(_error!),
+              child: Semantics(
+                liveRegion: true,
+                child: Text(strings.chatSendFailed),
+              ),
             ),
           Expanded(
             child: messages.isEmpty
-                ? Center(child: Text(strings.empty))
+                ? Center(child: Text(strings.chatEmpty))
                 : ListView.builder(
                     padding: const EdgeInsets.all(16),
                     itemCount: messages.length,
@@ -138,7 +139,7 @@ class _ChatScreenState extends State<ChatScreen> {
               child: Align(
                 alignment: AlignmentDirectional.centerStart,
                 child: Text(
-                  '${strings.failedToOpen}: ${widget.controller.failedToOpen}',
+                  '${strings.chatFailedToOpen}: ${widget.controller.failedToOpen}',
                 ),
               ),
             ),
@@ -155,7 +156,7 @@ class _ChatScreenState extends State<ChatScreen> {
                       child: TextField(
                         controller: _compose,
                         decoration: InputDecoration(
-                          hintText: strings.composeHint,
+                          hintText: strings.chatComposeHint,
                           border: InputBorder.none,
                           hintStyle: const TextStyle(
                               color: MajlisGlassPremium.textMuted),
@@ -186,7 +187,7 @@ class _ChatScreenState extends State<ChatScreen> {
                       onPressed: _busy ? null : _send,
                       icon: const Icon(Icons.send,
                           color: MajlisGlassPremium.ink),
-                      tooltip: strings.send,
+                      tooltip: strings.chatSend,
                       padding: const EdgeInsets.all(16),
                     ),
                   ),
@@ -200,6 +201,7 @@ class _ChatScreenState extends State<ChatScreen> {
   }
 
   Widget _bubble(BuildContext context, ChatMessage message) {
+    final strings = AppLocalizations.of(context);
     final outgoing = message.direction == ChatDirection.outgoing;
     return Align(
       alignment: outgoing
@@ -227,7 +229,7 @@ class _ChatScreenState extends State<ChatScreen> {
               Padding(
                 padding: const EdgeInsets.only(top: 4),
                 child: Text(
-                  '${widget.strings.proEnvelope}: '
+                  '${strings.chatProEnvelope}: '
                   '#${message.relaySeq ?? '-'} · '
                   '${message.envelopeBytes ?? '-'} B · ${message.id}',
                   style: TextStyle(

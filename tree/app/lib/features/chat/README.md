@@ -44,10 +44,10 @@ peer    → ChatController.poll → RelayTransport.poll(myQueue)
 - `chat_controller.dart` — seal/relay/open adapter, session replay
   guard (seen envelope ids dropped), tampered/malformed envelopes
   counted (`failedToOpen`) and acked so poison cannot block the queue.
-- `chat_screen.dart` / `chat_strings.dart` — UI + ar/en strings.
-  `chat*` keys added to all 14 ARB catalogues (parity kept); until
-  the I-03 catalog is wired, non-ar locales fall back to the English
-  strings class — noted in code, not hidden.
+- `chat_screen.dart` — UI; all 9 `chat*` strings come from
+  `AppLocalizations` (the 14 ARB catalogues), so every launch locale
+  renders its own translation. The old ar/en `chat_strings.dart`
+  fallback classes are deleted.
 
 ## What ships in the app today
 

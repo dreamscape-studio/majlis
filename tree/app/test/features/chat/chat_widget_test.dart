@@ -2,14 +2,25 @@
 // incoming peer message on refresh, RTL + Arabic strings, Simple vs
 // Pro diagnostics.
 import 'package:flutter/material.dart';
+import 'package:flutter_localizations/flutter_localizations.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:majlis_app/features/chat/chat_controller.dart';
 import 'package:majlis_app/features/chat/chat_screen.dart';
 import 'package:majlis_app/features/chat/relay_transport.dart';
 import 'package:majlis_app/features/chat/sealed_envelope.dart';
+import 'package:majlis_app/l10n/generated/app_localizations.dart';
 
-Widget harness(ChatController controller, {bool proMode = false}) {
+Widget harness(ChatController controller,
+    {bool proMode = false, Locale locale = const Locale('ar')}) {
   return MaterialApp(
+    locale: locale,
+    supportedLocales: AppLocalizations.supportedLocales,
+    localizationsDelegates: const [
+      AppLocalizations.delegate,
+      GlobalMaterialLocalizations.delegate,
+      GlobalWidgetsLocalizations.delegate,
+      GlobalCupertinoLocalizations.delegate,
+    ],
     theme: ThemeData(
       brightness: Brightness.dark,
       scaffoldBackgroundColor: const Color(0xFF0A1628),
@@ -95,5 +106,22 @@ void main() {
     await tester.pumpAndSettle();
     expect(find.text('بسيط'), findsOneWidget);
     expect(find.textContaining('المغلّف المختوم'), findsNothing);
+  });
+
+  testWidgets('non-ar locale renders its ARB chat strings (de)', (
+    tester,
+  ) async {
+    final chat = ChatController.loopbackSelf();
+    await tester.pumpWidget(harness(chat, locale: const Locale('de')));
+    await tester.pumpAndSettle();
+
+    expect(find.text('Chat'), findsOneWidget);
+    expect(
+      find.text('Noch keine Nachrichten — schreiben Sie die erste'),
+      findsOneWidget,
+    );
+    expect(find.byTooltip('Senden'), findsOneWidget);
+    // No Arabic fallback leaking through the old strings classes.
+    expect(find.text('المحادثة'), findsNothing);
   });
 }
