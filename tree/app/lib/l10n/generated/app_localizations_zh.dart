@@ -445,7 +445,7 @@ class AppLocalizationsZh extends AppLocalizations {
       count,
       locale: localeName,
       other: '$count 分钟前',
-      one: '$count 分钟前',
+      one: '1 分钟前',
       zero: '0 分钟前',
     );
     return '$_temp0';
@@ -457,7 +457,7 @@ class AppLocalizationsZh extends AppLocalizations {
       count,
       locale: localeName,
       other: '$count 小时前',
-      one: '$count 小时前',
+      one: '1 小时前',
       zero: '0 小时前',
     );
     return '$_temp0';
@@ -469,7 +469,7 @@ class AppLocalizationsZh extends AppLocalizations {
       count,
       locale: localeName,
       other: '$count 天前',
-      one: '$count 天前',
+      one: '1 天前',
       zero: '0 天前',
     );
     return '$_temp0';
@@ -614,6 +614,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String knowledgeSizeMegabytes(String value) {
     return '$value MB';
   }
+
   @override
   String homeMemberName(int number) {
     return 'Muse $number';

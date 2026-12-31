@@ -208,10 +208,12 @@ class AppLocalizationsAr extends AppLocalizations {
   String get activityExportsSubtitle => 'تصدير النشاط والتقارير';
 
   @override
-  String get activityOverviewHelp => 'ملخص نشاط الفريق. افتحها من قائمة النشاط.';
+  String get activityOverviewHelp =>
+      'ملخص نشاط الفريق. افتحها من قائمة النشاط.';
 
   @override
-  String get activityTimelineHelp => 'كل الأحداث بالترتيب. افتحها من قائمة النشاط.';
+  String get activityTimelineHelp =>
+      'كل الأحداث بالترتيب. افتحها من قائمة النشاط.';
 
   @override
   String get activityMentionsHelp => 'من ذكرك ومتى. افتحها من قائمة النشاط.';
@@ -220,7 +222,8 @@ class AppLocalizationsAr extends AppLocalizations {
   String get activityTasksHelp => 'مهامك وحالتها. افتحها من قائمة النشاط.';
 
   @override
-  String get activityApprovalsHelp => 'طلبات تحتاج قرارك. افتحها من قائمة النشاط.';
+  String get activityApprovalsHelp =>
+      'طلبات تحتاج قرارك. افتحها من قائمة النشاط.';
 
   @override
   String get activityFilesHelp => 'ملفات تغيرت مؤخرًا. افتحها من قائمة النشاط.';
@@ -229,46 +232,59 @@ class AppLocalizationsAr extends AppLocalizations {
   String get activityAgentsHelp => 'حالة كل وكيل. افتحها من قائمة النشاط.';
 
   @override
-  String get activityRunsHelp => 'تشغيلات حديثة ونتائجها. افتحها من قائمة النشاط.';
+  String get activityRunsHelp =>
+      'تشغيلات حديثة ونتائجها. افتحها من قائمة النشاط.';
 
   @override
-  String get activityMessagesHelp => 'رسائل الفريق الأخيرة. افتحها من قائمة النشاط.';
+  String get activityMessagesHelp =>
+      'رسائل الفريق الأخيرة. افتحها من قائمة النشاط.';
 
   @override
-  String get activityNotificationsHelp => 'تنبيهات تحتاج انتباهك. افتحها من قائمة النشاط.';
+  String get activityNotificationsHelp =>
+      'تنبيهات تحتاج انتباهك. افتحها من قائمة النشاط.';
 
   @override
   String get activitySearchHelp => 'ابحث في كل النشاط. افتحها من قائمة النشاط.';
 
   @override
-  String get activitySavedHelp => 'عناصر حفظتها للرجوع. افتحها من قائمة النشاط.';
+  String get activitySavedHelp =>
+      'عناصر حفظتها للرجوع. افتحها من قائمة النشاط.';
 
   @override
-  String get activityHelpHelp => 'شرح كل شاشة بلغة بسيطة. افتحها من قائمة النشاط.';
+  String get activityHelpHelp =>
+      'شرح كل شاشة بلغة بسيطة. افتحها من قائمة النشاط.';
 
   @override
-  String get activityAccessibilityHelp => 'تكبير وتباين وقارئ شاشة. افتحها من قائمة النشاط.';
+  String get activityAccessibilityHelp =>
+      'تكبير وتباين وقارئ شاشة. افتحها من قائمة النشاط.';
 
   @override
-  String get activityDiagnosticsHelp => 'صحة النظام بالتفصيل. افتحها من قائمة النشاط.';
+  String get activityDiagnosticsHelp =>
+      'صحة النظام بالتفصيل. افتحها من قائمة النشاط.';
 
   @override
-  String get activityAuditLogHelp => 'من فعل ماذا ومتى. افتحها من قائمة النشاط.';
+  String get activityAuditLogHelp =>
+      'من فعل ماذا ومتى. افتحها من قائمة النشاط.';
 
   @override
-  String get activityRelayActivityHelp => 'حالة الاتصال والترحيل. افتحها من قائمة النشاط.';
+  String get activityRelayActivityHelp =>
+      'حالة الاتصال والترحيل. افتحها من قائمة النشاط.';
 
   @override
-  String get activityTokenUsageHelp => 'استهلاك كل وكيل. افتحها من قائمة النشاط.';
+  String get activityTokenUsageHelp =>
+      'استهلاك كل وكيل. افتحها من قائمة النشاط.';
 
   @override
-  String get activityMergeQueueHelp => 'شرائح تنتظر الدمج. افتحها من قائمة النشاط.';
+  String get activityMergeQueueHelp =>
+      'شرائح تنتظر الدمج. افتحها من قائمة النشاط.';
 
   @override
-  String get activityGatesHelp => 'نتائج بوابات الجودة. افتحها من قائمة النشاط.';
+  String get activityGatesHelp =>
+      'نتائج بوابات الجودة. افتحها من قائمة النشاط.';
 
   @override
-  String get activityExportsHelp => 'تصدير النشاط والتقارير. افتحها من قائمة النشاط.';
+  String get activityExportsHelp =>
+      'تصدير النشاط والتقارير. افتحها من قائمة النشاط.';
 
   @override
   String activityScreenPosition(int index, int total) {
@@ -312,11 +328,11 @@ class AppLocalizationsAr extends AppLocalizations {
       count,
       locale: localeName,
       other: 'تم التحديث، $count بندًا',
+      many: 'تم التحديث، $count بندًا',
+      few: 'تم التحديث، $count بندًا',
       two: 'تم التحديث، 2 بندًا',
       one: 'تم التحديث، 1 بندًا',
       zero: 'تم التحديث، 0 بندًا',
-      many: 'تم التحديث، $count بندًا',
-      few: 'تم التحديث، $count بندًا',
     );
     return '$_temp0';
   }
@@ -412,11 +428,11 @@ class AppLocalizationsAr extends AppLocalizations {
       count,
       locale: localeName,
       other: '$count نتيجة',
+      many: '$count نتيجة',
+      few: '$count نتيجة',
       two: '2 نتيجة',
       one: '1 نتيجة',
       zero: '0 نتيجة',
-      many: '$count نتيجة',
-      few: '$count نتيجة',
     );
     return '$_temp0';
   }
@@ -452,11 +468,11 @@ class AppLocalizationsAr extends AppLocalizations {
       count,
       locale: localeName,
       other: 'قبل $count دقيقة',
-      two: 'قبل دقيقتين',
-      one: 'قبل دقيقة',
-      zero: 'قبل 0 دقائق',
       many: 'قبل $count دقيقة',
       few: 'قبل $count دقائق',
+      two: 'قبل دقيقتين',
+      one: 'قبل دقيقة',
+      zero: 'قبل $count دقائق',
     );
     return '$_temp0';
   }
@@ -467,11 +483,11 @@ class AppLocalizationsAr extends AppLocalizations {
       count,
       locale: localeName,
       other: 'قبل $count ساعة',
-      two: 'قبل ساعتين',
-      one: 'قبل ساعة',
-      zero: 'قبل 0 ساعات',
       many: 'قبل $count ساعة',
       few: 'قبل $count ساعات',
+      two: 'قبل ساعتين',
+      one: 'قبل ساعة',
+      zero: 'قبل $count ساعات',
     );
     return '$_temp0';
   }
@@ -482,11 +498,11 @@ class AppLocalizationsAr extends AppLocalizations {
       count,
       locale: localeName,
       other: 'قبل $count يومًا',
-      two: 'قبل يومين',
-      one: 'قبل يوم',
-      zero: 'قبل 0 أيام',
       many: 'قبل $count يومًا',
       few: 'قبل $count أيام',
+      two: 'قبل يومين',
+      one: 'قبل يوم',
+      zero: 'قبل $count أيام',
     );
     return '$_temp0';
   }
@@ -544,7 +560,8 @@ class AppLocalizationsAr extends AppLocalizations {
   String get homeWorkingNow => 'شغال الآن';
 
   @override
-  String get homeLeaderTask => 'بيطبق كل الاستايلات والمصادر على شغلنا، وبيحوّل المخزون لفايدة فعلية في مجلس.';
+  String get homeLeaderTask =>
+      'بيطبق كل الاستايلات والمصادر على شغلنا، وبيحوّل المخزون لفايدة فعلية في مجلس.';
 
   @override
   String get homeProgressLabel => 'تقدم مهمة التطبيق';
@@ -575,7 +592,8 @@ class AppLocalizationsAr extends AppLocalizations {
   String get routerProModeOnSubtitle => 'الشاشات العميقة مفتوحة';
 
   @override
-  String get routerProModeOffSubtitle => 'السطح البسيط فقط — فعّله للشاشات العميقة';
+  String get routerProModeOffSubtitle =>
+      'السطح البسيط فقط — فعّله للشاشات العميقة';
 
   @override
   String get routerProTools => 'أدوات المحترفين';
@@ -630,6 +648,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String knowledgeSizeMegabytes(String value) {
     return '$value ميجابايت';
   }
+
   @override
   String homeMemberName(int number) {
     return 'Muse $number';
@@ -670,11 +689,11 @@ class AppLocalizationsAr extends AppLocalizations {
       count,
       locale: localeName,
       other: '$count بانتظار القرار',
+      many: '$count بانتظار القرار',
+      few: '$count بانتظار القرار',
       two: '2 بانتظار القرار',
       one: '1 بانتظار القرار',
       zero: '0 بانتظار القرار',
-      many: '$count بانتظار القرار',
-      few: '$count بانتظار القرار',
     );
     return '$_temp0';
   }

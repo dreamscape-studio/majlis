@@ -13,10 +13,13 @@ import 'package:go_router/go_router.dart';
 
 import '../activity/activity_catalog.dart';
 import '../activity/activity_controller.dart';
+import '../activity/activity_models.dart';
 import '../activity/activity_repository.dart';
 import '../activity/activity_screen.dart';
 import '../chat/chat_controller.dart';
 import '../chat/chat_screen.dart';
+import '../design/decision_inbox.dart';
+import '../design/decision_inbox_screen.dart';
 import '../home/team_home_screen.dart';
 import '../knowledge/knowledge_detail_screen.dart';
 import '../knowledge/knowledge_list_screen.dart';
@@ -55,8 +58,20 @@ GoRouter createMajlisRouter({
   KnowledgeStrings? knowledgeStrings,
   ValueNotifier<AppMode>? mode,
   ChatController? chatController,
+  // Null (the app default) uses the labelled StubActivityRepository
+  // below; tests may inject a fixed ActivityRepository.
+  ActivityRepository? activityRepository,
+  // Decision resolvers for the approvals inbox. Null means no
+  // resolve-capable repository is wired yet, so resolution reports
+  // false and the decision stays queued — the inbox never claims a
+  // decision was handled when it was not (Q54 remainder).
+  DecisionResolver? onApproveDecision,
+  DecisionResolver? onRejectDecision,
   String initialLocation = MajlisRoutes.home,
 }) {
+  Future<bool> unresolved(MajlisDecision _) async => false;
+  final approveDecision = onApproveDecision ?? unresolved;
+  final rejectDecision = onRejectDecision ?? unresolved;
   // Shipped chat is the labelled local loopback until peer pairing and
   // a real relay endpoint land; tests inject their own controller.
   final chat = chatController ?? ChatController.loopbackSelf();
@@ -128,14 +143,28 @@ GoRouter createMajlisRouter({
               path: spec.id,
               builder: (context, state) {
                 final l10n = AppLocalizations.of(context);
+                final repository = activityRepository ??
+                    StubActivityRepository(
+                      title: l10n.activityStubTitle,
+                      actor: l10n.appName,
+                      detail: l10n.activityStubDetail,
+                    );
+                // Q54: approvals is the decision inbox, not the
+                // generic event list. Copy resolves from the
+                // 14-locale catalog; pending decisions are the
+                // approval-kind Activity events (the stub emits
+                // kind=system, so the shipped default is the honest
+                // empty state until a real source lands).
+                if (spec.id == 'approvals') {
+                  return _ApprovalsInboxLoader(
+                    repository: repository,
+                    onApprove: approveDecision,
+                    onReject: rejectDecision,
+                  );
+                }
                 return ActivityScreen(
                   spec: spec,
-                  controller: ActivityController(StubActivityRepository(
-                    title: l10n.activityStubTitle,
-                    actor: l10n.appName,
-                    detail: l10n.activityStubDetail,
-                  ))
-                    ..load(spec.id),
+                  controller: ActivityController(repository)..load(spec.id),
                 );
               },
             ),
@@ -152,6 +181,72 @@ GoRouter createMajlisRouter({
     ],
     errorBuilder: (context, state) => const _NotFoundScreen(),
   );
+}
+
+/// Loads the approvals events once, then mounts the decision
+/// inbox seeded with the approval-kind ones, newest first (the
+/// ActivityController ordering). Strings resolve per build from
+/// the device locale via [DecisionInboxStrings.fromLocalizations]
+/// so a locale change re-renders copy without remounting the
+/// queue. A load failure shows the localized Activity error —
+/// never a fake empty inbox.
+class _ApprovalsInboxLoader extends StatefulWidget {
+  const _ApprovalsInboxLoader({
+    required this.repository,
+    required this.onApprove,
+    required this.onReject,
+  });
+
+  final ActivityRepository repository;
+  final DecisionResolver onApprove;
+  final DecisionResolver onReject;
+
+  @override
+  State<_ApprovalsInboxLoader> createState() => _ApprovalsInboxLoaderState();
+}
+
+class _ApprovalsInboxLoaderState extends State<_ApprovalsInboxLoader> {
+  late final Future<List<ActivityEvent>> _events =
+      widget.repository.load('approvals');
+
+  @override
+  Widget build(BuildContext context) {
+    final l10n = AppLocalizations.of(context);
+    final strings = DecisionInboxStrings.fromLocalizations(l10n);
+    return FutureBuilder<List<ActivityEvent>>(
+      future: _events,
+      builder: (context, snapshot) {
+        if (snapshot.connectionState != ConnectionState.done) {
+          return Scaffold(
+            backgroundColor: MajlisDecisionInbox.navy,
+            body: Center(
+              child:
+                  CircularProgressIndicator(semanticsLabel: strings.title),
+            ),
+          );
+        }
+        if (snapshot.hasError) {
+          return Scaffold(
+            backgroundColor: MajlisDecisionInbox.navy,
+            body: Center(
+              child: Text(
+                l10n.activityError('${snapshot.error}'),
+                style: const TextStyle(color: Colors.white),
+              ),
+            ),
+          );
+        }
+        final events = [...?snapshot.data]
+          ..sort((a, b) => b.at.compareTo(a.at));
+        return DecisionInboxScreen(
+          initialDecisions: decisionsFromActivityEvents(events),
+          strings: strings,
+          onApprove: widget.onApprove,
+          onReject: widget.onReject,
+        );
+      },
+    );
+  }
 }
 
 /// Deep-link entry to a Knowledge item: resolve the id against the

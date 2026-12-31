@@ -157,7 +157,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get activityTasksSubtitle => 'आपके कार्य और उनकी स्थिति';
 
   @override
-  String get activityApprovalsSubtitle => 'आपके निर्णय की प्रतीक्षा करते अनुरोध';
+  String get activityApprovalsSubtitle =>
+      'आपके निर्णय की प्रतीक्षा करते अनुरोध';
 
   @override
   String get activityFilesSubtitle => 'हाल में बदली फ़ाइलें';
@@ -208,67 +209,88 @@ class AppLocalizationsHi extends AppLocalizations {
   String get activityExportsSubtitle => 'गतिविधि और रिपोर्ट निर्यात करें';
 
   @override
-  String get activityOverviewHelp => 'टीम गतिविधि का सारांश। इसे गतिविधि मेनू से खोलें।';
+  String get activityOverviewHelp =>
+      'टीम गतिविधि का सारांश। इसे गतिविधि मेनू से खोलें।';
 
   @override
-  String get activityTimelineHelp => 'सभी घटनाएँ क्रम में। इसे गतिविधि मेनू से खोलें।';
+  String get activityTimelineHelp =>
+      'सभी घटनाएँ क्रम में। इसे गतिविधि मेनू से खोलें।';
 
   @override
-  String get activityMentionsHelp => 'किसने आपको कब उल्लेख किया। इसे गतिविधि मेनू से खोलें।';
+  String get activityMentionsHelp =>
+      'किसने आपको कब उल्लेख किया। इसे गतिविधि मेनू से खोलें।';
 
   @override
-  String get activityTasksHelp => 'आपके कार्य और उनकी स्थिति। इसे गतिविधि मेनू से खोलें।';
+  String get activityTasksHelp =>
+      'आपके कार्य और उनकी स्थिति। इसे गतिविधि मेनू से खोलें।';
 
   @override
-  String get activityApprovalsHelp => 'आपके निर्णय की प्रतीक्षा करते अनुरोध। इसे गतिविधि मेनू से खोलें।';
+  String get activityApprovalsHelp =>
+      'आपके निर्णय की प्रतीक्षा करते अनुरोध। इसे गतिविधि मेनू से खोलें।';
 
   @override
-  String get activityFilesHelp => 'हाल में बदली फ़ाइलें। इसे गतिविधि मेनू से खोलें।';
+  String get activityFilesHelp =>
+      'हाल में बदली फ़ाइलें। इसे गतिविधि मेनू से खोलें।';
 
   @override
-  String get activityAgentsHelp => 'प्रत्येक एजेंट की स्थिति। इसे गतिविधि मेनू से खोलें।';
+  String get activityAgentsHelp =>
+      'प्रत्येक एजेंट की स्थिति। इसे गतिविधि मेनू से खोलें।';
 
   @override
-  String get activityRunsHelp => 'हाल के रन और उनके परिणाम। इसे गतिविधि मेनू से खोलें।';
+  String get activityRunsHelp =>
+      'हाल के रन और उनके परिणाम। इसे गतिविधि मेनू से खोलें।';
 
   @override
-  String get activityMessagesHelp => 'टीम के नवीनतम संदेश। इसे गतिविधि मेनू से खोलें।';
+  String get activityMessagesHelp =>
+      'टीम के नवीनतम संदेश। इसे गतिविधि मेनू से खोलें।';
 
   @override
-  String get activityNotificationsHelp => 'आपका ध्यान चाहने वाले अलर्ट। इसे गतिविधि मेनू से खोलें।';
+  String get activityNotificationsHelp =>
+      'आपका ध्यान चाहने वाले अलर्ट। इसे गतिविधि मेनू से खोलें।';
 
   @override
-  String get activitySearchHelp => 'सभी गतिविधि में खोजें। इसे गतिविधि मेनू से खोलें।';
+  String get activitySearchHelp =>
+      'सभी गतिविधि में खोजें। इसे गतिविधि मेनू से खोलें।';
 
   @override
-  String get activitySavedHelp => 'वापस देखने के लिए सहेजी गई वस्तुएँ। इसे गतिविधि मेनू से खोलें।';
+  String get activitySavedHelp =>
+      'वापस देखने के लिए सहेजी गई वस्तुएँ। इसे गतिविधि मेनू से खोलें।';
 
   @override
-  String get activityHelpHelp => 'हर स्क्रीन सरल भाषा में समझाई गई। इसे गतिविधि मेनू से खोलें।';
+  String get activityHelpHelp =>
+      'हर स्क्रीन सरल भाषा में समझाई गई। इसे गतिविधि मेनू से खोलें।';
 
   @override
-  String get activityAccessibilityHelp => 'ज़ूम, कंट्रास्ट और स्क्रीन रीडर। इसे गतिविधि मेनू से खोलें।';
+  String get activityAccessibilityHelp =>
+      'ज़ूम, कंट्रास्ट और स्क्रीन रीडर। इसे गतिविधि मेनू से खोलें।';
 
   @override
-  String get activityDiagnosticsHelp => 'सिस्टम की विस्तृत स्थिति। इसे गतिविधि मेनू से खोलें।';
+  String get activityDiagnosticsHelp =>
+      'सिस्टम की विस्तृत स्थिति। इसे गतिविधि मेनू से खोलें।';
 
   @override
-  String get activityAuditLogHelp => 'किसने क्या और कब किया। इसे गतिविधि मेनू से खोलें।';
+  String get activityAuditLogHelp =>
+      'किसने क्या और कब किया। इसे गतिविधि मेनू से खोलें।';
 
   @override
-  String get activityRelayActivityHelp => 'कनेक्शन और रिले की स्थिति। इसे गतिविधि मेनू से खोलें।';
+  String get activityRelayActivityHelp =>
+      'कनेक्शन और रिले की स्थिति। इसे गतिविधि मेनू से खोलें।';
 
   @override
-  String get activityTokenUsageHelp => 'प्रत्येक एजेंट का उपयोग। इसे गतिविधि मेनू से खोलें।';
+  String get activityTokenUsageHelp =>
+      'प्रत्येक एजेंट का उपयोग। इसे गतिविधि मेनू से खोलें।';
 
   @override
-  String get activityMergeQueueHelp => 'मर्ज की प्रतीक्षा करते स्लाइस। इसे गतिविधि मेनू से खोलें।';
+  String get activityMergeQueueHelp =>
+      'मर्ज की प्रतीक्षा करते स्लाइस। इसे गतिविधि मेनू से खोलें।';
 
   @override
-  String get activityGatesHelp => 'गुणवत्ता गेट के परिणाम। इसे गतिविधि मेनू से खोलें।';
+  String get activityGatesHelp =>
+      'गुणवत्ता गेट के परिणाम। इसे गतिविधि मेनू से खोलें।';
 
   @override
-  String get activityExportsHelp => 'गतिविधि और रिपोर्ट निर्यात करें। इसे गतिविधि मेनू से खोलें।';
+  String get activityExportsHelp =>
+      'गतिविधि और रिपोर्ट निर्यात करें। इसे गतिविधि मेनू से खोलें।';
 
   @override
   String activityScreenPosition(int index, int total) {
@@ -529,7 +551,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get homeWorkingNow => 'अभी कार्यरत';
 
   @override
-  String get homeLeaderTask => 'हर शैली और संसाधन को हमारे काम पर लागू कर रहा है और भंडार को Majlis में वास्तविक मूल्य में बदल रहा है।';
+  String get homeLeaderTask =>
+      'हर शैली और संसाधन को हमारे काम पर लागू कर रहा है और भंडार को Majlis में वास्तविक मूल्य में बदल रहा है।';
 
   @override
   String get homeProgressLabel => 'कार्यान्वयन कार्य की प्रगति';
@@ -560,13 +583,15 @@ class AppLocalizationsHi extends AppLocalizations {
   String get routerProModeOnSubtitle => 'गहरी स्क्रीन खुली हैं';
 
   @override
-  String get routerProModeOffSubtitle => 'केवल सरल सतह — गहरी स्क्रीन के लिए इसे चालू करें';
+  String get routerProModeOffSubtitle =>
+      'केवल सरल सतह — गहरी स्क्रीन के लिए इसे चालू करें';
 
   @override
   String get routerProTools => 'प्रो टूल';
 
   @override
-  String get routerProToolsBody => 'गहराई वाली स्क्रीन अपने हिस्सों के साथ आएँगी';
+  String get routerProToolsBody =>
+      'गहराई वाली स्क्रीन अपने हिस्सों के साथ आएँगी';
 
   @override
   String get routerNotFound => 'यह पेज मौजूद नहीं है';
@@ -599,7 +624,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get homeMemberTaskGuide => 'ऐप गाइड और परीक्षण तैयार कर रहा है';
 
   @override
-  String get homeMemberTaskAwaitingReview => 'गैर-निष्पादक समीक्षा की प्रतीक्षा';
+  String get homeMemberTaskAwaitingReview =>
+      'गैर-निष्पादक समीक्षा की प्रतीक्षा';
 
   @override
   String knowledgeSizeBytes(String value) {
@@ -615,6 +641,7 @@ class AppLocalizationsHi extends AppLocalizations {
   String knowledgeSizeMegabytes(String value) {
     return '$value MB';
   }
+
   @override
   String homeMemberName(int number) {
     return 'Muse $number';
@@ -632,7 +659,8 @@ class AppLocalizationsHi extends AppLocalizations {
   String get decisionInboxEmptyTitle => 'सब पूरा';
 
   @override
-  String get decisionInboxEmptyDetail => 'कुछ भी आपके जवाब की प्रतीक्षा नहीं कर रहा।';
+  String get decisionInboxEmptyDetail =>
+      'कुछ भी आपके जवाब की प्रतीक्षा नहीं कर रहा।';
 
   @override
   String get decisionInboxApprove => 'स्वीकृत करें';

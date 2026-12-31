@@ -157,7 +157,8 @@ class AppLocalizationsIt extends AppLocalizations {
   String get activityTasksSubtitle => 'Le tue attività e il loro stato';
 
   @override
-  String get activityApprovalsSubtitle => 'Richieste che richiedono la tua decisione';
+  String get activityApprovalsSubtitle =>
+      'Richieste che richiedono la tua decisione';
 
   @override
   String get activityFilesSubtitle => 'File modificati di recente';
@@ -172,7 +173,8 @@ class AppLocalizationsIt extends AppLocalizations {
   String get activityMessagesSubtitle => 'Ultimi messaggi del team';
 
   @override
-  String get activityNotificationsSubtitle => 'Avvisi che richiedono la tua attenzione';
+  String get activityNotificationsSubtitle =>
+      'Avvisi che richiedono la tua attenzione';
 
   @override
   String get activitySearchSubtitle => 'Cerca in tutta l\'attività';
@@ -181,10 +183,12 @@ class AppLocalizationsIt extends AppLocalizations {
   String get activitySavedSubtitle => 'Elementi salvati da rivedere';
 
   @override
-  String get activityHelpSubtitle => 'Ogni schermata spiegata in linguaggio semplice';
+  String get activityHelpSubtitle =>
+      'Ogni schermata spiegata in linguaggio semplice';
 
   @override
-  String get activityAccessibilitySubtitle => 'Zoom, contrasto e lettore di schermo';
+  String get activityAccessibilitySubtitle =>
+      'Zoom, contrasto e lettore di schermo';
 
   @override
   String get activityDiagnosticsSubtitle => 'Salute dettagliata del sistema';
@@ -193,7 +197,8 @@ class AppLocalizationsIt extends AppLocalizations {
   String get activityAuditLogSubtitle => 'Chi ha fatto cosa e quando';
 
   @override
-  String get activityRelayActivitySubtitle => 'Stato della connessione e del relay';
+  String get activityRelayActivitySubtitle =>
+      'Stato della connessione e del relay';
 
   @override
   String get activityTokenUsageSubtitle => 'Utilizzo di ogni agente';
@@ -208,67 +213,88 @@ class AppLocalizationsIt extends AppLocalizations {
   String get activityExportsSubtitle => 'Esporta attività e report';
 
   @override
-  String get activityOverviewHelp => 'Riepilogo dell\'attività del team. Aprila dal menu Attività.';
+  String get activityOverviewHelp =>
+      'Riepilogo dell\'attività del team. Aprila dal menu Attività.';
 
   @override
-  String get activityTimelineHelp => 'Tutti gli eventi in ordine. Aprila dal menu Attività.';
+  String get activityTimelineHelp =>
+      'Tutti gli eventi in ordine. Aprila dal menu Attività.';
 
   @override
-  String get activityMentionsHelp => 'Chi ti ha menzionato e quando. Aprila dal menu Attività.';
+  String get activityMentionsHelp =>
+      'Chi ti ha menzionato e quando. Aprila dal menu Attività.';
 
   @override
-  String get activityTasksHelp => 'Le tue attività e il loro stato. Aprila dal menu Attività.';
+  String get activityTasksHelp =>
+      'Le tue attività e il loro stato. Aprila dal menu Attività.';
 
   @override
-  String get activityApprovalsHelp => 'Richieste che richiedono la tua decisione. Aprila dal menu Attività.';
+  String get activityApprovalsHelp =>
+      'Richieste che richiedono la tua decisione. Aprila dal menu Attività.';
 
   @override
-  String get activityFilesHelp => 'File modificati di recente. Aprila dal menu Attività.';
+  String get activityFilesHelp =>
+      'File modificati di recente. Aprila dal menu Attività.';
 
   @override
-  String get activityAgentsHelp => 'Stato di ogni agente. Aprila dal menu Attività.';
+  String get activityAgentsHelp =>
+      'Stato di ogni agente. Aprila dal menu Attività.';
 
   @override
-  String get activityRunsHelp => 'Esecuzioni recenti e i loro risultati. Aprila dal menu Attività.';
+  String get activityRunsHelp =>
+      'Esecuzioni recenti e i loro risultati. Aprila dal menu Attività.';
 
   @override
-  String get activityMessagesHelp => 'Ultimi messaggi del team. Aprila dal menu Attività.';
+  String get activityMessagesHelp =>
+      'Ultimi messaggi del team. Aprila dal menu Attività.';
 
   @override
-  String get activityNotificationsHelp => 'Avvisi che richiedono la tua attenzione. Aprila dal menu Attività.';
+  String get activityNotificationsHelp =>
+      'Avvisi che richiedono la tua attenzione. Aprila dal menu Attività.';
 
   @override
-  String get activitySearchHelp => 'Cerca in tutta l\'attività. Aprila dal menu Attività.';
+  String get activitySearchHelp =>
+      'Cerca in tutta l\'attività. Aprila dal menu Attività.';
 
   @override
-  String get activitySavedHelp => 'Elementi salvati da rivedere. Aprila dal menu Attività.';
+  String get activitySavedHelp =>
+      'Elementi salvati da rivedere. Aprila dal menu Attività.';
 
   @override
-  String get activityHelpHelp => 'Ogni schermata spiegata in linguaggio semplice. Aprila dal menu Attività.';
+  String get activityHelpHelp =>
+      'Ogni schermata spiegata in linguaggio semplice. Aprila dal menu Attività.';
 
   @override
-  String get activityAccessibilityHelp => 'Zoom, contrasto e lettore di schermo. Aprila dal menu Attività.';
+  String get activityAccessibilityHelp =>
+      'Zoom, contrasto e lettore di schermo. Aprila dal menu Attività.';
 
   @override
-  String get activityDiagnosticsHelp => 'Salute dettagliata del sistema. Aprila dal menu Attività.';
+  String get activityDiagnosticsHelp =>
+      'Salute dettagliata del sistema. Aprila dal menu Attività.';
 
   @override
-  String get activityAuditLogHelp => 'Chi ha fatto cosa e quando. Aprila dal menu Attività.';
+  String get activityAuditLogHelp =>
+      'Chi ha fatto cosa e quando. Aprila dal menu Attività.';
 
   @override
-  String get activityRelayActivityHelp => 'Stato della connessione e del relay. Aprila dal menu Attività.';
+  String get activityRelayActivityHelp =>
+      'Stato della connessione e del relay. Aprila dal menu Attività.';
 
   @override
-  String get activityTokenUsageHelp => 'Utilizzo di ogni agente. Aprila dal menu Attività.';
+  String get activityTokenUsageHelp =>
+      'Utilizzo di ogni agente. Aprila dal menu Attività.';
 
   @override
-  String get activityMergeQueueHelp => 'Slice in attesa di merge. Aprila dal menu Attività.';
+  String get activityMergeQueueHelp =>
+      'Slice in attesa di merge. Aprila dal menu Attività.';
 
   @override
-  String get activityGatesHelp => 'Risultati dei gate di qualità. Aprila dal menu Attività.';
+  String get activityGatesHelp =>
+      'Risultati dei gate di qualità. Aprila dal menu Attività.';
 
   @override
-  String get activityExportsHelp => 'Esporta attività e report. Aprila dal menu Attività.';
+  String get activityExportsHelp =>
+      'Esporta attività e report. Aprila dal menu Attività.';
 
   @override
   String activityScreenPosition(int index, int total) {
@@ -285,7 +311,8 @@ class AppLocalizationsIt extends AppLocalizations {
   String get knowledgeTitle => 'Conoscenza e file';
 
   @override
-  String get knowledgeSearchHint => 'Cerca per nome, proprietario o numero di attività';
+  String get knowledgeSearchHint =>
+      'Cerca per nome, proprietario o numero di attività';
 
   @override
   String get knowledgeEmpty => 'Nessun file ancora';
@@ -346,7 +373,8 @@ class AppLocalizationsIt extends AppLocalizations {
   String get knowledgeCopied => 'Copiato';
 
   @override
-  String get knowledgeNewerVersion => 'Questo file è stato sostituito da una versione più recente';
+  String get knowledgeNewerVersion =>
+      'Questo file è stato sostituito da una versione più recente';
 
   @override
   String get knowledgeReload => 'Ricarica';
@@ -393,7 +421,8 @@ class AppLocalizationsIt extends AppLocalizations {
   String get knowledgeUpdatesAvailable => 'Aggiornamenti disponibili';
 
   @override
-  String get knowledgeNoPermission => 'Nessun permesso per aprire questo elemento';
+  String get knowledgeNoPermission =>
+      'Nessun permesso per aprire questo elemento';
 
   @override
   String get knowledgeCancelUpload => 'Annulla caricamento';
@@ -448,9 +477,9 @@ class AppLocalizationsIt extends AppLocalizations {
       count,
       locale: localeName,
       other: '$count minuti fa',
+      many: '$count minuti fa',
       one: '1 minuto fa',
       zero: '0 minuti fa',
-      many: '$count minuti fa',
     );
     return '$_temp0';
   }
@@ -461,9 +490,9 @@ class AppLocalizationsIt extends AppLocalizations {
       count,
       locale: localeName,
       other: '$count ore fa',
+      many: '$count ore fa',
       one: '1 ora fa',
       zero: '0 ore fa',
-      many: '$count ore fa',
     );
     return '$_temp0';
   }
@@ -474,9 +503,9 @@ class AppLocalizationsIt extends AppLocalizations {
       count,
       locale: localeName,
       other: '$count giorni fa',
+      many: '$count giorni fa',
       one: '1 giorno fa',
       zero: '0 giorni fa',
-      many: '$count giorni fa',
     );
     return '$_temp0';
   }
@@ -534,10 +563,12 @@ class AppLocalizationsIt extends AppLocalizations {
   String get homeWorkingNow => 'Al lavoro ora';
 
   @override
-  String get homeLeaderTask => 'Applica ogni stile e risorsa al nostro lavoro e trasforma l\'inventario in valore reale in Majlis.';
+  String get homeLeaderTask =>
+      'Applica ogni stile e risorsa al nostro lavoro e trasforma l\'inventario in valore reale in Majlis.';
 
   @override
-  String get homeProgressLabel => 'Avanzamento dell\'attività di implementazione';
+  String get homeProgressLabel =>
+      'Avanzamento dell\'attività di implementazione';
 
   @override
   String homeProgressGates(int percent, int passed, int total) {
@@ -565,13 +596,15 @@ class AppLocalizationsIt extends AppLocalizations {
   String get routerProModeOnSubtitle => 'Le schermate profonde sono aperte';
 
   @override
-  String get routerProModeOffSubtitle => 'Solo la superficie semplice: attivala per le schermate profonde';
+  String get routerProModeOffSubtitle =>
+      'Solo la superficie semplice: attivala per le schermate profonde';
 
   @override
   String get routerProTools => 'Strumenti Pro';
 
   @override
-  String get routerProToolsBody => 'Le schermate di profondità arrivano con le loro fette';
+  String get routerProToolsBody =>
+      'Le schermate di profondità arrivano con le loro fette';
 
   @override
   String get routerNotFound => 'Questa pagina non esiste';
@@ -598,13 +631,16 @@ class AppLocalizationsIt extends AppLocalizations {
   String get activityStubDetail => 'Dati segnaposto — non è attività reale.';
 
   @override
-  String get homeMemberTaskReview => 'Revisione delle parti Majlis prima della fusione';
+  String get homeMemberTaskReview =>
+      'Revisione delle parti Majlis prima della fusione';
 
   @override
-  String get homeMemberTaskGuide => 'Preparazione della guida dell\'app e dei test';
+  String get homeMemberTaskGuide =>
+      'Preparazione della guida dell\'app e dei test';
 
   @override
-  String get homeMemberTaskAwaitingReview => 'In attesa di revisione da non esecutore';
+  String get homeMemberTaskAwaitingReview =>
+      'In attesa di revisione da non esecutore';
 
   @override
   String knowledgeSizeBytes(String value) {
@@ -620,6 +656,7 @@ class AppLocalizationsIt extends AppLocalizations {
   String knowledgeSizeMegabytes(String value) {
     return '$value MB';
   }
+
   @override
   String homeMemberName(int number) {
     return 'Muse $number';
@@ -660,9 +697,9 @@ class AppLocalizationsIt extends AppLocalizations {
       count,
       locale: localeName,
       other: '$count in attesa di una decisione',
+      many: '$count in attesa di una decisione',
       one: '1 in attesa di una decisione',
       zero: '0 in attesa di una decisione',
-      many: '$count in attesa di una decisione',
     );
     return '$_temp0';
   }

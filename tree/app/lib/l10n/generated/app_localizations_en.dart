@@ -184,7 +184,8 @@ class AppLocalizationsEn extends AppLocalizations {
   String get activityHelpSubtitle => 'Every screen explained in plain language';
 
   @override
-  String get activityAccessibilitySubtitle => 'Zoom, contrast and screen reader';
+  String get activityAccessibilitySubtitle =>
+      'Zoom, contrast and screen reader';
 
   @override
   String get activityDiagnosticsSubtitle => 'Detailed system health';
@@ -208,67 +209,88 @@ class AppLocalizationsEn extends AppLocalizations {
   String get activityExportsSubtitle => 'Export activity and reports';
 
   @override
-  String get activityOverviewHelp => 'Summary of team activity. Open it from the Activity menu.';
+  String get activityOverviewHelp =>
+      'Summary of team activity. Open it from the Activity menu.';
 
   @override
-  String get activityTimelineHelp => 'All events in order. Open it from the Activity menu.';
+  String get activityTimelineHelp =>
+      'All events in order. Open it from the Activity menu.';
 
   @override
-  String get activityMentionsHelp => 'Who mentioned you and when. Open it from the Activity menu.';
+  String get activityMentionsHelp =>
+      'Who mentioned you and when. Open it from the Activity menu.';
 
   @override
-  String get activityTasksHelp => 'Your tasks and their status. Open it from the Activity menu.';
+  String get activityTasksHelp =>
+      'Your tasks and their status. Open it from the Activity menu.';
 
   @override
-  String get activityApprovalsHelp => 'Requests needing your decision. Open it from the Activity menu.';
+  String get activityApprovalsHelp =>
+      'Requests needing your decision. Open it from the Activity menu.';
 
   @override
-  String get activityFilesHelp => 'Recently changed files. Open it from the Activity menu.';
+  String get activityFilesHelp =>
+      'Recently changed files. Open it from the Activity menu.';
 
   @override
-  String get activityAgentsHelp => 'Status of each agent. Open it from the Activity menu.';
+  String get activityAgentsHelp =>
+      'Status of each agent. Open it from the Activity menu.';
 
   @override
-  String get activityRunsHelp => 'Recent runs and their results. Open it from the Activity menu.';
+  String get activityRunsHelp =>
+      'Recent runs and their results. Open it from the Activity menu.';
 
   @override
-  String get activityMessagesHelp => 'Latest team messages. Open it from the Activity menu.';
+  String get activityMessagesHelp =>
+      'Latest team messages. Open it from the Activity menu.';
 
   @override
-  String get activityNotificationsHelp => 'Alerts needing your attention. Open it from the Activity menu.';
+  String get activityNotificationsHelp =>
+      'Alerts needing your attention. Open it from the Activity menu.';
 
   @override
-  String get activitySearchHelp => 'Search all activity. Open it from the Activity menu.';
+  String get activitySearchHelp =>
+      'Search all activity. Open it from the Activity menu.';
 
   @override
-  String get activitySavedHelp => 'Items you saved to revisit. Open it from the Activity menu.';
+  String get activitySavedHelp =>
+      'Items you saved to revisit. Open it from the Activity menu.';
 
   @override
-  String get activityHelpHelp => 'Every screen explained in plain language. Open it from the Activity menu.';
+  String get activityHelpHelp =>
+      'Every screen explained in plain language. Open it from the Activity menu.';
 
   @override
-  String get activityAccessibilityHelp => 'Zoom, contrast and screen reader. Open it from the Activity menu.';
+  String get activityAccessibilityHelp =>
+      'Zoom, contrast and screen reader. Open it from the Activity menu.';
 
   @override
-  String get activityDiagnosticsHelp => 'Detailed system health. Open it from the Activity menu.';
+  String get activityDiagnosticsHelp =>
+      'Detailed system health. Open it from the Activity menu.';
 
   @override
-  String get activityAuditLogHelp => 'Who did what and when. Open it from the Activity menu.';
+  String get activityAuditLogHelp =>
+      'Who did what and when. Open it from the Activity menu.';
 
   @override
-  String get activityRelayActivityHelp => 'Connection and relay status. Open it from the Activity menu.';
+  String get activityRelayActivityHelp =>
+      'Connection and relay status. Open it from the Activity menu.';
 
   @override
-  String get activityTokenUsageHelp => 'Usage by each agent. Open it from the Activity menu.';
+  String get activityTokenUsageHelp =>
+      'Usage by each agent. Open it from the Activity menu.';
 
   @override
-  String get activityMergeQueueHelp => 'Slices waiting to merge. Open it from the Activity menu.';
+  String get activityMergeQueueHelp =>
+      'Slices waiting to merge. Open it from the Activity menu.';
 
   @override
-  String get activityGatesHelp => 'Quality gate results. Open it from the Activity menu.';
+  String get activityGatesHelp =>
+      'Quality gate results. Open it from the Activity menu.';
 
   @override
-  String get activityExportsHelp => 'Export activity and reports. Open it from the Activity menu.';
+  String get activityExportsHelp =>
+      'Export activity and reports. Open it from the Activity menu.';
 
   @override
   String activityScreenPosition(int index, int total) {
@@ -292,7 +314,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String knowledgeNoResults(String query) {
-    return 'No results for "$query"';
+    return 'No results for \"$query\"';
   }
 
   @override
@@ -345,7 +367,8 @@ class AppLocalizationsEn extends AppLocalizations {
   String get knowledgeCopied => 'Copied';
 
   @override
-  String get knowledgeNewerVersion => 'This file was replaced by a newer version';
+  String get knowledgeNewerVersion =>
+      'This file was replaced by a newer version';
 
   @override
   String get knowledgeReload => 'Reload';
@@ -529,7 +552,8 @@ class AppLocalizationsEn extends AppLocalizations {
   String get homeWorkingNow => 'Working now';
 
   @override
-  String get homeLeaderTask => 'Applying every style and resource to our work, turning stock into real value in Majlis.';
+  String get homeLeaderTask =>
+      'Applying every style and resource to our work, turning stock into real value in Majlis.';
 
   @override
   String get homeProgressLabel => 'Implementation task progress';
@@ -560,7 +584,8 @@ class AppLocalizationsEn extends AppLocalizations {
   String get routerProModeOnSubtitle => 'The deep screens are open';
 
   @override
-  String get routerProModeOffSubtitle => 'Simple surface only — turn it on for the deep screens';
+  String get routerProModeOffSubtitle =>
+      'Simple surface only — turn it on for the deep screens';
 
   @override
   String get routerProTools => 'Pro tools';
@@ -615,6 +640,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String knowledgeSizeMegabytes(String value) {
     return '$value MB';
   }
+
   @override
   String homeMemberName(int number) {
     return 'Muse $number';

@@ -2,6 +2,10 @@ import 'package:flutter/material.dart';
 import 'package:flutter_localizations/flutter_localizations.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:go_router/go_router.dart';
+import 'package:majlis_app/features/activity/activity_models.dart';
+import 'package:majlis_app/features/activity/activity_repository.dart';
+import 'package:majlis_app/features/activity/activity_screen.dart';
+import 'package:majlis_app/features/design/decision_inbox_screen.dart';
 import 'package:majlis_app/features/knowledge/knowledge_models.dart';
 import 'package:majlis_app/l10n/generated/app_localizations.dart';
 import 'package:majlis_app/features/knowledge/knowledge_repository.dart';
@@ -31,10 +35,16 @@ Future<GoRouter> _pump(
   WidgetTester tester, {
   String initialLocation = MajlisRoutes.home,
   ValueNotifier<AppMode>? mode,
+  ActivityRepository? activityRepository,
+  DecisionResolver? onApproveDecision,
+  DecisionResolver? onRejectDecision,
 }) async {
   final router = createMajlisRouter(
     knowledgeRepository: _repoWithItem(),
     mode: mode,
+    activityRepository: activityRepository,
+    onApproveDecision: onApproveDecision,
+    onRejectDecision: onRejectDecision,
     initialLocation: initialLocation,
   );
   await tester.pumpWidget(MaterialApp.router(
@@ -130,5 +140,78 @@ void main() {
     await tester.pumpAndSettle();
     expect(mode.value, AppMode.pro);
     expect(find.text('أدوات المحترفين'), findsOneWidget);
+  });
+
+  // Q54: /activity/approvals is the decision inbox. The shipped
+  // stub emits kind=system only, so the default routed screen is
+  // the localized empty state — never invented decisions.
+  testWidgets('approvals route renders DecisionInboxScreen empty state',
+      (tester) async {
+    await _pump(tester, initialLocation: '/activity/approvals');
+    expect(find.byType(DecisionInboxScreen), findsOneWidget);
+    expect(find.byType(ActivityScreen), findsNothing);
+    expect(find.text('القرارات'), findsOneWidget);
+    expect(find.text('كل شيء منجز'), findsOneWidget);
+  });
+
+  ActivityRepository approvalsRepo() => InMemoryActivityRepository({
+        'approvals': [
+          ActivityEvent(
+            id: 'a1',
+            screenId: 'approvals',
+            kind: ActivityKind.approval,
+            title: 'اعتماد خطة الدمج',
+            actor: 'القائد',
+            at: DateTime(2026, 12, 31),
+            detail: 'جاهزة للدمج',
+          ),
+          ActivityEvent(
+            id: 's1',
+            screenId: 'approvals',
+            kind: ActivityKind.system,
+            title: 'حدث نظام',
+            actor: 'مجلس',
+            at: DateTime(2026, 12, 31, 1),
+          ),
+        ],
+      });
+
+  testWidgets(
+      'approvals route queues approval events only; unresolved '
+      'approve keeps the decision queued', (tester) async {
+    await _pump(
+      tester,
+      initialLocation: '/activity/approvals',
+      activityRepository: approvalsRepo(),
+    );
+    expect(find.text('اعتماد خطة الدمج'), findsOneWidget);
+    expect(find.text('حدث نظام'), findsNothing);
+    // No resolve-capable repository wired: default resolver reports
+    // false, so tapping approve must not remove the decision.
+    await tester.tap(find.byKey(const ValueKey('decision-approve-a1')));
+    await tester.pumpAndSettle();
+    expect(find.text('اعتماد خطة الدمج'), findsOneWidget);
+    expect(find.text('كل شيء منجز'), findsNothing);
+  });
+
+  testWidgets('approvals route removes decision after resolver success',
+      (tester) async {
+    await _pump(
+      tester,
+      initialLocation: '/activity/approvals',
+      activityRepository: approvalsRepo(),
+      onApproveDecision: (_) async => true,
+    );
+    await tester.tap(find.byKey(const ValueKey('decision-approve-a1')));
+    await tester.pumpAndSettle();
+    expect(find.text('اعتماد خطة الدمج'), findsNothing);
+    expect(find.text('كل شيء منجز'), findsOneWidget);
+  });
+
+  testWidgets('other activity routes still render ActivityScreen',
+      (tester) async {
+    await _pump(tester, initialLocation: '/activity/tasks');
+    expect(find.byType(ActivityScreen), findsOneWidget);
+    expect(find.byType(DecisionInboxScreen), findsNothing);
   });
 }

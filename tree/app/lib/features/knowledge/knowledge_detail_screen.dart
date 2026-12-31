@@ -389,7 +389,10 @@ class _KnowledgeDetailScreenState extends State<KnowledgeDetailScreen> {
               value: item.uploadProgress,
               semanticsLabel:
                   s.uploading((item.uploadProgress * 100).round()),
-              semanticsValue: '${(item.uploadProgress * 100).round()}%',
+              // Plain number only: progress-bar semantics reject
+              // percent-suffixed/localized values; the label above
+              // already speaks the percent.
+              semanticsValue: '${(item.uploadProgress * 100).round()}',
             ),
             Text(s.uploading((item.uploadProgress * 100).round())),
             TextButton(

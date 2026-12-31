@@ -10,7 +10,6 @@ import 'package:majlis_app/features/knowledge/knowledge_detail_screen.dart';
 import 'package:majlis_app/features/knowledge/knowledge_list_screen.dart';
 import 'package:majlis_app/features/knowledge/knowledge_models.dart';
 import 'package:majlis_app/features/knowledge/knowledge_repository.dart';
-import 'package:majlis_app/features/knowledge/knowledge_strings.dart';
 import 'package:majlis_app/main.dart';
 
 import 'features/knowledge/knowledge_strings_fixtures.dart';

@@ -144,8 +144,14 @@ class TeamHome extends StatelessWidget {
                           child: LinearProgressIndicator(
                             // O3 slice2 R2: spoken name + value
                             // (was an unlabeled progress node).
-                            semanticsLabel: l10n.homeProgressLabel,
-                            semanticsValue: l10n.homeProgressPercent(72),
+                            // semanticsValue must be a plain number
+                            // (progress-bar min 0 / max 100): localized
+                            // forms like fa '72٪' or tr '%72' throw in
+                            // SemanticsNode. The localized percent rides
+                            // in the label instead.
+                            semanticsLabel:
+                                '${l10n.homeProgressLabel} ${l10n.homeProgressPercent(72)}',
+                            semanticsValue: '72',
                             value: 0.72,
                             minHeight: 8,
                             backgroundColor: const Color(0x24FFFFFF),

@@ -184,7 +184,8 @@ class AppLocalizationsRu extends AppLocalizations {
   String get activityHelpSubtitle => 'Каждый экран простым языком';
 
   @override
-  String get activityAccessibilitySubtitle => 'Масштаб, контраст и экранный диктор';
+  String get activityAccessibilitySubtitle =>
+      'Масштаб, контраст и экранный диктор';
 
   @override
   String get activityDiagnosticsSubtitle => 'Подробное состояние системы';
@@ -193,7 +194,8 @@ class AppLocalizationsRu extends AppLocalizations {
   String get activityAuditLogSubtitle => 'Кто что сделал и когда';
 
   @override
-  String get activityRelayActivitySubtitle => 'Статус соединения и ретрансляции';
+  String get activityRelayActivitySubtitle =>
+      'Статус соединения и ретрансляции';
 
   @override
   String get activityTokenUsageSubtitle => 'Использование по каждому агенту';
@@ -208,67 +210,88 @@ class AppLocalizationsRu extends AppLocalizations {
   String get activityExportsSubtitle => 'Экспорт активности и отчётов';
 
   @override
-  String get activityOverviewHelp => 'Сводка активности команды. Откройте её в меню «Активность».';
+  String get activityOverviewHelp =>
+      'Сводка активности команды. Откройте её в меню «Активность».';
 
   @override
-  String get activityTimelineHelp => 'Все события по порядку. Откройте её в меню «Активность».';
+  String get activityTimelineHelp =>
+      'Все события по порядку. Откройте её в меню «Активность».';
 
   @override
-  String get activityMentionsHelp => 'Кто упомянул вас и когда. Откройте её в меню «Активность».';
+  String get activityMentionsHelp =>
+      'Кто упомянул вас и когда. Откройте её в меню «Активность».';
 
   @override
-  String get activityTasksHelp => 'Ваши задачи и их статус. Откройте её в меню «Активность».';
+  String get activityTasksHelp =>
+      'Ваши задачи и их статус. Откройте её в меню «Активность».';
 
   @override
-  String get activityApprovalsHelp => 'Запросы, требующие вашего решения. Откройте её в меню «Активность».';
+  String get activityApprovalsHelp =>
+      'Запросы, требующие вашего решения. Откройте её в меню «Активность».';
 
   @override
-  String get activityFilesHelp => 'Недавно изменённые файлы. Откройте её в меню «Активность».';
+  String get activityFilesHelp =>
+      'Недавно изменённые файлы. Откройте её в меню «Активность».';
 
   @override
-  String get activityAgentsHelp => 'Статус каждого агента. Откройте её в меню «Активность».';
+  String get activityAgentsHelp =>
+      'Статус каждого агента. Откройте её в меню «Активность».';
 
   @override
-  String get activityRunsHelp => 'Недавние запуски и их результаты. Откройте её в меню «Активность».';
+  String get activityRunsHelp =>
+      'Недавние запуски и их результаты. Откройте её в меню «Активность».';
 
   @override
-  String get activityMessagesHelp => 'Последние сообщения команды. Откройте её в меню «Активность».';
+  String get activityMessagesHelp =>
+      'Последние сообщения команды. Откройте её в меню «Активность».';
 
   @override
-  String get activityNotificationsHelp => 'Оповещения, требующие внимания. Откройте её в меню «Активность».';
+  String get activityNotificationsHelp =>
+      'Оповещения, требующие внимания. Откройте её в меню «Активность».';
 
   @override
-  String get activitySearchHelp => 'Поиск по всей активности. Откройте её в меню «Активность».';
+  String get activitySearchHelp =>
+      'Поиск по всей активности. Откройте её в меню «Активность».';
 
   @override
-  String get activitySavedHelp => 'Сохранённые элементы для возврата. Откройте её в меню «Активность».';
+  String get activitySavedHelp =>
+      'Сохранённые элементы для возврата. Откройте её в меню «Активность».';
 
   @override
-  String get activityHelpHelp => 'Каждый экран простым языком. Откройте её в меню «Активность».';
+  String get activityHelpHelp =>
+      'Каждый экран простым языком. Откройте её в меню «Активность».';
 
   @override
-  String get activityAccessibilityHelp => 'Масштаб, контраст и экранный диктор. Откройте её в меню «Активность».';
+  String get activityAccessibilityHelp =>
+      'Масштаб, контраст и экранный диктор. Откройте её в меню «Активность».';
 
   @override
-  String get activityDiagnosticsHelp => 'Подробное состояние системы. Откройте её в меню «Активность».';
+  String get activityDiagnosticsHelp =>
+      'Подробное состояние системы. Откройте её в меню «Активность».';
 
   @override
-  String get activityAuditLogHelp => 'Кто что сделал и когда. Откройте её в меню «Активность».';
+  String get activityAuditLogHelp =>
+      'Кто что сделал и когда. Откройте её в меню «Активность».';
 
   @override
-  String get activityRelayActivityHelp => 'Статус соединения и ретрансляции. Откройте её в меню «Активность».';
+  String get activityRelayActivityHelp =>
+      'Статус соединения и ретрансляции. Откройте её в меню «Активность».';
 
   @override
-  String get activityTokenUsageHelp => 'Использование по каждому агенту. Откройте её в меню «Активность».';
+  String get activityTokenUsageHelp =>
+      'Использование по каждому агенту. Откройте её в меню «Активность».';
 
   @override
-  String get activityMergeQueueHelp => 'Срезы, ожидающие слияния. Откройте её в меню «Активность».';
+  String get activityMergeQueueHelp =>
+      'Срезы, ожидающие слияния. Откройте её в меню «Активность».';
 
   @override
-  String get activityGatesHelp => 'Результаты проверок качества. Откройте её в меню «Активность».';
+  String get activityGatesHelp =>
+      'Результаты проверок качества. Откройте её в меню «Активность».';
 
   @override
-  String get activityExportsHelp => 'Экспорт активности и отчётов. Откройте её в меню «Активность».';
+  String get activityExportsHelp =>
+      'Экспорт активности и отчётов. Откройте её в меню «Активность».';
 
   @override
   String activityScreenPosition(int index, int total) {
@@ -285,7 +308,8 @@ class AppLocalizationsRu extends AppLocalizations {
   String get knowledgeTitle => 'Знания и файлы';
 
   @override
-  String get knowledgeSearchHint => 'Поиск по названию, владельцу или номеру задачи';
+  String get knowledgeSearchHint =>
+      'Поиск по названию, владельцу или номеру задачи';
 
   @override
   String get knowledgeEmpty => 'Файлов пока нет';
@@ -312,9 +336,9 @@ class AppLocalizationsRu extends AppLocalizations {
       count,
       locale: localeName,
       other: 'Обновлено, $count элемента',
-      one: 'Обновлено, $count элемент',
       many: 'Обновлено, $count элементов',
       few: 'Обновлено, $count элемента',
+      one: 'Обновлено, $count элемент',
       zero: 'Обновлено, 0 элементов',
     );
     return '$_temp0';
@@ -403,7 +427,8 @@ class AppLocalizationsRu extends AppLocalizations {
   String get knowledgeRemoveLocal => 'Убрать из локального списка';
 
   @override
-  String get knowledgeTooLargeToPreview => 'Слишком большой для предпросмотра здесь';
+  String get knowledgeTooLargeToPreview =>
+      'Слишком большой для предпросмотра здесь';
 
   @override
   String knowledgeSearchResultsCount(int count) {
@@ -411,9 +436,9 @@ class AppLocalizationsRu extends AppLocalizations {
       count,
       locale: localeName,
       other: '$count результата',
-      one: '$count результат',
       many: '$count результатов',
       few: '$count результата',
+      one: '$count результат',
       zero: '0 результатов',
     );
     return '$_temp0';
@@ -450,10 +475,10 @@ class AppLocalizationsRu extends AppLocalizations {
       count,
       locale: localeName,
       other: '$count минуты назад',
-      one: '$count минуту назад',
-      zero: '0 минут назад',
       many: '$count минут назад',
       few: '$count минуты назад',
+      one: '$count минуту назад',
+      zero: '0 минут назад',
     );
     return '$_temp0';
   }
@@ -464,10 +489,10 @@ class AppLocalizationsRu extends AppLocalizations {
       count,
       locale: localeName,
       other: '$count часа назад',
-      one: '$count час назад',
-      zero: '0 часов назад',
       many: '$count часов назад',
       few: '$count часа назад',
+      one: '$count час назад',
+      zero: '0 часов назад',
     );
     return '$_temp0';
   }
@@ -478,10 +503,10 @@ class AppLocalizationsRu extends AppLocalizations {
       count,
       locale: localeName,
       other: '$count дня назад',
-      one: '$count день назад',
-      zero: '0 дней назад',
       many: '$count дней назад',
       few: '$count дня назад',
+      one: '$count день назад',
+      zero: '0 дней назад',
     );
     return '$_temp0';
   }
@@ -499,7 +524,8 @@ class AppLocalizationsRu extends AppLocalizations {
   String get knowledgeUnavailableHere => 'Здесь недоступно';
 
   @override
-  String get knowledgePreviewUnavailable => 'Не удалось загрузить предварительный просмотр';
+  String get knowledgePreviewUnavailable =>
+      'Не удалось загрузить предварительный просмотр';
 
   @override
   String get knowledgeProSection => 'Pro';
@@ -539,7 +565,8 @@ class AppLocalizationsRu extends AppLocalizations {
   String get homeWorkingNow => 'Работает сейчас';
 
   @override
-  String get homeLeaderTask => 'Применяет каждый стиль и ресурс к нашей работе и превращает запасы в реальную пользу в Majlis.';
+  String get homeLeaderTask =>
+      'Применяет каждый стиль и ресурс к нашей работе и превращает запасы в реальную пользу в Majlis.';
 
   @override
   String get homeProgressLabel => 'Прогресс задачи внедрения';
@@ -570,7 +597,8 @@ class AppLocalizationsRu extends AppLocalizations {
   String get routerProModeOnSubtitle => 'Глубокие экраны открыты';
 
   @override
-  String get routerProModeOffSubtitle => 'Только простая поверхность — включите для глубоких экранов';
+  String get routerProModeOffSubtitle =>
+      'Только простая поверхность — включите для глубоких экранов';
 
   @override
   String get routerProTools => 'Инструменты Про';
@@ -606,7 +634,8 @@ class AppLocalizationsRu extends AppLocalizations {
   String get homeMemberTaskReview => 'Проверка срезов Majlis перед слиянием';
 
   @override
-  String get homeMemberTaskGuide => 'Подготовка руководства приложения и тестов';
+  String get homeMemberTaskGuide =>
+      'Подготовка руководства приложения и тестов';
 
   @override
   String get homeMemberTaskAwaitingReview => 'Ожидает проверки не исполнителем';
@@ -625,6 +654,7 @@ class AppLocalizationsRu extends AppLocalizations {
   String knowledgeSizeMegabytes(String value) {
     return '$value МБ';
   }
+
   @override
   String homeMemberName(int number) {
     return 'Muse $number';
@@ -665,10 +695,10 @@ class AppLocalizationsRu extends AppLocalizations {
       count,
       locale: localeName,
       other: '$count ждут решения',
-      one: '$count ждёт решения',
-      zero: '0 ждут решения',
       many: '$count ждут решения',
       few: '$count ждут решения',
+      one: '$count ждёт решения',
+      zero: '0 ждут решения',
     );
     return '$_temp0';
   }

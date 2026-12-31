@@ -247,7 +247,8 @@ class AppLocalizationsJa extends AppLocalizations {
   String get activityHelpHelp => 'すべての画面をわかりやすい言葉で説明。「アクティビティ」メニューから開いてください。';
 
   @override
-  String get activityAccessibilityHelp => 'ズーム、コントラスト、スクリーンリーダー。「アクティビティ」メニューから開いてください。';
+  String get activityAccessibilityHelp =>
+      'ズーム、コントラスト、スクリーンリーダー。「アクティビティ」メニューから開いてください。';
 
   @override
   String get activityDiagnosticsHelp => 'システムの詳細な状態。「アクティビティ」メニューから開いてください。';
@@ -268,7 +269,8 @@ class AppLocalizationsJa extends AppLocalizations {
   String get activityGatesHelp => '品質ゲートの結果。「アクティビティ」メニューから開いてください。';
 
   @override
-  String get activityExportsHelp => 'アクティビティとレポートをエクスポート。「アクティビティ」メニューから開いてください。';
+  String get activityExportsHelp =>
+      'アクティビティとレポートをエクスポート。「アクティビティ」メニューから開いてください。';
 
   @override
   String activityScreenPosition(int index, int total) {
@@ -446,7 +448,7 @@ class AppLocalizationsJa extends AppLocalizations {
       count,
       locale: localeName,
       other: '$count 分前',
-      one: '$count 分前',
+      one: '1 分前',
       zero: '0 分前',
     );
     return '$_temp0';
@@ -458,7 +460,7 @@ class AppLocalizationsJa extends AppLocalizations {
       count,
       locale: localeName,
       other: '$count 時間前',
-      one: '$count 時間前',
+      one: '1 時間前',
       zero: '0 時間前',
     );
     return '$_temp0';
@@ -470,7 +472,7 @@ class AppLocalizationsJa extends AppLocalizations {
       count,
       locale: localeName,
       other: '$count 日前',
-      one: '$count 日前',
+      one: '1 日前',
       zero: '0 日前',
     );
     return '$_temp0';
@@ -529,7 +531,8 @@ class AppLocalizationsJa extends AppLocalizations {
   String get homeWorkingNow => '作業中';
 
   @override
-  String get homeLeaderTask => 'あらゆるスタイルとリソースを私たちの仕事に適用し、在庫を Majlis の実際の価値に変えています。';
+  String get homeLeaderTask =>
+      'あらゆるスタイルとリソースを私たちの仕事に適用し、在庫を Majlis の実際の価値に変えています。';
 
   @override
   String get homeProgressLabel => '実装タスクの進捗';
@@ -615,6 +618,7 @@ class AppLocalizationsJa extends AppLocalizations {
   String knowledgeSizeMegabytes(String value) {
     return '$value MB';
   }
+
   @override
   String homeMemberName(int number) {
     return 'Muse $number';

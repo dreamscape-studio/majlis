@@ -157,7 +157,8 @@ class AppLocalizationsUr extends AppLocalizations {
   String get activityTasksSubtitle => 'آپ کے کام اور ان کی حالت';
 
   @override
-  String get activityApprovalsSubtitle => 'درخواستیں جنہیں آپ کے فیصلے کی ضرورت ہے';
+  String get activityApprovalsSubtitle =>
+      'درخواستیں جنہیں آپ کے فیصلے کی ضرورت ہے';
 
   @override
   String get activityFilesSubtitle => 'حال ہی میں تبدیل شدہ فائلیں';
@@ -208,67 +209,88 @@ class AppLocalizationsUr extends AppLocalizations {
   String get activityExportsSubtitle => 'سرگرمی اور رپورٹس برآمد کریں';
 
   @override
-  String get activityOverviewHelp => 'ٹیم کی سرگرمی کا خلاصہ۔ اسے سرگرمی کے مینو سے کھولیں۔';
+  String get activityOverviewHelp =>
+      'ٹیم کی سرگرمی کا خلاصہ۔ اسے سرگرمی کے مینو سے کھولیں۔';
 
   @override
-  String get activityTimelineHelp => 'تمام واقعات ترتیب سے۔ اسے سرگرمی کے مینو سے کھولیں۔';
+  String get activityTimelineHelp =>
+      'تمام واقعات ترتیب سے۔ اسے سرگرمی کے مینو سے کھولیں۔';
 
   @override
-  String get activityMentionsHelp => 'کس نے کب آپ کا ذکر کیا۔ اسے سرگرمی کے مینو سے کھولیں۔';
+  String get activityMentionsHelp =>
+      'کس نے کب آپ کا ذکر کیا۔ اسے سرگرمی کے مینو سے کھولیں۔';
 
   @override
-  String get activityTasksHelp => 'آپ کے کام اور ان کی حالت۔ اسے سرگرمی کے مینو سے کھولیں۔';
+  String get activityTasksHelp =>
+      'آپ کے کام اور ان کی حالت۔ اسے سرگرمی کے مینو سے کھولیں۔';
 
   @override
-  String get activityApprovalsHelp => 'درخواستیں جنہیں آپ کے فیصلے کی ضرورت ہے۔ اسے سرگرمی کے مینو سے کھولیں۔';
+  String get activityApprovalsHelp =>
+      'درخواستیں جنہیں آپ کے فیصلے کی ضرورت ہے۔ اسے سرگرمی کے مینو سے کھولیں۔';
 
   @override
-  String get activityFilesHelp => 'حال ہی میں تبدیل شدہ فائلیں۔ اسے سرگرمی کے مینو سے کھولیں۔';
+  String get activityFilesHelp =>
+      'حال ہی میں تبدیل شدہ فائلیں۔ اسے سرگرمی کے مینو سے کھولیں۔';
 
   @override
-  String get activityAgentsHelp => 'ہر ایجنٹ کی حالت۔ اسے سرگرمی کے مینو سے کھولیں۔';
+  String get activityAgentsHelp =>
+      'ہر ایجنٹ کی حالت۔ اسے سرگرمی کے مینو سے کھولیں۔';
 
   @override
-  String get activityRunsHelp => 'حالیہ رنز اور ان کے نتائج۔ اسے سرگرمی کے مینو سے کھولیں۔';
+  String get activityRunsHelp =>
+      'حالیہ رنز اور ان کے نتائج۔ اسے سرگرمی کے مینو سے کھولیں۔';
 
   @override
-  String get activityMessagesHelp => 'ٹیم کے تازہ ترین پیغامات۔ اسے سرگرمی کے مینو سے کھولیں۔';
+  String get activityMessagesHelp =>
+      'ٹیم کے تازہ ترین پیغامات۔ اسے سرگرمی کے مینو سے کھولیں۔';
 
   @override
-  String get activityNotificationsHelp => 'انتباہات جنہیں آپ کی توجہ چاہیے۔ اسے سرگرمی کے مینو سے کھولیں۔';
+  String get activityNotificationsHelp =>
+      'انتباہات جنہیں آپ کی توجہ چاہیے۔ اسے سرگرمی کے مینو سے کھولیں۔';
 
   @override
-  String get activitySearchHelp => 'تمام سرگرمی میں تلاش کریں۔ اسے سرگرمی کے مینو سے کھولیں۔';
+  String get activitySearchHelp =>
+      'تمام سرگرمی میں تلاش کریں۔ اسے سرگرمی کے مینو سے کھولیں۔';
 
   @override
-  String get activitySavedHelp => 'واپسی کے لیے محفوظ کردہ اشیاء۔ اسے سرگرمی کے مینو سے کھولیں۔';
+  String get activitySavedHelp =>
+      'واپسی کے لیے محفوظ کردہ اشیاء۔ اسے سرگرمی کے مینو سے کھولیں۔';
 
   @override
-  String get activityHelpHelp => 'ہر اسکرین آسان زبان میں سمجھائی گئی۔ اسے سرگرمی کے مینو سے کھولیں۔';
+  String get activityHelpHelp =>
+      'ہر اسکرین آسان زبان میں سمجھائی گئی۔ اسے سرگرمی کے مینو سے کھولیں۔';
 
   @override
-  String get activityAccessibilityHelp => 'زوم، تضاد اور اسکرین ریڈر۔ اسے سرگرمی کے مینو سے کھولیں۔';
+  String get activityAccessibilityHelp =>
+      'زوم، تضاد اور اسکرین ریڈر۔ اسے سرگرمی کے مینو سے کھولیں۔';
 
   @override
-  String get activityDiagnosticsHelp => 'نظام کی تفصیلی صحت۔ اسے سرگرمی کے مینو سے کھولیں۔';
+  String get activityDiagnosticsHelp =>
+      'نظام کی تفصیلی صحت۔ اسے سرگرمی کے مینو سے کھولیں۔';
 
   @override
-  String get activityAuditLogHelp => 'کس نے کیا اور کب کیا۔ اسے سرگرمی کے مینو سے کھولیں۔';
+  String get activityAuditLogHelp =>
+      'کس نے کیا اور کب کیا۔ اسے سرگرمی کے مینو سے کھولیں۔';
 
   @override
-  String get activityRelayActivityHelp => 'کنکشن اور ریلے کی حالت۔ اسے سرگرمی کے مینو سے کھولیں۔';
+  String get activityRelayActivityHelp =>
+      'کنکشن اور ریلے کی حالت۔ اسے سرگرمی کے مینو سے کھولیں۔';
 
   @override
-  String get activityTokenUsageHelp => 'ہر ایجنٹ کا استعمال۔ اسے سرگرمی کے مینو سے کھولیں۔';
+  String get activityTokenUsageHelp =>
+      'ہر ایجنٹ کا استعمال۔ اسے سرگرمی کے مینو سے کھولیں۔';
 
   @override
-  String get activityMergeQueueHelp => 'ضم کے منتظر حصے۔ اسے سرگرمی کے مینو سے کھولیں۔';
+  String get activityMergeQueueHelp =>
+      'ضم کے منتظر حصے۔ اسے سرگرمی کے مینو سے کھولیں۔';
 
   @override
-  String get activityGatesHelp => 'معیار کے گیٹس کے نتائج۔ اسے سرگرمی کے مینو سے کھولیں۔';
+  String get activityGatesHelp =>
+      'معیار کے گیٹس کے نتائج۔ اسے سرگرمی کے مینو سے کھولیں۔';
 
   @override
-  String get activityExportsHelp => 'سرگرمی اور رپورٹس برآمد کریں۔ اسے سرگرمی کے مینو سے کھولیں۔';
+  String get activityExportsHelp =>
+      'سرگرمی اور رپورٹس برآمد کریں۔ اسے سرگرمی کے مینو سے کھولیں۔';
 
   @override
   String activityScreenPosition(int index, int total) {
@@ -529,7 +551,8 @@ class AppLocalizationsUr extends AppLocalizations {
   String get homeWorkingNow => 'ابھی کام کر رہا ہے';
 
   @override
-  String get homeLeaderTask => 'ہر انداز اور وسیلہ ہمارے کام پر لاگو کر رہا ہے اور ذخیرے کو Majlis میں حقیقی قدر میں بدل رہا ہے۔';
+  String get homeLeaderTask =>
+      'ہر انداز اور وسیلہ ہمارے کام پر لاگو کر رہا ہے اور ذخیرے کو Majlis میں حقیقی قدر میں بدل رہا ہے۔';
 
   @override
   String get homeProgressLabel => 'نفاذ کے کام کی پیش رفت';
@@ -560,13 +583,15 @@ class AppLocalizationsUr extends AppLocalizations {
   String get routerProModeOnSubtitle => 'گہری اسکرینیں کھلی ہیں';
 
   @override
-  String get routerProModeOffSubtitle => 'صرف سادہ سطح — گہری اسکرینوں کے لیے اسے آن کریں';
+  String get routerProModeOffSubtitle =>
+      'صرف سادہ سطح — گہری اسکرینوں کے لیے اسے آن کریں';
 
   @override
   String get routerProTools => 'پرو اوزار';
 
   @override
-  String get routerProToolsBody => 'گہرائی کی اسکرینیں اپنے حصوں کے ساتھ آئیں گی';
+  String get routerProToolsBody =>
+      'گہرائی کی اسکرینیں اپنے حصوں کے ساتھ آئیں گی';
 
   @override
   String get routerNotFound => 'یہ صفحہ موجود نہیں ہے';
@@ -615,6 +640,7 @@ class AppLocalizationsUr extends AppLocalizations {
   String knowledgeSizeMegabytes(String value) {
     return '$value میگا بائٹ';
   }
+
   @override
   String homeMemberName(int number) {
     return 'Muse $number';

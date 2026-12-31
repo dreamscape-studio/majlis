@@ -1,6 +1,6 @@
 # Majlis shipped SBOM
 
-Generated 2026-12-31T14:44:22Z from the final tree only (SBOM inputs clean vs git HEAD `db298e0bb06ddb347ab6ec6d934a9b242b9196a7`); inputs unmodified. Shipped = pub packages reachable from `majlis_app` direct-main roots in `app/.dart_tool/package_graph.json` (validated: graph set == `pubspec.lock` set + root), plus first-party components. Versions and SHA-256 are copied from the current `app/pubspec.lock`; licences only where the final tree states them (`docs/THIRD-PARTY-LICENCES.md`), otherwise `NOASSERTION`.
+Generated 2026-12-31T15:17:06Z from the final tree only (SBOM inputs clean vs git HEAD `f83907c4b5a0e262e3687589edf6784844e4f00b`); inputs unmodified. Shipped = pub packages reachable from `majlis_app` direct-main roots in `app/.dart_tool/package_graph.json` (validated: graph set == `pubspec.lock` set + root), plus first-party components. Versions and SHA-256 are copied from the current `app/pubspec.lock`; licences only where the final tree states them (`docs/THIRD-PARTY-LICENCES.md`), otherwise `NOASSERTION`.
 
 SDK constraints in lock: `{"dart": ">=3.14.4 <4.0.0", "flutter": ">=3.47.0"}`.
 
@@ -75,7 +75,7 @@ SDK constraints in lock: `{"dart": ">=3.14.4 <4.0.0", "flutter": ">=3.47.0"}`.
 
 ## Excluded as not shipped (named, not dropped)
 
-- Dev-only pub packages (14): async 2.13.1, boolean_selector 2.1.2, fake_async 1.3.3, flutter_lints 6.0.0, flutter_test 0.0.0, leak_tracker 11.0.2, leak_tracker_flutter_testing 3.0.10, leak_tracker_testing 3.0.2, lints 6.1.0, matcher 0.12.20, stack_trace 1.12.2, stream_channel 2.1.4, test_api 0.7.14, vm_service 15.4.0.
+- Dev-only pub packages (21): async 2.13.1, boolean_selector 2.1.2, fake_async 1.3.3, file 7.0.1, flutter_driver 0.0.0, flutter_lints 6.0.0, flutter_test 0.0.0, fuchsia_remote_debug_protocol 0.0.0, integration_test 0.0.0, leak_tracker 11.0.2, leak_tracker_flutter_testing 3.0.10, leak_tracker_testing 3.0.2, lints 6.1.0, matcher 0.12.20, process 5.0.6, stack_trace 1.12.2, stream_channel 2.1.4, sync_http 0.3.2, test_api 0.7.14, vm_service 15.4.0, webdriver 3.2.0.
 - npm packages (all `dev: true` in `package-lock.json`): @types/node 24.19.5, typescript 5.9.3, undici-types 7.24.6.
 - `tools/qa/**`, `docs/`, `evidence/`, tests: not shipped.
 - Trialled/not-embedded candidates in `docs/THIRD-PARTY-LICENCES.md` (iroh, centrifugo, powersync, driver.js, Glimmer, Silero, RNNoise, whisper.cpp): not in the tree's dependency closure, excluded.
@@ -85,8 +85,8 @@ SDK constraints in lock: `{"dart": ">=3.14.4 <4.0.0", "flutter": ">=3.47.0"}`.
 | Tree file | SHA-256 |
 | --- | --- |
 | `tree/app/pubspec.yaml` | 7579446fced431a2299e82c3d8fffc48f3bc6fd44eeb12d7b6fddee97205de33 |
-| `tree/app/pubspec.lock` | c54c4cfc56d714e718284fa6dfca9b498ba022f724046c86c139844925689fd2 |
-| `tree/app/.dart_tool/package_graph.json` | 133588f82208af7e88273f05e3d6c2b27345050f5119e740d0c1dd2d12eb1761 |
+| `tree/app/pubspec.lock` | a25bdf8e55c0c51eaff368f2a9d900ffc3450cfd857b8adb9636e5cb5aee734a |
+| `tree/app/.dart_tool/package_graph.json` | a7377fa9d1e25d149b789c239f7e4e4208b066f986e6a76a51045dec616f3d7b |
 | `tree/package.json` | 5f379b44080ee7190177bedc431eb006cc5bfb510f949568a3e3087209f810f7 |
 | `tree/package-lock.json` | d0e28314d7a81779f23d889a1cbdade68874b68c3499725b6297f2baa79cb920 |
 | `tree/relay/package.json` | 9b3d6b118fab5661e2bb82e08fa32e31bfc67c6e27c3baf9eda83be48d19c53b |
@@ -94,7 +94,7 @@ SDK constraints in lock: `{"dart": ">=3.14.4 <4.0.0", "flutter": ">=3.47.0"}`.
 | `tree/core-rust/Cargo.toml` | 92227f917a40aa9cd616dbac3b48bf6c465199b163bf044b968beee736521639 |
 | `tree/core-rust/Cargo.lock` | 4a854451c3b65049b95fde7360a3b825dae4e5c8388a32038ddacac0b88f52c1 |
 | `tree/docs/THIRD-PARTY-LICENCES.md` | 922b1a524a6575907d66d9b8dc190d8a396ee61cf7621dcf18bcd8a2bb35391a |
-| `tree/BUILD-FACTS.md` | 7cbe6de26cbb0003009c0d08497c98fa0ff6e919d4d19adf461eb7c18f6e051e |
+| `tree/BUILD-FACTS.md` | fe3b7cb7d02eb6c67ec0db21d8ec49f56b39e761b70abc4dfe7abefae03a5f7e |
 
 ## NOT TESTED / limits
 

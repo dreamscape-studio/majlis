@@ -157,7 +157,8 @@ class AppLocalizationsFa extends AppLocalizations {
   String get activityTasksSubtitle => 'کارهای شما و وضعیت آن‌ها';
 
   @override
-  String get activityApprovalsSubtitle => 'درخواست‌هایی که به تصمیم شما نیاز دارند';
+  String get activityApprovalsSubtitle =>
+      'درخواست‌هایی که به تصمیم شما نیاز دارند';
 
   @override
   String get activityFilesSubtitle => 'پرونده‌های اخیراً تغییرکرده';
@@ -172,7 +173,8 @@ class AppLocalizationsFa extends AppLocalizations {
   String get activityMessagesSubtitle => 'آخرین پیام‌های تیم';
 
   @override
-  String get activityNotificationsSubtitle => 'هشدارهایی که به توجه شما نیاز دارند';
+  String get activityNotificationsSubtitle =>
+      'هشدارهایی که به توجه شما نیاز دارند';
 
   @override
   String get activitySearchSubtitle => 'جستجو در همه فعالیت‌ها';
@@ -208,67 +210,88 @@ class AppLocalizationsFa extends AppLocalizations {
   String get activityExportsSubtitle => 'برون‌بری فعالیت و گزارش‌ها';
 
   @override
-  String get activityOverviewHelp => 'خلاصه فعالیت تیم. آن را از منوی فعالیت باز کنید.';
+  String get activityOverviewHelp =>
+      'خلاصه فعالیت تیم. آن را از منوی فعالیت باز کنید.';
 
   @override
-  String get activityTimelineHelp => 'همه رویدادها به ترتیب. آن را از منوی فعالیت باز کنید.';
+  String get activityTimelineHelp =>
+      'همه رویدادها به ترتیب. آن را از منوی فعالیت باز کنید.';
 
   @override
-  String get activityMentionsHelp => 'چه کسی و چه زمانی از شما نام برد. آن را از منوی فعالیت باز کنید.';
+  String get activityMentionsHelp =>
+      'چه کسی و چه زمانی از شما نام برد. آن را از منوی فعالیت باز کنید.';
 
   @override
-  String get activityTasksHelp => 'کارهای شما و وضعیت آن‌ها. آن را از منوی فعالیت باز کنید.';
+  String get activityTasksHelp =>
+      'کارهای شما و وضعیت آن‌ها. آن را از منوی فعالیت باز کنید.';
 
   @override
-  String get activityApprovalsHelp => 'درخواست‌هایی که به تصمیم شما نیاز دارند. آن را از منوی فعالیت باز کنید.';
+  String get activityApprovalsHelp =>
+      'درخواست‌هایی که به تصمیم شما نیاز دارند. آن را از منوی فعالیت باز کنید.';
 
   @override
-  String get activityFilesHelp => 'پرونده‌های اخیراً تغییرکرده. آن را از منوی فعالیت باز کنید.';
+  String get activityFilesHelp =>
+      'پرونده‌های اخیراً تغییرکرده. آن را از منوی فعالیت باز کنید.';
 
   @override
-  String get activityAgentsHelp => 'وضعیت هر عامل. آن را از منوی فعالیت باز کنید.';
+  String get activityAgentsHelp =>
+      'وضعیت هر عامل. آن را از منوی فعالیت باز کنید.';
 
   @override
-  String get activityRunsHelp => 'اجراهای اخیر و نتایج آن‌ها. آن را از منوی فعالیت باز کنید.';
+  String get activityRunsHelp =>
+      'اجراهای اخیر و نتایج آن‌ها. آن را از منوی فعالیت باز کنید.';
 
   @override
-  String get activityMessagesHelp => 'آخرین پیام‌های تیم. آن را از منوی فعالیت باز کنید.';
+  String get activityMessagesHelp =>
+      'آخرین پیام‌های تیم. آن را از منوی فعالیت باز کنید.';
 
   @override
-  String get activityNotificationsHelp => 'هشدارهایی که به توجه شما نیاز دارند. آن را از منوی فعالیت باز کنید.';
+  String get activityNotificationsHelp =>
+      'هشدارهایی که به توجه شما نیاز دارند. آن را از منوی فعالیت باز کنید.';
 
   @override
-  String get activitySearchHelp => 'جستجو در همه فعالیت‌ها. آن را از منوی فعالیت باز کنید.';
+  String get activitySearchHelp =>
+      'جستجو در همه فعالیت‌ها. آن را از منوی فعالیت باز کنید.';
 
   @override
-  String get activitySavedHelp => 'مواردی که برای بازگشت ذخیره کرده‌اید. آن را از منوی فعالیت باز کنید.';
+  String get activitySavedHelp =>
+      'مواردی که برای بازگشت ذخیره کرده‌اید. آن را از منوی فعالیت باز کنید.';
 
   @override
-  String get activityHelpHelp => 'توضیح هر صفحه با زبان ساده. آن را از منوی فعالیت باز کنید.';
+  String get activityHelpHelp =>
+      'توضیح هر صفحه با زبان ساده. آن را از منوی فعالیت باز کنید.';
 
   @override
-  String get activityAccessibilityHelp => 'بزرگ‌نمایی، کنتراست و صفحه‌خوان. آن را از منوی فعالیت باز کنید.';
+  String get activityAccessibilityHelp =>
+      'بزرگ‌نمایی، کنتراست و صفحه‌خوان. آن را از منوی فعالیت باز کنید.';
 
   @override
-  String get activityDiagnosticsHelp => 'سلامت دقیق سامانه. آن را از منوی فعالیت باز کنید.';
+  String get activityDiagnosticsHelp =>
+      'سلامت دقیق سامانه. آن را از منوی فعالیت باز کنید.';
 
   @override
-  String get activityAuditLogHelp => 'چه کسی چه کاری را چه زمانی انجام داد. آن را از منوی فعالیت باز کنید.';
+  String get activityAuditLogHelp =>
+      'چه کسی چه کاری را چه زمانی انجام داد. آن را از منوی فعالیت باز کنید.';
 
   @override
-  String get activityRelayActivityHelp => 'وضعیت اتصال و رله. آن را از منوی فعالیت باز کنید.';
+  String get activityRelayActivityHelp =>
+      'وضعیت اتصال و رله. آن را از منوی فعالیت باز کنید.';
 
   @override
-  String get activityTokenUsageHelp => 'مصرف هر عامل. آن را از منوی فعالیت باز کنید.';
+  String get activityTokenUsageHelp =>
+      'مصرف هر عامل. آن را از منوی فعالیت باز کنید.';
 
   @override
-  String get activityMergeQueueHelp => 'بخش‌های در انتظار ادغام. آن را از منوی فعالیت باز کنید.';
+  String get activityMergeQueueHelp =>
+      'بخش‌های در انتظار ادغام. آن را از منوی فعالیت باز کنید.';
 
   @override
-  String get activityGatesHelp => 'نتایج دروازه‌های کیفیت. آن را از منوی فعالیت باز کنید.';
+  String get activityGatesHelp =>
+      'نتایج دروازه‌های کیفیت. آن را از منوی فعالیت باز کنید.';
 
   @override
-  String get activityExportsHelp => 'برون‌بری فعالیت و گزارش‌ها. آن را از منوی فعالیت باز کنید.';
+  String get activityExportsHelp =>
+      'برون‌بری فعالیت و گزارش‌ها. آن را از منوی فعالیت باز کنید.';
 
   @override
   String activityScreenPosition(int index, int total) {
@@ -529,7 +552,8 @@ class AppLocalizationsFa extends AppLocalizations {
   String get homeWorkingNow => 'هم‌اکنون در حال کار';
 
   @override
-  String get homeLeaderTask => 'همه سبک‌ها و منابع را روی کارمان اعمال می‌کند و موجودی را در Majlis به ارزش واقعی تبدیل می‌کند.';
+  String get homeLeaderTask =>
+      'همه سبک‌ها و منابع را روی کارمان اعمال می‌کند و موجودی را در Majlis به ارزش واقعی تبدیل می‌کند.';
 
   @override
   String get homeProgressLabel => 'پیشرفت وظیفه پیاده‌سازی';
@@ -560,7 +584,8 @@ class AppLocalizationsFa extends AppLocalizations {
   String get routerProModeOnSubtitle => 'صفحه‌های عمیق باز هستند';
 
   @override
-  String get routerProModeOffSubtitle => 'فقط سطح ساده — برای صفحه‌های عمیق فعالش کنید';
+  String get routerProModeOffSubtitle =>
+      'فقط سطح ساده — برای صفحه‌های عمیق فعالش کنید';
 
   @override
   String get routerProTools => 'ابزارهای حرفه‌ای';
@@ -615,6 +640,7 @@ class AppLocalizationsFa extends AppLocalizations {
   String knowledgeSizeMegabytes(String value) {
     return '$value مگابایت';
   }
+
   @override
   String homeMemberName(int number) {
     return 'Muse $number';

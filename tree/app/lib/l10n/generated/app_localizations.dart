@@ -674,7 +674,7 @@ abstract class AppLocalizations {
   /// Knowledge strings slice 1: knowledgeNoResults
   ///
   /// In en, this message translates to:
-  /// **'No results for "{query}"'**
+  /// **'No results for \"{query}\"'**
   String knowledgeNoResults(String query);
 
   /// No description provided for @knowledgeClearSearch.
@@ -914,19 +914,19 @@ abstract class AppLocalizations {
   /// Knowledge strings slice 3: knowledgeMinutesAgo
   ///
   /// In en, this message translates to:
-  /// **'{count, plural, =0{0 minutes ago} =1{1 minute ago} zero{{count} minutes ago} one{1 minute ago} other{{count} minutes ago}}'**
+  /// **'{count, plural, =0{0 minutes ago} =1{1 minute ago} one{1 minute ago} other{{count} minutes ago}}'**
   String knowledgeMinutesAgo(int count);
 
   /// Knowledge strings slice 3: knowledgeHoursAgo
   ///
   /// In en, this message translates to:
-  /// **'{count, plural, =0{0 hours ago} =1{1 hour ago} zero{{count} hours ago} one{1 hour ago} other{{count} hours ago}}'**
+  /// **'{count, plural, =0{0 hours ago} =1{1 hour ago} one{1 hour ago} other{{count} hours ago}}'**
   String knowledgeHoursAgo(int count);
 
   /// Knowledge strings slice 3: knowledgeDaysAgo
   ///
   /// In en, this message translates to:
-  /// **'{count, plural, =0{0 days ago} =1{1 day ago} zero{{count} days ago} one{1 day ago} other{{count} days ago}}'**
+  /// **'{count, plural, =0{0 days ago} =1{1 day ago} one{1 day ago} other{{count} days ago}}'**
   String knowledgeDaysAgo(int count);
 
   /// No description provided for @knowledgeSortBy.

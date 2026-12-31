@@ -157,7 +157,8 @@ class AppLocalizationsFr extends AppLocalizations {
   String get activityTasksSubtitle => 'Vos tâches et leur état';
 
   @override
-  String get activityApprovalsSubtitle => 'Demandes en attente de votre décision';
+  String get activityApprovalsSubtitle =>
+      'Demandes en attente de votre décision';
 
   @override
   String get activityFilesSubtitle => 'Fichiers modifiés récemment';
@@ -172,7 +173,8 @@ class AppLocalizationsFr extends AppLocalizations {
   String get activityMessagesSubtitle => 'Derniers messages de l\'équipe';
 
   @override
-  String get activityNotificationsSubtitle => 'Alertes nécessitant votre attention';
+  String get activityNotificationsSubtitle =>
+      'Alertes nécessitant votre attention';
 
   @override
   String get activitySearchSubtitle => 'Rechercher dans toute l\'activité';
@@ -184,7 +186,8 @@ class AppLocalizationsFr extends AppLocalizations {
   String get activityHelpSubtitle => 'Chaque écran expliqué simplement';
 
   @override
-  String get activityAccessibilitySubtitle => 'Zoom, contraste et lecteur d\'écran';
+  String get activityAccessibilitySubtitle =>
+      'Zoom, contraste et lecteur d\'écran';
 
   @override
   String get activityDiagnosticsSubtitle => 'État détaillé du système';
@@ -193,7 +196,8 @@ class AppLocalizationsFr extends AppLocalizations {
   String get activityAuditLogSubtitle => 'Qui a fait quoi et quand';
 
   @override
-  String get activityRelayActivitySubtitle => 'État de la connexion et du relais';
+  String get activityRelayActivitySubtitle =>
+      'État de la connexion et du relais';
 
   @override
   String get activityTokenUsageSubtitle => 'Utilisation par agent';
@@ -208,67 +212,88 @@ class AppLocalizationsFr extends AppLocalizations {
   String get activityExportsSubtitle => 'Exporter l\'activité et les rapports';
 
   @override
-  String get activityOverviewHelp => 'Résumé de l\'activité de l\'équipe. Ouvrez-le depuis le menu Activité.';
+  String get activityOverviewHelp =>
+      'Résumé de l\'activité de l\'équipe. Ouvrez-le depuis le menu Activité.';
 
   @override
-  String get activityTimelineHelp => 'Tous les événements dans l\'ordre. Ouvrez-le depuis le menu Activité.';
+  String get activityTimelineHelp =>
+      'Tous les événements dans l\'ordre. Ouvrez-le depuis le menu Activité.';
 
   @override
-  String get activityMentionsHelp => 'Qui vous a mentionné et quand. Ouvrez-le depuis le menu Activité.';
+  String get activityMentionsHelp =>
+      'Qui vous a mentionné et quand. Ouvrez-le depuis le menu Activité.';
 
   @override
-  String get activityTasksHelp => 'Vos tâches et leur état. Ouvrez-le depuis le menu Activité.';
+  String get activityTasksHelp =>
+      'Vos tâches et leur état. Ouvrez-le depuis le menu Activité.';
 
   @override
-  String get activityApprovalsHelp => 'Demandes en attente de votre décision. Ouvrez-le depuis le menu Activité.';
+  String get activityApprovalsHelp =>
+      'Demandes en attente de votre décision. Ouvrez-le depuis le menu Activité.';
 
   @override
-  String get activityFilesHelp => 'Fichiers modifiés récemment. Ouvrez-le depuis le menu Activité.';
+  String get activityFilesHelp =>
+      'Fichiers modifiés récemment. Ouvrez-le depuis le menu Activité.';
 
   @override
-  String get activityAgentsHelp => 'État de chaque agent. Ouvrez-le depuis le menu Activité.';
+  String get activityAgentsHelp =>
+      'État de chaque agent. Ouvrez-le depuis le menu Activité.';
 
   @override
-  String get activityRunsHelp => 'Exécutions récentes et leurs résultats. Ouvrez-le depuis le menu Activité.';
+  String get activityRunsHelp =>
+      'Exécutions récentes et leurs résultats. Ouvrez-le depuis le menu Activité.';
 
   @override
-  String get activityMessagesHelp => 'Derniers messages de l\'équipe. Ouvrez-le depuis le menu Activité.';
+  String get activityMessagesHelp =>
+      'Derniers messages de l\'équipe. Ouvrez-le depuis le menu Activité.';
 
   @override
-  String get activityNotificationsHelp => 'Alertes nécessitant votre attention. Ouvrez-le depuis le menu Activité.';
+  String get activityNotificationsHelp =>
+      'Alertes nécessitant votre attention. Ouvrez-le depuis le menu Activité.';
 
   @override
-  String get activitySearchHelp => 'Rechercher dans toute l\'activité. Ouvrez-le depuis le menu Activité.';
+  String get activitySearchHelp =>
+      'Rechercher dans toute l\'activité. Ouvrez-le depuis le menu Activité.';
 
   @override
-  String get activitySavedHelp => 'Éléments enregistrés pour y revenir. Ouvrez-le depuis le menu Activité.';
+  String get activitySavedHelp =>
+      'Éléments enregistrés pour y revenir. Ouvrez-le depuis le menu Activité.';
 
   @override
-  String get activityHelpHelp => 'Chaque écran expliqué simplement. Ouvrez-le depuis le menu Activité.';
+  String get activityHelpHelp =>
+      'Chaque écran expliqué simplement. Ouvrez-le depuis le menu Activité.';
 
   @override
-  String get activityAccessibilityHelp => 'Zoom, contraste et lecteur d\'écran. Ouvrez-le depuis le menu Activité.';
+  String get activityAccessibilityHelp =>
+      'Zoom, contraste et lecteur d\'écran. Ouvrez-le depuis le menu Activité.';
 
   @override
-  String get activityDiagnosticsHelp => 'État détaillé du système. Ouvrez-le depuis le menu Activité.';
+  String get activityDiagnosticsHelp =>
+      'État détaillé du système. Ouvrez-le depuis le menu Activité.';
 
   @override
-  String get activityAuditLogHelp => 'Qui a fait quoi et quand. Ouvrez-le depuis le menu Activité.';
+  String get activityAuditLogHelp =>
+      'Qui a fait quoi et quand. Ouvrez-le depuis le menu Activité.';
 
   @override
-  String get activityRelayActivityHelp => 'État de la connexion et du relais. Ouvrez-le depuis le menu Activité.';
+  String get activityRelayActivityHelp =>
+      'État de la connexion et du relais. Ouvrez-le depuis le menu Activité.';
 
   @override
-  String get activityTokenUsageHelp => 'Utilisation par agent. Ouvrez-le depuis le menu Activité.';
+  String get activityTokenUsageHelp =>
+      'Utilisation par agent. Ouvrez-le depuis le menu Activité.';
 
   @override
-  String get activityMergeQueueHelp => 'Tranches en attente de fusion. Ouvrez-le depuis le menu Activité.';
+  String get activityMergeQueueHelp =>
+      'Tranches en attente de fusion. Ouvrez-le depuis le menu Activité.';
 
   @override
-  String get activityGatesHelp => 'Résultats des contrôles qualité. Ouvrez-le depuis le menu Activité.';
+  String get activityGatesHelp =>
+      'Résultats des contrôles qualité. Ouvrez-le depuis le menu Activité.';
 
   @override
-  String get activityExportsHelp => 'Exporter l\'activité et les rapports. Ouvrez-le depuis le menu Activité.';
+  String get activityExportsHelp =>
+      'Exporter l\'activité et les rapports. Ouvrez-le depuis le menu Activité.';
 
   @override
   String activityScreenPosition(int index, int total) {
@@ -285,7 +310,8 @@ class AppLocalizationsFr extends AppLocalizations {
   String get knowledgeTitle => 'Connaissances et fichiers';
 
   @override
-  String get knowledgeSearchHint => 'Rechercher par nom, propriétaire ou numéro de tâche';
+  String get knowledgeSearchHint =>
+      'Rechercher par nom, propriétaire ou numéro de tâche';
 
   @override
   String get knowledgeEmpty => 'Aucun fichier pour le moment';
@@ -346,7 +372,8 @@ class AppLocalizationsFr extends AppLocalizations {
   String get knowledgeCopied => 'Copié';
 
   @override
-  String get knowledgeNewerVersion => 'Ce fichier a été remplacé par une version plus récente';
+  String get knowledgeNewerVersion =>
+      'Ce fichier a été remplacé par une version plus récente';
 
   @override
   String get knowledgeReload => 'Recharger';
@@ -393,7 +420,8 @@ class AppLocalizationsFr extends AppLocalizations {
   String get knowledgeUpdatesAvailable => 'Mises à jour disponibles';
 
   @override
-  String get knowledgeNoPermission => 'Aucune autorisation d\'ouvrir cet élément';
+  String get knowledgeNoPermission =>
+      'Aucune autorisation d\'ouvrir cet élément';
 
   @override
   String get knowledgeCancelUpload => 'Annuler l\'envoi';
@@ -448,9 +476,9 @@ class AppLocalizationsFr extends AppLocalizations {
       count,
       locale: localeName,
       other: 'Il y a $count minutes',
+      many: 'Il y a $count minutes',
       one: 'Il y a 1 minute',
       zero: 'Il y a 0 minutes',
-      many: 'Il y a $count minutes',
     );
     return '$_temp0';
   }
@@ -461,9 +489,9 @@ class AppLocalizationsFr extends AppLocalizations {
       count,
       locale: localeName,
       other: 'Il y a $count heures',
+      many: 'Il y a $count heures',
       one: 'Il y a 1 heure',
       zero: 'Il y a 0 heures',
-      many: 'Il y a $count heures',
     );
     return '$_temp0';
   }
@@ -474,9 +502,9 @@ class AppLocalizationsFr extends AppLocalizations {
       count,
       locale: localeName,
       other: 'Il y a $count jours',
+      many: 'Il y a $count jours',
       one: 'Il y a 1 jour',
       zero: 'Il y a 0 jours',
-      many: 'Il y a $count jours',
     );
     return '$_temp0';
   }
@@ -534,7 +562,8 @@ class AppLocalizationsFr extends AppLocalizations {
   String get homeWorkingNow => 'Au travail';
 
   @override
-  String get homeLeaderTask => 'Applique chaque style et chaque ressource à notre travail et transforme le stock en valeur réelle dans Majlis.';
+  String get homeLeaderTask =>
+      'Applique chaque style et chaque ressource à notre travail et transforme le stock en valeur réelle dans Majlis.';
 
   @override
   String get homeProgressLabel => 'Avancement de la tâche de mise en œuvre';
@@ -565,13 +594,15 @@ class AppLocalizationsFr extends AppLocalizations {
   String get routerProModeOnSubtitle => 'Les écrans profonds sont ouverts';
 
   @override
-  String get routerProModeOffSubtitle => 'Surface simple uniquement — activez-la pour les écrans profonds';
+  String get routerProModeOffSubtitle =>
+      'Surface simple uniquement — activez-la pour les écrans profonds';
 
   @override
   String get routerProTools => 'Outils Pro';
 
   @override
-  String get routerProToolsBody => 'Les écrans de profondeur arrivent avec leurs tranches';
+  String get routerProToolsBody =>
+      'Les écrans de profondeur arrivent avec leurs tranches';
 
   @override
   String get routerNotFound => 'Cette page n\'existe pas';
@@ -595,16 +626,20 @@ class AppLocalizationsFr extends AppLocalizations {
   String get activityStubTitle => 'Données d\'exemple';
 
   @override
-  String get activityStubDetail => 'Données fictives — pas une activité réelle.';
+  String get activityStubDetail =>
+      'Données fictives — pas une activité réelle.';
 
   @override
-  String get homeMemberTaskReview => 'Relecture des tranches Majlis avant fusion';
+  String get homeMemberTaskReview =>
+      'Relecture des tranches Majlis avant fusion';
 
   @override
-  String get homeMemberTaskGuide => 'Préparation du guide de l\'app et des tests';
+  String get homeMemberTaskGuide =>
+      'Préparation du guide de l\'app et des tests';
 
   @override
-  String get homeMemberTaskAwaitingReview => 'En attente de relecture par un non-exécutant';
+  String get homeMemberTaskAwaitingReview =>
+      'En attente de relecture par un non-exécutant';
 
   @override
   String knowledgeSizeBytes(String value) {
@@ -620,6 +655,7 @@ class AppLocalizationsFr extends AppLocalizations {
   String knowledgeSizeMegabytes(String value) {
     return '$value Mo';
   }
+
   @override
   String homeMemberName(int number) {
     return 'Muse $number';
@@ -660,9 +696,9 @@ class AppLocalizationsFr extends AppLocalizations {
       count,
       locale: localeName,
       other: '$count en attente d\'une décision',
+      many: '$count en attente d\'une décision',
       one: '1 en attente d\'une décision',
       zero: '0 en attente d\'une décision',
-      many: '$count en attente d\'une décision',
     );
     return '$_temp0';
   }

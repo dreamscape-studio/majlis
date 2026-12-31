@@ -1,8 +1,8 @@
 {
   "counts": {
-    "dev_only_pub_excluded": 14,
+    "dev_only_pub_excluded": 21,
     "first_party": 6,
-    "lock_total_pub": 67,
+    "lock_total_pub": 74,
     "npm_dev_excluded": 3,
     "shipped_pub": 53,
     "shipped_pub_sdk_no_hash": 4,
@@ -12,35 +12,42 @@
     "async",
     "boolean_selector",
     "fake_async",
+    "file",
+    "flutter_driver",
     "flutter_lints",
     "flutter_test",
+    "fuchsia_remote_debug_protocol",
+    "integration_test",
     "leak_tracker",
     "leak_tracker_flutter_testing",
     "leak_tracker_testing",
     "lints",
     "matcher",
+    "process",
     "stack_trace",
     "stream_channel",
+    "sync_http",
     "test_api",
-    "vm_service"
+    "vm_service",
+    "webdriver"
   ],
-  "generated_utc": "2026-12-31T14:44:22Z",
-  "git_head": "db298e0bb06ddb347ab6ec6d934a9b242b9196a7",
+  "generated_utc": "2026-12-31T15:17:06Z",
+  "git_head": "f83907c4b5a0e262e3687589edf6784844e4f00b",
   "lane": "Q2 in-repo SBOM",
   "not_tested": [
     "platform binary contents (no build run)",
     "transitive licence texts (not stated in final tree)"
   ],
   "outputs_sha256": {
-    "SBOM.md": "4c731c98e0d3698830a737269dfc0b4bdfc41732cc33ce7fe3e01d405a0a0f6c",
-    "sbom.cdx.json": "defa1cacb7ae9f1670a699a93a850c5e807cedd79836ab1cf37b88a43f555a40",
-    "sbom.spdx.json": "d3a67591fbeb9472301d791e275e9db902d6c7df424c71df8a78679b5c35f2a4"
+    "SBOM.md": "1161143638bb236ac1bddd31e4c0d472b2a4bee99b7e1d52221d8c0e3bdca6ab",
+    "sbom.cdx.json": "2e0da4f6fa1afde6ac17e212380141105775ad1680e927b289bcb278896bdb81",
+    "sbom.spdx.json": "9f765c8d73da69280f1aa825ce9dd09f1d48dca2d03d2aaffd2ee457f3e12d6c"
   },
-  "serial_uuid": "4ed6bfac-9aea-5d49-8ef1-44f938bd8b8b",
+  "serial_uuid": "32ab3640-2539-5490-971a-02b5f870f438",
   "source_sha256": {
-    "tree/BUILD-FACTS.md": "7cbe6de26cbb0003009c0d08497c98fa0ff6e919d4d19adf461eb7c18f6e051e",
-    "tree/app/.dart_tool/package_graph.json": "133588f82208af7e88273f05e3d6c2b27345050f5119e740d0c1dd2d12eb1761",
-    "tree/app/pubspec.lock": "c54c4cfc56d714e718284fa6dfca9b498ba022f724046c86c139844925689fd2",
+    "tree/BUILD-FACTS.md": "fe3b7cb7d02eb6c67ec0db21d8ec49f56b39e761b70abc4dfe7abefae03a5f7e",
+    "tree/app/.dart_tool/package_graph.json": "a7377fa9d1e25d149b789c239f7e4e4208b066f986e6a76a51045dec616f3d7b",
+    "tree/app/pubspec.lock": "a25bdf8e55c0c51eaff368f2a9d900ffc3450cfd857b8adb9636e5cb5aee734a",
     "tree/app/pubspec.yaml": "7579446fced431a2299e82c3d8fffc48f3bc6fd44eeb12d7b6fddee97205de33",
     "tree/connectors/package.json": "5fa5ff5dc9ca45203786bb3a101ccc2e7767b7afee59c194d6f8e8b269a41215",
     "tree/core-rust/Cargo.lock": "4a854451c3b65049b95fde7360a3b825dae4e5c8388a32038ddacac0b88f52c1",
