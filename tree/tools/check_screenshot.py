@@ -103,7 +103,7 @@ def check(path, min_colors=16, min_bytes=8000):
         return False, f"{path}: {len(data)} bytes < {min_bytes} (blank/truncated?)"
     try:
         width, height, channels, rows = decode_rgb_rows(data)
-    except (ValueError, zlib.error, struct.error) as exc:
+    except (ValueError, zlib.error, struct.error, IndexError) as exc:
         return False, f"{path}: invalid PNG: {exc}"
     colors = distinct_colors(width, height, channels, rows)
     if len(colors) < min_colors:
@@ -116,13 +116,20 @@ def check(path, min_colors=16, min_bytes=8000):
 
 
 def main(argv):
-    args = [a for a in argv[1:] if not a.startswith("--")]
+    args = []
     min_colors, min_bytes = 16, 8000
-    for a in argv[1:]:
+    it = iter(argv[1:])
+    for a in it:
         if a.startswith("--min-colors="):
             min_colors = int(a.split("=", 1)[1])
+        elif a == "--min-colors":
+            min_colors = int(next(it, "0"))
         elif a.startswith("--min-bytes="):
             min_bytes = int(a.split("=", 1)[1])
+        elif a == "--min-bytes":
+            min_bytes = int(next(it, "0"))
+        elif not a.startswith("--"):
+            args.append(a)
     if len(args) != 1:
         print(__doc__)
         return 2

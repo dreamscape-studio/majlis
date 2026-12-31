@@ -33,7 +33,8 @@ for _ in $(seq 1 30); do
 done
 adb shell pidof "$APP_ID"
 adb shell dumpsys window windows > "$ARTIFACTS/android-window.txt" || true
-grep -q "$APP_ID" "$ARTIFACTS/android-window.txt"
+grep -E "mFocusedApp|mCurrentFocus" "$ARTIFACTS/android-window.txt" \
+  | grep -q "$APP_ID"
 
 sleep 5
 # screencap via device file + pull (exec-out streaming died in CI).
