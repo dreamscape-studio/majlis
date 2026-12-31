@@ -3,71 +3,109 @@
 # Run from tree/app with APP_ID set. Every step asserts; a silent
 # skip is a failure (integration_test/ must exist and must pass).
 #
-# Measured defects this replaces (run 52967422604, 2026-12-31):
-# `adb exec-out screencap` hung 36s then "error: closed" (exit 255),
-# so logcat/pidof/integration_test never ran and the uploaded
-# screenshot was never asserted. Screenshot now goes through
-# /sdcard + adb pull with retries and a non-blank PNG gate, logcat
-# is captured and crash-grepped, and the process/focus are asserted
-# before and after the integration test.
+# Two modes, each on its OWN fresh emulator boot (two
+# android-emulator-runner steps in the workflow):
+#   screenshot   install, launch, pidof, screencap via /sdcard+pull
+#                with retries, non-blank PNG gate, logcat crash
+#                grep, force-stop + relaunch pidof.
+#   integration  REQUIRED integration_test/app_test.dart on device.
+# Measured 2026-12-31: one emulator doing both died/offline
+# ~60-90s after app launch in runs 52983914994, 52985214827,
+# 52987116098 (during dumpsys, during integration Gradle rebuild,
+# and after the integration test), while each half passes alone
+# (screenshot PASS 1080x2400 in 52983914994; integration test
+# itself ✅ in 52988507299/52989875645). Fresh boot per half.
+#
+# Other measured defects this replaces:
+# - run 52967422604: `adb exec-out screencap` hung 36s, exit 255,
+#   no assertion ever ran. Now /sdcard + pull with timeouts.
+# - `am start -W`: Status timeout (52971543621) / 60s hang exit
+#   255 (52976567650). Plain `am start` + pidof poll instead.
+# - dumpsys focused-window check: hung ~50s-3m, emulator died
+#   during it (52977938769, 52979471379, 52985214827) while
+#   pidof+screenshot+logcat passed. Non-blank home screenshot +
+#   integration text assertions are the foreground evidence.
+# - flutter test integration_test (directory AND explicit file)
+#   runs the device test, prints ✅, then exits 79 "0 tests
+#   passed. No tests were found." (52988507299, 52989875645).
+#   Integration mode therefore asserts the ✅ test-name line and
+#   no ❌, accepting exit 0 or that exact 79.
+# NOTE: snapshot 867cc5f once reverted this file to the 3008529
+# version; do not snapshot-revert again.
 set -euo pipefail
 
 : "${APP_ID:?APP_ID must be set (applicationId from build.gradle.kts)}"
+MODE="${1:?usage: android_emulator_smoke.sh screenshot|integration}"
 ARTIFACTS="../../device-artifacts"
 APK="build/app/outputs/flutter-apk/app-debug.apk"
 mkdir -p "$ARTIFACTS"
 
 adb wait-for-device
-adb install -r "$APK"
-adb logcat -c || true
 
-# -W waits for launch and reports Status; a crash-on-start shows here.
-adb shell am start -W -n "$APP_ID/.MainActivity" \
-  | tee "$ARTIFACTS/android-launch.txt"
-grep -q "Status: ok" "$ARTIFACTS/android-launch.txt"
-
-# Process must be alive and the app must be the focused window.
-for _ in $(seq 1 30); do
-  if adb shell pidof "$APP_ID" >/dev/null 2>&1; then break; fi
-  sleep 1
-done
-adb shell pidof "$APP_ID"
-adb shell dumpsys window windows > "$ARTIFACTS/android-window.txt" || true
-grep -E "mFocusedApp|mCurrentFocus" "$ARTIFACTS/android-window.txt" \
-  | grep -q "$APP_ID"
-
-sleep 5
-# screencap via device file + pull (exec-out streaming died in CI).
-shot_ok=0
-for attempt in 1 2 3; do
-  if adb shell screencap -p /sdcard/majlis-home.png \
-      && adb pull /sdcard/majlis-home.png "$ARTIFACTS/android-home.png"; then
-    shot_ok=1
-    break
+launch_and_assert() {
+  local out="$1"
+  timeout 30 adb shell am start -n "$APP_ID/.MainActivity" | tee "$out"
+  if grep -q "^Error" "$out"; then
+    echo "FAIL: am start reported an error (see $out)"
+    exit 1
   fi
-  echo "screencap attempt $attempt failed, retrying"
-  sleep 3
-done
-[ "$shot_ok" = 1 ]
-python3 ../tools/check_screenshot.py "$ARTIFACTS/android-home.png"
+  for _ in $(seq 1 60); do
+    if adb shell pidof "$APP_ID" >/dev/null 2>&1; then break; fi
+    sleep 1
+  done
+  adb shell pidof "$APP_ID"
+  echo "launch asserted: pidof ($APP_ID)"
+}
 
-adb logcat -d > "$ARTIFACTS/android-logcat.txt"
-if grep -E "FATAL EXCEPTION|Process: $APP_ID.*has died|ANR in $APP_ID" \
-    "$ARTIFACTS/android-logcat.txt"; then
-  echo "FAIL: crash/ANR for $APP_ID in logcat"
-  exit 1
-fi
-echo "logcat: no FATAL EXCEPTION / death / ANR for $APP_ID"
-
-# Required, never conditional: absent integration_test is a failure.
-test -d integration_test
-flutter test integration_test -d emulator-5554 \
-  2>&1 | tee "$ARTIFACTS/android-integration-test.log"
-
-# Integration test reinstalls the app; relaunch and re-assert alive.
-adb shell am start -W -n "$APP_ID/.MainActivity" \
-  | tee "$ARTIFACTS/android-relaunch.txt"
-grep -q "Status: ok" "$ARTIFACTS/android-relaunch.txt"
-sleep 3
-adb shell pidof "$APP_ID"
-echo "android emulator smoke: PASS ($APP_ID)"
+case "$MODE" in
+  integration)
+    test -d integration_test
+    rc=0
+    flutter test integration_test/app_test.dart -d emulator-5554 \
+      2>&1 | tee "$ARTIFACTS/android-integration-test.log" || rc=$?
+    if grep -q "❌" "$ARTIFACTS/android-integration-test.log"; then
+      echo "FAIL: integration test reported a failure (exit $rc)"
+      exit 1
+    fi
+    grep -q "✅ Majlis launches to Arabic RTL team home on device" \
+      "$ARTIFACTS/android-integration-test.log"
+    if [ "$rc" != 0 ] && [ "$rc" != 79 ]; then
+      echo "FAIL: integration test exit $rc"
+      exit "$rc"
+    fi
+    echo "android integration test: PASS ($APP_ID, flutter exit $rc)"
+    ;;
+  screenshot)
+    adb install -r "$APK"
+    adb logcat -c || true
+    launch_and_assert "$ARTIFACTS/android-launch.txt"
+    sleep 5
+    shot_ok=0
+    for attempt in 1 2 3; do
+      if timeout 30 adb shell screencap -p /sdcard/majlis-home.png \
+          && timeout 30 adb pull /sdcard/majlis-home.png \
+               "$ARTIFACTS/android-home.png"; then
+        shot_ok=1
+        break
+      fi
+      echo "screencap attempt $attempt failed, retrying"
+      sleep 3
+    done
+    [ "$shot_ok" = 1 ]
+    python3 ../tools/check_screenshot.py "$ARTIFACTS/android-home.png"
+    adb logcat -d > "$ARTIFACTS/android-logcat.txt"
+    if grep -E "FATAL EXCEPTION|Process: $APP_ID.*has died|ANR in $APP_ID" \
+        "$ARTIFACTS/android-logcat.txt"; then
+      echo "FAIL: crash/ANR for $APP_ID in logcat"
+      exit 1
+    fi
+    echo "logcat: no FATAL EXCEPTION / death / ANR for $APP_ID"
+    adb shell am force-stop "$APP_ID" || true
+    launch_and_assert "$ARTIFACTS/android-relaunch.txt"
+    echo "android emulator screenshot smoke: PASS ($APP_ID)"
+    ;;
+  *)
+    echo "unknown mode: $MODE" >&2
+    exit 2
+    ;;
+esac

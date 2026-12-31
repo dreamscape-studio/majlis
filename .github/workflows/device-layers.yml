@@ -187,8 +187,12 @@ jobs:
           sudo udevadm control --reload-rules
           sudo udevadm trigger --name-match=kvm
 
-      # Each script line runs as its own command; no line continuations.
-      - name: Emulator smoke test
+      # Two fresh emulator boots: one emulator doing screenshot +
+      # integration died/offline ~60-90s after app launch in runs
+      # 52983914994/52985214827/52987116098, while each half passes
+      # alone (branch run 52991333844 SUCCESS). Assertions live in
+      # the repo script (see its header for the measured defects).
+      - name: Emulator screenshot smoke test
         uses: reactivecircus/android-emulator-runner@a421e43855164a8197daf9d8d40fe71c6996bb0d # v2.38.0
         with:
           api-level: 35
@@ -196,15 +200,21 @@ jobs:
           arch: x86_64
           profile: pixel_6
           disable-animations: true
-          emulator-options: -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -camera-back none
+          emulator-options: -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -camera-back none -memory 4096 -cores 2 -feature -Vulkan
           working-directory: tree/app
-          # Assertions live in the repo script (install, launch
-          # Status: ok, pidof, focused window, screencap via
-          # /sdcard+pull with retries, non-blank PNG gate, logcat
-          # crash grep, REQUIRED integration_test, relaunch).
-          # Replaces exec-out screencap which died "error: closed"
-          # exit 255 in run 52967422604 before any assertion ran.
-          script: bash ../tools/android_emulator_smoke.sh
+          script: bash ../tools/android_emulator_smoke.sh screenshot
+
+      - name: Emulator integration test
+        uses: reactivecircus/android-emulator-runner@a421e43855164a8197daf9d8d40fe71c6996bb0d # v2.38.0
+        with:
+          api-level: 35
+          target: google_apis
+          arch: x86_64
+          profile: pixel_6
+          disable-animations: true
+          emulator-options: -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -camera-back none -memory 4096 -cores 2 -feature -Vulkan
+          working-directory: tree/app
+          script: bash ../tools/android_emulator_smoke.sh integration
 
       - name: Upload Android artifacts
         if: always()

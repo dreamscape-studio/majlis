@@ -138,18 +138,37 @@ try {
         `performance.getEntriesByType('resource').map((r) => r.name.split('/').pop() + ':' + Math.round(r.duration) + 'ms').join(' ')`);
       console.error(`[resources @${i / 2}s] ${resources}`);
     }
+    // Deep query incl. shadow roots: newer Flutter web may host
+    // the scene/canvas inside shadow DOM, invisible to a plain
+    // document.querySelector (build runs, no error, rAF ok, yet
+    // no light-DOM canvas in runs 52976567650..52982335242).
     scene = await evaluate(ws, `(() => {
-      const view = document.querySelector('flutter-view');
-      if (!view) return false;
-      const canvas = document.querySelector('canvas');
-      const host = document.querySelector('flt-scene-host');
-      return Boolean((canvas && canvas.width > 0) || host);
+      if (!document.querySelector('flutter-view')) return false;
+      const deep = (root, sel) => {
+        if (root.querySelector && root.querySelector(sel)) return true;
+        for (const el of root.querySelectorAll ? root.querySelectorAll('*') : []) {
+          if (el.shadowRoot && deep(el.shadowRoot, sel)) return true;
+        }
+        return false;
+      };
+      return deep(document, 'canvas') || deep(document, 'flt-scene-host');
     })()`);
   }
   if (!scene) {
+    // Capture anyway: the PNG artifact is the evidence of what
+    // actually rendered, then fail loudly.
     const dom = await evaluate(ws, 'document.documentElement.outerHTML');
     writeFileSync(domPath, `<!DOCTYPE html>\n${dom}`);
-    throw new Error(`flutter scene/canvas never appeared${pageError ? `; page exception: ${pageError}` : ' within 90s'} (see DOM artifact + console above)`);
+    try {
+      const { data } = await send(ws, 'Page.captureScreenshot', {
+        format: 'png', fromSurface: true,
+      });
+      writeFileSync(pngPath, Buffer.from(data, 'base64'));
+      console.error(`timeout screenshot written: ${pngPath}`);
+    } catch (e) {
+      console.error(`timeout screenshot failed: ${e.message}`);
+    }
+    throw new Error(`flutter scene/canvas never appeared${pageError ? `; page exception: ${pageError}` : ' within 90s'} (see DOM/PNG artifacts + console above)`);
   }
   console.error('flutter scene present; waiting for frames to draw');
   await evaluate(ws, `new Promise((r) =>
