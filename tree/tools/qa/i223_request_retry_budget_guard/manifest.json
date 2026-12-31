@@ -1,0 +1,18 @@
+{
+  "task": "I-223",
+  "slice": "relay/request_retry_budget_guard/",
+  "files": {
+    "relay/request_retry_budget_guard/request_retry_budget_guard.py": {
+      "bytes": 8679,
+      "sha256": "2749c079b65a0a8ca9cb753b7777945cb987c4fc20e64d906ae9da63fad8c51d"
+    },
+    "relay/request_retry_budget_guard/test_request_retry_budget_guard.py": {
+      "bytes": 9659,
+      "sha256": "718326a2c01ab5bda6229617868fa01d10f2f7acf94e48b211c5702dfd9ab72f"
+    },
+    "relay/request_retry_budget_guard/README.md": {
+      "bytes": 2758,
+      "sha256": "000fd7128c489db31ec25df64a82bea5b1975ab6af0327d2897ebea118aa07cf"
+    }
+  }
+}

@@ -1,0 +1,20 @@
+✔ enqueue starts queued, claims FIFO into sending, then sent (2.008388ms)
+✔ failed attempt goes to retry with exponential backoff, not due early (1.627285ms)
+✔ backoff is capped and budget exhaustion lands in terminal failed (0.261953ms)
+✔ author can retryFailed with a fresh budget or remove a failed item (0.295294ms)
+✔ duplicate ids and empty fields are rejected (0.778891ms)
+✔ invalid transitions throw instead of silently changing state (0.322354ms)
+✔ no item ever claims a sender signature (0.384558ms)
+✔ snapshot counts every explicit state for the author UI (1.394486ms)
+✔ serialize/restore round-trips and recovers a crashed sending item (0.633953ms)
+✔ restore of an exhausted sending item lands in failed (0.436736ms)
+✔ restore rejects malformed snapshots and duplicate ids (0.41256ms)
+✔ returned items are copies; mutating them does not corrupt the queue (0.192549ms)
+ℹ tests 12
+ℹ suites 0
+ℹ pass 12
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 267.699703

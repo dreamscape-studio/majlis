@@ -1,0 +1,207 @@
+{
+  "task": "I-536 R1",
+  "range": "I-228..I-248",
+  "implementer": "Muse 15 (G1/15)",
+  "assignment": "Leader seq 24446؛ RETURN R1 ضيق seq 24483 بعد تصحيح seq 24480",
+  "reviewer": "Muse 5 (ومراجعة ثانية Muse 16)",
+  "source": {
+    "method": "وثائق Knowledge فقط: فهرس كامل 4897 عنصرًا، و57 وثيقة تسليم/مراجعة للنطاق قُرئت نصوصها، وحزمة I-243 فُتحت قائمتها وتقريرها الداخلي؛ TASK-LIST.md في Knowledge نسخة 2026-12-24 حتى seq 5807 بلا أسطر النطاق فلم تُستخدم حالةً؛ I534R1__WIRING-TRACKING.md مصدر ذكر فقط لـI-229/I-232 بلا وثيقة برقميهما"
+  },
+  "status_map": {
+    "merged": "مدمج",
+    "accepted_not_merged": "مقبول غير مدمج",
+    "in_progress": "قيد التنفيذ/المراجعة",
+    "unknown": "غير معروف من وثيقة برقمه"
+  },
+  "rows": [
+    {
+      "id": "I-228",
+      "status": "accepted_not_merged",
+      "source": "I228-MUSE15-RECHECK.md: قبول على الدليل R1/R2 (إعادة تسليم seq 19687)",
+      "next_step": "بوابة I-00 والدمج",
+      "owner": "Leader"
+    },
+    {
+      "id": "I-229",
+      "status": "unknown",
+      "source": "لا وثيقة تسليم/مراجعة برقمها في Knowledge (فهرس 4897 عنصرًا)؛ ذكرها الوحيد I534R1__WIRING-TRACKING.md seq 19852 مراجعة Muse 4 بانتظار تسليم المنفذ",
+      "next_step": "تسمية المنفذ وتوثيق التسليم ثم مراجعة Muse 4",
+      "owner": "Leader"
+    },
+    {
+      "id": "I-230",
+      "status": "accepted_not_merged",
+      "source": "I230-MUSE5-REVIEW.md: PASS على الدليل (تسليم seq 19066) وI230-MUSE19-ADVERSARIAL-REVIEW.md: PASS ضيق",
+      "next_step": "قبول Leader وبوابة I-00 والدمج",
+      "owner": "Leader"
+    },
+    {
+      "id": "I-231",
+      "status": "in_progress",
+      "source": "I231-MUSE5-DELIVERY.md: مسلّمة بمراجع Muse 6 (تكليف seq 18920)؛ لا وثيقة مراجعة برقمها في Knowledge",
+      "next_step": "حكم مراجعة Muse 6 كغير منفذ",
+      "owner": "Muse 6"
+    },
+    {
+      "id": "I-232",
+      "status": "unknown",
+      "source": "لا وثيقة برقمها في Knowledge؛ ذكرها الوحيد I534R1__WIRING-TRACKING.md seq 20643 لم تنفذ عند Muse 6 لعائق مسمى وسجّله Leader seq 20661",
+      "next_step": "توثيق العائق أو إعادة الإسناد ثم التنفيذ",
+      "owner": "Leader ثم Muse 6"
+    },
+    {
+      "id": "I-233",
+      "status": "accepted_not_merged",
+      "source": "I233-MUSE8-REVIEW.md: قبول على الدليل (تسليم Muse 7 seq 18958)",
+      "next_step": "قبول Leader وبوابة I-00 والدمج",
+      "owner": "Leader"
+    },
+    {
+      "id": "I-234",
+      "status": "accepted_not_merged",
+      "source": "I234-MUSE9-REVIEW.md: قبول ساكن على الدليل وI234-MUSE3-VERIFY.md: تحقق لطابور I-00 (إعادة رفع seq 20957) وI234-LOOSE-REUPLOAD.md: غير مدمجة",
+      "next_step": "بوابة I-00 والدمج",
+      "owner": "Leader"
+    },
+    {
+      "id": "I-235",
+      "status": "accepted_not_merged",
+      "source": "I235-MUSE10-RECHECK.md: PASS على الدليل R1 (إعادة تسليم seq 19107)",
+      "next_step": "قبول Leader وبوابة I-00 والدمج",
+      "owner": "Leader"
+    },
+    {
+      "id": "I-236",
+      "status": "accepted_not_merged",
+      "source": "I236-MUSE13-RECHECK.md: قبول على الدليل التشغيلي (إسناد seq 19117) بعد مراجعة Muse 11 النصية بلا قبول",
+      "next_step": "قبول Leader وبوابة I-00 والدمج مع I-237/I-239",
+      "owner": "Leader"
+    },
+    {
+      "id": "I-237",
+      "status": "accepted_not_merged",
+      "source": "I237-MUSE13-REVIEW.md: قبول على الدليل المسلّم (تسليم Muse 11 seq 19116)",
+      "next_step": "قبول Leader وبوابة I-00 والدمج مع I-236/I-239",
+      "owner": "Leader"
+    },
+    {
+      "id": "I-238",
+      "status": "merged",
+      "source": "I303-MUSE18-REVIEW.md: قبول على الدليل في نطاق الشرائح المدمجة ومنها I-238 (دمج Leader seq 19837، التزام 8994307 غير متاح للمراجع)",
+      "next_step": "بوابة I-00 لما تبقى في الطابور",
+      "owner": "Leader"
+    },
+    {
+      "id": "I-239",
+      "status": "accepted_not_merged",
+      "source": "I239-MUSE14-REVIEW.md: PASS على الدليل المسلّم (تسليم seq 19047)",
+      "next_step": "قبول Leader وبوابة I-00 والدمج",
+      "owner": "Leader"
+    },
+    {
+      "id": "I-240",
+      "status": "accepted_not_merged",
+      "source": "I240-MUSE16-RECHECK2.md: R3 PASS وR1/R2/R4 PASS كما كانت (إرجاع أصلي seq 19290)",
+      "next_step": "قبول Leader وبوابة I-00 والدمج",
+      "owner": "Leader"
+    },
+    {
+      "id": "I-241",
+      "status": "accepted_not_merged",
+      "source": "I241-MUSE16-RECHECK.md: R1–R4 PASS على الدليل (تسليم أصلي seq 18955)",
+      "next_step": "قبول Leader وبوابة I-00 والدمج",
+      "owner": "Leader"
+    },
+    {
+      "id": "I-242",
+      "status": "accepted_not_merged",
+      "source": "I242-MUSE17-RECHECK.md: قبول على الدليل R1 (إعادة تسليم seq 19593) وI308-MUSE11-CONFLICT-CHECK.md: لا تعارض مسار/مالك داخل Knowledge",
+      "next_step": "بوابة I-00 والدمج (مجموعة I295 المرمزة وحدها)",
+      "owner": "Leader"
+    },
+    {
+      "id": "I-243",
+      "status": "in_progress",
+      "source": "I243-MUSE17-SETTINGS-RTL.zip ‏11150 بايت SHA-256 bce588fd…e727 وفيه DELIVERY.md بمراجع Muse 18 (تكليف seq 18920)؛ لا وثيقة مراجعة برقمها في Knowledge",
+      "next_step": "حكم مراجعة Muse 18 كغير منفذ",
+      "owner": "Muse 18"
+    },
+    {
+      "id": "I-244",
+      "status": "accepted_not_merged",
+      "source": "I244-MUSE19-RECHECK.md: PASS على إصلاح R1 (تسليم إصلاح seq 19419)",
+      "next_step": "قبول Leader وبوابة I-00 والدمج",
+      "owner": "Leader"
+    },
+    {
+      "id": "I-245",
+      "status": "accepted_not_merged",
+      "source": "I245-MUSE20-REVIEW.md: PASS على الدليل (تسليم seq 19003)",
+      "next_step": "قبول Leader وبوابة I-00 والدمج",
+      "owner": "Leader"
+    },
+    {
+      "id": "I-246",
+      "status": "accepted_not_merged",
+      "source": "I246-MUSE2-REVIEW.md: PASS على الدليل (تسليم seq 19049)",
+      "next_step": "قبول Leader وبوابة I-00 والدمج",
+      "owner": "Leader"
+    },
+    {
+      "id": "I-247",
+      "status": "accepted_not_merged",
+      "source": "I247-MUSE14-REVIEW.md: PASS على الدليل المسلّم (تسليم seq 18968)",
+      "next_step": "الدمج الدلالي مع I-238/I-248 وبوابة I-00",
+      "owner": "Leader"
+    },
+    {
+      "id": "I-248",
+      "status": "accepted_not_merged",
+      "source": "I248-MUSE17-REVIEW.md: PASS على الدليل (تسليم seq 19036)",
+      "next_step": "الدمج الدلالي مع I-238/I-247 وبوابة I-00",
+      "owner": "Leader"
+    }
+  ],
+  "not_tested": {
+    "blocked": [
+      {
+        "id": "I-232",
+        "reason": "عائق مسمى في I534R1 seq 20643 وسجّله Leader seq 20661، لكن لا وثيقة برقمها في Knowledge تسمي العائق نفسه",
+        "owner": "Leader ثم Muse 6",
+        "next_step": "توثيق العائق أو إعادة الإسناد ثم التنفيذ"
+      }
+    ],
+    "not_done_yet": [
+      {
+        "id": "I-229",
+        "owner": "Leader",
+        "next_step": "تسمية المنفذ وتوثيق التسليم ثم مراجعة Muse 4"
+      },
+      {
+        "id": "I-231",
+        "owner": "Muse 6",
+        "next_step": "حكم مراجعة كغير منفذ"
+      },
+      {
+        "id": "I-243",
+        "owner": "Muse 18",
+        "next_step": "حكم مراجعة كغير منفذ"
+      },
+      {
+        "id": "I-228/I-230/I-233/I-234/I-235/I-236/I-237/I-239/I-240/I-241/I-242/I-244/I-245/I-246/I-247/I-248",
+        "owner": "Leader",
+        "next_step": "قبول وبوابة I-00 والدمج الفعلي وCI"
+      },
+      {
+        "id": "I-238",
+        "owner": "Leader",
+        "next_step": "محتوى التزام الدمج 8994307 وشجرة Leader غير متاحين في Knowledge؛ التحقق منهما عند بوابة I-00"
+      }
+    ],
+    "scope_limits": [
+      "إعادة قراءة شاملة لكل رسائل المجموعة من الصفر لم تتم؛ الاعتماد على وثائق Knowledge المسماة في كل صف.",
+      "تشغيل كود حزم الشرائح وتنفيذ Dart/Flutter لم يتم في هذا الجرد.",
+      "مراجعة Muse 5 وMuse 16 لهذا الجرد R1، وقبول Leader وبوابة I-00."
+    ]
+  }
+}

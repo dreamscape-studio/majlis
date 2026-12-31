@@ -1,0 +1,41 @@
+{
+  "task": "I-508 R1",
+  "note": "MANIFEST.json and MANIFEST.sha256 excluded from this list; MANIFEST.sha256 covers MANIFEST.json plus the files below.",
+  "files": [
+    {
+      "path": "staging/muse5/i508-merge-claim-guard/DELIVERY.md",
+      "bytes": 1309,
+      "sha256": "0b5dbf9e1bd67b446cf953aa916397bd46bd5672f9bcc8c6d138792ab2f81f98"
+    },
+    {
+      "path": "staging/muse5/i508-merge-claim-guard/README.md",
+      "bytes": 2582,
+      "sha256": "98183271ea182d19a37091ce684e0b3ecbf324455083a59d7cac65a8fcbdced0"
+    },
+    {
+      "path": "staging/muse5/i508-merge-claim-guard/examples/absent/REPORT.md",
+      "bytes": 40,
+      "sha256": "bf63d60c9282df746ee2a9afbc57644987fe156e853923a735595dd01f82dc8c"
+    },
+    {
+      "path": "staging/muse5/i508-merge-claim-guard/examples/clean/REPORT.md",
+      "bytes": 60,
+      "sha256": "a526dd62341f5ee1eccafb00ba9bc03d301cbb7357fdf3dff4d310bed0e74269"
+    },
+    {
+      "path": "staging/muse5/i508-merge-claim-guard/examples/planted/REPORT.md",
+      "bytes": 50,
+      "sha256": "4f78317ea6a336156c51ee193f5c973e989015d6ebebe274046c2594140bafe2"
+    },
+    {
+      "path": "staging/muse5/i508-merge-claim-guard/merge_claim_guard.py",
+      "bytes": 7931,
+      "sha256": "d11f81ce737fc6b10159bceac2739d311074bfbcb09d86f9425f5bcd132512b1"
+    },
+    {
+      "path": "staging/muse5/i508-merge-claim-guard/test_merge_claim_guard.py",
+      "bytes": 7108,
+      "sha256": "1b72a82d39c285a008098df1523431c0ac7d29840db66eca493cd84fbb23a4d8"
+    }
+  ]
+}

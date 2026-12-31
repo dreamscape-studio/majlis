@@ -1,0 +1,1170 @@
+{
+  "SPDXID": "SPDXRef-DOCUMENT",
+  "comment": "Shipped-only, from final tree at git HEAD 723bc6749218f929e265b1fde2acc961def8bd61; source-file sha256 values are in sbom-manifest.json.",
+  "creationInfo": {
+    "created": "2026-12-31T09:47:02Z",
+    "creators": [
+      "Tool: tree/tools/generate_sbom.py-1"
+    ]
+  },
+  "dataLicense": "CC0-1.0",
+  "documentNamespace": "https://dreamscape-studio.invalid/majlis/sbom/3d90de40-3bbc-57c2-b3bf-06ef2d5d99b7",
+  "hasExtractedLicensingInfos": [],
+  "name": "Majlis shipped SBOM",
+  "packages": [
+    {
+      "SPDXID": "SPDXRef-first-party-majlis-app",
+      "comment": "app/pubspec.yaml",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "AGPL-3.0-only",
+      "name": "majlis_app",
+      "supplier": "Organization: DreamScape Studio",
+      "versionInfo": "1.0.0+1"
+    },
+    {
+      "SPDXID": "SPDXRef-first-party-majlis-relay",
+      "comment": "zero runtime dependencies (package.json)",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "AGPL-3.0-only",
+      "name": "majlis-relay",
+      "supplier": "Organization: DreamScape Studio",
+      "versionInfo": "0.1.0"
+    },
+    {
+      "SPDXID": "SPDXRef-first-party--majlis-connectors",
+      "comment": "zero dependencies (package.json)",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "AGPL-3.0-only",
+      "name": "@majlis/connectors",
+      "supplier": "Organization: DreamScape Studio",
+      "versionInfo": "0.1.0"
+    },
+    {
+      "SPDXID": "SPDXRef-first-party-majlis-core",
+      "comment": "zero dependencies (Cargo.toml/Cargo.lock)",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "AGPL-3.0-only",
+      "name": "majlis-core",
+      "supplier": "Organization: DreamScape Studio",
+      "versionInfo": "0.1.0"
+    },
+    {
+      "SPDXID": "SPDXRef-first-party-majlis-e2ee-envelope",
+      "comment": "platform WebCrypto only; no dependency (docs/THIRD-PARTY-LICENCES.md)",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "AGPL-3.0-only",
+      "name": "majlis-e2ee-envelope",
+      "supplier": "Organization: DreamScape Studio",
+      "versionInfo": "unversioned-in-tree"
+    },
+    {
+      "SPDXID": "SPDXRef-first-party-majlis-core-python",
+      "comment": "Python standard library only (dataclasses, enum)",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "AGPL-3.0-only",
+      "name": "majlis-core-python",
+      "supplier": "Organization: DreamScape Studio",
+      "versionInfo": "unversioned-in-tree"
+    },
+    {
+      "SPDXID": "SPDXRef-pub-args",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "d0481093c50b1da8910eb0bb301626d4d8eb7284aa739614d2b394ee09e3ea04"
+        }
+      ],
+      "downloadLocation": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:pub/args@2.7.0",
+          "referenceType": "purl"
+        }
+      ],
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "name": "args",
+      "versionInfo": "2.7.0"
+    },
+    {
+      "SPDXID": "SPDXRef-pub-characters",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "faf38497bda5ead2a8c7615f4f7939df04333478bf32e4173fcb06d428b5716b"
+        }
+      ],
+      "downloadLocation": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:pub/characters@1.4.1",
+          "referenceType": "purl"
+        }
+      ],
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "name": "characters",
+      "versionInfo": "1.4.1"
+    },
+    {
+      "SPDXID": "SPDXRef-pub-cli_util",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "d074d976edc0137e8730a064b22c8e5ea25c7ef7dde32bd94ab736934fb815f5"
+        }
+      ],
+      "downloadLocation": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:pub/cli_util@0.6.2",
+          "referenceType": "purl"
+        }
+      ],
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "name": "cli_util",
+      "versionInfo": "0.6.2"
+    },
+    {
+      "SPDXID": "SPDXRef-pub-clock",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "e51d50bca3217c9a9fa2b41a30e4a38971133f5f9ec7a3d57bae095007f1d28e"
+        }
+      ],
+      "downloadLocation": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:pub/clock@1.1.3",
+          "referenceType": "purl"
+        }
+      ],
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "name": "clock",
+      "versionInfo": "1.1.3"
+    },
+    {
+      "SPDXID": "SPDXRef-pub-code_assets",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "1ef22a0be3af9370bd9481ac76db114db92bfe75d5ca2b2d7bc911764478a4d9"
+        }
+      ],
+      "downloadLocation": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:pub/code_assets@2.2.0",
+          "referenceType": "purl"
+        }
+      ],
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "name": "code_assets",
+      "versionInfo": "2.2.0"
+    },
+    {
+      "SPDXID": "SPDXRef-pub-collection",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "2f5709ae4d3d59dd8f7cd309b4e023046b57d8a6c82130785d2b0e5868084e76"
+        }
+      ],
+      "downloadLocation": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:pub/collection@1.19.1",
+          "referenceType": "purl"
+        }
+      ],
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "name": "collection",
+      "versionInfo": "1.19.1"
+    },
+    {
+      "SPDXID": "SPDXRef-pub-crypto",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "e3626ae6270383c9e3a549f34c9e4cd26c09ae6a9adaab2bf4737a00340efdc4"
+        }
+      ],
+      "downloadLocation": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:pub/crypto@3.0.8",
+          "referenceType": "purl"
+        }
+      ],
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "name": "crypto",
+      "versionInfo": "3.0.8"
+    },
+    {
+      "SPDXID": "SPDXRef-pub-cupertino_icons",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "41e005c33bd814be4d3096aff55b1908d419fde52ca656c8c47719ec745873cd"
+        }
+      ],
+      "downloadLocation": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:pub/cupertino_icons@1.0.9",
+          "referenceType": "purl"
+        }
+      ],
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "name": "cupertino_icons",
+      "versionInfo": "1.0.9"
+    },
+    {
+      "SPDXID": "SPDXRef-pub-cupertino_ui",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "97e193a476a8aae209594f9378dfffe4912ab9a4fe9616a8caacdcb788a8133f"
+        }
+      ],
+      "downloadLocation": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:pub/cupertino_ui@1.1.8",
+          "referenceType": "purl"
+        }
+      ],
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "name": "cupertino_ui",
+      "versionInfo": "1.1.8"
+    },
+    {
+      "SPDXID": "SPDXRef-pub-ffi",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "6d7fd89431262d8f3125e81b50d3847a091d846eafcd4fdb88dd06f36d705a45"
+        }
+      ],
+      "downloadLocation": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:pub/ffi@2.2.0",
+          "referenceType": "purl"
+        }
+      ],
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "name": "ffi",
+      "versionInfo": "2.2.0"
+    },
+    {
+      "SPDXID": "SPDXRef-pub-ffi_leak_tracker",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "4093d4ef9ca06ffe2786e73bfb25e22aa92112b9bb4ec941f11e3e6b61489a97"
+        }
+      ],
+      "downloadLocation": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:pub/ffi_leak_tracker@0.1.2",
+          "referenceType": "purl"
+        }
+      ],
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "name": "ffi_leak_tracker",
+      "versionInfo": "0.1.2"
+    },
+    {
+      "SPDXID": "SPDXRef-pub-flutter",
+      "comment": "sdk source; pubspec.lock records no sha256",
+      "downloadLocation": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:pub/flutter@0.0.0",
+          "referenceType": "purl"
+        }
+      ],
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "name": "flutter",
+      "versionInfo": "0.0.0"
+    },
+    {
+      "SPDXID": "SPDXRef-pub-flutter_localizations",
+      "comment": "sdk source; pubspec.lock records no sha256",
+      "downloadLocation": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:pub/flutter_localizations@0.0.0",
+          "referenceType": "purl"
+        }
+      ],
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "name": "flutter_localizations",
+      "versionInfo": "0.0.0"
+    },
+    {
+      "SPDXID": "SPDXRef-pub-flutter_secure_storage",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "d4e1fb6b2cb524868929e78dc0282fa000554b22060fb53789dc481c9fc95bb8"
+        }
+      ],
+      "downloadLocation": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:pub/flutter_secure_storage@11.2.0",
+          "referenceType": "purl"
+        }
+      ],
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "name": "flutter_secure_storage",
+      "versionInfo": "11.2.0"
+    },
+    {
+      "SPDXID": "SPDXRef-pub-flutter_secure_storage_darwin",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "a031ceac9b070e62ef183cd7f7d1a8798ebde402d5049f0fe6eb3a51bd797a21"
+        }
+      ],
+      "downloadLocation": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:pub/flutter_secure_storage_darwin@0.4.3",
+          "referenceType": "purl"
+        }
+      ],
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "name": "flutter_secure_storage_darwin",
+      "versionInfo": "0.4.3"
+    },
+    {
+      "SPDXID": "SPDXRef-pub-flutter_secure_storage_linux",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "caa75bd78f017422912e3a904933113b2428eb79f981ac37acd2dd2a700458ea"
+        }
+      ],
+      "downloadLocation": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:pub/flutter_secure_storage_linux@3.0.3",
+          "referenceType": "purl"
+        }
+      ],
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "name": "flutter_secure_storage_linux",
+      "versionInfo": "3.0.3"
+    },
+    {
+      "SPDXID": "SPDXRef-pub-flutter_secure_storage_platform_interface",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "64951127f001f546891c86f414972bf49ef2c4c8a4c92c65f5790cc0c9100045"
+        }
+      ],
+      "downloadLocation": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:pub/flutter_secure_storage_platform_interface@2.1.1",
+          "referenceType": "purl"
+        }
+      ],
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "name": "flutter_secure_storage_platform_interface",
+      "versionInfo": "2.1.1"
+    },
+    {
+      "SPDXID": "SPDXRef-pub-flutter_secure_storage_web",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "073a62b3aeb866ab4ce795f960413948e51e5a42a9b0c8333b6daf5bb3208a1c"
+        }
+      ],
+      "downloadLocation": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:pub/flutter_secure_storage_web@2.1.1",
+          "referenceType": "purl"
+        }
+      ],
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "name": "flutter_secure_storage_web",
+      "versionInfo": "2.1.1"
+    },
+    {
+      "SPDXID": "SPDXRef-pub-flutter_secure_storage_windows",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "471951813a97006d899db4948acc654a4f28c440083ea08178935ce20b173ec1"
+        }
+      ],
+      "downloadLocation": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:pub/flutter_secure_storage_windows@4.2.2",
+          "referenceType": "purl"
+        }
+      ],
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "name": "flutter_secure_storage_windows",
+      "versionInfo": "4.2.2"
+    },
+    {
+      "SPDXID": "SPDXRef-pub-flutter_web_plugins",
+      "comment": "sdk source; pubspec.lock records no sha256",
+      "downloadLocation": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:pub/flutter_web_plugins@0.0.0",
+          "referenceType": "purl"
+        }
+      ],
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "name": "flutter_web_plugins",
+      "versionInfo": "0.0.0"
+    },
+    {
+      "SPDXID": "SPDXRef-pub-go_router",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "e6a22be350fee0b36b17cbb9f786fec804d314b9187149353877a575ef25ef2c"
+        }
+      ],
+      "downloadLocation": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:pub/go_router@18.2.1",
+          "referenceType": "purl"
+        }
+      ],
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "name": "go_router",
+      "versionInfo": "18.2.1"
+    },
+    {
+      "SPDXID": "SPDXRef-pub-hooks",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "eaac480a35ec0814146c2c48d96aaa829e0e44a7662c88ae84c9edf4bc35651f"
+        }
+      ],
+      "downloadLocation": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:pub/hooks@2.2.0",
+          "referenceType": "purl"
+        }
+      ],
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "name": "hooks",
+      "versionInfo": "2.2.0"
+    },
+    {
+      "SPDXID": "SPDXRef-pub-intl",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "1ca20c894b1717686a2319b8548763d812bc0aabdac580420a44c5178c57a867"
+        }
+      ],
+      "downloadLocation": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:pub/intl@0.20.3",
+          "referenceType": "purl"
+        }
+      ],
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "name": "intl",
+      "versionInfo": "0.20.3"
+    },
+    {
+      "SPDXID": "SPDXRef-pub-jni",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "d8a582a3d24d7445b96497f9b0a02c6b12d58f3d8100135c35f5b0d4a6e8fdc6"
+        }
+      ],
+      "downloadLocation": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:pub/jni@1.3.0",
+          "referenceType": "purl"
+        }
+      ],
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "name": "jni",
+      "versionInfo": "1.3.0"
+    },
+    {
+      "SPDXID": "SPDXRef-pub-jni_flutter",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "fc3c47be79a79e184af17ae14359dd9d2d27cf87d17749f809f86d84cd3d8561"
+        }
+      ],
+      "downloadLocation": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:pub/jni_flutter@1.1.1",
+          "referenceType": "purl"
+        }
+      ],
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "name": "jni_flutter",
+      "versionInfo": "1.1.1"
+    },
+    {
+      "SPDXID": "SPDXRef-pub-jni_util",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "ed3b9d3bad508b9fe91fcd7bfc8dc0d45c24173ecad2c48a035a2eec1f8b09e1"
+        }
+      ],
+      "downloadLocation": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:pub/jni_util@1.0.1",
+          "referenceType": "purl"
+        }
+      ],
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "name": "jni_util",
+      "versionInfo": "1.0.1"
+    },
+    {
+      "SPDXID": "SPDXRef-pub-listen",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "47501a08016a43fcad79252439d723f50f14f88fa7bfd8a177e0a417e5c9e1f2"
+        }
+      ],
+      "downloadLocation": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:pub/listen@1.0.1",
+          "referenceType": "purl"
+        }
+      ],
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "name": "listen",
+      "versionInfo": "1.0.1"
+    },
+    {
+      "SPDXID": "SPDXRef-pub-logging",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "c8245ada5f1717ed44271ed1c26b8ce85ca3228fd2ffdb75468ab01979309d61"
+        }
+      ],
+      "downloadLocation": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:pub/logging@1.3.0",
+          "referenceType": "purl"
+        }
+      ],
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "name": "logging",
+      "versionInfo": "1.3.0"
+    },
+    {
+      "SPDXID": "SPDXRef-pub-material_color_utilities",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "9c337007e82b1889149c82ed242ed1cb24a66044e30979c44912381e9be4c48b"
+        }
+      ],
+      "downloadLocation": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:pub/material_color_utilities@0.13.0",
+          "referenceType": "purl"
+        }
+      ],
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "name": "material_color_utilities",
+      "versionInfo": "0.13.0"
+    },
+    {
+      "SPDXID": "SPDXRef-pub-material_ui",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "78e38fa3f51c5210da9f4880a5ced6104286d03bec9852bc36339f204e80c626"
+        }
+      ],
+      "downloadLocation": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:pub/material_ui@1.14.0",
+          "referenceType": "purl"
+        }
+      ],
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "name": "material_ui",
+      "versionInfo": "1.14.0"
+    },
+    {
+      "SPDXID": "SPDXRef-pub-meta",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "307249ce4ff29d58a18e97f6345f539382eb9c9c29ecda628900f31de0443dd9"
+        }
+      ],
+      "downloadLocation": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:pub/meta@1.19.0",
+          "referenceType": "purl"
+        }
+      ],
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "name": "meta",
+      "versionInfo": "1.19.0"
+    },
+    {
+      "SPDXID": "SPDXRef-pub-objective_c",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "c965d264fd4b0b4dd402dce9d049b70656bf98d3ca108b9bc55d2544ceadbe5e"
+        }
+      ],
+      "downloadLocation": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:pub/objective_c@9.6.4",
+          "referenceType": "purl"
+        }
+      ],
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "name": "objective_c",
+      "versionInfo": "9.6.4"
+    },
+    {
+      "SPDXID": "SPDXRef-pub-package_config",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "ffcf4cf3d6c0b74ac43708d9f56625506e8a68aa935abe9d267a7330f320eb5d"
+        }
+      ],
+      "downloadLocation": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:pub/package_config@3.0.0",
+          "referenceType": "purl"
+        }
+      ],
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "name": "package_config",
+      "versionInfo": "3.0.0"
+    },
+    {
+      "SPDXID": "SPDXRef-pub-path",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "75cca69d1490965be98c73ceaea117e8a04dd21217b37b292c9ddbec0d955bc5"
+        }
+      ],
+      "downloadLocation": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:pub/path@1.9.1",
+          "referenceType": "purl"
+        }
+      ],
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "name": "path",
+      "versionInfo": "1.9.1"
+    },
+    {
+      "SPDXID": "SPDXRef-pub-path_provider",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "0c96a414722bb63f2aa059adef62ff675bb019630b02d45813aedd09669fd413"
+        }
+      ],
+      "downloadLocation": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:pub/path_provider@2.1.7",
+          "referenceType": "purl"
+        }
+      ],
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "name": "path_provider",
+      "versionInfo": "2.1.7"
+    },
+    {
+      "SPDXID": "SPDXRef-pub-path_provider_android",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "693fca03a13351f1c019085a36e29f5d94d443c175fd0d09b4ff09549842c4e1"
+        }
+      ],
+      "downloadLocation": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:pub/path_provider_android@2.3.2",
+          "referenceType": "purl"
+        }
+      ],
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "name": "path_provider_android",
+      "versionInfo": "2.3.2"
+    },
+    {
+      "SPDXID": "SPDXRef-pub-path_provider_foundation",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "1e1fa79fd9210a9ebda0aa028d002bc12e26aeddedb8df7cc4a0df2f12210359"
+        }
+      ],
+      "downloadLocation": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:pub/path_provider_foundation@2.6.1",
+          "referenceType": "purl"
+        }
+      ],
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "name": "path_provider_foundation",
+      "versionInfo": "2.6.1"
+    },
+    {
+      "SPDXID": "SPDXRef-pub-path_provider_linux",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "ecd7eae0db36b742336cf775faffc863214082b931525500eb28eb7e9fd4f498"
+        }
+      ],
+      "downloadLocation": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:pub/path_provider_linux@2.2.3",
+          "referenceType": "purl"
+        }
+      ],
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "name": "path_provider_linux",
+      "versionInfo": "2.2.3"
+    },
+    {
+      "SPDXID": "SPDXRef-pub-path_provider_platform_interface",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "484838772624c3a4b94f1e44a3e19897fee738f2d5c4ce448443b0417f7c9dda"
+        }
+      ],
+      "downloadLocation": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:pub/path_provider_platform_interface@2.1.3",
+          "referenceType": "purl"
+        }
+      ],
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "name": "path_provider_platform_interface",
+      "versionInfo": "2.1.3"
+    },
+    {
+      "SPDXID": "SPDXRef-pub-path_provider_windows",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "55c8a9db8b7ff3c0daac6f1072388de2a5b340a7e3b3ce144bb3948f8a371cf3"
+        }
+      ],
+      "downloadLocation": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:pub/path_provider_windows@2.3.1",
+          "referenceType": "purl"
+        }
+      ],
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "name": "path_provider_windows",
+      "versionInfo": "2.3.1"
+    },
+    {
+      "SPDXID": "SPDXRef-pub-platform",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "a36d119c13416516a7b5913fbe8af8531e11633d784c550b2125f76c758524ec"
+        }
+      ],
+      "downloadLocation": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:pub/platform@3.2.0",
+          "referenceType": "purl"
+        }
+      ],
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "name": "platform",
+      "versionInfo": "3.2.0"
+    },
+    {
+      "SPDXID": "SPDXRef-pub-plugin_platform_interface",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "4820fbfdb9478b1ebae27888254d445073732dae3d6ea81f0b7e06d5dedc3f02"
+        }
+      ],
+      "downloadLocation": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:pub/plugin_platform_interface@2.1.8",
+          "referenceType": "purl"
+        }
+      ],
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "name": "plugin_platform_interface",
+      "versionInfo": "2.1.8"
+    },
+    {
+      "SPDXID": "SPDXRef-pub-pub_semver",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "261236774e8b1d69cfc6b9eabbc96c40f25e7a2d6b171f3385d4f65d5734fb24"
+        }
+      ],
+      "downloadLocation": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:pub/pub_semver@2.2.1",
+          "referenceType": "purl"
+        }
+      ],
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "name": "pub_semver",
+      "versionInfo": "2.2.1"
+    },
+    {
+      "SPDXID": "SPDXRef-pub-record_use",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "1cb8564af8d43b464294411db9217f5ec04891c6f22ee2c32d73ae05e88a6bd2"
+        }
+      ],
+      "downloadLocation": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:pub/record_use@1.1.1",
+          "referenceType": "purl"
+        }
+      ],
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "name": "record_use",
+      "versionInfo": "1.1.1"
+    },
+    {
+      "SPDXID": "SPDXRef-pub-sky_engine",
+      "comment": "sdk source; pubspec.lock records no sha256",
+      "downloadLocation": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:pub/sky_engine@0.0.0",
+          "referenceType": "purl"
+        }
+      ],
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "name": "sky_engine",
+      "versionInfo": "0.0.0"
+    },
+    {
+      "SPDXID": "SPDXRef-pub-source_span",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "56a02f1f4cd1a2d96303c0144c93bd6d909eea6bee6bf5a0e0b685edbd4c47ab"
+        }
+      ],
+      "downloadLocation": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:pub/source_span@1.10.2",
+          "referenceType": "purl"
+        }
+      ],
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "name": "source_span",
+      "versionInfo": "1.10.2"
+    },
+    {
+      "SPDXID": "SPDXRef-pub-string_scanner",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "921cd31725b72fe181906c6a94d987c78e3b98c2e205b397ea399d4054872b43"
+        }
+      ],
+      "downloadLocation": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:pub/string_scanner@1.4.1",
+          "referenceType": "purl"
+        }
+      ],
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "name": "string_scanner",
+      "versionInfo": "1.4.1"
+    },
+    {
+      "SPDXID": "SPDXRef-pub-term_glyph",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "7f554798625ea768a7518313e58f83891c7f5024f88e46e7182a4558850a4b8e"
+        }
+      ],
+      "downloadLocation": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:pub/term_glyph@1.2.2",
+          "referenceType": "purl"
+        }
+      ],
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "name": "term_glyph",
+      "versionInfo": "1.2.2"
+    },
+    {
+      "SPDXID": "SPDXRef-pub-vector_math",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "92b9910f66ed1057fd4da7b040ae7c74cafacf885bdc81be496928d5049b032d"
+        }
+      ],
+      "downloadLocation": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:pub/vector_math@2.4.3",
+          "referenceType": "purl"
+        }
+      ],
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "name": "vector_math",
+      "versionInfo": "2.4.3"
+    },
+    {
+      "SPDXID": "SPDXRef-pub-web",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "e119e82ac4795c7925103b7cf3768191f33941b99e7ccffbd6c645201d9f606b"
+        }
+      ],
+      "downloadLocation": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:pub/web@1.1.2",
+          "referenceType": "purl"
+        }
+      ],
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "name": "web",
+      "versionInfo": "1.1.2"
+    },
+    {
+      "SPDXID": "SPDXRef-pub-win32",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "a0b93865d5644f11cf6a8c3f6db909f1ec168958b5805f6cc684adea957cd63d"
+        }
+      ],
+      "downloadLocation": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:pub/win32@6.4.0",
+          "referenceType": "purl"
+        }
+      ],
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "name": "win32",
+      "versionInfo": "6.4.0"
+    },
+    {
+      "SPDXID": "SPDXRef-pub-xdg_directories",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "7a3f37b05d989967cdddcbb571f1ea834867ae2faa29725fd085180e0883aa15"
+        }
+      ],
+      "downloadLocation": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:pub/xdg_directories@1.1.0",
+          "referenceType": "purl"
+        }
+      ],
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "name": "xdg_directories",
+      "versionInfo": "1.1.0"
+    },
+    {
+      "SPDXID": "SPDXRef-pub-yaml",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "f67cdd8e07d3c6329146aaef1ba043542b3134c12489f553ca9a7435d1068aea"
+        }
+      ],
+      "downloadLocation": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:pub/yaml@3.1.4",
+          "referenceType": "purl"
+        }
+      ],
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "name": "yaml",
+      "versionInfo": "3.1.4"
+    }
+  ],
+  "spdxVersion": "SPDX-2.3"
+}

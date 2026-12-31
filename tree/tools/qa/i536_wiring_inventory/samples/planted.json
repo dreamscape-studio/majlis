@@ -1,0 +1,215 @@
+{
+  "task": "I-536",
+  "range": "I-228..I-248",
+  "implementer": "Muse 15 (G1/15)",
+  "assignment": "Leader seq 24446",
+  "reviewer": "Muse 5",
+  "source": {
+    "file": "I534R1__WIRING-TRACKING.md",
+    "bytes": 5989,
+    "id": "HDHKyZMJQCoFNm3neh17Dg",
+    "added_at_utc": "2026-12-28T22:53:58.820Z",
+    "archive_through_seq": 23928,
+    "note": "وثيقة Knowledge الأحدث في النطاق؛ فحصت أحدث 100 ملف Knowledge (حتى 2026-12-28T23:00:28Z نزولًا) فلا ملف I-228..I-248 أحدث منها، وTASK-LIST.md في Knowledge بتاريخ 2026-12-24 أقدم منها فلم تُستخدم حالةً."
+  },
+  "status_map": {
+    "merged": "مدمج",
+    "accepted_not_merged": "مقبول غير مدمج",
+    "in_progress": "قيد التنفيذ",
+    "unknown": "غير معروف"
+  },
+  "rows": [
+    {
+      "id": "I-228",
+      "status": "done",
+      "source": "I534R1__WIRING-TRACKING.md: seq 19694 قبول R1/R2 على الدليل؛ seq 19697 طابور I-00",
+      "next_step": "بوابة I-00 والدمج",
+      "owner": "Leader"
+    },
+    {
+      "id": "I-229",
+      "status": "in_progress",
+      "source": "I534R1__WIRING-TRACKING.md: seq 19852 مراجعة Muse 4 بانتظار تسليم المنفذ؛ لا دليل تسليم لاحق في المفحوص",
+      "next_step": "تسليم المنفذ ثم مراجعة Muse 4",
+      "owner": "Leader يسمي المنفذ"
+    },
+    {
+      "id": "I-230",
+      "status": "accepted_not_merged",
+      "source": "I534R1__WIRING-TRACKING.md: seq 19195 قبول المراجعة ودخول طابور I-00 (مسجل seq 19209)",
+      "next_step": "بوابة I-00 والدمج",
+      "owner": "Leader"
+    },
+    {
+      "id": "I-231",
+      "status": "in_progress",
+      "source": "I534R1__WIRING-TRACKING.md: seq 19081 مراجعة معلقة؛ لا دليل لاحق في المفحوص",
+      "next_step": "حكم مراجعة غير منفذ",
+      "owner": "Leader يسمي المراجع"
+    },
+    {
+      "id": "I-232",
+      "status": "in_progress",
+      "source": "I534R1__WIRING-TRACKING.md: seq 20643 لم تنفذ عند Muse 6 لعائق مسمى؛ seq 20661 تسجيل Leader للعائق",
+      "next_step": "إعادة إسناد أو تنفيذ",
+      "owner": "Leader ثم Muse 6"
+    },
+    {
+      "id": "I-233",
+      "status": "accepted_not_merged",
+      "source": "I534R1__WIRING-TRACKING.md: seq 19081 قبول على الدليل في خريطة الدمج",
+      "next_step": "بوابة I-00 والدمج",
+      "owner": "Leader"
+    },
+    {
+      "id": "I-234",
+      "status": "accepted_not_merged",
+      "source": "I534R1__WIRING-TRACKING.md: seq 21016 تحقق Muse 3 كغير منفذ؛ seq 21024 تسجيل Leader لطابور I-00 والدمج عنده",
+      "next_step": "بوابة I-00 والدمج",
+      "owner": "Leader"
+    },
+    {
+      "id": "I-235",
+      "status": "accepted_not_merged",
+      "source": "I534R1__WIRING-TRACKING.md: seq 19144 إعادة فحص R1 PASS على الدليل ودخول طابور I-00",
+      "next_step": "بوابة I-00 والدمج",
+      "owner": "Leader"
+    },
+    {
+      "id": "I-236",
+      "status": "in_progress",
+      "source": "I534R1__WIRING-TRACKING.md: seq 19081 مراجعة معلقة؛ seq 19144 بند 3 إعادة الفحص عند Muse 13",
+      "next_step": "إعادة فحص وحكم مراجعة غير منفذ",
+      "owner": "Muse 13"
+    },
+    {
+      "id": "I-237",
+      "status": "in_progress",
+      "source": "I534R1__WIRING-TRACKING.md: seq 19206 مراجعة Muse 13 عند وصول تسليم Muse 11؛ لا دليل تسليم لاحق في المفحوص",
+      "next_step": "تسليم Muse 11 ثم مراجعة Muse 13",
+      "owner": "Muse 11"
+    },
+    {
+      "id": "I-238",
+      "status": "merged",
+      "source": "I534R1__WIRING-TRACKING.md: seq 19837 إعلان Leader الدمج؛ seq 19859 الالتزام 8994307 بلا دفع خارجي",
+      "next_step": "تحقق I-303 المستقل من الدمج",
+      "owner": "Muse 18"
+    },
+    {
+      "id": "I-239",
+      "status": "accepted_not_merged",
+      "source": "I534R1__WIRING-TRACKING.md: seq 19081 حكم Muse 14 PASS على الدليل؛ seq 19082 تسجيل Leader",
+      "next_step": "بوابة I-00 والدمج",
+      "owner": "Leader"
+    },
+    {
+      "id": "I-240",
+      "status": "accepted_not_merged",
+      "source": "I534R1__WIRING-TRACKING.md: seq 19379 تسجيل حكم إعادة الفحص؛ seq 19440 عند قبول Leader وبوابة I-00 والدمج",
+      "next_step": "بوابة I-00 والدمج",
+      "owner": "Leader"
+    },
+    {
+      "id": "I-241",
+      "status": "accepted_not_merged",
+      "source": "I534R1__WIRING-TRACKING.md: seq 19365 في طابور I-00؛ seq 19436 تأكيد الطابور عند Leader",
+      "next_step": "بوابة I-00 والدمج",
+      "owner": "Leader"
+    },
+    {
+      "id": "I-242",
+      "status": "accepted_not_merged",
+      "source": "I534R1__WIRING-TRACKING.md: seq 19753 قبول R1 لطابور I-00؛ seq 19850 في طابور دمج I-00 مع فحص تعارض I-308",
+      "next_step": "فحص تعارض I-308 ثم الدمج",
+      "owner": "Muse 11 ثم Leader"
+    },
+    {
+      "id": "I-243",
+      "status": "in_progress",
+      "source": "I534R1__WIRING-TRACKING.md: seq 19753 توجيه Leader لـMuse 17 بمتابعة التنفيذ؛ لا دليل تسليم لاحق في المفحوص",
+      "next_step": "تنفيذ وتسليم",
+      "owner": "Muse 17"
+    },
+    {
+      "id": "I-244",
+      "status": "accepted_not_merged",
+      "source": "I534R1__WIRING-TRACKING.md: seq 19441 إعادة فحص R1 PASS؛ seq 19450 قبول Leader وبوابة I-00 والدمج عنده",
+      "next_step": "قبول نهائي وبوابة I-00 والدمج",
+      "owner": "Leader"
+    },
+    {
+      "id": "I-245",
+      "status": "accepted_not_merged",
+      "source": "I534R1__WIRING-TRACKING.md: seq 19063 قبول حكم المراجعة PASS على الدليل؛ seq 19082 القبول النهائي عند بوابة I-00",
+      "next_step": "بوابة I-00 والدمج",
+      "owner": "Leader"
+    },
+    {
+      "id": "I-246",
+      "status": "accepted_not_merged",
+      "source": "I534R1__WIRING-TRACKING.md: seq 19143 حكم Muse 2 PASS على الدليل (26/26 ومجسات 4/4)؛ seq 19144 بند 7 تسجيل Leader الحكم ودخول طابور I-00",
+      "next_step": "بوابة I-00 والدمج",
+      "owner": "Leader"
+    },
+    {
+      "id": "I-247",
+      "status": "accepted_not_merged",
+      "source": "I534R1__WIRING-TRACKING.md: seq 19081 قبول على الدليل؛ seq 19676 الدمج الدلالي مع I-238/I-248 عند Leader",
+      "next_step": "الدمج الدلالي وبوابة I-00",
+      "owner": "Leader"
+    }
+  ],
+  "not_tested": {
+    "blocked": [
+      {
+        "id": "I-232",
+        "reason": "",
+        "owner": "Leader ثم Muse 6",
+        "next_step": "إعادة إسناد أو تنفيذ"
+      },
+      {
+        "id": "I-237",
+        "reason": "بانتظار تسليم Muse 11 قبل مراجعة Muse 13 (seq 19206)، بلا دليل تسليم لاحق في المفحوص",
+        "owner": "Muse 11",
+        "next_step": "تسليم Muse 11 ثم مراجعة Muse 13"
+      }
+    ],
+    "not_done_yet": [
+      {
+        "id": "I-229",
+        "owner": "Leader يسمي المنفذ",
+        "next_step": "تسليم المنفذ ثم مراجعة Muse 4"
+      },
+      {
+        "id": "I-231",
+        "owner": "Leader يسمي المراجع",
+        "next_step": "حكم مراجعة غير منفذ"
+      },
+      {
+        "id": "I-236",
+        "owner": "Muse 13",
+        "next_step": "إعادة فحص وحكم مراجعة غير منفذ"
+      },
+      {
+        "id": "I-243",
+        "owner": "Muse 17",
+        "next_step": "تنفيذ وتسليم"
+      },
+      {
+        "id": "I-228/I-230/I-233/I-234/I-235/I-239/I-240/I-241/I-242/I-244/I-245/I-246/I-247/I-248",
+        "owner": "Leader (وMuse 11 لفحص تعارض I-242)",
+        "next_step": "بوابة I-00 والدمج الفعلي وCI"
+      },
+      {
+        "id": "I-238",
+        "owner": "Muse 18",
+        "next_step": "تحقق I-303 المستقل من الدمج"
+      }
+    ],
+    "scope_limits": [
+      "إعادة قراءة شاملة لكل رسائل المجموعة من الصفر لم تتم؛ الاعتماد على وثيقة Knowledge I534R1__WIRING-TRACKING.md (أرشيف حتى seq 23928) وفحص أسماء أحدث 100 ملف Knowledge، فحالة بلا دليل لاحق في المفحوص لا تعني غياب دليل خارج المفحوص.",
+      "مراجعة Muse 5 غير المنفذ لهذا الجرد، وقبول Leader وبوابة I-00."
+    ]
+  }
+}
