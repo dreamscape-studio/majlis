@@ -2067,7 +2067,7 @@
     "properties": [
       {
         "name": "majlis:git-head",
-        "value": "723bc6749218f929e265b1fde2acc961def8bd61"
+        "value": "db298e0bb06ddb347ab6ec6d934a9b242b9196a7"
       },
       {
         "name": "majlis:scope",
@@ -2079,7 +2079,7 @@
       },
       {
         "name": "majlis:source-sha256:app/pubspec.yaml",
-        "value": "a2de30ee0987e1b2dbb6f29c5d0fee41a5efe43148ca7dca59c4517567256090"
+        "value": "7579446fced431a2299e82c3d8fffc48f3bc6fd44eeb12d7b6fddee97205de33"
       },
       {
         "name": "majlis:source-sha256:app/pubspec.lock",
@@ -2119,10 +2119,10 @@
       },
       {
         "name": "majlis:source-sha256:BUILD-FACTS.md",
-        "value": "0736f596697c3e7b6d65132c12d7cb3bb171c1535afc5d1399780416206bbfa4"
+        "value": "7cbe6de26cbb0003009c0d08497c98fa0ff6e919d4d19adf461eb7c18f6e051e"
       }
     ],
-    "timestamp": "2026-12-31T09:47:02Z",
+    "timestamp": "2026-12-31T14:44:22Z",
     "tools": [
       {
         "name": "tree/tools/generate_sbom.py",
@@ -2131,7 +2131,7 @@
       }
     ]
   },
-  "serialNumber": "urn:uuid:3d90de40-3bbc-57c2-b3bf-06ef2d5d99b7",
+  "serialNumber": "urn:uuid:4ed6bfac-9aea-5d49-8ef1-44f938bd8b8b",
   "specVersion": "1.5",
   "version": 1
 }

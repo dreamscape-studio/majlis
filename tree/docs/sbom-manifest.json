@@ -24,24 +24,24 @@
     "test_api",
     "vm_service"
   ],
-  "generated_utc": "2026-12-31T09:47:02Z",
-  "git_head": "723bc6749218f929e265b1fde2acc961def8bd61",
+  "generated_utc": "2026-12-31T14:44:22Z",
+  "git_head": "db298e0bb06ddb347ab6ec6d934a9b242b9196a7",
   "lane": "Q2 in-repo SBOM",
   "not_tested": [
     "platform binary contents (no build run)",
     "transitive licence texts (not stated in final tree)"
   ],
   "outputs_sha256": {
-    "SBOM.md": "dae49322962b4e5827bba5afae1a39abf49210192a4810fcedbd42ffabbffc29",
-    "sbom.cdx.json": "42d732d83e292b673b3e33403fa8683010ace8c972151f20ac5955e2c329787f",
-    "sbom.spdx.json": "2a7a9c54e3958d23895e115bdd30b258bb876f4e95f8763d2753e2d5a78b414f"
+    "SBOM.md": "4c731c98e0d3698830a737269dfc0b4bdfc41732cc33ce7fe3e01d405a0a0f6c",
+    "sbom.cdx.json": "defa1cacb7ae9f1670a699a93a850c5e807cedd79836ab1cf37b88a43f555a40",
+    "sbom.spdx.json": "d3a67591fbeb9472301d791e275e9db902d6c7df424c71df8a78679b5c35f2a4"
   },
-  "serial_uuid": "3d90de40-3bbc-57c2-b3bf-06ef2d5d99b7",
+  "serial_uuid": "4ed6bfac-9aea-5d49-8ef1-44f938bd8b8b",
   "source_sha256": {
-    "tree/BUILD-FACTS.md": "0736f596697c3e7b6d65132c12d7cb3bb171c1535afc5d1399780416206bbfa4",
+    "tree/BUILD-FACTS.md": "7cbe6de26cbb0003009c0d08497c98fa0ff6e919d4d19adf461eb7c18f6e051e",
     "tree/app/.dart_tool/package_graph.json": "133588f82208af7e88273f05e3d6c2b27345050f5119e740d0c1dd2d12eb1761",
     "tree/app/pubspec.lock": "c54c4cfc56d714e718284fa6dfca9b498ba022f724046c86c139844925689fd2",
-    "tree/app/pubspec.yaml": "a2de30ee0987e1b2dbb6f29c5d0fee41a5efe43148ca7dca59c4517567256090",
+    "tree/app/pubspec.yaml": "7579446fced431a2299e82c3d8fffc48f3bc6fd44eeb12d7b6fddee97205de33",
     "tree/connectors/package.json": "5fa5ff5dc9ca45203786bb3a101ccc2e7767b7afee59c194d6f8e8b269a41215",
     "tree/core-rust/Cargo.lock": "4a854451c3b65049b95fde7360a3b825dae4e5c8388a32038ddacac0b88f52c1",
     "tree/core-rust/Cargo.toml": "92227f917a40aa9cd616dbac3b48bf6c465199b163bf044b968beee736521639",

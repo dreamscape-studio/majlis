@@ -1,6 +1,6 @@
 # Majlis shipped SBOM
 
-Generated 2026-12-31T09:47:02Z from the final tree only (SBOM inputs clean vs git HEAD `723bc6749218f929e265b1fde2acc961def8bd61`); inputs unmodified. Shipped = pub packages reachable from `majlis_app` direct-main roots in `app/.dart_tool/package_graph.json` (validated: graph set == `pubspec.lock` set + root), plus first-party components. Versions and SHA-256 are copied from the current `app/pubspec.lock`; licences only where the final tree states them (`docs/THIRD-PARTY-LICENCES.md`), otherwise `NOASSERTION`.
+Generated 2026-12-31T14:44:22Z from the final tree only (SBOM inputs clean vs git HEAD `db298e0bb06ddb347ab6ec6d934a9b242b9196a7`); inputs unmodified. Shipped = pub packages reachable from `majlis_app` direct-main roots in `app/.dart_tool/package_graph.json` (validated: graph set == `pubspec.lock` set + root), plus first-party components. Versions and SHA-256 are copied from the current `app/pubspec.lock`; licences only where the final tree states them (`docs/THIRD-PARTY-LICENCES.md`), otherwise `NOASSERTION`.
 
 SDK constraints in lock: `{"dart": ">=3.14.4 <4.0.0", "flutter": ">=3.47.0"}`.
 
@@ -84,7 +84,7 @@ SDK constraints in lock: `{"dart": ">=3.14.4 <4.0.0", "flutter": ">=3.47.0"}`.
 
 | Tree file | SHA-256 |
 | --- | --- |
-| `tree/app/pubspec.yaml` | a2de30ee0987e1b2dbb6f29c5d0fee41a5efe43148ca7dca59c4517567256090 |
+| `tree/app/pubspec.yaml` | 7579446fced431a2299e82c3d8fffc48f3bc6fd44eeb12d7b6fddee97205de33 |
 | `tree/app/pubspec.lock` | c54c4cfc56d714e718284fa6dfca9b498ba022f724046c86c139844925689fd2 |
 | `tree/app/.dart_tool/package_graph.json` | 133588f82208af7e88273f05e3d6c2b27345050f5119e740d0c1dd2d12eb1761 |
 | `tree/package.json` | 5f379b44080ee7190177bedc431eb006cc5bfb510f949568a3e3087209f810f7 |
@@ -94,7 +94,7 @@ SDK constraints in lock: `{"dart": ">=3.14.4 <4.0.0", "flutter": ">=3.47.0"}`.
 | `tree/core-rust/Cargo.toml` | 92227f917a40aa9cd616dbac3b48bf6c465199b163bf044b968beee736521639 |
 | `tree/core-rust/Cargo.lock` | 4a854451c3b65049b95fde7360a3b825dae4e5c8388a32038ddacac0b88f52c1 |
 | `tree/docs/THIRD-PARTY-LICENCES.md` | 922b1a524a6575907d66d9b8dc190d8a396ee61cf7621dcf18bcd8a2bb35391a |
-| `tree/BUILD-FACTS.md` | 0736f596697c3e7b6d65132c12d7cb3bb171c1535afc5d1399780416206bbfa4 |
+| `tree/BUILD-FACTS.md` | 7cbe6de26cbb0003009c0d08497c98fa0ff6e919d4d19adf461eb7c18f6e051e |
 
 ## NOT TESTED / limits
 
