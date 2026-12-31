@@ -1330,6 +1330,24 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Stub data — not real activity.'**
   String get activityStubDetail;
+
+  /// No description provided for @homeMemberTaskReview.
+  ///
+  /// In en, this message translates to:
+  /// **'Reviewing Majlis slices before merge'**
+  String get homeMemberTaskReview;
+
+  /// No description provided for @homeMemberTaskGuide.
+  ///
+  /// In en, this message translates to:
+  /// **'Preparing the app guide and tests'**
+  String get homeMemberTaskGuide;
+
+  /// No description provided for @homeMemberTaskAwaitingReview.
+  ///
+  /// In en, this message translates to:
+  /// **'Waiting for non-executor review'**
+  String get homeMemberTaskAwaitingReview;
 }
 
 class _AppLocalizationsDelegate

@@ -379,5 +379,8 @@
   "homeStateThinking": "در حال فکر",
   "homeStateWaiting": "منتظر",
   "activityStubTitle": "دادهٔ نمونه",
-  "activityStubDetail": "دادهٔ آزمایشی — فعالیت واقعی نیست."
+  "activityStubDetail": "دادهٔ آزمایشی — فعالیت واقعی نیست.",
+  "homeMemberTaskReview": "بازبینی بخش‌های مجلس پیش از ادغام",
+  "homeMemberTaskGuide": "آماده‌سازی راهنمای برنامه و آزمون‌ها",
+  "homeMemberTaskAwaitingReview": "منتظر بازبینی غیرمجری"
 }

@@ -703,4 +703,13 @@ class AppLocalizationsPt extends AppLocalizations {
 
   @override
   String get activityStubDetail => 'Dados fictícios — não é atividade real.';
+
+  @override
+  String get homeMemberTaskReview => 'A rever fatias do Majlis antes da fusão';
+
+  @override
+  String get homeMemberTaskGuide => 'A preparar o guia da app e os testes';
+
+  @override
+  String get homeMemberTaskAwaitingReview => 'À espera de revisão de não executor';
 }

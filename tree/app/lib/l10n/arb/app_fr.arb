@@ -379,5 +379,8 @@
   "homeStateThinking": "Réflexion",
   "homeStateWaiting": "En attente",
   "activityStubTitle": "Données d'exemple",
-  "activityStubDetail": "Données fictives — pas une activité réelle."
+  "activityStubDetail": "Données fictives — pas une activité réelle.",
+  "homeMemberTaskReview": "Relecture des tranches Majlis avant fusion",
+  "homeMemberTaskGuide": "Préparation du guide de l'app et des tests",
+  "homeMemberTaskAwaitingReview": "En attente de relecture par un non-exécutant"
 }

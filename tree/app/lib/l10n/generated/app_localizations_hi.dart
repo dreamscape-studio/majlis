@@ -697,4 +697,13 @@ class AppLocalizationsHi extends AppLocalizations {
 
   @override
   String get activityStubDetail => 'परीक्षण डेटा — वास्तविक गतिविधि नहीं है।';
+
+  @override
+  String get homeMemberTaskReview => 'मर्ज से पहले Majlis स्लाइस की समीक्षा';
+
+  @override
+  String get homeMemberTaskGuide => 'ऐप गाइड और परीक्षण तैयार कर रहा है';
+
+  @override
+  String get homeMemberTaskAwaitingReview => 'गैर-निष्पादक समीक्षा की प्रतीक्षा';
 }

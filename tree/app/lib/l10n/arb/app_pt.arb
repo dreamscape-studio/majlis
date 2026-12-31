@@ -379,5 +379,8 @@
   "homeStateThinking": "A pensar",
   "homeStateWaiting": "À espera",
   "activityStubTitle": "Dados de exemplo",
-  "activityStubDetail": "Dados fictícios — não é atividade real."
+  "activityStubDetail": "Dados fictícios — não é atividade real.",
+  "homeMemberTaskReview": "A rever fatias do Majlis antes da fusão",
+  "homeMemberTaskGuide": "A preparar o guia da app e os testes",
+  "homeMemberTaskAwaitingReview": "À espera de revisão de não executor"
 }

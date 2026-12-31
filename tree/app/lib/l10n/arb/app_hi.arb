@@ -379,5 +379,8 @@
   "homeStateThinking": "सोच रहा",
   "homeStateWaiting": "प्रतीक्षारत",
   "activityStubTitle": "नमूना डेटा",
-  "activityStubDetail": "परीक्षण डेटा — वास्तविक गतिविधि नहीं है।"
+  "activityStubDetail": "परीक्षण डेटा — वास्तविक गतिविधि नहीं है।",
+  "homeMemberTaskReview": "मर्ज से पहले Majlis स्लाइस की समीक्षा",
+  "homeMemberTaskGuide": "ऐप गाइड और परीक्षण तैयार कर रहा है",
+  "homeMemberTaskAwaitingReview": "गैर-निष्पादक समीक्षा की प्रतीक्षा"
 }

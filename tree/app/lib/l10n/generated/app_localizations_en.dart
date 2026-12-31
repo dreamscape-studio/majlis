@@ -697,4 +697,13 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get activityStubDetail => 'Stub data — not real activity.';
+
+  @override
+  String get homeMemberTaskReview => 'Reviewing Majlis slices before merge';
+
+  @override
+  String get homeMemberTaskGuide => 'Preparing the app guide and tests';
+
+  @override
+  String get homeMemberTaskAwaitingReview => 'Waiting for non-executor review';
 }

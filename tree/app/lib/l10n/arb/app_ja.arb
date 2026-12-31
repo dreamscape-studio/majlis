@@ -379,5 +379,8 @@
   "homeStateThinking": "思考中",
   "homeStateWaiting": "待機中",
   "activityStubTitle": "サンプルデータ",
-  "activityStubDetail": "プレースホルダーデータです。実際のアクティビティではありません。"
+  "activityStubDetail": "プレースホルダーデータです。実際のアクティビティではありません。",
+  "homeMemberTaskReview": "マージ前にMajlisスライスを確認中",
+  "homeMemberTaskGuide": "アプリガイドとテストを準備中",
+  "homeMemberTaskAwaitingReview": "非実行者のレビュー待ち"
 }

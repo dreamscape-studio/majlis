@@ -379,5 +379,8 @@
   "homeStateThinking": "Sta pensando",
   "homeStateWaiting": "In attesa",
   "activityStubTitle": "Dati di esempio",
-  "activityStubDetail": "Dati segnaposto — non è attività reale."
+  "activityStubDetail": "Dati segnaposto — non è attività reale.",
+  "homeMemberTaskReview": "Revisione delle parti Majlis prima della fusione",
+  "homeMemberTaskGuide": "Preparazione della guida dell'app e dei test",
+  "homeMemberTaskAwaitingReview": "In attesa di revisione da non esecutore"
 }

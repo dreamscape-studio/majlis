@@ -379,5 +379,8 @@
   "homeStateThinking": "Думает",
   "homeStateWaiting": "Ожидает",
   "activityStubTitle": "Пример данных",
-  "activityStubDetail": "Тестовые данные — не настоящая активность."
+  "activityStubDetail": "Тестовые данные — не настоящая активность.",
+  "homeMemberTaskReview": "Проверка срезов Majlis перед слиянием",
+  "homeMemberTaskGuide": "Подготовка руководства приложения и тестов",
+  "homeMemberTaskAwaitingReview": "Ожидает проверки не исполнителем"
 }

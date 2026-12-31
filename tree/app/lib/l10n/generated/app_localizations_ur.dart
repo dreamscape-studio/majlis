@@ -697,4 +697,13 @@ class AppLocalizationsUr extends AppLocalizations {
 
   @override
   String get activityStubDetail => 'آزمائشی ڈیٹا — اصل سرگرمی نہیں۔';
+
+  @override
+  String get homeMemberTaskReview => 'ضم سے پہلے مجلس کے حصوں کا جائزہ';
+
+  @override
+  String get homeMemberTaskGuide => 'ایپ گائیڈ اور ٹیسٹ تیار کر رہا ہے';
+
+  @override
+  String get homeMemberTaskAwaitingReview => 'غیر عامل کے جائزے کا منتظر';
 }

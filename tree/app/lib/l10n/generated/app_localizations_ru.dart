@@ -709,4 +709,13 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get activityStubDetail => 'Тестовые данные — не настоящая активность.';
+
+  @override
+  String get homeMemberTaskReview => 'Проверка срезов Majlis перед слиянием';
+
+  @override
+  String get homeMemberTaskGuide => 'Подготовка руководства приложения и тестов';
+
+  @override
+  String get homeMemberTaskAwaitingReview => 'Ожидает проверки не исполнителем';
 }

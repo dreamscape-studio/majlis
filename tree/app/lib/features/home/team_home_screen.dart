@@ -188,7 +188,7 @@ class TeamHome extends StatelessWidget {
                   _Member(
                     label: '7',
                     name: 'Muse 7',
-                    task: 'مراجعة شرائح مجلس قبل الدمج',
+                    task: l10n.homeMemberTaskReview,
                     state: AgentState.working,
                     stateLabel: l10n.homeStateWorking,
                     colors: const [Color(0xFFBDEBFF), MajlisGlass.sky],
@@ -197,7 +197,7 @@ class TeamHome extends StatelessWidget {
                   _Member(
                     label: '16',
                     name: 'Muse 16',
-                    task: 'بيجهز دليل التطبيق والاختبارات',
+                    task: l10n.homeMemberTaskGuide,
                     state: AgentState.thinking,
                     stateLabel: l10n.homeStateThinking,
                     colors: const [Color(0xFFA7F0E6), MajlisGlass.teal],
@@ -206,7 +206,7 @@ class TeamHome extends StatelessWidget {
                   _Member(
                     label: '20',
                     name: 'Muse 20',
-                    task: 'منتظر مراجعة غير المنفذ',
+                    task: l10n.homeMemberTaskAwaitingReview,
                     state: AgentState.waiting,
                     stateLabel: l10n.homeStateWaiting,
                     colors: const [Color(0xFFFFD3DC), Color(0xFFF28BA8)],

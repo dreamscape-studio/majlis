@@ -697,4 +697,13 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get activityStubDetail => 'Yer tutucu veriler — gerçek etkinlik değil.';
+
+  @override
+  String get homeMemberTaskReview => 'Birleştirme öncesi Majlis dilimlerini inceliyor';
+
+  @override
+  String get homeMemberTaskGuide => 'Uygulama kılavuzu ve testleri hazırlıyor';
+
+  @override
+  String get homeMemberTaskAwaitingReview => 'Yürütücü olmayan incelemesi bekleniyor';
 }

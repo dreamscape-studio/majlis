@@ -697,4 +697,13 @@ class AppLocalizationsJa extends AppLocalizations {
 
   @override
   String get activityStubDetail => 'プレースホルダーデータです。実際のアクティビティではありません。';
+
+  @override
+  String get homeMemberTaskReview => 'マージ前にMajlisスライスを確認中';
+
+  @override
+  String get homeMemberTaskGuide => 'アプリガイドとテストを準備中';
+
+  @override
+  String get homeMemberTaskAwaitingReview => '非実行者のレビュー待ち';
 }

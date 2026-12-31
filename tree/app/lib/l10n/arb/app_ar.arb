@@ -379,5 +379,8 @@
   "homeStateThinking": "بيفكر",
   "homeStateWaiting": "منتظر",
   "activityStubTitle": "بيانات تجريبية",
-  "activityStubDetail": "بيانات تجريبية — ليست نشاطًا حقيقيًا."
+  "activityStubDetail": "بيانات تجريبية — ليست نشاطًا حقيقيًا.",
+  "homeMemberTaskReview": "مراجعة شرائح مجلس قبل الدمج",
+  "homeMemberTaskGuide": "بيجهز دليل التطبيق والاختبارات",
+  "homeMemberTaskAwaitingReview": "منتظر مراجعة غير المنفذ"
 }

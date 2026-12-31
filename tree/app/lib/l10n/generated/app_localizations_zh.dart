@@ -696,4 +696,13 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get activityStubDetail => '占位数据——不是真实活动。';
+
+  @override
+  String get homeMemberTaskReview => '合并前审查 Majlis 切片';
+
+  @override
+  String get homeMemberTaskGuide => '准备应用指南和测试';
+
+  @override
+  String get homeMemberTaskAwaitingReview => '等待非执行者审查';
 }

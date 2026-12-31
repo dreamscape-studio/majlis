@@ -703,4 +703,13 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get activityStubDetail => 'Datos de prueba: no es actividad real.';
+
+  @override
+  String get homeMemberTaskReview => 'Revisando los fragmentos de Majlis antes de fusionar';
+
+  @override
+  String get homeMemberTaskGuide => 'Preparando la guía de la app y las pruebas';
+
+  @override
+  String get homeMemberTaskAwaitingReview => 'Esperando revisión de un no ejecutor';
 }

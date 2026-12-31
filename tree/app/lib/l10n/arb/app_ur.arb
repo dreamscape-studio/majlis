@@ -379,5 +379,8 @@
   "homeStateThinking": "سوچ میں",
   "homeStateWaiting": "منتظر",
   "activityStubTitle": "نمونہ ڈیٹا",
-  "activityStubDetail": "آزمائشی ڈیٹا — اصل سرگرمی نہیں۔"
+  "activityStubDetail": "آزمائشی ڈیٹا — اصل سرگرمی نہیں۔",
+  "homeMemberTaskReview": "ضم سے پہلے مجلس کے حصوں کا جائزہ",
+  "homeMemberTaskGuide": "ایپ گائیڈ اور ٹیسٹ تیار کر رہا ہے",
+  "homeMemberTaskAwaitingReview": "غیر عامل کے جائزے کا منتظر"
 }

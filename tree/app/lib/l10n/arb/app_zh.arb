@@ -379,5 +379,8 @@
   "homeStateThinking": "思考中",
   "homeStateWaiting": "等候中",
   "activityStubTitle": "示例数据",
-  "activityStubDetail": "占位数据——不是真实活动。"
+  "activityStubDetail": "占位数据——不是真实活动。",
+  "homeMemberTaskReview": "合并前审查 Majlis 切片",
+  "homeMemberTaskGuide": "准备应用指南和测试",
+  "homeMemberTaskAwaitingReview": "等待非执行者审查"
 }

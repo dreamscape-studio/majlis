@@ -703,4 +703,13 @@ class AppLocalizationsIt extends AppLocalizations {
 
   @override
   String get activityStubDetail => 'Dati segnaposto — non è attività reale.';
+
+  @override
+  String get homeMemberTaskReview => 'Revisione delle parti Majlis prima della fusione';
+
+  @override
+  String get homeMemberTaskGuide => 'Preparazione della guida dell\'app e dei test';
+
+  @override
+  String get homeMemberTaskAwaitingReview => 'In attesa di revisione da non esecutore';
 }

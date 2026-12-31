@@ -715,4 +715,13 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get activityStubDetail => 'بيانات تجريبية — ليست نشاطًا حقيقيًا.';
+
+  @override
+  String get homeMemberTaskReview => 'مراجعة شرائح مجلس قبل الدمج';
+
+  @override
+  String get homeMemberTaskGuide => 'بيجهز دليل التطبيق والاختبارات';
+
+  @override
+  String get homeMemberTaskAwaitingReview => 'منتظر مراجعة غير المنفذ';
 }

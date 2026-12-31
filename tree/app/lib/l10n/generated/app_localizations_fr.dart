@@ -703,4 +703,13 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get activityStubDetail => 'Données fictives — pas une activité réelle.';
+
+  @override
+  String get homeMemberTaskReview => 'Relecture des tranches Majlis avant fusion';
+
+  @override
+  String get homeMemberTaskGuide => 'Préparation du guide de l\'app et des tests';
+
+  @override
+  String get homeMemberTaskAwaitingReview => 'En attente de relecture par un non-exécutant';
 }

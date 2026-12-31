@@ -379,5 +379,8 @@
   "homeStateThinking": "Denkt nach",
   "homeStateWaiting": "Wartend",
   "activityStubTitle": "Beispieldaten",
-  "activityStubDetail": "Platzhalterdaten — keine echte Aktivität."
+  "activityStubDetail": "Platzhalterdaten — keine echte Aktivität.",
+  "homeMemberTaskReview": "Majlis-Slices vor dem Merge prüfen",
+  "homeMemberTaskGuide": "App-Anleitung und Tests vorbereiten",
+  "homeMemberTaskAwaitingReview": "Wartet auf Prüfung durch Nicht-Ausführenden"
 }

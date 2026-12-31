@@ -379,5 +379,8 @@
   "homeStateThinking": "Düşünüyor",
   "homeStateWaiting": "Bekliyor",
   "activityStubTitle": "Örnek veriler",
-  "activityStubDetail": "Yer tutucu veriler — gerçek etkinlik değil."
+  "activityStubDetail": "Yer tutucu veriler — gerçek etkinlik değil.",
+  "homeMemberTaskReview": "Birleştirme öncesi Majlis dilimlerini inceliyor",
+  "homeMemberTaskGuide": "Uygulama kılavuzu ve testleri hazırlıyor",
+  "homeMemberTaskAwaitingReview": "Yürütücü olmayan incelemesi bekleniyor"
 }

@@ -379,5 +379,8 @@
   "homeStateThinking": "Thinking",
   "homeStateWaiting": "Waiting",
   "activityStubTitle": "Sample data",
-  "activityStubDetail": "Stub data — not real activity."
+  "activityStubDetail": "Stub data — not real activity.",
+  "homeMemberTaskReview": "Reviewing Majlis slices before merge",
+  "homeMemberTaskGuide": "Preparing the app guide and tests",
+  "homeMemberTaskAwaitingReview": "Waiting for non-executor review"
 }

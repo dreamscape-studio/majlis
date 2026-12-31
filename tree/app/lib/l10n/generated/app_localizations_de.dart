@@ -698,4 +698,13 @@ class AppLocalizationsDe extends AppLocalizations {
 
   @override
   String get activityStubDetail => 'Platzhalterdaten — keine echte Aktivität.';
+
+  @override
+  String get homeMemberTaskReview => 'Majlis-Slices vor dem Merge prüfen';
+
+  @override
+  String get homeMemberTaskGuide => 'App-Anleitung und Tests vorbereiten';
+
+  @override
+  String get homeMemberTaskAwaitingReview => 'Wartet auf Prüfung durch Nicht-Ausführenden';
 }

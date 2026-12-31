@@ -697,4 +697,13 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get activityStubDetail => 'دادهٔ آزمایشی — فعالیت واقعی نیست.';
+
+  @override
+  String get homeMemberTaskReview => 'بازبینی بخش‌های مجلس پیش از ادغام';
+
+  @override
+  String get homeMemberTaskGuide => 'آماده‌سازی راهنمای برنامه و آزمون‌ها';
+
+  @override
+  String get homeMemberTaskAwaitingReview => 'منتظر بازبینی غیرمجری';
 }
