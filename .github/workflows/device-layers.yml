@@ -1,5 +1,5 @@
 # Majlis device-testing layer: GitHub Actions (always-on).
-# Public repo (Nero approved 2026-12-30, A43). AGPL-3.0 + commercial dual licence.
+# Public repo dreamscape-studio/majlis (Nero approved public + AGPL-3.0 2026-12-30).
 # Zero spend: Linux jobs on push/PR; macOS iOS job gated weekly/manual/label.
 # Android/iOS/Web platform folders generated ephemerally in CI (org com.dreamscape)
 # until the app ID is committed to the tree.
@@ -11,10 +11,14 @@ on:
     branches: [main, master]
     paths:
       - "tree/app/**"
+      - "tree/tools/android_emulator_smoke.sh"
+      - "tree/tools/check_screenshot.py"
       - ".github/workflows/device-layers.yml"
   pull_request:
     paths:
       - "tree/app/**"
+      - "tree/tools/android_emulator_smoke.sh"
+      - "tree/tools/check_screenshot.py"
       - ".github/workflows/device-layers.yml"
   schedule:
     # Weekly, Monday 03:17 UTC. Full matrix incl. iOS simulator.
@@ -28,6 +32,12 @@ on:
 
 permissions:
   contents: read
+
+# bash with pipefail: `flutter test | tee` must fail when tests fail.
+# Measured 2026-12-31 run 52967422604: 208 passed / 7 failed, job green.
+defaults:
+  run:
+    shell: bash
 
 concurrency:
   group: device-layers-${{ github.ref }}
@@ -102,13 +112,17 @@ jobs:
           flutter pub get
           flutter build web --release 2>&1 | tee web-build.log
           ls -l build/web/index.html
-      - name: Screenshot with headless Chrome
+      - name: Screenshot with headless Chrome (asserted non-blank)
         run: |
           mkdir -p ../../device-artifacts
           python3 -m http.server 8765 --directory build/web >/dev/null 2>&1 &
           sleep 3
-          google-chrome --headless=new --no-sandbox --disable-gpu --window-size=1280,900 --virtual-time-budget=15000 --screenshot=../../device-artifacts/web-home.png http://127.0.0.1:8765/
-          ls -l ../../device-artifacts/web-home.png
+          # CanvasKit needs WebGL: swiftshader, NOT --disable-gpu
+          # (measured blank grey 5290-byte frame, run 52967422604).
+          google-chrome --headless=new --no-sandbox --use-gl=angle --use-angle=swiftshader --enable-unsafe-swiftshader --window-size=1280,900 --virtual-time-budget=30000 --screenshot=../../device-artifacts/web-home.png http://127.0.0.1:8765/
+          google-chrome --headless=new --no-sandbox --use-gl=angle --use-angle=swiftshader --enable-unsafe-swiftshader --virtual-time-budget=30000 --dump-dom http://127.0.0.1:8765/ > ../../device-artifacts/web-dom.html
+          grep -q "flutter-view" ../../device-artifacts/web-dom.html
+          python3 ../tools/check_screenshot.py ../../device-artifacts/web-home.png
       - name: Upload web artifacts
         if: always()
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
@@ -140,6 +154,8 @@ jobs:
         with:
           distribution: temurin
           java-version: "17"
+          # No gradle cache: android/ is generated later in this job,
+          # so cache-dependency-path matches nothing and setup-java fails.
 
       - uses: subosito/flutter-action@v2.24.0
         with:
@@ -175,15 +191,13 @@ jobs:
           disable-animations: true
           emulator-options: -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -camera-back none
           working-directory: tree/app
-          script: |
-            adb wait-for-device
-            adb install -r build/app/outputs/flutter-apk/app-debug.apk
-            adb shell am start -n ${{ env.APP_ID }}/.MainActivity
-            sleep 10
-            adb exec-out screencap -p > ../../device-artifacts/android-home.png
-            adb logcat -d > ../../device-artifacts/android-logcat.txt
-            if [ -d integration_test ]; then flutter test integration_test -d emulator-5554; fi
-            adb shell pidof ${{ env.APP_ID }}
+          # Assertions live in the repo script (install, launch
+          # Status: ok, pidof, focused window, screencap via
+          # /sdcard+pull with retries, non-blank PNG gate, logcat
+          # crash grep, REQUIRED integration_test, relaunch).
+          # Replaces exec-out screencap which died "error: closed"
+          # exit 255 in run 52967422604 before any assertion ran.
+          script: bash ../tools/android_emulator_smoke.sh
 
       - name: Upload Android artifacts
         if: always()
@@ -239,11 +253,12 @@ jobs:
           UDID="$(xcrun simctl list devices available -j | python3 -c 'import json,sys; d=json.load(sys.stdin)["devices"]; print(next(dev["udid"] for runtime in d.values() for dev in runtime if dev["name"].startswith("iPhone")))')"
           echo "Simulator UDID: $UDID"
           xcrun simctl boot "$UDID" || true
-          perl -e 'alarm shift; exec @ARGV' 180 xcrun simctl bootstatus "$UDID" -b
+          perl -e 'alarm shift; exec @ARGV' 180 xcrun simctl bootstatus "$UDID" -b || true
           xcrun simctl install booted build/ios/iphonesimulator/Runner.app
           xcrun simctl launch booted "$BUNDLE_ID" | tee ../../device-artifacts/ios-launch.txt
           sleep 10
           xcrun simctl io booted screenshot ../../device-artifacts/ios-home.png
+          python3 ../tools/check_screenshot.py ../../device-artifacts/ios-home.png
           perl -e 'alarm shift; exec @ARGV' 30 xcrun simctl spawn booted log show --last 2m --style compact > ../../device-artifacts/ios-log.txt || true
           xcrun simctl spawn booted launchctl list | grep -F "$BUNDLE_ID"
 
