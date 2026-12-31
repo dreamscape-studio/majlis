@@ -1,0 +1,203 @@
+name: quality
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+  schedule:
+    - cron: "23 4 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: quality-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  licence-security-sbom:
+    name: licence-security-sbom
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Licence gate and SBOM
+        run: |
+          python - <<'PY'
+          import hashlib, json, pathlib, re, sys
+          root = pathlib.Path('.')
+          reports = root / 'reports'
+          reports.mkdir(exist_ok=True)
+          skip = {'.git', 'reports', 'previews'}
+          files = [p for p in sorted(root.rglob('*')) if p.is_file() and not p.is_symlink() and not (set(p.parts) & skip)]
+          licence_re = re.compile(r'(?i)(licen[cs]e|copying|notice)(\..*)?$')
+          licences = [p for p in files if licence_re.match(p.name)]
+          manifests = [p for p in files if p.name in {'pyproject.toml', 'requirements.txt', 'package.json', 'package-lock.json', 'Cargo.toml', 'Cargo.lock', 'go.mod', 'go.sum', 'Gemfile.lock', 'composer.lock'}]
+          lines = ['Licence gate', '============', f'Licence/notice files found: {len(licences)}']
+          lines += [f'- {p.as_posix()}' for p in licences]
+          lines += ['', f'Dependency manifests found: {len(manifests)}']
+          lines += [f'- {p.as_posix()}' for p in manifests]
+          (reports / 'licence-report.txt').write_text('\n'.join(lines) + '\n', encoding='utf-8')
+          print('\n'.join(lines))
+          components = []
+          for p in files:
+              digest = hashlib.sha256()
+              with p.open('rb') as handle:
+                  for chunk in iter(lambda: handle.read(1024 * 1024), b''):
+                      digest.update(chunk)
+              components.append({'type': 'file', 'name': p.as_posix(), 'hashes': [{'alg': 'SHA-256', 'content': digest.hexdigest()}], 'properties': [{'name': 'size-bytes', 'value': str(p.stat().st_size)}]})
+          sbom = {'bomFormat': 'CycloneDX', 'specVersion': '1.5', 'version': 1, 'metadata': {'tools': [{'vendor': 'majlis', 'name': 'quality-workflow', 'version': '1'}]}, 'components': components}
+          (reports / 'sbom.cdx.json').write_text(json.dumps(sbom, indent=2) + '\n', encoding='utf-8')
+          print(f'SBOM written with {len(components)} file components.')
+          if not licences:
+              print('::error::Licence gate failed: no licence/notice file found.')
+              sys.exit(1)
+          PY
+      - name: Secrets gate
+        run: |
+          python - <<'PY'
+          import pathlib, re, sys
+          root = pathlib.Path('.')
+          reports = root / 'reports'
+          reports.mkdir(exist_ok=True)
+          patterns = {
+              'private-key': re.compile('-----BEGIN ' + r'(?:RSA |EC |OPENSSH |PGP )?PRIVATE KEY-----'),
+              'aws-access-key': re.compile(r'\b(?:AKIA|ASIA)[0-9A-Z]{16}\b'),
+              'github-token': re.compile(r'\b(?:ghp|gho|ghu|ghs|ghr)_[A-Za-z0-9]{36,}\b|\bgithub_pat_[A-Za-z0-9_]{20,}\b'),
+              'slack-token': re.compile(r'\bxox[baprs]-[A-Za-z0-9-]{10,}\b'),
+              'google-api-key': re.compile(r'\bAIza[0-9A-Za-z_-]{35}\b'),
+          }
+          skip_dirs = {'.git', 'reports', 'previews'}
+          binary_exts = {'.png', '.jpg', '.jpeg', '.gif', '.webp', '.ico', '.bmp', '.avif', '.pdf', '.zip', '.gz', '.xz', '.bz2', '.7z', '.bin', '.exe', '.dll', '.so', '.dylib', '.woff', '.woff2', '.ttf', '.otf', '.mp3', '.mp4', '.wav', '.ogg'}
+          findings = []
+          scanned = 0
+          for p in sorted(root.rglob('*')):
+              if not p.is_file() or p.is_symlink() or (set(p.parts) & skip_dirs):
+                  continue
+              if p.suffix.lower() in binary_exts or p.stat().st_size > 2_000_000:
+                  continue
+              try:
+                  text = p.read_text(encoding='utf-8')
+              except (UnicodeDecodeError, OSError):
+                  continue
+              scanned += 1
+              for lineno, line in enumerate(text.splitlines(), 1):
+                  for rule, pattern in patterns.items():
+                      for match in pattern.finditer(line):
+                          if match.group(0).endswith('EXAMPLE'):
+                              continue
+                          findings.append(f'{p.as_posix()}:{lineno}: {rule}')
+          lines = ['Secrets gate', '============', f'Text files scanned: {scanned}', f'Findings: {len(findings)}'] + findings
+          (reports / 'secrets-report.txt').write_text('\n'.join(lines) + '\n', encoding='utf-8')
+          print('\n'.join(lines))
+          if findings:
+              print('::error::Secrets gate failed; see secrets-report.txt (values are never printed).')
+              sys.exit(1)
+          PY
+      - name: Gitleaks (if available)
+        run: |
+          mkdir -p reports
+          if command -v gitleaks >/dev/null 2>&1; then
+            gitleaks detect --source . --redact --report-format json --report-path reports/gitleaks.json
+          else
+            echo 'gitleaks not available on this runner; skipping. The built-in secrets gate already ran.' | tee reports/gitleaks.txt
+          fi
+      - name: Upload quality reports
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: quality-reports
+          path: reports/
+          if-no-files-found: warn
+          retention-days: 30
+
+  graphics:
+    name: graphics
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate graphics and build previews
+        run: |
+          python - <<'PY'
+          import hashlib, html, json, pathlib, shutil, sys
+          root = pathlib.Path('.')
+          previews = root / 'previews'
+          assets_dir = previews / 'assets'
+          assets_dir.mkdir(parents=True, exist_ok=True)
+          exts = {'.png', '.jpg', '.jpeg', '.gif', '.svg', '.webp', '.ico', '.bmp', '.avif'}
+          skip = {'.git', 'reports', 'previews'}
+          assets = [p for p in sorted(root.rglob('*')) if p.is_file() and not p.is_symlink() and p.suffix.lower() in exts and not (set(p.parts) & skip)]
+          def valid(p, head):
+              ext = p.suffix.lower()
+              if ext == '.png':
+                  return head.startswith(b'\x89PNG\r\n\x1a\n')
+              if ext in {'.jpg', '.jpeg'}:
+                  return head.startswith(b'\xff\xd8')
+              if ext == '.gif':
+                  return head.startswith((b'GIF87a', b'GIF89a'))
+              if ext == '.webp':
+                  return head[:4] == b'RIFF' and head[8:12] == b'WEBP'
+              if ext == '.ico':
+                  return head.startswith(b'\x00\x00\x01\x00')
+              if ext == '.bmp':
+                  return head.startswith(b'BM')
+              if ext == '.svg':
+                  return b'<svg' in head.lower()
+              return True
+          entries = []
+          invalid = []
+          copied_bytes = 0
+          for p in assets:
+              with p.open('rb') as handle:
+                  head = handle.read(8192)
+              ok = valid(p, head)
+              size = p.stat().st_size
+              digest = hashlib.sha256(p.read_bytes()).hexdigest() if size <= 20_000_000 else ''
+              preview = ''
+              if ok and size <= 5_000_000 and copied_bytes + size <= 50_000_000:
+                  dest = assets_dir / p
+                  dest.parent.mkdir(parents=True, exist_ok=True)
+                  shutil.copyfile(p, dest)
+                  copied_bytes += size
+                  preview = dest.relative_to(previews).as_posix()
+              entries.append({'path': p.as_posix(), 'size': size, 'sha256': digest, 'valid': ok, 'preview': preview})
+              if not ok:
+                  invalid.append(p.as_posix())
+          (previews / 'manifest.json').write_text(json.dumps({'count': len(entries), 'invalid': invalid, 'assets': entries}, indent=2) + '\n', encoding='utf-8')
+          rows = []
+          for e in entries:
+              img = f'<img src="{html.escape(e["preview"], quote=True)}" alt="" loading="lazy" style="max-width:240px;max-height:160px">' if e['preview'] else ''
+              rows.append(f"<tr><td>{html.escape(e['path'])}</td><td>{e['size']}</td><td>{'ok' if e['valid'] else 'INVALID'}</td><td>{img}</td></tr>")
+          page = '<!doctype html><html lang="en"><meta charset="utf-8"><title>Graphics previews</title><h1>Graphics previews</h1>' + f"<p>{len(entries)} graphics asset(s); {len(invalid)} invalid.</p>" + '<table border="1" cellspacing="0" cellpadding="6"><tr><th>Path</th><th>Bytes</th><th>Status</th><th>Preview</th></tr>' + ''.join(rows) + '</table></html>'
+          (previews / 'index.html').write_text(page + '\n', encoding='utf-8')
+          print(f'Graphics assets: {len(entries)}; invalid: {len(invalid)}; preview bytes copied: {copied_bytes}')
+          for path in invalid:
+              print(f'::error::Invalid graphics asset: {path}')
+          if invalid:
+              sys.exit(1)
+          PY
+      - name: Upload graphics previews
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: graphics-previews
+          path: previews/
+          if-no-files-found: warn
+          retention-days: 30
