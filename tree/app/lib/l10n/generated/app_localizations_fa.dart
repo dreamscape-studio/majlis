@@ -706,4 +706,19 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get homeMemberTaskAwaitingReview => 'منتظر بازبینی غیرمجری';
+
+  @override
+  String knowledgeSizeBytes(String value) {
+    return '$value بایت';
+  }
+
+  @override
+  String knowledgeSizeKilobytes(String value) {
+    return '$value کیلوبایت';
+  }
+
+  @override
+  String knowledgeSizeMegabytes(String value) {
+    return '$value مگابایت';
+  }
 }

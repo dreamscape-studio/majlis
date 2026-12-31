@@ -382,5 +382,32 @@
   "activityStubDetail": "占位数据——不是真实活动。",
   "homeMemberTaskReview": "合并前审查 Majlis 切片",
   "homeMemberTaskGuide": "准备应用指南和测试",
-  "homeMemberTaskAwaitingReview": "等待非执行者审查"
+  "homeMemberTaskAwaitingReview": "等待非执行者审查",
+  "knowledgeSizeBytes": "{value} B",
+  "@knowledgeSizeBytes": {
+    "description": "Knowledge size units slice: knowledgeSizeBytes",
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "knowledgeSizeKilobytes": "{value} KB",
+  "@knowledgeSizeKilobytes": {
+    "description": "Knowledge size units slice: knowledgeSizeKilobytes",
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "knowledgeSizeMegabytes": "{value} MB",
+  "@knowledgeSizeMegabytes": {
+    "description": "Knowledge size units slice: knowledgeSizeMegabytes",
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  }
 }

@@ -382,5 +382,32 @@
   "activityStubDetail": "プレースホルダーデータです。実際のアクティビティではありません。",
   "homeMemberTaskReview": "マージ前にMajlisスライスを確認中",
   "homeMemberTaskGuide": "アプリガイドとテストを準備中",
-  "homeMemberTaskAwaitingReview": "非実行者のレビュー待ち"
+  "homeMemberTaskAwaitingReview": "非実行者のレビュー待ち",
+  "knowledgeSizeBytes": "{value} B",
+  "@knowledgeSizeBytes": {
+    "description": "Knowledge size units slice: knowledgeSizeBytes",
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "knowledgeSizeKilobytes": "{value} KB",
+  "@knowledgeSizeKilobytes": {
+    "description": "Knowledge size units slice: knowledgeSizeKilobytes",
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "knowledgeSizeMegabytes": "{value} MB",
+  "@knowledgeSizeMegabytes": {
+    "description": "Knowledge size units slice: knowledgeSizeMegabytes",
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  }
 }

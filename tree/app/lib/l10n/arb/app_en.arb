@@ -382,5 +382,32 @@
   "activityStubDetail": "Stub data — not real activity.",
   "homeMemberTaskReview": "Reviewing Majlis slices before merge",
   "homeMemberTaskGuide": "Preparing the app guide and tests",
-  "homeMemberTaskAwaitingReview": "Waiting for non-executor review"
+  "homeMemberTaskAwaitingReview": "Waiting for non-executor review",
+  "knowledgeSizeBytes": "{value} B",
+  "@knowledgeSizeBytes": {
+    "description": "Knowledge size units slice: knowledgeSizeBytes",
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "knowledgeSizeKilobytes": "{value} KB",
+  "@knowledgeSizeKilobytes": {
+    "description": "Knowledge size units slice: knowledgeSizeKilobytes",
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "knowledgeSizeMegabytes": "{value} MB",
+  "@knowledgeSizeMegabytes": {
+    "description": "Knowledge size units slice: knowledgeSizeMegabytes",
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  }
 }

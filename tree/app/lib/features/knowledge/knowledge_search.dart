@@ -154,10 +154,3 @@ List<KnowledgeItem> applyQuery(
   });
   return [for (final s in scored) s.$2];
 }
-
-/// Human size, LTR-isolated by the caller inside Arabic sentences.
-String formatBytes(int bytes) {
-  if (bytes < 1024) return '$bytes B';
-  if (bytes < 1024 * 1024) return '${(bytes / 1024).toStringAsFixed(1)} KB';
-  return '${(bytes / (1024 * 1024)).toStringAsFixed(1)} MB';
-}

@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/scheduler.dart';
+import 'package:flutter/semantics.dart';
 import 'package:flutter/services.dart';
 
 import 'knowledge_cache_policy.dart';
@@ -201,6 +202,16 @@ class _KnowledgeDetailScreenState extends State<KnowledgeDetailScreen> {
   String _formatTime(DateTime time) =>
       TimeOfDay.fromDateTime(time).format(context);
 
+  /// O3 slice2 R12: clipboard write with spoken + visible
+  /// confirmation (was silent for TalkBack and sighted alike).
+  Future<void> _copy(BuildContext context, String text) async {
+    await Clipboard.setData(ClipboardData(text: text));
+    if (!context.mounted) return;
+    SemanticsService.announce(s.copied, Directionality.of(context));
+    ScaffoldMessenger.of(context)
+        .showSnackBar(SnackBar(content: Text(s.copied)));
+  }
+
   /// Localised medium date + time, never a raw DateTime dump.
   String _formatDate(BuildContext context, DateTime time) {
     final localizations = MaterialLocalizations.of(context);
@@ -210,6 +221,30 @@ class _KnowledgeDetailScreenState extends State<KnowledgeDetailScreen> {
 
   @override
   Widget build(BuildContext context) {
+    // O3-01: light surface over the app's dark theme left body text
+    // at 1.17:1 contrast. Wrap every state (main/not-found/no-access)
+    // in a full light theme + ink default text; Builder so explicit
+    // styles below read the light theme, not the dark app theme.
+    return Theme(
+      data: ThemeData(
+        brightness: Brightness.light,
+        useMaterial3: true,
+        colorScheme: const ColorScheme.light(
+          primary: KnowledgeTokens.navy,
+          surface: KnowledgeTokens.surface,
+          onSurface: KnowledgeTokens.ink,
+        ),
+      ),
+      child: Builder(
+        builder: (context) => DefaultTextStyle.merge(
+          style: const TextStyle(color: KnowledgeTokens.ink),
+          child: _buildScaffold(context),
+        ),
+      ),
+    );
+  }
+
+  Widget _buildScaffold(BuildContext context) {
     final controller = _controller;
     if (controller?.phase == KnowledgeDetailPhase.notFound) {
       return Scaffold(
@@ -259,12 +294,15 @@ class _KnowledgeDetailScreenState extends State<KnowledgeDetailScreen> {
         padding: const EdgeInsets.all(16),
         children: [
           if (controller?.isLoading ?? false) ...[
-            const LinearProgressIndicator(minHeight: 2),
+            LinearProgressIndicator(minHeight: 2, semanticsLabel: s.loading),
             const SizedBox(height: 12),
           ],
           if (controller?.error != null)
             MaterialBanner(
-              content: Text(controller!.error!.message),
+              // O3 slice2 R6: async error announces itself.
+              content: Semantics(
+                  liveRegion: true,
+                  child: Text(controller!.error!.message)),
               actions: [
                 TextButton(
                   onPressed: () => controller.retry(),
@@ -274,7 +312,8 @@ class _KnowledgeDetailScreenState extends State<KnowledgeDetailScreen> {
             ),
           if (_newerVersion)
             MaterialBanner(
-              content: Text(s.newerVersion),
+              content: Semantics(
+                  liveRegion: true, child: Text(s.newerVersion)),
               actions: [
                 Tooltip(
                   message: _reload == null ? s.unavailableHere : s.reload,
@@ -284,21 +323,28 @@ class _KnowledgeDetailScreenState extends State<KnowledgeDetailScreen> {
             )
           else if (_staleCache)
             MaterialBanner(
-              leading: const Icon(Icons.schedule),
-              content: Text(_staleRefreshError == null
-                  ? s.staleCache(_formatTime(_snapshot!.fetchedAt))
-                  : s.cachedError(_staleRefreshError!,
-                      _formatTime(_snapshot!.fetchedAt))),
+              // Decorative: no empty TalkBack stop (R11).
+              leading: const ExcludeSemantics(child: Icon(Icons.schedule)),
+              content: Semantics(
+                liveRegion: true,
+                child: Text(_staleRefreshError == null
+                    ? s.staleCache(_formatTime(_snapshot!.fetchedAt))
+                    : s.cachedError(_staleRefreshError!,
+                        _formatTime(_snapshot!.fetchedAt))),
+              ),
               actions: [
                 TextButton(
                     onPressed: _refreshStale, child: Text(s.refresh)),
               ],
             ),
-          SelectableText(bidiIsolate(item.name),
+          // O3-06: plain Text, not SelectableText (24dp read-only
+          // textfield node, long-press-only copy); the copy-name
+          // button below is the one-tap alternative.
+          Text(bidiIsolate(item.name),
               style: Theme.of(context).textTheme.titleMedium),
           const SizedBox(height: 8),
-          Text('${item.owner} • ${bidiIsolate(formatBytes(item.sizeBytes))} '
-              '(${item.sizeBytes} B)'),
+          Text('${item.owner} • ${bidiIsolate(s.formatSize(item.sizeBytes))} '
+              '(${s.rawBytes(item.sizeBytes)})'),
           if (item.extension.isNotEmpty)
             Text('${s.fileType}: ${bidiIsolate(item.extension.toUpperCase())}'),
           Text('${s.addedOn}: ${_formatDate(context, item.addedAt.toLocal())}'),
@@ -320,8 +366,7 @@ class _KnowledgeDetailScreenState extends State<KnowledgeDetailScreen> {
                 ),
               ),
               OutlinedButton.icon(
-                onPressed: () =>
-                    Clipboard.setData(ClipboardData(text: item.name)),
+                onPressed: () => _copy(context, item.name),
                 icon: const Icon(Icons.copy),
                 label: Text(s.copyName),
               ),
@@ -340,7 +385,12 @@ class _KnowledgeDetailScreenState extends State<KnowledgeDetailScreen> {
           ],
           if (item.uploadState == LocalUploadState.uploading) ...[
             const SizedBox(height: 16),
-            LinearProgressIndicator(value: item.uploadProgress),
+            LinearProgressIndicator(
+              value: item.uploadProgress,
+              semanticsLabel:
+                  s.uploading((item.uploadProgress * 100).round()),
+              semanticsValue: '${(item.uploadProgress * 100).round()}%',
+            ),
             Text(s.uploading((item.uploadProgress * 100).round())),
             TextButton(
               onPressed: () => widget.repository.cancelLocalUpload(item.id),
@@ -376,8 +426,7 @@ class _KnowledgeDetailScreenState extends State<KnowledgeDetailScreen> {
               Align(
                 alignment: AlignmentDirectional.centerStart,
                 child: TextButton.icon(
-                  onPressed: () =>
-                      Clipboard.setData(ClipboardData(text: item.id)),
+                  onPressed: () => _copy(context, item.id),
                   icon: const Icon(Icons.copy),
                   label: Text(s.copyId),
                 ),
@@ -395,7 +444,7 @@ class _KnowledgeDetailScreenState extends State<KnowledgeDetailScreen> {
         child: ListTile(
           leading: const Icon(Icons.insert_drive_file),
           title: Text(s.tooLargeToPreview),
-          subtitle: Text(formatBytes(item.sizeBytes)),
+          subtitle: Text(s.formatSize(item.sizeBytes)),
           trailing: IconButton(
             tooltip: s.download,
             icon: const Icon(Icons.download),
@@ -433,7 +482,7 @@ class _KnowledgeDetailScreenState extends State<KnowledgeDetailScreen> {
       child: ListTile(
         leading: const Icon(Icons.insert_drive_file),
         title: Text(item.extension.toUpperCase()),
-        subtitle: Text(formatBytes(item.sizeBytes)),
+        subtitle: Text(s.formatSize(item.sizeBytes)),
       ),
     );
   }

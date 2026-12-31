@@ -23,6 +23,7 @@ abstract class KnowledgeStrings {
   String get download;
   String get copyName;
   String get copyId;
+  String get copied;
   String get newerVersion;
   String get reload;
   String usage(String used, String total);
@@ -68,6 +69,10 @@ abstract class KnowledgeStrings {
   String get loadMore;
   String showingCount(int visible, int total);
   String staleCache(String time);
+  // Size units slice: human file size + raw byte count, catalog-backed
+  // in all 14 locales (was hardcoded B/KB/MB in formatBytes).
+  String formatSize(int bytes);
+  String rawBytes(int bytes);
 }
 
 /// Relative time for rows and the composite semantics label (spec 3/6):
@@ -80,6 +85,21 @@ String formatRelativeTime(KnowledgeStrings s, DateTime time, DateTime now) {
   return s.daysAgo(diff.inDays);
 }
 
+/// Human size with caller-supplied localized unit formatters; thresholds
+/// and one-decimal KB/MB rounding match the former formatBytes exactly.
+String formatKnowledgeSize(
+  int bytes, {
+  required String Function(String value) bytesLabel,
+  required String Function(String value) kilobytesLabel,
+  required String Function(String value) megabytesLabel,
+}) {
+  if (bytes < 1024) return bytesLabel('$bytes');
+  if (bytes < 1024 * 1024) {
+    return kilobytesLabel((bytes / 1024).toStringAsFixed(1));
+  }
+  return megabytesLabel((bytes / (1024 * 1024)).toStringAsFixed(1));
+}
+
 /// Catalog keys: spec section 7 order, then R1-R5 review-fix keys.
 const knowledgeStringKeys = <String>[
   'knowledge.title', 'knowledge.searchHint', 'knowledge.empty',
@@ -87,7 +107,8 @@ const knowledgeStringKeys = <String>[
   'knowledge.offline', 'knowledge.updated', 'knowledge.replaced',
   'knowledge.new', 'knowledge.uploading', 'knowledge.uploadFailed',
   'knowledge.retry', 'knowledge.download', 'knowledge.copyName',
-  'knowledge.copyId', 'knowledge.newerVersion', 'knowledge.reload',
+  'knowledge.copyId', 'knowledge.copied', 'knowledge.newerVersion',
+  'knowledge.reload',
   'knowledge.usage', 'knowledge.filterAll', 'knowledge.filterMine',
   'knowledge.filterStatus', 'knowledge.filterDeliveries',
   'knowledge.filterImages', 'knowledge.filterLinksNotes',
@@ -104,6 +125,7 @@ const knowledgeStringKeys = <String>[
   'knowledge.previewUnavailable', 'knowledge.proSection',
   'knowledge.idLabel', 'knowledge.hashLabel', 'knowledge.detailNotFound',
   'knowledge.loadMore', 'knowledge.showingCount', 'knowledge.staleCache',
+  'knowledge.sizeBytes', 'knowledge.sizeKilobytes', 'knowledge.sizeMegabytes',
 ];
 
 class ArabicKnowledgeStrings implements KnowledgeStrings {
@@ -124,6 +146,7 @@ class ArabicKnowledgeStrings implements KnowledgeStrings {
   @override String get download => 'تنزيل';
   @override String get copyName => 'نسخ الاسم';
   @override String get copyId => 'نسخ المعرّف';
+  @override String get copied => 'تم النسخ';
   @override String get newerVersion => 'استُبدل هذا الملف بنسخة أحدث';
   @override String get reload => 'إعادة تحميل';
   @override String usage(String used, String total) => '$used من $total';
@@ -188,6 +211,11 @@ class ArabicKnowledgeStrings implements KnowledgeStrings {
       'يُعرض $visible من $total';
   @override String staleCache(String time) =>
       'نسخة محفوظة قديمة من $time — قد لا تكون الأحدث';
+  @override String formatSize(int bytes) => formatKnowledgeSize(bytes,
+      bytesLabel: (v) => '$v بايت',
+      kilobytesLabel: (v) => '$v كيلوبايت',
+      megabytesLabel: (v) => '$v ميجابايت');
+  @override String rawBytes(int bytes) => '$bytes بايت';
 }
 
 class EnglishKnowledgeStrings implements KnowledgeStrings {
@@ -208,6 +236,7 @@ class EnglishKnowledgeStrings implements KnowledgeStrings {
   @override String get download => 'Download';
   @override String get copyName => 'Copy name';
   @override String get copyId => 'Copy ID';
+  @override String get copied => 'Copied';
   @override String get newerVersion => 'This file was replaced by a newer version';
   @override String get reload => 'Reload';
   @override String usage(String used, String total) => '$used of $total';
@@ -257,4 +286,9 @@ class EnglishKnowledgeStrings implements KnowledgeStrings {
       'Showing $visible of $total';
   @override String staleCache(String time) =>
       'Saved copy from $time may be out of date';
+  @override String formatSize(int bytes) => formatKnowledgeSize(bytes,
+      bytesLabel: (v) => '$v B',
+      kilobytesLabel: (v) => '$v KB',
+      megabytesLabel: (v) => '$v MB');
+  @override String rawBytes(int bytes) => '$bytes B';
 }

@@ -705,4 +705,19 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get homeMemberTaskAwaitingReview => '等待非执行者审查';
+
+  @override
+  String knowledgeSizeBytes(String value) {
+    return '$value B';
+  }
+
+  @override
+  String knowledgeSizeKilobytes(String value) {
+    return '$value KB';
+  }
+
+  @override
+  String knowledgeSizeMegabytes(String value) {
+    return '$value MB';
+  }
 }

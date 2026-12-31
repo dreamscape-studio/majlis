@@ -382,5 +382,32 @@
   "activityStubDetail": "Тестовые данные — не настоящая активность.",
   "homeMemberTaskReview": "Проверка срезов Majlis перед слиянием",
   "homeMemberTaskGuide": "Подготовка руководства приложения и тестов",
-  "homeMemberTaskAwaitingReview": "Ожидает проверки не исполнителем"
+  "homeMemberTaskAwaitingReview": "Ожидает проверки не исполнителем",
+  "knowledgeSizeBytes": "{value} Б",
+  "@knowledgeSizeBytes": {
+    "description": "Knowledge size units slice: knowledgeSizeBytes",
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "knowledgeSizeKilobytes": "{value} КБ",
+  "@knowledgeSizeKilobytes": {
+    "description": "Knowledge size units slice: knowledgeSizeKilobytes",
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "knowledgeSizeMegabytes": "{value} МБ",
+  "@knowledgeSizeMegabytes": {
+    "description": "Knowledge size units slice: knowledgeSizeMegabytes",
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  }
 }

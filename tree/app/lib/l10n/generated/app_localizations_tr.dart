@@ -706,4 +706,19 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get homeMemberTaskAwaitingReview => 'Yürütücü olmayan incelemesi bekleniyor';
+
+  @override
+  String knowledgeSizeBytes(String value) {
+    return '$value B';
+  }
+
+  @override
+  String knowledgeSizeKilobytes(String value) {
+    return '$value KB';
+  }
+
+  @override
+  String knowledgeSizeMegabytes(String value) {
+    return '$value MB';
+  }
 }

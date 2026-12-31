@@ -724,4 +724,19 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get homeMemberTaskAwaitingReview => 'منتظر مراجعة غير المنفذ';
+
+  @override
+  String knowledgeSizeBytes(String value) {
+    return '$value بايت';
+  }
+
+  @override
+  String knowledgeSizeKilobytes(String value) {
+    return '$value كيلوبايت';
+  }
+
+  @override
+  String knowledgeSizeMegabytes(String value) {
+    return '$value ميجابايت';
+  }
 }

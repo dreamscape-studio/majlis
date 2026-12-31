@@ -706,4 +706,19 @@ class AppLocalizationsUr extends AppLocalizations {
 
   @override
   String get homeMemberTaskAwaitingReview => 'غیر عامل کے جائزے کا منتظر';
+
+  @override
+  String knowledgeSizeBytes(String value) {
+    return '$value بائٹ';
+  }
+
+  @override
+  String knowledgeSizeKilobytes(String value) {
+    return '$value کلو بائٹ';
+  }
+
+  @override
+  String knowledgeSizeMegabytes(String value) {
+    return '$value میگا بائٹ';
+  }
 }

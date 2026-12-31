@@ -382,5 +382,32 @@
   "activityStubDetail": "Platzhalterdaten — keine echte Aktivität.",
   "homeMemberTaskReview": "Majlis-Slices vor dem Merge prüfen",
   "homeMemberTaskGuide": "App-Anleitung und Tests vorbereiten",
-  "homeMemberTaskAwaitingReview": "Wartet auf Prüfung durch Nicht-Ausführenden"
+  "homeMemberTaskAwaitingReview": "Wartet auf Prüfung durch Nicht-Ausführenden",
+  "knowledgeSizeBytes": "{value} B",
+  "@knowledgeSizeBytes": {
+    "description": "Knowledge size units slice: knowledgeSizeBytes",
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "knowledgeSizeKilobytes": "{value} KB",
+  "@knowledgeSizeKilobytes": {
+    "description": "Knowledge size units slice: knowledgeSizeKilobytes",
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "knowledgeSizeMegabytes": "{value} MB",
+  "@knowledgeSizeMegabytes": {
+    "description": "Knowledge size units slice: knowledgeSizeMegabytes",
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  }
 }

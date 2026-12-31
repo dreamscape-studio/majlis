@@ -382,5 +382,32 @@
   "activityStubDetail": "دادهٔ آزمایشی — فعالیت واقعی نیست.",
   "homeMemberTaskReview": "بازبینی بخش‌های مجلس پیش از ادغام",
   "homeMemberTaskGuide": "آماده‌سازی راهنمای برنامه و آزمون‌ها",
-  "homeMemberTaskAwaitingReview": "منتظر بازبینی غیرمجری"
+  "homeMemberTaskAwaitingReview": "منتظر بازبینی غیرمجری",
+  "knowledgeSizeBytes": "{value} بایت",
+  "@knowledgeSizeBytes": {
+    "description": "Knowledge size units slice: knowledgeSizeBytes",
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "knowledgeSizeKilobytes": "{value} کیلوبایت",
+  "@knowledgeSizeKilobytes": {
+    "description": "Knowledge size units slice: knowledgeSizeKilobytes",
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "knowledgeSizeMegabytes": "{value} مگابایت",
+  "@knowledgeSizeMegabytes": {
+    "description": "Knowledge size units slice: knowledgeSizeMegabytes",
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  }
 }

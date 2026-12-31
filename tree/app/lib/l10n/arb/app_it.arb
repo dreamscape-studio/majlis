@@ -382,5 +382,32 @@
   "activityStubDetail": "Dati segnaposto — non è attività reale.",
   "homeMemberTaskReview": "Revisione delle parti Majlis prima della fusione",
   "homeMemberTaskGuide": "Preparazione della guida dell'app e dei test",
-  "homeMemberTaskAwaitingReview": "In attesa di revisione da non esecutore"
+  "homeMemberTaskAwaitingReview": "In attesa di revisione da non esecutore",
+  "knowledgeSizeBytes": "{value} B",
+  "@knowledgeSizeBytes": {
+    "description": "Knowledge size units slice: knowledgeSizeBytes",
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "knowledgeSizeKilobytes": "{value} KB",
+  "@knowledgeSizeKilobytes": {
+    "description": "Knowledge size units slice: knowledgeSizeKilobytes",
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "knowledgeSizeMegabytes": "{value} MB",
+  "@knowledgeSizeMegabytes": {
+    "description": "Knowledge size units slice: knowledgeSizeMegabytes",
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  }
 }

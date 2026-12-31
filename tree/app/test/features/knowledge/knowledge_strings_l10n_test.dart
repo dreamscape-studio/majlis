@@ -79,6 +79,34 @@ void main() {
       expect(s.loadMore, ar.loadMore);
       expect(s.showingCount(3, 9), ar.showingCount(3, 9));
       expect(s.staleCache('t'), ar.staleCache('t'));
+      // Size units slice, Arabic exact-preserved vs the bundled fallback.
+      for (final n in [0, 512, 1023, 1024, 1536, 1048576, 2621440]) {
+        expect(s.formatSize(n), ar.formatSize(n), reason: 'formatSize($n)');
+        expect(s.rawBytes(n), ar.rawBytes(n), reason: 'rawBytes($n)');
+      }
+    });
+
+    test('size units resolve from each locale catalog, thresholds exact', () {
+      const en = EnglishKnowledgeStrings();
+      // English fallback preserves the former formatBytes output exactly.
+      expect(en.formatSize(512), '512 B');
+      expect(en.formatSize(1536), '1.5 KB');
+      expect(en.formatSize(2621440), '2.5 MB');
+      expect(en.rawBytes(1536), '1536 B');
+      for (final locale in AppLocalizations.supportedLocales) {
+        final s = AppLocalizationsKnowledgeStrings(
+            lookupAppLocalizations(locale));
+        expect(s.formatSize(512), contains('512'), reason: '$locale bytes');
+        expect(s.formatSize(1536), contains('1.5'), reason: '$locale KB');
+        expect(s.formatSize(2621440), contains('2.5'), reason: '$locale MB');
+        expect(s.rawBytes(1536), contains('1536'), reason: '$locale raw');
+      }
+      final fr = AppLocalizationsKnowledgeStrings(
+          lookupAppLocalizations(const Locale('fr')));
+      expect(fr.formatSize(1536), '1.5 Ko');
+      final ru = AppLocalizationsKnowledgeStrings(
+          lookupAppLocalizations(const Locale('ru')));
+      expect(ru.formatSize(2621440), '2.5 МБ');
     });
 
     test('every locale resolves slice-1 strings from its own catalog', () {

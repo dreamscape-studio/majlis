@@ -382,5 +382,32 @@
   "activityStubDetail": "Dados fictícios — não é atividade real.",
   "homeMemberTaskReview": "A rever fatias do Majlis antes da fusão",
   "homeMemberTaskGuide": "A preparar o guia da app e os testes",
-  "homeMemberTaskAwaitingReview": "À espera de revisão de não executor"
+  "homeMemberTaskAwaitingReview": "À espera de revisão de não executor",
+  "knowledgeSizeBytes": "{value} B",
+  "@knowledgeSizeBytes": {
+    "description": "Knowledge size units slice: knowledgeSizeBytes",
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "knowledgeSizeKilobytes": "{value} KB",
+  "@knowledgeSizeKilobytes": {
+    "description": "Knowledge size units slice: knowledgeSizeKilobytes",
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "knowledgeSizeMegabytes": "{value} MB",
+  "@knowledgeSizeMegabytes": {
+    "description": "Knowledge size units slice: knowledgeSizeMegabytes",
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  }
 }

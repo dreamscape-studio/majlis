@@ -712,4 +712,19 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get homeMemberTaskAwaitingReview => 'En attente de relecture par un non-exécutant';
+
+  @override
+  String knowledgeSizeBytes(String value) {
+    return '$value o';
+  }
+
+  @override
+  String knowledgeSizeKilobytes(String value) {
+    return '$value Ko';
+  }
+
+  @override
+  String knowledgeSizeMegabytes(String value) {
+    return '$value Mo';
+  }
 }

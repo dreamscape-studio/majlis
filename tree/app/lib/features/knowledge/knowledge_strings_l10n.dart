@@ -1,8 +1,9 @@
 import '../../l10n/generated/app_localizations.dart';
 import 'knowledge_strings.dart';
 
-/// Knowledge strings backed by the ARB catalogs (slices 1-3 of the
-/// knowledge_strings extraction, 2026-12-31): all 58 members plus
+/// Knowledge strings backed by the ARB catalogs (slices 1-3 plus the
+/// size-units slice of the knowledge_strings extraction, 2026-12-31):
+/// all 60 members plus
 /// retry/cancel — which reuse the existing catalog keys — resolve
 /// from [AppLocalizations] in all 14 locales, no locale falls back;
 /// screens keep reading through [KnowledgeStrings] unchanged.
@@ -146,4 +147,12 @@ class AppLocalizationsKnowledgeStrings implements KnowledgeStrings {
       l10n.knowledgeShowingCount(visible, total);
   @override
   String staleCache(String time) => l10n.knowledgeStaleCache(time);
+  // --- Size units slice: catalog-backed (3 new keys) ---
+  @override
+  String formatSize(int bytes) => formatKnowledgeSize(bytes,
+      bytesLabel: l10n.knowledgeSizeBytes,
+      kilobytesLabel: l10n.knowledgeSizeKilobytes,
+      megabytesLabel: l10n.knowledgeSizeMegabytes);
+  @override
+  String rawBytes(int bytes) => l10n.knowledgeSizeBytes('$bytes');
 }

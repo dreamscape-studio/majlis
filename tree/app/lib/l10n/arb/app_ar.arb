@@ -382,5 +382,32 @@
   "activityStubDetail": "بيانات تجريبية — ليست نشاطًا حقيقيًا.",
   "homeMemberTaskReview": "مراجعة شرائح مجلس قبل الدمج",
   "homeMemberTaskGuide": "بيجهز دليل التطبيق والاختبارات",
-  "homeMemberTaskAwaitingReview": "منتظر مراجعة غير المنفذ"
+  "homeMemberTaskAwaitingReview": "منتظر مراجعة غير المنفذ",
+  "knowledgeSizeBytes": "{value} بايت",
+  "@knowledgeSizeBytes": {
+    "description": "Knowledge size units slice: knowledgeSizeBytes",
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "knowledgeSizeKilobytes": "{value} كيلوبايت",
+  "@knowledgeSizeKilobytes": {
+    "description": "Knowledge size units slice: knowledgeSizeKilobytes",
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "knowledgeSizeMegabytes": "{value} ميجابايت",
+  "@knowledgeSizeMegabytes": {
+    "description": "Knowledge size units slice: knowledgeSizeMegabytes",
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  }
 }

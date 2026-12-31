@@ -712,4 +712,19 @@ class AppLocalizationsIt extends AppLocalizations {
 
   @override
   String get homeMemberTaskAwaitingReview => 'In attesa di revisione da non esecutore';
+
+  @override
+  String knowledgeSizeBytes(String value) {
+    return '$value B';
+  }
+
+  @override
+  String knowledgeSizeKilobytes(String value) {
+    return '$value KB';
+  }
+
+  @override
+  String knowledgeSizeMegabytes(String value) {
+    return '$value MB';
+  }
 }

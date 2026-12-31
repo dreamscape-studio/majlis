@@ -382,5 +382,32 @@
   "activityStubDetail": "परीक्षण डेटा — वास्तविक गतिविधि नहीं है।",
   "homeMemberTaskReview": "मर्ज से पहले Majlis स्लाइस की समीक्षा",
   "homeMemberTaskGuide": "ऐप गाइड और परीक्षण तैयार कर रहा है",
-  "homeMemberTaskAwaitingReview": "गैर-निष्पादक समीक्षा की प्रतीक्षा"
+  "homeMemberTaskAwaitingReview": "गैर-निष्पादक समीक्षा की प्रतीक्षा",
+  "knowledgeSizeBytes": "{value} B",
+  "@knowledgeSizeBytes": {
+    "description": "Knowledge size units slice: knowledgeSizeBytes",
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "knowledgeSizeKilobytes": "{value} KB",
+  "@knowledgeSizeKilobytes": {
+    "description": "Knowledge size units slice: knowledgeSizeKilobytes",
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "knowledgeSizeMegabytes": "{value} MB",
+  "@knowledgeSizeMegabytes": {
+    "description": "Knowledge size units slice: knowledgeSizeMegabytes",
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  }
 }

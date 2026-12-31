@@ -382,5 +382,32 @@
   "activityStubDetail": "Données fictives — pas une activité réelle.",
   "homeMemberTaskReview": "Relecture des tranches Majlis avant fusion",
   "homeMemberTaskGuide": "Préparation du guide de l'app et des tests",
-  "homeMemberTaskAwaitingReview": "En attente de relecture par un non-exécutant"
+  "homeMemberTaskAwaitingReview": "En attente de relecture par un non-exécutant",
+  "knowledgeSizeBytes": "{value} o",
+  "@knowledgeSizeBytes": {
+    "description": "Knowledge size units slice: knowledgeSizeBytes",
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "knowledgeSizeKilobytes": "{value} Ko",
+  "@knowledgeSizeKilobytes": {
+    "description": "Knowledge size units slice: knowledgeSizeKilobytes",
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "knowledgeSizeMegabytes": "{value} Mo",
+  "@knowledgeSizeMegabytes": {
+    "description": "Knowledge size units slice: knowledgeSizeMegabytes",
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  }
 }

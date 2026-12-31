@@ -706,4 +706,19 @@ class AppLocalizationsHi extends AppLocalizations {
 
   @override
   String get homeMemberTaskAwaitingReview => 'गैर-निष्पादक समीक्षा की प्रतीक्षा';
+
+  @override
+  String knowledgeSizeBytes(String value) {
+    return '$value B';
+  }
+
+  @override
+  String knowledgeSizeKilobytes(String value) {
+    return '$value KB';
+  }
+
+  @override
+  String knowledgeSizeMegabytes(String value) {
+    return '$value MB';
+  }
 }

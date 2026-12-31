@@ -706,4 +706,19 @@ class AppLocalizationsJa extends AppLocalizations {
 
   @override
   String get homeMemberTaskAwaitingReview => '非実行者のレビュー待ち';
+
+  @override
+  String knowledgeSizeBytes(String value) {
+    return '$value B';
+  }
+
+  @override
+  String knowledgeSizeKilobytes(String value) {
+    return '$value KB';
+  }
+
+  @override
+  String knowledgeSizeMegabytes(String value) {
+    return '$value MB';
+  }
 }

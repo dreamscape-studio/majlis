@@ -382,5 +382,32 @@
   "activityStubDetail": "Yer tutucu veriler — gerçek etkinlik değil.",
   "homeMemberTaskReview": "Birleştirme öncesi Majlis dilimlerini inceliyor",
   "homeMemberTaskGuide": "Uygulama kılavuzu ve testleri hazırlıyor",
-  "homeMemberTaskAwaitingReview": "Yürütücü olmayan incelemesi bekleniyor"
+  "homeMemberTaskAwaitingReview": "Yürütücü olmayan incelemesi bekleniyor",
+  "knowledgeSizeBytes": "{value} B",
+  "@knowledgeSizeBytes": {
+    "description": "Knowledge size units slice: knowledgeSizeBytes",
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "knowledgeSizeKilobytes": "{value} KB",
+  "@knowledgeSizeKilobytes": {
+    "description": "Knowledge size units slice: knowledgeSizeKilobytes",
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "knowledgeSizeMegabytes": "{value} MB",
+  "@knowledgeSizeMegabytes": {
+    "description": "Knowledge size units slice: knowledgeSizeMegabytes",
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  }
 }

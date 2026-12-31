@@ -718,4 +718,19 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get homeMemberTaskAwaitingReview => 'Ожидает проверки не исполнителем';
+
+  @override
+  String knowledgeSizeBytes(String value) {
+    return '$value Б';
+  }
+
+  @override
+  String knowledgeSizeKilobytes(String value) {
+    return '$value КБ';
+  }
+
+  @override
+  String knowledgeSizeMegabytes(String value) {
+    return '$value МБ';
+  }
 }

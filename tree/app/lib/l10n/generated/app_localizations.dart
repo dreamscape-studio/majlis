@@ -1348,6 +1348,24 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Waiting for non-executor review'**
   String get homeMemberTaskAwaitingReview;
+
+  /// Knowledge size units slice: knowledgeSizeBytes
+  ///
+  /// In en, this message translates to:
+  /// **'{value} B'**
+  String knowledgeSizeBytes(String value);
+
+  /// Knowledge size units slice: knowledgeSizeKilobytes
+  ///
+  /// In en, this message translates to:
+  /// **'{value} KB'**
+  String knowledgeSizeKilobytes(String value);
+
+  /// Knowledge size units slice: knowledgeSizeMegabytes
+  ///
+  /// In en, this message translates to:
+  /// **'{value} MB'**
+  String knowledgeSizeMegabytes(String value);
 }
 
 class _AppLocalizationsDelegate
