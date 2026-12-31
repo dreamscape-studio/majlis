@@ -24,7 +24,6 @@ const chrome = spawn('google-chrome', [
   '--no-sandbox',
   '--disable-dev-shm-usage',
   // CanvasKit needs WebGL: swiftshader, NOT --disable-gpu.
-  '--use-gl=angle',
   '--use-angle=swiftshader',
   '--enable-unsafe-swiftshader',
   `--remote-debugging-port=${PORT}`,
@@ -88,6 +87,11 @@ try {
     } else if (msg.method === 'Runtime.exceptionThrown') {
       pageError = JSON.stringify(msg.params.exceptionDetails).slice(0, 500);
       console.error(`[page exception] ${pageError}`);
+    } else if (msg.method === 'Network.loadingFailed') {
+      console.error(`[network failed] ${msg.params.errorText} ${msg.params.type ?? ''}`);
+    } else if (msg.method === 'Network.responseReceived') {
+      const r = msg.params.response;
+      if (r.status >= 400) console.error(`[network ${r.status}] ${r.url}`);
     } else if (msg.method === 'Log.entryAdded') {
       console.error(`[log.${msg.params.entry.level}] ${msg.params.entry.text}`);
     }
@@ -96,9 +100,18 @@ try {
   await send(ws, 'Page.enable');
   await send(ws, 'Runtime.enable');
   await send(ws, 'Log.enable');
+  await send(ws, 'Network.enable');
   await send(ws, 'Emulation.setDeviceMetricsOverride', {
     width: 1280, height: 900, deviceScaleFactor: 1, mobile: false,
   });
+  const gl = await evaluate(ws, `(() => {
+    const c = document.createElement('canvas');
+    const ctx = c.getContext('webgl2') || c.getContext('webgl');
+    if (!ctx) return 'NO WEBGL CONTEXT';
+    const ext = ctx.getExtension('WEBGL_debug_renderer_info');
+    return ext ? String(ctx.getParameter(ext.UNMASKED_RENDERER_WEBGL)) : 'webgl ok (renderer hidden)';
+  })()`);
+  console.error(`[webgl probe] ${gl}`);
   await send(ws, 'Page.navigate', { url });
 
   // Real-time wait for the Flutter scene (CanvasKit wasm compile +
@@ -106,6 +119,11 @@ try {
   let scene = false;
   for (let i = 0; i < 180 && !scene && !pageError; i++) {
     await sleep(500);
+    if (i > 0 && i % 20 === 0) {
+      const resources = await evaluate(ws,
+        `performance.getEntriesByType('resource').map((r) => r.name.split('/').pop() + ':' + Math.round(r.duration) + 'ms').join(' ')`);
+      console.error(`[resources @${i / 2}s] ${resources}`);
+    }
     scene = await evaluate(ws, `(() => {
       const view = document.querySelector('flutter-view');
       if (!view) return false;
