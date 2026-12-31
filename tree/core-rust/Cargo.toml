@@ -3,6 +3,6 @@ name = "majlis-core"
 version = "0.1.0"
 edition = "2021"
 description = "Majlis core domain: account/agent/task lifecycle, presence, delegation, evidence, no-double-closure, persistence-facing snapshot model. Standard library only."
-license = "MIT"
+license = "AGPL-3.0-only"
 
 [dependencies]

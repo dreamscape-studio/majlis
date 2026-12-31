@@ -1,7 +1,10 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_localizations/flutter_localizations.dart';
 import 'package:go_router/go_router.dart';
 
 import 'features/design/liquid_glass.dart';
+import 'l10n/generated/app_localizations.dart';
+import 'l10n/l10n_catalog.dart' as catalog;
 import 'features/knowledge/knowledge_models.dart';
 import 'features/knowledge/knowledge_repository.dart';
 import 'features/routing/majlis_router.dart';
@@ -11,7 +14,12 @@ export 'features/home/team_home_screen.dart';
 void main() => runApp(const MajlisApp());
 
 class MajlisApp extends StatefulWidget {
-  const MajlisApp({super.key});
+  const MajlisApp({super.key, this.locale});
+
+  /// Explicit UI locale (settings override / tests). Null follows the
+  /// device: first supported of the 14 launch locales wins, otherwise
+  /// English (decided 2026-12-31; Arabic keeps full RTL).
+  final Locale? locale;
 
   @override
   State<MajlisApp> createState() => _MajlisAppState();
@@ -40,7 +48,27 @@ class _MajlisAppState extends State<MajlisApp> {
   @override
   Widget build(BuildContext context) {
     return MaterialApp.router(
-      title: 'مجلس',
+      onGenerateTitle: (context) => AppLocalizations.of(context).appName,
+      locale: widget.locale,
+      supportedLocales: [
+        for (final info in catalog.supportedLocales) Locale(info.code),
+      ],
+      localizationsDelegates: const [
+        AppLocalizations.delegate,
+        GlobalMaterialLocalizations.delegate,
+        GlobalWidgetsLocalizations.delegate,
+        GlobalCupertinoLocalizations.delegate,
+      ],
+      // Device-locale resolution with English fallback: Flutter's
+      // default would fall back to supportedLocales.first (ar), so
+      // resolve explicitly through the catalog (single source).
+      localeListResolutionCallback: (deviceLocales, supported) => Locale(
+        catalog.resolveDeviceLanguageCode(
+          (deviceLocales ?? const <Locale>[]).map(
+            (locale) => locale.languageCode,
+          ),
+        ),
+      ),
       debugShowCheckedModeBanner: false,
       theme: ThemeData(
         brightness: Brightness.dark,
@@ -59,10 +87,7 @@ class _MajlisAppState extends State<MajlisApp> {
           foregroundColor: Colors.white,
           elevation: 0,
         ),
-        cardTheme: const CardThemeData(
-          color: MajlisGlass.fill,
-          elevation: 0,
-        ),
+        cardTheme: const CardThemeData(color: MajlisGlass.fill, elevation: 0),
       ),
       routerConfig: _router,
     );

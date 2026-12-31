@@ -1,7 +1,8 @@
 # Majlis app (Flutter/Dart)
 
-Status 2026-12-27: integrated slices below; app test suite **98/98**
-(Knowledge 68, routing 7, security 7, voice 15, widget 1).
+Status 2026-12-30 (A46, measured): integrated slices below plus chat
+(envelope v2 deniable sender authentication, durable replay
+journal/outbox); app test suite **142/142**.
 UI is not yet at the concept image; real-device behaviour is
 NOT TESTED (see limits).
 
@@ -25,9 +26,10 @@ NOT TESTED (see limits).
   ar en fr es de pt it ru tr fa ur hi zh ja — in `lib/l10n/`;
   gen-l10n/device/human-translation review NOT TESTED.
 
-The E2EE sealed envelope lives outside the app in `../e2ee/`
-(8/8 tests, no sender authentication/replay protection yet);
-see `../docs/E2EE-ENVELOPE.md`. It is not wired into the app.
+The E2EE sealed envelope reference lives in `../e2ee/` (12/12 tests)
+and its Dart port IS wired into the app chat
+(`lib/features/chat/`, envelope v2 sender authentication);
+see `../docs/E2EE-ENVELOPE.md`.
 
 ## Platforms and limits
 

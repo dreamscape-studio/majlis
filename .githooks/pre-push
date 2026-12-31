@@ -1,0 +1,3 @@
+#!/bin/sh
+# Q2 pre-push gate: SBOM freshness + forbidden files + secret scan.
+exec python3 "$(git rev-parse --show-toplevel)/tree/tools/pre_push_gate.py" "$@"

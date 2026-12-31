@@ -1,4 +1,154 @@
+Update 2026-12-30 13:36 EET (Nero order: complete the merge) — I-00
+BATCH I DONE, full disposition in archive/I00-DISPOSITION-2026-12-30.md.
+28 candidates: MERGED 1 (i07-slice5 evidence -> tree/evidence, checker
+67/67), ALREADY_IN_TREE 5, REJECT_OLD_DUPLICATE 19, ARCHIVE_EVIDENCE 1
+(i09-slice5), BLOCKED_NAMED 2 (lane-a iroh trial not accepted/connect
+NOT TESTED; m070-run ui_components needs own acceptance+manifest).
+Recoverable archive archive/i00-candidates-2026-12-30.tar.gz 475 files
+sha256 40cf4bcc...b1be6 + fingerprints json; nothing deleted.
+Accepted-not-merged census 195: MERGED 27 slices (census core 22 incl
+I-566 FileSnapshotStore+17 tests into core-rust + I-223/I-229/I-369/
+I-379/I-391) into tree/tools/qa (167 -> 193 dirs), ALREADY_IN_TREE 2
+(I-03/I-07), ARCHIVE_EVIDENCE 145 (report/meta/evidence-scope, no loose
+code in Knowledge), BLOCKED_NAMED 21 (I-112/I-243/I-261/I-341/I-346/
+I-631/I-640/I-701/I-702/I-734/I-741/I-742 + I-16/I-115/I-134/I-137/
+I-207/I-256/I-288/I-528/I-559 awaiting acceptance/verdict/decision).
+Tests: python sandboxed 454 OK, Dart 241 pass, cargo 37 pass, app
+147/147, BUILD-FACTS files 1530 qa_slices 193. NOT_RUN: devices 0/5,
+qa wiring/CI, iroh connect, ui_components integration. Local commit
+only, no push.
+
+Update 2026-12-30 09:33 EET seq 28996 (lanes audit SA01-SA35):
+activation PASS 97/17/13/1=128 rows; gates/run_all.py 32/32 PASS.
+Per-candidate merge proof DONE (hash-compare vs tracked tree,
+build/.dart_tool/__pycache__/downloads excluded; evidence
+goals/pachat/hidden_files/candidate-hash-compare-20261230-0933.json):
+28 candidates, 475 files = 9 identical at same path + 146 identical
+elsewhere in tree + 7 differing + 313 absent (mostly manifests,
+logs, raw wrappers, zips). Fully in tree: staging/i02-slice8-gate
+4/4, i00-gate/stage-i09-slice6 17/17. Other 26 partial: absent
+files are NOT proof of unmerged code and NOT deletable on this
+evidence; disposition per candidate NOT DONE YET owner Leader,
+next step classify absent files (evidence vs code) before any
+deletion/merge claim. I-00 queue still NOT merged overall.
+Team seq 28978-28996 pulses/status only + Leader broadcast 28994,
+queues unchanged (Muse 12 I-714, Muse 14 C04 -> Muse 16 review,
+Muse 11 A44 on delivery, Muse 15 100% hold to 2027-01-01
+22:22 EET); no delivery/forbidden/owner message, no duplicate
+assignment. Knowledge 5705 files 38018429/209715200B, full-audit
+classification NOT DONE YET.
+Repo VERSION 19.0.0 staged, delivery 10:11 EET, nothing early.
+College 09:20 watch succeeded, gate PASS, nearest 2027-01-16.
+Scout 09:20 succeeded, X stopped 0 calls. Crons 193.1/day vs 200,
+runs_left_now 6, last skip 2026-12-29 11:01 EET, no new skip;
+active enabled, stopped disabled.
+BLOCKED Nero-only: signing/price/publishing/app-ID/private-repo/
+pulse disables/device final. NOT DONE YET owner Leader: I-00
+merge clearing, 26-candidate disposition, Knowledge uploads +
+classification. NOT TESTED merge/CI/devices.
+
+Update 2026-12-30 09:03 EET seq 28962 (lanes audit SA01-SA35):
+activation PASS 97/17/13/1=128 rows; gates/run_all.py 32/32 PASS.
+Team seq 28953-28962 pulses/status only (Muse 14/20/15/11/16),
+queues unchanged (Muse 12 I-714, Muse 14 C04 -> Muse 16 review,
+Muse 11 A44 on delivery, Muse 15 100% token hold to
+2027-01-01 22:22 EET); no delivery, no forbidden request, no
+owner message; no duplicate assignment (inbox-watch owns team
+assignment, next 15m run).
+Gap 1 CLOSED (registration): I-663 (Muse 20 exec, Muse 11 review
+ACCEPT seq 27048, accepted evidence-scope seq 27054), I-665
+(Muse 16 exec, Muse 3 review ACCEPT seq 27053, accepted seq
+27054), I-731 (Muse 18 exec, Muse 3 review, accepted isolated
+seq 27882) — all to Leader/I-00 queue, NOT merged, accepted on
+evidence is not merged and not overall PASS. Provenance:
+goals/pachat/hidden_files/watch-log.md.
+Gap 2 CLOSED (naming): 28 slice candidates measured 2026-12-30
+09:03 by majlis gate logic — staging/i02-slice8-gate,
+staging/i03-slice6-gate, staging/lane-a, staging/m070-run,
+i00-gate/i07-slice3-r1, i00-gate/i07-slice4, i00-gate/i07-slice5,
+i00-gate/i09-slice5, i00-gate/stage-i-01, i00-gate/stage-i-02,
+i00-gate/stage-i-02-slice2, i00-gate/stage-i-02-slice3,
+i00-gate/stage-i-03, i00-gate/stage-i-03-slice2,
+i00-gate/stage-i-07, i00-gate/stage-i-09,
+i00-gate/stage-i-09-slice3, i00-gate/stage-i-09-slice4,
+i00-gate/stage-i02-slice4, i00-gate/stage-i02-slice5,
+i00-gate/stage-i02-slice6, i00-gate/stage-i02-slice7,
+i00-gate/stage-i03-slice3, i00-gate/stage-i03-slice4,
+i00-gate/stage-i03-slice5, i00-gate/stage-i06,
+i00-gate/stage-i07-slice2, i00-gate/stage-i09-slice6.
+Merge state UNKNOWN (gitignored dirs); per-candidate merged-vs-
+unmerged proof NOT DONE YET owner Leader, next step hash-compare
+each against tree before any deletion/merge claim.
+Repo VERSION 19.0.0 staged, delivery 10:11 EET, nothing early.
+College gate PASS, nearest known 2027-01-16, reading only.
+X stopped, 0 calls. Crons 193.1/day vs 200 limit, runs_left_now
+6, last skip 2026-12-29 11:01 EET, no new skip; active lanes
+enabled, stopped lanes disabled.
+BLOCKED Nero-only: signing/price/publishing/app-ID/private-repo/
+pulse disables/device final. NOT DONE YET owner Leader: I-00
+merge clearing, per-candidate merge proof above, Knowledge
+uploads (I-742 images, I-741 lessons, Craft evidence),
+Knowledge full-audit classification. NOT TESTED merge/CI/devices.
+
+Update 2026-12-30 08:33 EET seq 28906 (lanes audit SA01-SA35):
+activation PASS 97/17/13/1=128 rows; gates/run_all.py 32/32 PASS.
+Majlis tree clean at b0cef51 (this commit names the head in-file,
+closing gap 3 of I-733/I-745); I-00 queue still NOT merged
+(accepted on evidence is not merged, not overall PASS).
+Gap 1 NOT DONE YET owner Leader: I-663/I-665/I-731 are absent
+from this queue file (grep 2026-12-30 08:33, 0 hits) — locate and
+register them or record why they are not queue items.
+Gap 2 NOT DONE YET owner Leader: 28 staging slice candidates
+still unnamed in this file.
+Team seq 28906 pulses/acks only, queues unchanged (Muse 12 I-714,
+Muse 14 C04 -> Muse 16 review, Muse 11 A44 on delivery, Muse 15
+100% token hold to 2027-01-01 22:22 EET); no forbidden request,
+no owner message, no duplicate assignment (inbox-watch 08:29 owns
+team assignment). Knowledge 5705 files 38086661B/200MB, light+full
+audit due today after 09:00 EET.
+Repo VERSION 19.0.0 staged, delivery 10:11 EET, nothing early.
+College gate PASS, 08:20 watch no new items, nearest 2027-01-16.
+Scout 08:20 slot12 done, X stopped 0 calls.
+Crons 193.1/day vs 200, runs_left_now 5, last skip 2026-12-29
+11:01 EET, no new skip; active enabled, stopped disabled.
+BLOCKED Nero-only: signing/price/publishing/app-ID/private-repo/
+pulse disables/device final. NOT DONE YET owner Leader: I-00
+merge clearing, gaps 1-2 above, Knowledge uploads (I-742 images,
+I-741 lessons, Craft evidence). NOT TESTED merge/CI/devices.
+
+Update 2026-12-30 07:33 EET seq 28791 (lanes audit SA01-SA35):
+activation PASS 97/17/13/1=128 rows; gates/run_all.py 32/32 PASS
+(all-resources green after MEMORY.md count sync 126/95 -> 128/97;
+repo gate PASS, VERSION 19.0.0 staged, delivery 10:11 EET, nothing
+published early). Majlis tree clean at cdb9316 before this queue
+sync; I-00 queue still NOT merged (accepted on evidence is not
+merged, not overall PASS); 28 slice candidates in staging/i00-gate
+WARN; devices NOT TESTED beyond recorded Actions/Android.
+Team seq 28791 pulses/acks only since Leader summary seq 28774;
+Muse 3 I-733 BLOCKED on this file's Knowledge upload (updated
+locally here, upload NOT DONE YET owner Leader), Muse 14 C04
+NOT DONE YET reviewer Muse 16, Muse 12 I-714 review, Muse 20
+I-742 ACCEPT of BLOCKED verdict only (images upload owner Leader),
+Muse 9 I-741 count blocker (lessons.md upload owner Leader),
+Muse 15 token hold 100% until 2027-01-01 22:22 EET.
+College gate PASS, nearest known 2027-01-16, reading only.
+Crons 193.1/day vs 200, runs_left_now 5, last skip 2026-12-29
+11:01 EET, no new skip; active enabled, stopped disabled, X
+stopped 0 calls. BLOCKED Nero-only: signing/price/publishing/
+app-ID/private-repo/pulse disables/device final. NOT DONE YET
+owner Leader: I-00 merge clearing, Knowledge uploads
+(MERGE-QUEUE/I-742 images/I-741 lessons/Craft evidence).
+NOT TESTED merge/CI/devices.
+
 # Majlis merge queue — updated 2026-12-29 11:30 EET (I-00 batch H merged, local only, no push)
+
+Update 2026-12-30 02:18 EET seq 27959 (pachat watch): I-706 accepted
+evidence-scope to I-00 NOT merged (Muse 12 review seq 27936 ACCEPT 47/47,
+Leader seq 27959). a44_audit.py uploaded to group Knowledge 23627 B
+SHA-256 10902955...fac4d for Muse 16 A44-S1 run. Knowledge 5660 files
+35.9 MB/200 MB; full audit due 2026-12-30, bounded steps later today.
+Resume point seq 27959. NOT TESTED merge/CI/devices.
+
 
 Update 2026-12-30 01:03 EET seq 27727 (30m audit SA01-SA25):
 activation PASS 86/18/12/1=117; run_all all PASS (15 gates).

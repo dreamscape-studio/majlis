@@ -1,12 +1,14 @@
 # Third-party licence register
 
-Majlis's own licence is not decided yet. Until it is, only permissive
-licences (MIT, BSD, Apache-2.0, ISC) may be added as dependencies, and
-every addition is recorded here with version, licence, and where it is
-used. Copyleft code (GPL/AGPL/LGPL/MPL/SSPL/FSL) is never embedded;
-copyleft projects may only be read as design references, and that is
-recorded too. Nothing here is legal advice; licence files in each
-package are the source of truth and were read at adoption time.
+Majlis is dual-licensed (decided 2026-12-30): AGPL-3.0 for the open
+source edition (see `LICENSE` at the repository root) plus a separate
+commercial licence from DreamScape Studio; contributions are accepted
+under the CLA in `CONTRIBUTING.md`. Only GPL/AGPL-compatible licences
+may be added as dependencies in the shipped tree, and every addition
+is recorded here with version, licence, and where it is used; anything
+else needs maintainer approval first. Nothing here is legal advice;
+licence files in each package are the source of truth and were read at
+adoption time.
 
 ## Embedded dependencies
 
@@ -23,9 +25,11 @@ Dev-only dependencies (not shipped in the app): flutter_lints 6.0.0
 them missing from this register. Licence texts were read from the
 resolved packages in the local pub/npm caches.
 
-Note: `core-rust/Cargo.toml` carries `license = "MIT"` package
-metadata. That is not Nero's licence decision for Majlis, which
-remains open (see top of this file).
+Note: `core-rust/Cargo.toml` carries `license = "AGPL-3.0-only"`
+package metadata, matching the open-source side of the decided dual
+licence. That metadata alone is not Nero's licence decision in full:
+the commercial licence and the CLA (see top of this file) are the
+other half of the decision and are not expressed in Cargo metadata.
 
 The E2EE sealed envelope (`e2ee/src/envelope.ts`, 2026-12-27) adds
 **no dependency**: it uses only platform WebCrypto (X25519, HKDF,

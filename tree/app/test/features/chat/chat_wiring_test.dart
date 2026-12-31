@@ -221,7 +221,8 @@ void main() {
           myQueue: 'me',
           peerQueue: 'peer',
         );
-        final envelope = sealMessage(
+        final envelope = sealAuthenticatedMessage(
+          sender: peer,
           recipientPublicKeyB64: me.publicKeyB64,
           messageId: 'replay-1',
           plaintext: 'مرة واحدة',
@@ -229,20 +230,39 @@ void main() {
         await relay.enqueue('me', envelope.serialize());
         await relay.enqueue('me', envelope.serialize()); // replay
         final tampered = SealedEnvelope(
-          v: 1,
+          v: 2,
           to: envelope.to,
           id: 'tampered-1',
           epk: envelope.epk,
           nonce: envelope.nonce,
           ct: b64UrlEncode(b64UrlDecode(envelope.ct, 'ct')..[0] ^= 1),
+          auth: envelope.auth,
         );
         await relay.enqueue('me', tampered.serialize());
+        // Forgery: v1 downgrade and an impersonator v2 are rejected.
+        await relay.enqueue(
+          'me',
+          sealMessage(
+            recipientPublicKeyB64: me.publicKeyB64,
+            messageId: 'forged-v1',
+            plaintext: 'مزيف',
+          ).serialize(),
+        );
+        await relay.enqueue(
+          'me',
+          sealAuthenticatedMessage(
+            sender: DeviceIdentity.generate(),
+            recipientPublicKeyB64: me.publicKeyB64,
+            messageId: 'forged-v2',
+            plaintext: 'مزيف',
+          ).serialize(),
+        );
         await relay.enqueue('me', 'not json at all');
 
         final opened = await chat.poll();
         expect(opened.single.text, 'مرة واحدة');
         expect(chat.duplicatesDropped, 1);
-        expect(chat.failedToOpen, 2);
+        expect(chat.failedToOpen, 4);
         expect(chat.messages.length, 1);
         // Everything was acked: poison cannot block the queue.
         expect(relay.storedCount('me'), 0);

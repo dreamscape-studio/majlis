@@ -58,11 +58,41 @@ Construction (v1):
 
 ## Next slices (queued, in order)
 
-1. Sender authentication: Ed25519 identity signing over envelope
-   header+ciphertext hash, verified against paired fingerprint.
+1. ~~Sender authentication~~ DONE A46 2026-12-30 as envelope v2
+   deniable MAC (below) instead of Ed25519: no new key type, no
+   non-repudiation. Ed25519 remains an option if non-repudiable
+   signatures are ever wanted (Nero decision).
 2. Cross-implementation test vectors (fixed keys/nonce) + Dart port
    behind the app security feature; Rust port if core owns crypto.
 3. Replay cache + message-id policy in the chat layer.
 4. Ratcheting session evaluation (permissive licences only).
 5. Carry envelopes over iroh ALPN `majlis/chat/0` once UDP-capable
    test environment exists.
+
+## Envelope v2 — deniable sender authentication (A46, 2026-12-30)
+
+Implemented in both `e2ee/src/envelope.ts` and the Dart port
+`app/lib/features/chat/sealed_envelope.dart`; ChatController seals
+v2 and opens only v2 from exactly the paired peer key.
+
+- Plaintext wrapper `{from: senderPublicKeyB64, text}` sealed as in
+  v1 but HKDF info/AAD versioned `majlis/e2ee/v2`; the relay never
+  learns the sender key.
+- `auth` field: HMAC-SHA256 over
+  `majlis/e2ee/v2-auth\n<to>\n<id>\n<epk>\n<nonce>\n<ct>\n<senderFingerprint>`,
+  key = HKDF-SHA256(ikm = X25519(senderStatic, recipientStatic),
+  salt = ephemeralPub||senderPub||recipientPub,
+  info = `majlis/e2ee/v2/sender-auth`). Salt order binds direction
+  (reflection A->B does not verify as B->A).
+- A third party knowing both public keys cannot forge as the sender.
+  The recipient can compute the same MAC: deniable by design, no
+  third-party-verifiable signature. Compromise of either static key
+  breaks authentication for that pair (same static-key limit as v1
+  confidentiality; ratcheting is still the later slice).
+- v1 remains for interop and is UNAUTHENTICATED; the v2 open path
+  rejects v1, stripped/tampered `auth`, transplanted tags, and any
+  sender other than the expected paired peer.
+- Evidence 2026-12-30: TS 12/12, Dart sender-auth 4/4 within app
+  142/142, interop fixtures pinned both directions (TS-sealed opens
+  in Dart, Dart-sealed opens in TS), strict tsc PASS. NOT TESTED:
+  real devices, deployed relay, identity persistence/pairing UI.

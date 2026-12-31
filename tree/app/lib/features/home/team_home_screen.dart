@@ -24,12 +24,13 @@ class TeamHome extends StatelessWidget {
                 children: [
                   Row(
                     children: [
-                      const Text(
-                        'مجلس — فريقك',
-                        style: TextStyle(
-                            fontSize: 26, fontWeight: FontWeight.w700),
+                      const Expanded(
+                        child: Text(
+                          'مجلس — فريقك',
+                          style: TextStyle(
+                              fontSize: 26, fontWeight: FontWeight.w700),
+                        ),
                       ),
-                      const Spacer(),
                       GlassSurface(
                         radius: 15,
                         padding: const EdgeInsets.all(10),
@@ -94,15 +95,17 @@ class TeamHome extends StatelessWidget {
                         const Row(
                           mainAxisAlignment: MainAxisAlignment.spaceBetween,
                           children: [
-                            Text('تقدم مهمة التطبيق',
+                            Flexible(
+                                child: Text('تقدم مهمة التطبيق',
                                 style: TextStyle(
                                     fontSize: 13,
-                                    color: MajlisGlassPremium.textMuted)),
-                            Text('72% — بوابات 15/15',
+                                    color: MajlisGlassPremium.textMuted))),
+                            Flexible(
+                                child: Text('72% — بوابات 15/15',
                                 style: TextStyle(
                                     fontSize: 13,
                                     fontWeight: FontWeight.w600,
-                                    color: Color(0xFFFFE9A8))),
+                                    color: Color(0xFFFFE9A8)))),
                           ],
                         ),
                       ],
@@ -114,13 +117,15 @@ class TeamHome extends StatelessWidget {
                     crossAxisAlignment: CrossAxisAlignment.baseline,
                     textBaseline: TextBaseline.alphabetic,
                     children: [
-                      Text('أعضاء الفريق',
+                      Flexible(
+                          child: Text('أعضاء الفريق',
                           style: TextStyle(
-                              fontSize: 17.5, fontWeight: FontWeight.w700)),
-                      Text('19 وكيل — الكل بمهام مرقمة',
+                              fontSize: 17.5, fontWeight: FontWeight.w700))),
+                      Flexible(
+                          child: Text('19 وكيل — الكل بمهام مرقمة',
                           style: TextStyle(
                               fontSize: 13,
-                              color: MajlisGlassPremium.textMuted)),
+                              color: MajlisGlassPremium.textMuted))),
                     ],
                   ),
                   const SizedBox(height: 10),
@@ -171,25 +176,25 @@ class TeamHome extends StatelessWidget {
                   child: Row(
                     mainAxisAlignment: MainAxisAlignment.spaceAround,
                     children: [
-                      const _NavItem(
+                      const Expanded(child: _NavItem(
                           icon: Icons.groups_outlined,
                           label: 'الفريق',
-                          active: true),
-                      _NavItem(
+                          active: true)),
+                      Expanded(child: _NavItem(
                         icon: Icons.chat_bubble_outline,
                         label: 'المحادثة',
                         onTap: () => context.go(MajlisRoutes.chat),
-                      ),
-                      _NavItem(
+                      )),
+                      Expanded(child: _NavItem(
                         icon: Icons.menu_book_outlined,
                         label: 'المعرفة',
                         onTap: () => context.go(MajlisRoutes.knowledge),
-                      ),
-                      _NavItem(
+                      )),
+                      Expanded(child: _NavItem(
                         icon: Icons.tune,
                         label: 'الإعدادات',
                         onTap: () => context.go(MajlisRoutes.settings),
-                      ),
+                      )),
                     ],
                   ),
                 ),
@@ -279,20 +284,24 @@ class _NavItem extends StatelessWidget {
                 ? MajlisGlassPremium.ink
                 : MajlisGlassPremium.textMuted),
         const SizedBox(height: 3),
-        Text(label,
-            style: TextStyle(
-                fontSize: 11.5,
+        FittedBox(
+          fit: BoxFit.scaleDown,
+          child: Text(label,
+              maxLines: 1,
+              style: TextStyle(
+                  fontSize: 12.5,
                 fontWeight: active ? FontWeight.w700 : FontWeight.w400,
-                color: active
-                    ? MajlisGlassPremium.ink
-                    : MajlisGlassPremium.textMuted)),
+                  color: active
+                      ? MajlisGlassPremium.ink
+                      : MajlisGlassPremium.textMuted)),
+        ),
       ],
     );
     return InkWell(
       borderRadius: BorderRadius.circular(20),
       onTap: onTap,
       child: Container(
-        padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 7),
+        padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 7),
         decoration: active
             ? BoxDecoration(
                 borderRadius: BorderRadius.circular(20),

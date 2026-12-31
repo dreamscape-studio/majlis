@@ -11,8 +11,13 @@
 library;
 
 class LocaleInfo {
-  const LocaleInfo(this.code, this.englishName, this.nativeName,
-      {this.rtl = false, this.complete = false});
+  const LocaleInfo(
+    this.code,
+    this.englishName,
+    this.nativeName, {
+    this.rtl = false,
+    this.complete = false,
+  });
 
   /// BCP-47 language code, matching the ARB file suffix (app_<code>.arb).
   final String code;
@@ -48,8 +53,10 @@ const List<LocaleInfo> supportedLocales = [
 /// Language unsupported requested codes fall back to.
 const String fallbackLanguageCode = 'en';
 
-/// Default UI language (Arabic-first).
-const String defaultLanguageCode = 'ar';
+/// Language used when the device reports no supported locale.
+/// Decided 2026-12-31: device language when it is one of the 14
+/// launch locales (Arabic keeps full RTL), otherwise English.
+const String defaultLanguageCode = fallbackLanguageCode;
 
 LocaleInfo? localeByCode(String code) {
   final normalized = code.toLowerCase().split(RegExp('[-_]')).first;
@@ -64,8 +71,20 @@ bool isSupported(String code) => localeByCode(code) != null;
 bool isRtl(String code) => localeByCode(code)?.rtl ?? false;
 
 /// Resolves a requested language to the catalog that should serve it:
-/// the locale itself when supported, otherwise the fallback.
+/// the locale itself when supported, otherwise English.
 String resolveLanguageCode(String? requested) {
-  if (requested == null || requested.isEmpty) return defaultLanguageCode;
+  if (requested == null || requested.isEmpty) return fallbackLanguageCode;
   return localeByCode(requested)?.code ?? fallbackLanguageCode;
+}
+
+/// Resolves the device's ordered locale preferences: the first
+/// supported language wins; when none of the 14 launch locales is
+/// present (or the list is empty), English serves.
+String resolveDeviceLanguageCode(Iterable<String?> deviceLocales) {
+  for (final requested in deviceLocales) {
+    if (requested == null || requested.isEmpty) continue;
+    final match = localeByCode(requested);
+    if (match != null) return match.code;
+  }
+  return fallbackLanguageCode;
 }

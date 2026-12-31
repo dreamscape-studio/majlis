@@ -30,6 +30,11 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
+  # Material/Cupertino/Widgets localizations for the 14 launch
+  # locales (BSD-3-Clause, Flutter SDK). Wired in lib/main.dart with
+  # gen-l10n catalogs from lib/l10n/arb (see l10n.yaml).
+  flutter_localizations:
+    sdk: flutter
   material_ui: ^1.1.0
   # Device key storage (BSD-3-Clause). See docs/KEY-STORAGE.md and
   # docs/THIRD-PARTY-LICENCES.md. Adopted 2026-12-26, staging trial passed.
@@ -59,6 +64,8 @@ dev_dependencies:
 
 # The following section is specific to Flutter packages.
 flutter:
+  # gen-l10n: ARB catalogs in lib/l10n/arb -> lib/l10n/generated.
+  generate: true
 
   # The following line ensures that the Material Icons font is
   # included with your application, so that you can use the icons in

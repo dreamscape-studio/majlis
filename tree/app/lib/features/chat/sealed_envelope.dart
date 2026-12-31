@@ -8,11 +8,17 @@
 //      info = "majlis/e2ee/v1") -> AES-256-GCM key
 //   -> AES-256-GCM, random 96-bit nonce, header bound as AAD.
 //
+// Envelope v2 (sealAuthenticatedMessage/openAuthenticatedMessage,
+// A46 2026-12-30, mirror of tree/e2ee) adds DENIABLE sender
+// authentication with no new key type and no non-repudiation: sender
+// public key inside the ciphertext (relay never learns it), HMAC-
+// SHA256 over the transcript keyed by HKDF(X25519(senderStatic,
+// recipientStatic)). A third party knowing both public keys cannot
+// forge as the sender; the recipient can compute the same MAC, which
+// is the deniability. v1 stays UNAUTHENTICATED for interop; the v2
+// open path rejects v1 (no silent downgrade).
+//
 // What this is NOT (same honest limits as the TS reference):
-// - No sender authentication: anyone who knows a recipient public key
-//   can seal a message to it. Sender signing is Nero's pending decision
-//   (deniable vs non-deniable, inside vs outside the envelope); do NOT
-//   implement signing here before that decision.
 // - No forward secrecy against recipient-key compromise (static key).
 // - Replay: message ids are bound in AAD; remembering seen ids is the
 //   caller's job (ChatController does it for its session).
@@ -23,12 +29,13 @@ import 'dart:typed_data';
 import 'crypto_primitives.dart';
 
 const int envelopeVersion = 1;
-final _hkdfInfo = utf8.encode('majlis/e2ee/v1');
+const int authenticatedEnvelopeVersion = 2;
 
 class EnvelopeException implements Exception {
   EnvelopeException(this.code, this.message);
   final String
   code; // MALFORMED | UNSUPPORTED_VERSION | WRONG_RECIPIENT | AUTH_FAILED
+  // | SENDER_AUTH_FAILED
   final String message;
   @override
   String toString() => 'EnvelopeException($code): $message';
@@ -87,6 +94,7 @@ class SealedEnvelope {
     required this.epk,
     required this.nonce,
     required this.ct,
+    this.auth,
   });
 
   final int v;
@@ -106,6 +114,10 @@ class SealedEnvelope {
   /// Ciphertext including the 16-byte GCM tag, base64url.
   final String ct;
 
+  /// v2 only: sender-auth HMAC-SHA256 (32 bytes), base64url. The
+  /// sender public key itself is inside the ciphertext, not here.
+  final String? auth;
+
   String serialize() => jsonEncode({
     'v': v,
     'to': to,
@@ -113,6 +125,7 @@ class SealedEnvelope {
     'epk': epk,
     'nonce': nonce,
     'ct': ct,
+    if (auth != null) 'auth': auth,
   });
 
   static SealedEnvelope parse(String text) {
@@ -128,7 +141,8 @@ class SealedEnvelope {
         value['id'] is! String ||
         value['epk'] is! String ||
         value['nonce'] is! String ||
-        value['ct'] is! String) {
+        value['ct'] is! String ||
+        (value['auth'] != null && value['auth'] is! String)) {
       throw EnvelopeException('MALFORMED', 'envelope fields missing');
     }
     return SealedEnvelope(
@@ -138,6 +152,7 @@ class SealedEnvelope {
       epk: value['epk'] as String,
       nonce: value['nonce'] as String,
       ct: value['ct'] as String,
+      auth: value['auth'] as String?,
     );
   }
 }
@@ -145,20 +160,85 @@ class SealedEnvelope {
 Uint8List _deriveMessageKey(
   Uint8List sharedSecret,
   Uint8List ephemeralRaw,
-  Uint8List recipientRaw,
-) => hkdfSha256(
+  Uint8List recipientRaw, [
+  int version = envelopeVersion,
+]) => hkdfSha256(
   ikm: sharedSecret,
   salt: [...ephemeralRaw, ...recipientRaw],
-  info: _hkdfInfo,
+  info: utf8.encode('majlis/e2ee/v$version'),
   length: 32,
 );
 
-List<int> _aadBytes(String to, String id) =>
-    utf8.encode('majlis/e2ee/v$envelopeVersion:$to:$id');
+List<int> _aadBytes(String to, String id, [int version = envelopeVersion]) =>
+    utf8.encode('majlis/e2ee/v$version:$to:$id');
+
+List<int> _authTranscript(SealedEnvelope env, String senderFingerprint) =>
+    utf8.encode(
+      [
+        'majlis/e2ee/v2-auth',
+        env.to,
+        env.id,
+        env.epk,
+        env.nonce,
+        env.ct,
+        senderFingerprint,
+      ].join('\n'),
+    );
+
+/// HMAC keyed by HKDF over the static-static DH secret; salt order
+/// (ephemeral || sender || recipient) binds direction, so an A->B
+/// envelope reflected to A does not verify as B->A.
+Uint8List _senderAuthMac({
+  required Uint8List myPrivateKey,
+  required Uint8List peerRaw,
+  required Uint8List ephemeralRaw,
+  required Uint8List senderRaw,
+  required Uint8List recipientRaw,
+  required List<int> transcript,
+}) {
+  final dh = x25519(myPrivateKey, peerRaw);
+  if (dh == null) {
+    throw EnvelopeException(
+      'SENDER_AUTH_FAILED',
+      'sender key agreement failed',
+    );
+  }
+  final macKey = hkdfSha256(
+    ikm: dh,
+    salt: [...ephemeralRaw, ...senderRaw, ...recipientRaw],
+    info: utf8.encode('majlis/e2ee/v2/sender-auth'),
+    length: 32,
+  );
+  return hmacSha256(macKey, transcript);
+}
+
+bool _constantTimeEqual(List<int> a, List<int> b) {
+  if (a.length != b.length) return false;
+  var diff = 0;
+  for (var i = 0; i < a.length; i++) {
+    diff |= a[i] ^ b[i];
+  }
+  return diff == 0;
+}
 
 /// Seal UTF-8 plaintext to a recipient public key (base64url raw).
+/// v1: UNAUTHENTICATED sender. Prefer [sealAuthenticatedMessage].
 /// [random] is injectable for tests only; production uses Random.secure.
 SealedEnvelope sealMessage({
+  required String recipientPublicKeyB64,
+  required String messageId,
+  required String plaintext,
+  Random? random,
+}) => _sealCore(
+  envelopeVersion,
+  recipientPublicKeyB64: recipientPublicKeyB64,
+  messageId: messageId,
+  plaintext: plaintext,
+  random: random,
+);
+
+SealedEnvelope _sealCore(
+  int version, {
   required String recipientPublicKeyB64,
   required String messageId,
   required String plaintext,
@@ -186,17 +266,17 @@ SealedEnvelope sealMessage({
   if (shared == null) {
     throw EnvelopeException('AUTH_FAILED', 'key agreement failed');
   }
-  final key = _deriveMessageKey(shared, ephemeralRaw, recipientRaw);
+  final key = _deriveMessageKey(shared, ephemeralRaw, recipientRaw, version);
   final to = fingerprintOf(recipientRaw);
   final nonce = Uint8List.fromList(List.generate(12, (_) => rng.nextInt(256)));
   final ct = aes256GcmSeal(
     key: key,
     nonce: nonce,
     plaintext: utf8.encode(plaintext),
-    aad: _aadBytes(to, messageId),
+    aad: _aadBytes(to, messageId, version),
   );
   return SealedEnvelope(
-    v: envelopeVersion,
+    v: version,
     to: to,
     id: messageId,
     epk: b64UrlEncode(ephemeralRaw),
@@ -209,8 +289,15 @@ SealedEnvelope sealMessage({
 /// header, ephemeral key, nonce, or ciphertext throws
 /// EnvelopeException('AUTH_FAILED'); plaintext is never returned for an
 /// unauthenticated envelope.
-String openMessage(DeviceIdentity recipient, SealedEnvelope envelope) {
-  if (envelope.v != envelopeVersion) {
+String openMessage(DeviceIdentity recipient, SealedEnvelope envelope) =>
+    _openCore(recipient, envelope, envelopeVersion);
+
+String _openCore(
+  DeviceIdentity recipient,
+  SealedEnvelope envelope,
+  int version,
+) {
+  if (envelope.v != version) {
     throw EnvelopeException(
       'UNSUPPORTED_VERSION',
       'envelope version not supported',
@@ -235,15 +322,156 @@ String openMessage(DeviceIdentity recipient, SealedEnvelope envelope) {
   if (shared == null) {
     throw EnvelopeException('AUTH_FAILED', 'key agreement failed');
   }
-  final key = _deriveMessageKey(shared, ephemeralRaw, recipient.publicKey);
+  final key = _deriveMessageKey(
+    shared,
+    ephemeralRaw,
+    recipient.publicKey,
+    version,
+  );
   final plain = aes256GcmOpen(
     key: key,
     nonce: nonce,
     ciphertextAndTag: ct,
-    aad: _aadBytes(envelope.to, envelope.id),
+    aad: _aadBytes(envelope.to, envelope.id, version),
   );
   if (plain == null) {
     throw EnvelopeException('AUTH_FAILED', 'envelope authentication failed');
   }
   return utf8.decode(plain);
+}
+
+/// A v2 message whose sender MAC verified. [senderFingerprint] is the
+/// paired-identity check value; it is deniable authentication, not a
+/// signature a third party can verify.
+class AuthenticatedMessage {
+  const AuthenticatedMessage({
+    required this.text,
+    required this.senderPublicKeyB64,
+    required this.senderFingerprint,
+  });
+  final String text;
+  final String senderPublicKeyB64;
+  final String senderFingerprint;
+}
+
+/// v2 seal: sender-authenticated (deniable), sender key hidden in ct.
+SealedEnvelope sealAuthenticatedMessage({
+  required DeviceIdentity sender,
+  required String recipientPublicKeyB64,
+  required String messageId,
+  required String plaintext,
+  Random? random,
+}) {
+  final recipientRaw = b64UrlDecode(
+    recipientPublicKeyB64,
+    'recipientPublicKey',
+  );
+  if (recipientRaw.length != 32) {
+    throw EnvelopeException(
+      'MALFORMED',
+      'recipient public key must be 32 bytes',
+    );
+  }
+  final wrapper = jsonEncode({'from': sender.publicKeyB64, 'text': plaintext});
+  final env = _sealCore(
+    authenticatedEnvelopeVersion,
+    recipientPublicKeyB64: recipientPublicKeyB64,
+    messageId: messageId,
+    plaintext: wrapper,
+    random: random,
+  );
+  final mac = _senderAuthMac(
+    myPrivateKey: sender.privateKey,
+    peerRaw: recipientRaw,
+    ephemeralRaw: b64UrlDecode(env.epk, 'epk'),
+    senderRaw: sender.publicKey,
+    recipientRaw: recipientRaw,
+    transcript: _authTranscript(env, sender.fingerprint),
+  );
+  return SealedEnvelope(
+    v: env.v,
+    to: env.to,
+    id: env.id,
+    epk: env.epk,
+    nonce: env.nonce,
+    ct: env.ct,
+    auth: b64UrlEncode(mac),
+  );
+}
+
+/// v2 open. Rejects v1 (no downgrade) and, when
+/// [expectedSenderPublicKeyB64] is given, any other sender. Plaintext
+/// is never returned before the sender MAC verifies.
+AuthenticatedMessage openAuthenticatedMessage(
+  DeviceIdentity recipient,
+  SealedEnvelope envelope, {
+  String? expectedSenderPublicKeyB64,
+}) {
+  if (envelope.v != authenticatedEnvelopeVersion) {
+    throw EnvelopeException(
+      'UNSUPPORTED_VERSION',
+      'authenticated envelope v2 required',
+    );
+  }
+  if (envelope.auth == null) {
+    throw EnvelopeException(
+      'SENDER_AUTH_FAILED',
+      'missing sender authentication',
+    );
+  }
+  final givenMac = b64UrlDecode(envelope.auth!, 'auth');
+  if (givenMac.length != 32) {
+    throw EnvelopeException(
+      'SENDER_AUTH_FAILED',
+      'sender authentication malformed',
+    );
+  }
+  final wrapperText = _openCore(
+    recipient,
+    envelope,
+    authenticatedEnvelopeVersion,
+  );
+  Object? wrapper;
+  try {
+    wrapper = jsonDecode(wrapperText);
+  } on FormatException {
+    throw EnvelopeException('SENDER_AUTH_FAILED', 'sender wrapper malformed');
+  }
+  if (wrapper is! Map<String, dynamic> ||
+      wrapper['from'] is! String ||
+      wrapper['text'] is! String) {
+    throw EnvelopeException('SENDER_AUTH_FAILED', 'sender wrapper malformed');
+  }
+  final from = wrapper['from'] as String;
+  final senderRaw = b64UrlDecode(from, 'from');
+  if (senderRaw.length != 32 || b64UrlEncode(senderRaw) != from) {
+    throw EnvelopeException('SENDER_AUTH_FAILED', 'sender key malformed');
+  }
+  if (expectedSenderPublicKeyB64 != null &&
+      from != expectedSenderPublicKeyB64) {
+    throw EnvelopeException(
+      'SENDER_AUTH_FAILED',
+      'sender is not the expected peer',
+    );
+  }
+  final senderFingerprint = fingerprintOf(senderRaw);
+  final mac = _senderAuthMac(
+    myPrivateKey: recipient.privateKey,
+    peerRaw: senderRaw,
+    ephemeralRaw: b64UrlDecode(envelope.epk, 'epk'),
+    senderRaw: senderRaw,
+    recipientRaw: recipient.publicKey,
+    transcript: _authTranscript(envelope, senderFingerprint),
+  );
+  if (!_constantTimeEqual(mac, givenMac)) {
+    throw EnvelopeException(
+      'SENDER_AUTH_FAILED',
+      'sender authentication failed',
+    );
+  }
+  return AuthenticatedMessage(
+    text: wrapper['text'] as String,
+    senderPublicKeyB64: from,
+    senderFingerprint: senderFingerprint,
+  );
 }

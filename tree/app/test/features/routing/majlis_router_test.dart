@@ -1,7 +1,9 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_localizations/flutter_localizations.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:go_router/go_router.dart';
 import 'package:majlis_app/features/knowledge/knowledge_models.dart';
+import 'package:majlis_app/l10n/generated/app_localizations.dart';
 import 'package:majlis_app/features/knowledge/knowledge_repository.dart';
 import 'package:majlis_app/features/routing/majlis_router.dart';
 
@@ -35,7 +37,17 @@ Future<GoRouter> _pump(
     mode: mode,
     initialLocation: initialLocation,
   );
-  await tester.pumpWidget(MaterialApp.router(routerConfig: router));
+  await tester.pumpWidget(MaterialApp.router(
+    locale: const Locale('ar'),
+    supportedLocales: const [Locale('ar'), Locale('en')],
+    localizationsDelegates: const [
+      AppLocalizations.delegate,
+      GlobalMaterialLocalizations.delegate,
+      GlobalWidgetsLocalizations.delegate,
+      GlobalCupertinoLocalizations.delegate,
+    ],
+    routerConfig: router,
+  ));
   await tester.pumpAndSettle();
   return router;
 }
