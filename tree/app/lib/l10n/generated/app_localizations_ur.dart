@@ -691,4 +691,10 @@ class AppLocalizationsUr extends AppLocalizations {
 
   @override
   String get homeStateWaiting => 'منتظر';
+
+  @override
+  String get activityStubTitle => 'نمونہ ڈیٹا';
+
+  @override
+  String get activityStubDetail => 'آزمائشی ڈیٹا — اصل سرگرمی نہیں۔';
 }

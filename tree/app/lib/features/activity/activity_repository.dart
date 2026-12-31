@@ -18,8 +18,20 @@ class InMemoryActivityRepository implements ActivityRepository {
 }
 
 /// Stub: deterministic sample events for development and tests.
+/// Display strings are injected by the caller from AppLocalizations
+/// (activityStubTitle/activityStubDetail + appName for the actor,
+/// 2026-12-31) so the labelled stub reads in the user's locale;
+/// no hardcoded ar/en mix remains here.
 class StubActivityRepository implements ActivityRepository {
-  const StubActivityRepository();
+  const StubActivityRepository({
+    required this.title,
+    required this.actor,
+    required this.detail,
+  });
+
+  final String title;
+  final String actor;
+  final String detail;
 
   @override
   Future<List<ActivityEvent>> load(String screenId) async {
@@ -29,10 +41,10 @@ class StubActivityRepository implements ActivityRepository {
         id: 'stub-$screenId-1',
         screenId: screenId,
         kind: ActivityKind.system,
-        title: 'بيانات تجريبية',
-        actor: 'مجلس',
+        title: title,
+        actor: actor,
         at: base,
-        detail: 'Stub data — not real activity.',
+        detail: detail,
       ),
     ];
   }

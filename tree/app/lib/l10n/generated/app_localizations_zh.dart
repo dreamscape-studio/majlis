@@ -690,4 +690,10 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get homeStateWaiting => '等候中';
+
+  @override
+  String get activityStubTitle => '示例数据';
+
+  @override
+  String get activityStubDetail => '占位数据——不是真实活动。';
 }

@@ -377,5 +377,7 @@
   "homeLeaderInitial": "负",
   "homeStateWorking": "执行中",
   "homeStateThinking": "思考中",
-  "homeStateWaiting": "等候中"
+  "homeStateWaiting": "等候中",
+  "activityStubTitle": "示例数据",
+  "activityStubDetail": "占位数据——不是真实活动。"
 }

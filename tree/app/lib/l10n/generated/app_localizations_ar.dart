@@ -709,4 +709,10 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get homeStateWaiting => 'منتظر';
+
+  @override
+  String get activityStubTitle => 'بيانات تجريبية';
+
+  @override
+  String get activityStubDetail => 'بيانات تجريبية — ليست نشاطًا حقيقيًا.';
 }

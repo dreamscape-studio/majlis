@@ -691,4 +691,10 @@ class AppLocalizationsHi extends AppLocalizations {
 
   @override
   String get homeStateWaiting => 'प्रतीक्षारत';
+
+  @override
+  String get activityStubTitle => 'नमूना डेटा';
+
+  @override
+  String get activityStubDetail => 'परीक्षण डेटा — वास्तविक गतिविधि नहीं है।';
 }

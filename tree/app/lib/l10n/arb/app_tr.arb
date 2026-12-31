@@ -377,5 +377,7 @@
   "homeLeaderInitial": "L",
   "homeStateWorking": "Yürütüyor",
   "homeStateThinking": "Düşünüyor",
-  "homeStateWaiting": "Bekliyor"
+  "homeStateWaiting": "Bekliyor",
+  "activityStubTitle": "Örnek veriler",
+  "activityStubDetail": "Yer tutucu veriler — gerçek etkinlik değil."
 }

@@ -377,5 +377,7 @@
   "homeLeaderInitial": "リ",
   "homeStateWorking": "実行中",
   "homeStateThinking": "思考中",
-  "homeStateWaiting": "待機中"
+  "homeStateWaiting": "待機中",
+  "activityStubTitle": "サンプルデータ",
+  "activityStubDetail": "プレースホルダーデータです。実際のアクティビティではありません。"
 }

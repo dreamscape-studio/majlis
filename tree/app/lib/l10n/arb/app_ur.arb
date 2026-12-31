@@ -377,5 +377,7 @@
   "homeLeaderInitial": "ل",
   "homeStateWorking": "عمل جاری",
   "homeStateThinking": "سوچ میں",
-  "homeStateWaiting": "منتظر"
+  "homeStateWaiting": "منتظر",
+  "activityStubTitle": "نمونہ ڈیٹا",
+  "activityStubDetail": "آزمائشی ڈیٹا — اصل سرگرمی نہیں۔"
 }

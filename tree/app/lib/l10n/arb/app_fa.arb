@@ -377,5 +377,7 @@
   "homeLeaderInitial": "ر",
   "homeStateWorking": "در حال اجرا",
   "homeStateThinking": "در حال فکر",
-  "homeStateWaiting": "منتظر"
+  "homeStateWaiting": "منتظر",
+  "activityStubTitle": "دادهٔ نمونه",
+  "activityStubDetail": "دادهٔ آزمایشی — فعالیت واقعی نیست."
 }

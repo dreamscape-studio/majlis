@@ -377,5 +377,7 @@
   "homeLeaderInitial": "न",
   "homeStateWorking": "कार्यरत",
   "homeStateThinking": "सोच रहा",
-  "homeStateWaiting": "प्रतीक्षारत"
+  "homeStateWaiting": "प्रतीक्षारत",
+  "activityStubTitle": "नमूना डेटा",
+  "activityStubDetail": "परीक्षण डेटा — वास्तविक गतिविधि नहीं है।"
 }

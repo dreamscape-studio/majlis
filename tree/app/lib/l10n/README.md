@@ -3,7 +3,7 @@
 Owner: DreamScape Muse 4 (G1/4). Reviewer: DreamScape Muse 9, then alternate DreamScape Muse 3 (accepted R1-R3 fixes); slice 2 reviewer DreamScape Muse 9 (Leader seq 8201); slice 3 reviewer DreamScape Muse 9 (Leader seq 8309); slice 4 reviewer DreamScape Muse 9 (Leader seq 8556, task card seq 8555); slice 5 reviewer DreamScape Muse 9 (Leader seq 8668, task card seq 8666); slice 6 reviewer DreamScape Muse 9 (Leader seq 8748, task card seq 8746).
 Paths owned: `app/lib/l10n/` and `tools/l10n/` (plus `app/test/l10n_catalog_test.dart`).
 
-> Current status 2026-12-31: all 14 catalogs complete (200/200 keys
+> Current status 2026-12-31: all 14 catalogs complete (202/202 keys
 > each, no scaffolds) and WIRED into the app: flutter_localizations
 > + gen-l10n (`app/l10n.yaml` -> `lib/l10n/generated/`), MaterialApp
 > delegates/supportedLocales, device-locale resolution with English
@@ -16,9 +16,17 @@ Paths owned: `app/lib/l10n/` and `tools/l10n/` (plus `app/test/l10n_catalog_test
 > settings Pro toggle, Pro screen, not-found). Home state
 > chips + leader avatar initial extracted 2026-12-31 (5 occurrences:
 > 4 new home* keys 196 -> 200; member task text stays mock data).
-> Remaining hardcoded Arabic is mock member/activity hardcoded Arabic is mock member/activity
-> data + ar/en knowledge fallback classes only (census 2026-12-31);
-> on-device rendering and human
+> Activity stub event extracted 2026-12-31 (3 occurrences in
+> activity_repository.dart, prod-wired via the router: 2 new
+> activityStub* keys 200 -> 202 + appName reuse for the actor;
+> strings injected from AppLocalizations, ar title / en detail
+> exact-preserved). Census re-run 2026-12-31 (Q05 script): A-ui=0,
+> B-catalog=126 (knowledge_strings.dart ar/en fallback classes only;
+> extraction to ARB is complete and the fallback field is never read
+> in production — classes remain for tests/standalone use), C-mock=3
+> (home member task text; names/numeric labels are data). Remaining
+> literals elsewhere are internal exception/protocol/format strings,
+> not user-visible chrome. On-device rendering and human
 > translation review remain NOT TESTED. Per-slice notes below are dated delivery records.
 
 ## What is here

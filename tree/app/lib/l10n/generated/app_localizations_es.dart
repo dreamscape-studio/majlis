@@ -697,4 +697,10 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get homeStateWaiting => 'Esperando';
+
+  @override
+  String get activityStubTitle => 'Datos de ejemplo';
+
+  @override
+  String get activityStubDetail => 'Datos de prueba: no es actividad real.';
 }

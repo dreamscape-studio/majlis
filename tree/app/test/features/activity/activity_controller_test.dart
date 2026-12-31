@@ -3,10 +3,19 @@ import 'package:majlis_app/features/activity/activity.dart';
 
 import 'activity_harness.dart';
 
+// Stub strings are injected from AppLocalizations in the app
+// (activityStubTitle/activityStubDetail + appName, 2026-12-31);
+// tests pass the English catalog values directly.
+const _stub = StubActivityRepository(
+  title: 'Sample data',
+  actor: 'Majlis',
+  detail: 'Stub data — not real activity.',
+);
+
 void main() {
   group('ActivityController dedupe', () {
     test('duplicate ids collapse to one event', () {
-      final c = ActivityController(const StubActivityRepository());
+      final c = ActivityController(_stub);
       c.ingest([ev('a'), ev('a'), ev('b')]);
       expect(c.dedupedCount, 2);
       c.ingest([ev('a'), ev('c')]);
@@ -14,7 +23,7 @@ void main() {
     });
 
     test('events sorted newest first', () {
-      final c = ActivityController(const StubActivityRepository());
+      final c = ActivityController(_stub);
       c.ingest([ev('old', minute: 1), ev('new', minute: 9)]);
       expect(c.events.first.id, 'new');
     });
@@ -31,8 +40,10 @@ void main() {
     });
 
     test('stub is labelled stub data', () async {
-      final events = await const StubActivityRepository().load('help');
+      final events = await _stub.load('help');
       expect(events.single.detail, contains('Stub'));
+      expect(events.single.title, 'Sample data');
+      expect(events.single.actor, 'Majlis');
     });
   });
 }

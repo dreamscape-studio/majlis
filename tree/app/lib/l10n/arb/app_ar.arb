@@ -377,5 +377,7 @@
   "homeLeaderInitial": "ق",
   "homeStateWorking": "بينفذ",
   "homeStateThinking": "بيفكر",
-  "homeStateWaiting": "منتظر"
+  "homeStateWaiting": "منتظر",
+  "activityStubTitle": "بيانات تجريبية",
+  "activityStubDetail": "بيانات تجريبية — ليست نشاطًا حقيقيًا."
 }

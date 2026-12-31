@@ -691,4 +691,10 @@ class AppLocalizationsFa extends AppLocalizations {
 
   @override
   String get homeStateWaiting => 'منتظر';
+
+  @override
+  String get activityStubTitle => 'دادهٔ نمونه';
+
+  @override
+  String get activityStubDetail => 'دادهٔ آزمایشی — فعالیت واقعی نیست.';
 }

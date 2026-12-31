@@ -691,4 +691,10 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get homeStateWaiting => 'Bekliyor';
+
+  @override
+  String get activityStubTitle => 'Örnek veriler';
+
+  @override
+  String get activityStubDetail => 'Yer tutucu veriler — gerçek etkinlik değil.';
 }

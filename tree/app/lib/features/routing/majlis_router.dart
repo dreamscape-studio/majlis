@@ -126,11 +126,18 @@ GoRouter createMajlisRouter({
           for (final spec in ActivityCatalog.screens)
             GoRoute(
               path: spec.id,
-              builder: (context, state) => ActivityScreen(
-                spec: spec,
-                controller: ActivityController(const StubActivityRepository())
-                  ..load(spec.id),
-              ),
+              builder: (context, state) {
+                final l10n = AppLocalizations.of(context);
+                return ActivityScreen(
+                  spec: spec,
+                  controller: ActivityController(StubActivityRepository(
+                    title: l10n.activityStubTitle,
+                    actor: l10n.appName,
+                    detail: l10n.activityStubDetail,
+                  ))
+                    ..load(spec.id),
+                );
+              },
             ),
         ],
       ),

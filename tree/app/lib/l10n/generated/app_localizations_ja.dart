@@ -691,4 +691,10 @@ class AppLocalizationsJa extends AppLocalizations {
 
   @override
   String get homeStateWaiting => '待機中';
+
+  @override
+  String get activityStubTitle => 'サンプルデータ';
+
+  @override
+  String get activityStubDetail => 'プレースホルダーデータです。実際のアクティビティではありません。';
 }

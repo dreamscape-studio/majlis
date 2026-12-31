@@ -377,5 +377,7 @@
   "homeLeaderInitial": "Л",
   "homeStateWorking": "Выполняет",
   "homeStateThinking": "Думает",
-  "homeStateWaiting": "Ожидает"
+  "homeStateWaiting": "Ожидает",
+  "activityStubTitle": "Пример данных",
+  "activityStubDetail": "Тестовые данные — не настоящая активность."
 }

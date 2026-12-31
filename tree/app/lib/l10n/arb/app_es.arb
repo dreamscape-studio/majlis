@@ -377,5 +377,7 @@
   "homeLeaderInitial": "L",
   "homeStateWorking": "Ejecutando",
   "homeStateThinking": "Pensando",
-  "homeStateWaiting": "Esperando"
+  "homeStateWaiting": "Esperando",
+  "activityStubTitle": "Datos de ejemplo",
+  "activityStubDetail": "Datos de prueba: no es actividad real."
 }

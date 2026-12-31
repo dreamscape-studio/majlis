@@ -703,4 +703,10 @@ class AppLocalizationsRu extends AppLocalizations {
 
   @override
   String get homeStateWaiting => 'Ожидает';
+
+  @override
+  String get activityStubTitle => 'Пример данных';
+
+  @override
+  String get activityStubDetail => 'Тестовые данные — не настоящая активность.';
 }

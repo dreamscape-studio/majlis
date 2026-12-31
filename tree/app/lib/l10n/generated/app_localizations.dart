@@ -1318,6 +1318,18 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Waiting'**
   String get homeStateWaiting;
+
+  /// No description provided for @activityStubTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Sample data'**
+  String get activityStubTitle;
+
+  /// No description provided for @activityStubDetail.
+  ///
+  /// In en, this message translates to:
+  /// **'Stub data — not real activity.'**
+  String get activityStubDetail;
 }
 
 class _AppLocalizationsDelegate
