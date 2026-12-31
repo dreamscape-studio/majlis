@@ -63,7 +63,8 @@ void main() {
     await tester.pumpAndSettle();
 
     // Peer seals to me and enqueues on my queue (relay sees no plaintext).
-    final envelope = sealMessage(
+    final envelope = sealAuthenticatedMessage(
+      sender: peer,
       recipientPublicKeyB64: me.publicKeyB64,
       messageId: 'peer-1',
       plaintext: 'رسالة من الطرف الآخر',

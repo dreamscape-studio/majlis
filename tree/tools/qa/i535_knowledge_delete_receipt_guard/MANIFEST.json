@@ -1,0 +1,36 @@
+{
+  "task": "I-535",
+  "revision": "R2",
+  "files": [
+    {
+      "path": "DELIVERY.md",
+      "bytes": 2373,
+      "sha256": "186df8e13f19ab13361b21e32d738d962f1e7aec29564a339b587f329982a523"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2769,
+      "sha256": "6676a4c1091d2a553623544688a9e6378b2d28f16e0826780e51ccfe3c664f72"
+    },
+    {
+      "path": "examples/clean.json",
+      "bytes": 476,
+      "sha256": "6a66f5e7c7b1be1785e635318bcc8fefb5dc5dcd921793a49b8246e4174e7d33"
+    },
+    {
+      "path": "examples/planted.json",
+      "bytes": 691,
+      "sha256": "7f20d0a37483ffd15eb801b2b053a9377c19162a47abf209bc5babf0e98d5e9d"
+    },
+    {
+      "path": "test_verify_delete_receipt.py",
+      "bytes": 6597,
+      "sha256": "a78a8c040a284940f8482fd53ffbc33a64c443bc99a0d5dc9c8777d823a7edd1"
+    },
+    {
+      "path": "verify_delete_receipt.py",
+      "bytes": 7445,
+      "sha256": "7dca4a83addf2af59a0f8bc390f9dccd39c51d3053afbdcf60ed8e6f3a9d1248"
+    }
+  ]
+}

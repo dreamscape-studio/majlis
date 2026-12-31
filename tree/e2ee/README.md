@@ -6,9 +6,12 @@ no dependencies). Format, honest limits, and next slices:
 `../docs/E2EE-ENVELOPE.md`.
 
 Run tests: `node --test e2ee/tests/envelope.test.ts` from tree root
-(8/8 as of 2026-12-27).
+(12/12 as of 2026-12-30, incl. v2 sender-auth + Dart interop fixture).
 
-Honest limits: no sender authentication, no forward secrecy against
+Envelope v2 adds deniable sender authentication (HMAC keyed by
+static-static X25519 DH; sender key inside the ciphertext; v1 is
+unauthenticated and rejected by the v2 open path). Honest limits:
+no non-repudiable signature, no forward secrecy against
 recipient-key compromise, no replay protection in this layer, and no
 Dart/Rust port or real-device/transport run yet — NOT TESTED. Do not
 claim "verified sender" or app-level E2EE from this module alone.

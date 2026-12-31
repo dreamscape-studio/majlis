@@ -1,0 +1,9 @@
+# Template only — copy to android/key.properties OUTSIDE version control.
+# Real values come from the Secure Vault at build time, never from chat,
+# never from this repo. key.properties itself is gitignored (see
+# gitignore-signing.txt). The release build must FAIL if this file or any
+# value is missing — never fall back to the debug signing key.
+storeFile=<absolute path to upload keystore, outside the repo>
+storePassword=<from vault>
+keyAlias=<alias chosen by Nero at generation>
+keyPassword=<from vault>

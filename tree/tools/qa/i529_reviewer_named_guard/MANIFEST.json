@@ -1,0 +1,32 @@
+{
+  "task": "I-529",
+  "owner": "Muse 11",
+  "path": "staging/muse11/i529-reviewer-named-guard/",
+  "files": [
+    {
+      "path": "reviewer_named_guard.py",
+      "bytes": 10152,
+      "sha256": "9e49d6db0053afcc39cb0ab2a4c4f26d87c86fee0cb6992e7cb40d465ff03605"
+    },
+    {
+      "path": "test_reviewer_named_guard.py",
+      "bytes": 8465,
+      "sha256": "6ca11c8ce3774af1ff0ff7d9dd7d5644e4cba97b3f751d7fb8c3e53638e0cb87"
+    },
+    {
+      "path": "README.md",
+      "bytes": 4694,
+      "sha256": "5b32cae6aa44f53707db7ebd715f58b283b9221dd6e93db98dc5c3da6de3f20c"
+    },
+    {
+      "path": "samples/clean.md",
+      "bytes": 453,
+      "sha256": "05d34cc18c78362fd2fb568fc6f3c3d7b2d269ed1da9416c23244338501262ff"
+    },
+    {
+      "path": "samples/planted.md",
+      "bytes": 236,
+      "sha256": "a1a5aa7bf6d1f9c3af0d1b9a7327a687fe0b6b58fc666b0ab2c74b31b97851d1"
+    }
+  ]
+}

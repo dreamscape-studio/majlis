@@ -1,0 +1,15 @@
+I-391 delivery_fields_lint — measured results (2026-12-28, Muse 3)
+python3 -m unittest test_delivery_fields_lint : 23/23 OK locally
+clean sample: exit 0, violations=[]
+planted sample: exit 1, evidence MISSING_FIELD, not_tested
+  MISSING_FIELD, reviewer MISSING_NON_IMPLEMENTER_MARKER
+missing: exit 2 UNREADABLE
+boundaries in tests: prose mention not a field, TODO/dash
+  placeholders EMPTY_FIELD, reviewer without marker, self-review
+  vs implementer field, headings, next-line content, Arabic
+  labels and review phrasing, bold/CRLF/case, batch 2 dominates 1,
+  input never echoed
+NOT TESTED: report forms beyond README (tables, JSON, other
+  languages), reviewer existence/actual non-implementation beyond
+  implementer-field comparison, production wiring, Muse 15 review,
+  Leader acceptance, I-00 gate/merge, Windows, device layers.

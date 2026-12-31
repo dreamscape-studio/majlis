@@ -10,7 +10,7 @@ failed-to-open count.
 
 ```
 compose → ChatController.send
-        → sealMessage (sealed_envelope.dart, envelope v1)
+        → sealAuthenticatedMessage (sealed_envelope.dart, envelope v2)
         → RelayTransport.enqueue(peerQueue, envelope JSON, idempotencyKey=id)
 peer    → ChatController.poll → RelayTransport.poll(myQueue)
         → openMessage → bubble → ack
@@ -65,12 +65,15 @@ not yet the shipped default.
 
 ## Honest limits — do not overclaim
 
-- **No sender authentication.** Envelope v1 proves a message was
-  sealed *to* this device, not *who* sealed it. Sender forgery is
-  possible until Nero's signing decision (deniable vs non-deniable,
-  inside vs outside the envelope). No signing code here, by design.
-- **Replay** is guarded only within a session (seen-id set); a replay
-  after restart or to another device is not prevented by this layer.
+- **Sender authentication is deniable, not a signature (v2, A46).**
+  Chat seals/opens only envelope v2: sender key inside the
+  ciphertext, HMAC keyed by static-static X25519 DH, sender must be
+  exactly the paired peer. Impersonators and v1 downgrades are
+  rejected. The recipient can compute the same MAC (deniability), so
+  no third-party-verifiable proof exists — never claim one.
+- **Replay** is guarded by the durable SeenIdJournal when a
+  file-backed store is injected (in-memory by default in loopback);
+  cross-device replay is not prevented by this layer.
 - **No forward secrecy** against recipient-key compromise (static
   recipient key, same as the TS reference).
 - **Pure-Dart BigInt crypto is not constant-time.** Functional and

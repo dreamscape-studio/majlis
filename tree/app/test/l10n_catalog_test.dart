@@ -25,8 +25,17 @@ void main() {
   expectEq(resolveLanguageCode('fr-CA'), 'fr', 'region tag resolves');
   expectEq(resolveLanguageCode('xx'), fallbackLanguageCode,
       'unknown falls back to en');
-  expectEq(resolveLanguageCode(null), defaultLanguageCode,
-      'null defaults to ar');
+  expectEq(resolveLanguageCode(null), 'en', 'null falls back to en');
+  expectEq(defaultLanguageCode, 'en', 'default is English fallback');
+  expectEq(resolveDeviceLanguageCode(['fr-CA', 'en']), 'fr',
+      'device first supported wins');
+  expectEq(resolveDeviceLanguageCode(['ko', 'id']), 'en',
+      'device unsupported falls back to en');
+  expectEq(resolveDeviceLanguageCode(['ko', 'ar-EG']), 'ar',
+      'device later supported wins over fallback');
+  expectEq(resolveDeviceLanguageCode([]), 'en', 'empty device list -> en');
+  expectEq(resolveDeviceLanguageCode([null, '']), 'en',
+      'blank device entries -> en');
   expectEq(isSupported('ja'), true, 'ja supported');
   expectEq(isSupported('ko'), false, 'ko not in launch set');
   print('PASS: all l10n_catalog checks');

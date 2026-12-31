@@ -1,0 +1,176 @@
+// ignore: unused_import
+import 'package:intl/intl.dart' as intl;
+
+import 'app_localizations.dart';
+
+// ignore_for_file: type=lint
+
+/// The translations for Italian (`it`).
+class AppLocalizationsIt extends AppLocalizations {
+  AppLocalizationsIt([String locale = 'it']) : super(locale);
+
+  @override
+  String get appName => 'Majlis';
+
+  @override
+  String get home => 'Home';
+
+  @override
+  String get agents => 'Agenti';
+
+  @override
+  String get tasks => 'Attività';
+
+  @override
+  String get knowledge => 'Conoscenza';
+
+  @override
+  String get settings => 'Impostazioni';
+
+  @override
+  String get ambassador => 'Ambasciatore';
+
+  @override
+  String get addAgent => 'Aggiungi agente';
+
+  @override
+  String get search => 'Cerca';
+
+  @override
+  String get save => 'Salva';
+
+  @override
+  String get cancel => 'Annulla';
+
+  @override
+  String get delete => 'Elimina';
+
+  @override
+  String get edit => 'Modifica';
+
+  @override
+  String get done => 'Fatto';
+
+  @override
+  String get back => 'Indietro';
+
+  @override
+  String get next => 'Avanti';
+
+  @override
+  String get loading => 'Caricamento…';
+
+  @override
+  String get errorGeneric => 'Si è verificato un errore';
+
+  @override
+  String get emptyState => 'Ancora niente qui';
+
+  @override
+  String get retry => 'Riprova';
+
+  @override
+  String get signIn => 'Accedi';
+
+  @override
+  String get signOut => 'Esci';
+
+  @override
+  String get profile => 'Profilo';
+
+  @override
+  String get notifications => 'Notifiche';
+
+  @override
+  String get language => 'Lingua';
+
+  @override
+  String get theme => 'Tema';
+
+  @override
+  String get simpleMode => 'Semplice';
+
+  @override
+  String get proMode => 'Pro';
+
+  @override
+  String get statusOnline => 'Online';
+
+  @override
+  String get statusOffline => 'Offline';
+
+  @override
+  String get statusBusy => 'Occupato';
+
+  @override
+  String get waiting => 'In attesa';
+
+  @override
+  String get connected => 'Connesso';
+
+  @override
+  String get disconnected => 'Disconnesso';
+
+  @override
+  String get confirm => 'Conferma';
+
+  @override
+  String get close => 'Chiudi';
+
+  @override
+  String get help => 'Aiuto';
+
+  @override
+  String get about => 'Informazioni';
+
+  @override
+  String version(String version) {
+    return 'Versione $version';
+  }
+
+  @override
+  String welcomeUser(String name) {
+    return 'Ciao, $name';
+  }
+
+  @override
+  String taskCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count attività',
+      many: '$count attività',
+      one: '1 attività',
+      zero: 'Nessuna attività',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get chatTitle => 'Chat';
+
+  @override
+  String get chatLoopbackNotice =>
+      'Chat locale in loopback: i messaggi vengono sigillati e aperti su questo dispositivo tramite il relay locale';
+
+  @override
+  String get chatEmpty => 'Nessun messaggio: scrivi il primo';
+
+  @override
+  String get chatComposeHint => 'Scrivi un messaggio…';
+
+  @override
+  String get chatSend => 'Invia';
+
+  @override
+  String get chatRefresh => 'Aggiorna';
+
+  @override
+  String get chatSendFailed => 'Invio non riuscito';
+
+  @override
+  String get chatFailedToOpen => 'Messaggi che non è stato possibile aprire';
+
+  @override
+  String get chatProEnvelope => 'Busta sigillata';
+}

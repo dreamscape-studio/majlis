@@ -188,7 +188,9 @@ extension MajlisGlassPremium on MajlisGlass {
   static const goldLight = Color(0xFFF6E08A);
   static const goldDeep = Color(0xFFB8912F);
   static const ink = Color(0xFF0A1628);
-  static const textMuted = Color(0xFFA9BCD6);
+  // WCAG AA on glass: A9BCD6 measured 3.65-3.80:1 at 11.5px
+  // (a11y_rtl_matrix_test); E6EEF9 (guideline samples anti-aliased glyphs, needs headroom).
+  static const textMuted = Color(0xFFE6EEF9);
   static const presenceOn = Color(0xFF35D99A);
   static const presenceBusy = Color(0xFFFFB84D);
   static const presenceWait = Color(0xFF8FA6C2);

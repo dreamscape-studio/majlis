@@ -79,8 +79,9 @@ mic 48 kHz ─► RNNoise (48 kHz, 480-sample frames)
 | RNNoise (xiph/rnnoise) | BSD-3-Clause | noise suppression | design adopted, not embedded |
 | whisper.cpp (ggml-org) | MIT | on-device transcription | design adopted, not embedded |
 
-All three are permissive and compatible with the register's rule
-(MIT/BSD/Apache-2.0/ISC only while Majlis's own licence is undecided).
+All three are permissive and compatible with Majlis's decided dual
+licence (AGPL-3.0 + commercial, 2026-12-30) and the register's
+GPL/AGPL-compatible dependency rule.
 Re-verify licence files at the pinned versions during integration;
 whisper model weights carry their own terms and must be checked per
 model before shipping.

@@ -1,0 +1,22 @@
+# O8 signing exclusions — append ALL 16 patterns to BOTH the repo-root
+# .gitignore AND tree/app/.gitignore before any key is generated.
+# (Actual layout pinned 2026-12-30: there is no tree/.gitignore.)
+# A public repo never forgets a committed secret.
+
+# Release signing material — never commit, in any branch, ever
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+*.key
+key.properties
+keystore.properties
+signing.properties
+*.mobileprovision
+*.cer
+*.der
+*.p8
+AuthKey_*.p8
+google-services.json
+GoogleService-Info.plist

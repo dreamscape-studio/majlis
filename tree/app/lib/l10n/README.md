@@ -3,14 +3,15 @@
 Owner: DreamScape Muse 4 (G1/4). Reviewer: DreamScape Muse 9, then alternate DreamScape Muse 3 (accepted R1-R3 fixes); slice 2 reviewer DreamScape Muse 9 (Leader seq 8201); slice 3 reviewer DreamScape Muse 9 (Leader seq 8309); slice 4 reviewer DreamScape Muse 9 (Leader seq 8556, task card seq 8555); slice 5 reviewer DreamScape Muse 9 (Leader seq 8668, task card seq 8666); slice 6 reviewer DreamScape Muse 9 (Leader seq 8748, task card seq 8746).
 Paths owned: `app/lib/l10n/` and `tools/l10n/` (plus `app/test/l10n_catalog_test.dart`).
 
-> Current status 2026-12-27: all 14 catalogs complete (41/41 keys
-> each, no scaffolds) and merged in the tree. The per-slice Dart
-> NOT_RUN notes below are dated delivery records. The catalog is
-> not yet wired into the app (no `l10n_catalog` import in
-> `app/lib`); gen-l10n, on-device rendering, and human translation
-> review remain NOT TESTED. The plain-Dart
-> `app/test/l10n_catalog_test.dart` is not part of the 98-test
-> flutter suite count.
+> Current status 2026-12-31: all 14 catalogs complete (50/50 keys
+> each, no scaffolds) and WIRED into the app: flutter_localizations
+> + gen-l10n (`app/l10n.yaml` -> `lib/l10n/generated/`), MaterialApp
+> delegates/supportedLocales, device-locale resolution with English
+> fallback (ar/fa/ur RTL). Measured: flutter test 205/205 incl.
+> `test/locale_wiring_test.dart` (all 14 locales load + direction).
+> Screen body strings still largely hardcoded Arabic (NOT DONE
+> YET); on-device rendering and human translation review remain
+> NOT TESTED. Per-slice notes below are dated delivery records.
 
 ## What is here
 

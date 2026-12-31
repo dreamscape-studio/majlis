@@ -1,0 +1,54 @@
+{
+  "counts": {
+    "dev_only_pub_excluded": 14,
+    "first_party": 6,
+    "lock_total_pub": 67,
+    "npm_dev_excluded": 3,
+    "shipped_pub": 53,
+    "shipped_pub_sdk_no_hash": 4,
+    "shipped_pub_with_sha256": 49
+  },
+  "dev_only_pub_excluded": [
+    "async",
+    "boolean_selector",
+    "fake_async",
+    "flutter_lints",
+    "flutter_test",
+    "leak_tracker",
+    "leak_tracker_flutter_testing",
+    "leak_tracker_testing",
+    "lints",
+    "matcher",
+    "stack_trace",
+    "stream_channel",
+    "test_api",
+    "vm_service"
+  ],
+  "generated_utc": "2026-12-31T09:47:02Z",
+  "git_head": "723bc6749218f929e265b1fde2acc961def8bd61",
+  "lane": "Q2 in-repo SBOM",
+  "not_tested": [
+    "platform binary contents (no build run)",
+    "transitive licence texts (not stated in final tree)"
+  ],
+  "outputs_sha256": {
+    "SBOM.md": "dae49322962b4e5827bba5afae1a39abf49210192a4810fcedbd42ffabbffc29",
+    "sbom.cdx.json": "42d732d83e292b673b3e33403fa8683010ace8c972151f20ac5955e2c329787f",
+    "sbom.spdx.json": "2a7a9c54e3958d23895e115bdd30b258bb876f4e95f8763d2753e2d5a78b414f"
+  },
+  "serial_uuid": "3d90de40-3bbc-57c2-b3bf-06ef2d5d99b7",
+  "source_sha256": {
+    "tree/BUILD-FACTS.md": "0736f596697c3e7b6d65132c12d7cb3bb171c1535afc5d1399780416206bbfa4",
+    "tree/app/.dart_tool/package_graph.json": "133588f82208af7e88273f05e3d6c2b27345050f5119e740d0c1dd2d12eb1761",
+    "tree/app/pubspec.lock": "c54c4cfc56d714e718284fa6dfca9b498ba022f724046c86c139844925689fd2",
+    "tree/app/pubspec.yaml": "a2de30ee0987e1b2dbb6f29c5d0fee41a5efe43148ca7dca59c4517567256090",
+    "tree/connectors/package.json": "5fa5ff5dc9ca45203786bb3a101ccc2e7767b7afee59c194d6f8e8b269a41215",
+    "tree/core-rust/Cargo.lock": "4a854451c3b65049b95fde7360a3b825dae4e5c8388a32038ddacac0b88f52c1",
+    "tree/core-rust/Cargo.toml": "92227f917a40aa9cd616dbac3b48bf6c465199b163bf044b968beee736521639",
+    "tree/docs/THIRD-PARTY-LICENCES.md": "922b1a524a6575907d66d9b8dc190d8a396ee61cf7621dcf18bcd8a2bb35391a",
+    "tree/package-lock.json": "d0e28314d7a81779f23d889a1cbdade68874b68c3499725b6297f2baa79cb920",
+    "tree/package.json": "5f379b44080ee7190177bedc431eb006cc5bfb510f949568a3e3087209f810f7",
+    "tree/relay/package.json": "9b3d6b118fab5661e2bb82e08fa32e31bfc67c6e27c3baf9eda83be48d19c53b"
+  },
+  "tree_dirty": false
+}

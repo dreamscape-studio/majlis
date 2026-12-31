@@ -3,18 +3,31 @@
 // the E2EE envelope (sealed_envelope.dart) and the relay contract
 // (relay_transport.dart); neither layer knows about widgets.
 //
-// Honest limits, inherited from the envelope v1 design:
-// - No sender authentication: an opened message proves it was sealed
-//   to this device, NOT who sealed it. Sender forgery is possible
-//   until Nero's signing decision lands; the UI must not claim a
-//   verified sender.
-// - Replay: this controller remembers envelope ids it has opened in
-//   this session and drops duplicates, but a replay after restart (or
-//   to another device) is not prevented by this layer.
+// Sender authentication (A46): send seals envelope v2 and poll only
+// opens v2 whose deniable sender MAC verifies AND whose sender is
+// exactly the paired peer key. A v1 envelope, an impersonator, or a
+// third party who knows both public keys is counted failedToOpen,
+// never shown. Deniable means no third-party-verifiable signature;
+// the UI may say "from the paired peer", not "signed proof".
+// - Replay: opened envelope ids are recorded in a SeenIdJournal
+//   (durable when a file-backed store is injected, in-memory by
+//   default) and duplicates dropped, incl. after restart with a
+//   durable store. Cross-device replay is not prevented by this layer.
+// - Send: envelopes persist in a DurableOutbox before transport when
+//   injected; default in-memory outbox keeps loopback behaviour.
+import 'dart:convert';
 import 'dart:math';
 
+import 'crypto_primitives.dart';
+import 'outbox.dart';
 import 'relay_transport.dart';
+import 'replay_guard.dart';
 import 'sealed_envelope.dart';
+
+String _sha256Hex(String input) =>
+    sha256(utf8.encode(input))
+        .map((b) => b.toRadixString(16).padLeft(2, '0'))
+        .join();
 
 enum ChatDirection { outgoing, incoming }
 
@@ -52,7 +65,27 @@ class ChatController {
     this._idGenerator,
     this._random,
     int Function()? nowMs,
-  }) : _nowMs = nowMs ?? (() => DateTime.now().millisecondsSinceEpoch);
+    SeenIdJournal? seenJournal,
+    DurableOutbox? outbox,
+  }) : _nowMs = nowMs ?? (() => DateTime.now().millisecondsSinceEpoch),
+       seenJournal = seenJournal ?? _memoryJournal(),
+       outbox = outbox ?? _memoryOutbox();
+
+  static SeenIdJournal _memoryJournal() {
+    final lines = <String>[];
+    return SeenIdJournal((
+      read: () => List.of(lines),
+      append: lines.add,
+      rewrite: (next) => lines
+        ..clear()
+        ..addAll(next),
+    ), _sha256Hex);
+  }
+
+  static DurableOutbox _memoryOutbox() {
+    final lines = <String>[];
+    return DurableOutbox((read: () => List.of(lines), append: lines.add));
+  }
 
   /// A self-conversation over the loopback relay: seal to this device's
   /// own key, enqueue to its own queue, poll and open it back. This is
@@ -82,7 +115,8 @@ class ChatController {
   final Random? _random;
 
   final List<ChatMessage> _messages = [];
-  final Set<String> _seenEnvelopeIds = {};
+  final SeenIdJournal seenJournal;
+  final DurableOutbox outbox;
   int _counter = 0;
 
   /// Envelopes that failed to open (tampered / wrong recipient /
@@ -106,29 +140,35 @@ class ChatController {
     if (trimmed.isEmpty) {
       throw ArgumentError('message text required');
     }
-    final envelope = sealMessage(
+    final envelope = sealAuthenticatedMessage(
+      sender: identity,
       recipientPublicKeyB64: peerPublicKeyB64,
       messageId: _nextId(),
       plaintext: trimmed,
       random: _random,
     );
     final payload = envelope.serialize();
-    final stored = await transport.enqueue(
-      peerQueue,
-      payload,
-      idempotencyKey: envelope.id,
-    );
+    outbox.enqueue(peerQueue, payload, envelope.id);
+    int? relaySeq;
+    await outbox.flush((queue, body, key) async {
+      final stored = await transport.enqueue(queue, body, idempotencyKey: key);
+      if (key == envelope.id) relaySeq = stored.seq;
+      return true;
+    });
+    if (relaySeq == null) {
+      throw StateError('relay did not accept envelope; kept in outbox');
+    }
     final message = ChatMessage(
       id: envelope.id,
       text: trimmed,
       direction: ChatDirection.outgoing,
       atMs: _nowMs(),
-      relaySeq: stored.seq,
+      relaySeq: relaySeq,
       envelopeBytes: payload.length,
     );
     if (myQueue != peerQueue) {
       _messages.add(message);
-      _seenEnvelopeIds.add(envelope.id);
+      seenJournal.checkAndRecord(envelope.id, _nowMs());
     }
     // Self-loopback (myQueue == peerQueue): no outgoing bubble is
     // faked. The message appears only when poll() fetches the sealed
@@ -152,13 +192,16 @@ class ChatController {
         failedToOpen++;
         continue;
       }
-      if (_seenEnvelopeIds.contains(envelope.id)) {
-        duplicatesDropped++;
-        continue;
-      }
       try {
-        final text = openMessage(identity, envelope);
-        _seenEnvelopeIds.add(envelope.id);
+        final text = openAuthenticatedMessage(
+          identity,
+          envelope,
+          expectedSenderPublicKeyB64: peerPublicKeyB64,
+        ).text;
+        if (!seenJournal.checkAndRecord(envelope.id, _nowMs())) {
+          duplicatesDropped++;
+          continue;
+        }
         final message = ChatMessage(
           id: envelope.id,
           text: text,

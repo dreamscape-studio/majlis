@@ -1,5 +1,10 @@
 # مجلس / Majlis
 
+Documentation version: 1.2.0 (updated 2026-12-30, lane-docs2).
+App version measured in tree/app/pubspec.yaml this run: 1.0.0+1 —
+the 1.2.0 label is the documentation release; bumping the app
+version is a Leader merge decision, not claimed here.
+
 Started 2026-12-23 03:58 EET by Nero's decision: RASID paused temporarily, Majlis is the active project with the full studio team.
 
 One complete downloadable version for people. Self-service local accounts, self-connection of agents, optional free relay on the user's own free account. Arabic-first, navy-gold identity (deep navy, gold leader, sky+teal members, three heads triangle icon). Simple default, Pro depth. Agents keep working when the app is closed.
@@ -14,7 +19,7 @@ Layout:
 - tree/app — Flutter/Dart UI (linux/ + web/ folders today)
 - tree/core-rust — Rust core (sensitive/performance), standard library only
 - tree/core — Python reference model
-- tree/e2ee — sealed-envelope core (TypeScript/WebCrypto, 8/8 tests; no sender authentication or replay protection yet)
+- tree/e2ee — sealed-envelope core (TypeScript/WebCrypto, 14 test declarations measured 2026-12-30, pass count NOT_RUN in this lane; v2 deniable sender authentication, sender key hidden in ciphertext; v1 unauthenticated, rejected by the v2 open path)
 - tree/relay — TypeScript optional free relay (Workers-compatible handler, stored queue)
 - tree/connectors — TypeScript connectors/channels decision layer
 - tree/docs — integration decisions, licence register (THIRD-PARTY-LICENCES.md), NOT_TESTED limits
@@ -22,7 +27,40 @@ Layout:
 - docs — plan, vision, censuses, relay capacity, estimate, global direction
 - staging — agent deliveries before Leader merge
 
-Integrated status 2026-12-27: go_router routing, flutter_secure_storage key storage, voice contract + mock engine (native audio NOT integrated/NOT TESTED) — app suite 98/98 incl. voice 15/15; E2EE sealed envelope 8/8 in tree/e2ee/. Trialled but not embedded: iroh, Centrifugo, PowerSync, driver.js, Glimmer, Silero VAD/RNNoise/whisper.cpp (see tree/docs/THIRD-PARTY-LICENCES.md).
+Integrated status 2026-12-30 (documentation 1.2.0, measured this run):
+go_router routing, flutter_secure_storage key storage, voice contract
++ mock engine (native audio NOT integrated/NOT TESTED), chat on
+envelope v2 with deniable sender authentication + durable replay
+journal/outbox. Trialled but not embedded: iroh, Centrifugo,
+PowerSync, driver.js, Glimmer, Silero VAD/RNNoise/whisper.cpp (see
+tree/docs/THIRD-PARTY-LICENCES.md).
+
+Measured numbers 2026-12-30 (source: tree/BUILD-FACTS.md, gate PASS
+this run, fingerprint
+c6a1adb835b182271bf53f13a78b3db9df06ae2faf6ff8c85ac676baae3afbfc;
+test declarations counted this run, pass counts NOT_RUN in this lane):
+
+- Tree files (BUILD-FACTS scope): 1559
+- Dart lib files: 42; Dart test files: 24
+- ARB locales: 14, 50 keys each (700 key entries total)
+- QA slices: 193
+- Relay TypeScript source files: 7; tree docs: 15 markdown files;
+  root docs: 8 markdown files
+- Test declarations: app 197 in 22 files, relay 71 in 8 files,
+  connectors 35 in 6 files, e2ee 14 in 2 files, core-rust 37 in
+  2 files (354 total)
+- Platform folders present: linux/ and web/ only; devices 0/5
+  NOT TESTED
+
+Full table and method: docs/VERSION-1.2.0.md.
+Locale wiring landed 2026-12-31: device language when it is one of
+the 14 launch locales (ar/fa/ur full RTL), otherwise English;
+gen-l10n catalogs wired in MaterialApp (flutter_localizations +
+AppLocalizations delegates, localeListResolutionCallback through
+l10n_catalog). Screen body strings are still largely hardcoded
+Arabic — catalog consumption beyond app/settings titles is
+NOT DONE YET. Pending: lane-i18n (accepted, unmerged) raises ARB
+keys 50 -> 57 per locale; numbers must be regenerated after merge.
 
 Open Nero decisions: price/payment route, installer signing/notarisation, publishing + Nour approval, support limits, connector test accounts.
 

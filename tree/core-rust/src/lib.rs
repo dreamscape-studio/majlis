@@ -4,7 +4,8 @@
 //! account / agent / task lifecycles, presence with heartbeat staleness,
 //! bounded delegation, evidence-gated submission, no-double-closure, and a
 //! persistence-facing snapshot format (deterministic text encode/decode plus
-//! a `SnapshotStore` trait) so a real database layer can sit behind it
+//! a `SnapshotStore` trait, an in-memory store, and a hardened file-backed
+//! store) so a real database layer can sit behind it
 //! without changing domain rules.
 //!
 //! Time is a logical clock (`u64` ticks) supplied by the caller; the core
@@ -795,6 +796,237 @@ impl SnapshotStore for InMemoryStore {
     }
     fn load(&self) -> Result<Option<Vec<u8>>> {
         Ok(self.bytes.clone())
+    }
+}
+
+/// File-backed [`SnapshotStore`] (I-01 slice 2 hardening).
+///
+/// On-disk frame: `majlis-file-snapshot v1\n<len>\n<fnv1a64-hex>\n<payload>`.
+/// The length + checksum (FNV-1a 64, corruption detection only — not
+/// cryptographic) make a truncated or bit-flipped file a loud
+/// `CoreError::Snapshot` on load, never a partial payload. A missing file
+/// loads as `None`; an empty file is corruption, not `None`.
+///
+/// Saves are atomic for readers: the frame is written to a unique temp file
+/// in the same directory, `sync_all`ed, then renamed over the target, and
+/// the parent directory is synced (Unix) so the rename itself is durable.
+/// A crashed save leaves at most a stray temp file; the previous snapshot
+/// stays intact and loadable.
+///
+/// Writers are serialized two ways: clones of one store share an in-process
+/// mutex, and separate instances/processes on the same path serialize on a
+/// `<path>.lock` file created with `create_new`. Acquisition retries until
+/// `lock_timeout` (default 5s) and then fails loudly, leaving the existing
+/// snapshot untouched — a stale lock from a crashed writer must be removed
+/// by an operator, it is never silently stolen. Loads take no lock: rename
+/// atomicity means a reader sees the whole old frame or the whole new one.
+#[derive(Clone)]
+pub struct FileSnapshotStore {
+    path: std::path::PathBuf,
+    lock_timeout: std::time::Duration,
+    gate: std::sync::Arc<std::sync::Mutex<()>>,
+}
+
+const FILE_FRAME_MAGIC: &str = "majlis-file-snapshot v1";
+
+fn fnv1a64(bytes: &[u8]) -> u64 {
+    let mut hash: u64 = 0xcbf2_9ce4_8422_2325;
+    for &b in bytes {
+        hash ^= u64::from(b);
+        hash = hash.wrapping_mul(0x0000_0100_0000_01b3);
+    }
+    hash
+}
+
+fn frame_snapshot(bytes: &[u8]) -> Vec<u8> {
+    let mut out = format!(
+        "{FILE_FRAME_MAGIC}\n{}\n{:016x}\n",
+        bytes.len(),
+        fnv1a64(bytes)
+    )
+    .into_bytes();
+    out.extend_from_slice(bytes);
+    out
+}
+
+fn unframe_snapshot(raw: &[u8]) -> Result<Vec<u8>> {
+    let bad = |why: &str| CoreError::Snapshot(format!("file snapshot: {why}"));
+    let mut parts = raw.splitn(4, |&b| b == b'\n');
+    let magic = parts.next().ok_or_else(|| bad("empty"))?;
+    if magic != FILE_FRAME_MAGIC.as_bytes() {
+        return Err(bad("bad magic"));
+    }
+    let len_line = parts.next().ok_or_else(|| bad("missing length"))?;
+    let sum_line = parts.next().ok_or_else(|| bad("missing checksum"))?;
+    let payload = parts.next().ok_or_else(|| bad("missing payload"))?;
+    let len: usize = std::str::from_utf8(len_line)
+        .map_err(|_| bad("length not utf8"))?
+        .parse()
+        .map_err(|_| bad("length not a number"))?;
+    if payload.len() != len {
+        return Err(bad("length mismatch (truncated or trailing bytes)"));
+    }
+    let expected = u64::from_str_radix(
+        std::str::from_utf8(sum_line).map_err(|_| bad("checksum not utf8"))?,
+        16,
+    )
+    .map_err(|_| bad("checksum not hex"))?;
+    if fnv1a64(payload) != expected {
+        return Err(bad("checksum mismatch"));
+    }
+    Ok(payload.to_vec())
+}
+
+struct LockFileGuard {
+    path: std::path::PathBuf,
+}
+
+impl Drop for LockFileGuard {
+    fn drop(&mut self) {
+        let _ = std::fs::remove_file(&self.path);
+    }
+}
+
+impl FileSnapshotStore {
+    pub fn new(path: impl Into<std::path::PathBuf>) -> Self {
+        Self {
+            path: path.into(),
+            lock_timeout: std::time::Duration::from_secs(5),
+            gate: std::sync::Arc::new(std::sync::Mutex::new(())),
+        }
+    }
+
+    pub fn with_lock_timeout(mut self, timeout: std::time::Duration) -> Self {
+        self.lock_timeout = timeout;
+        self
+    }
+
+    pub fn path(&self) -> &std::path::Path {
+        &self.path
+    }
+
+    fn lock_path(&self) -> std::path::PathBuf {
+        let mut p = self.path.clone().into_os_string();
+        p.push(".lock");
+        std::path::PathBuf::from(p)
+    }
+
+    fn acquire_lock(&self) -> Result<LockFileGuard> {
+        use std::io::Write;
+        let lock = self.lock_path();
+        let deadline = std::time::Instant::now() + self.lock_timeout;
+        loop {
+            match std::fs::OpenOptions::new()
+                .write(true)
+                .create_new(true)
+                .open(&lock)
+            {
+                Ok(mut f) => {
+                    let _ = writeln!(f, "pid {}", std::process::id());
+                    return Ok(LockFileGuard { path: lock });
+                }
+                Err(e) if e.kind() == std::io::ErrorKind::AlreadyExists => {
+                    if std::time::Instant::now() >= deadline {
+                        return Err(CoreError::Snapshot(format!(
+                            "file snapshot: lock {} held past timeout",
+                            lock.display()
+                        )));
+                    }
+                    std::thread::sleep(std::time::Duration::from_millis(1));
+                }
+                Err(e) => {
+                    return Err(CoreError::Snapshot(format!(
+                        "file snapshot: cannot create lock {}: {e}",
+                        lock.display()
+                    )));
+                }
+            }
+        }
+    }
+}
+
+impl SnapshotStore for FileSnapshotStore {
+    fn save(&mut self, bytes: &[u8]) -> Result<()> {
+        use std::io::Write;
+        use std::sync::atomic::{AtomicU64, Ordering};
+        static TEMP_COUNTER: AtomicU64 = AtomicU64::new(0);
+
+        let _gate = self
+            .gate
+            .lock()
+            .map_err(|_| CoreError::Snapshot("file snapshot: gate poisoned".into()))?;
+        if let Some(parent) = self.path.parent() {
+            if !parent.as_os_str().is_empty() {
+                std::fs::create_dir_all(parent).map_err(|e| {
+                    CoreError::Snapshot(format!(
+                        "file snapshot: cannot create {}: {e}",
+                        parent.display()
+                    ))
+                })?;
+            }
+        }
+        let _lock = self.acquire_lock()?;
+
+        let dir = match self.path.parent() {
+            Some(p) if !p.as_os_str().is_empty() => p.to_path_buf(),
+            _ => std::path::PathBuf::from("."),
+        };
+        let name = self
+            .path
+            .file_name()
+            .map(|n| n.to_string_lossy().into_owned())
+            .unwrap_or_else(|| "snapshot".into());
+        let temp = dir.join(format!(
+            ".{name}.tmp-{}-{}",
+            std::process::id(),
+            TEMP_COUNTER.fetch_add(1, Ordering::Relaxed)
+        ));
+
+        let framed = frame_snapshot(bytes);
+        let write_temp = (|| -> std::io::Result<()> {
+            let mut f = std::fs::OpenOptions::new()
+                .write(true)
+                .create_new(true)
+                .open(&temp)?;
+            f.write_all(&framed)?;
+            f.sync_all()
+        })();
+        if let Err(e) = write_temp {
+            let _ = std::fs::remove_file(&temp);
+            return Err(CoreError::Snapshot(format!(
+                "file snapshot: temp write {}: {e}",
+                temp.display()
+            )));
+        }
+        if let Err(e) = std::fs::rename(&temp, &self.path) {
+            let _ = std::fs::remove_file(&temp);
+            return Err(CoreError::Snapshot(format!(
+                "file snapshot: rename to {}: {e}",
+                self.path.display()
+            )));
+        }
+        #[cfg(unix)]
+        {
+            // Make the rename itself durable; failure here is reported, not hidden.
+            let dir_file = std::fs::File::open(&dir).map_err(|e| {
+                CoreError::Snapshot(format!("file snapshot: open dir {}: {e}", dir.display()))
+            })?;
+            dir_file.sync_all().map_err(|e| {
+                CoreError::Snapshot(format!("file snapshot: sync dir {}: {e}", dir.display()))
+            })?;
+        }
+        Ok(())
+    }
+
+    fn load(&self) -> Result<Option<Vec<u8>>> {
+        match std::fs::read(&self.path) {
+            Ok(raw) => Ok(Some(unframe_snapshot(&raw)?)),
+            Err(e) if e.kind() == std::io::ErrorKind::NotFound => Ok(None),
+            Err(e) => Err(CoreError::Snapshot(format!(
+                "file snapshot: read {}: {e}",
+                self.path.display()
+            ))),
+        }
     }
 }
 

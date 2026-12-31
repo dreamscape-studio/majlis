@@ -46,3 +46,21 @@ app.*.map.json
 
 # Widget Preview related
 .widget_preview/
+
+# O8 signing exclusions (merge 2026-12-31)
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+*.key
+key.properties
+keystore.properties
+signing.properties
+*.mobileprovision
+*.cer
+*.der
+*.p8
+AuthKey_*.p8
+google-services.json
+GoogleService-Info.plist

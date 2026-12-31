@@ -4,11 +4,17 @@
 //
 // One declarative route table for the whole app so deep links,
 // back-stack behaviour, and the Simple/Pro guard live in exactly one
-// place. Arabic-first: every screen is wrapped RTL here until the
-// I-03 locale wiring lands; paths stay ASCII so links never break.
+// place. Directionality comes from the resolved locale in
+// MaterialApp (ar/fa/ur RTL, the other 11 LTR; device locale with
+// English fallback, wired 2026-12-31); paths stay ASCII so links
+// never break.
 import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
 
+import '../activity/activity_catalog.dart';
+import '../activity/activity_controller.dart';
+import '../activity/activity_repository.dart';
+import '../activity/activity_screen.dart';
 import '../chat/chat_controller.dart';
 import '../chat/chat_screen.dart';
 import '../home/team_home_screen.dart';
@@ -17,6 +23,7 @@ import '../knowledge/knowledge_list_screen.dart';
 import '../knowledge/knowledge_models.dart';
 import '../knowledge/knowledge_repository.dart';
 import '../knowledge/knowledge_strings.dart';
+import '../../l10n/generated/app_localizations.dart';
 
 /// Canonical paths. Screens navigate through these constants only —
 /// no string literals scattered through the UI.
@@ -25,6 +32,7 @@ abstract final class MajlisRoutes {
   static const String knowledge = '/knowledge';
   static const String chat = '/chat';
   static const String settings = '/settings';
+  static const String activity = '/activity';
 
   /// Pro-only diagnostics surface; guarded by [AppMode].
   static const String pro = '/pro';
@@ -57,65 +65,78 @@ GoRouter createMajlisRouter({
       if (goingPro && appMode.value == AppMode.simple) {
         return MajlisRoutes.settings;
       }
+      // Activity guard reads the catalog single source: Pro screens
+      // redirect in Simple mode; HELP/ACCESSIBILITY never do.
+      if (ActivityCatalog.needsRedirect(
+        state.matchedLocation,
+        proMode: appMode.value == AppMode.pro,
+      )) {
+        return MajlisRoutes.activity;
+      }
       return null;
     },
     routes: [
       GoRoute(
         path: MajlisRoutes.home,
-        builder: (context, state) => const _Rtl(child: TeamHome()),
+        builder: (context, state) => const TeamHome(),
       ),
       GoRoute(
         path: MajlisRoutes.knowledge,
-        builder: (context, state) => _Rtl(
-          child: KnowledgeListScreen(
-            repository: knowledgeRepository,
-            strings: knowledgeStrings,
-          ),
+        builder: (context, state) => KnowledgeListScreen(
+          repository: knowledgeRepository,
+          strings: knowledgeStrings,
         ),
         routes: [
           GoRoute(
             path: ':itemId',
-            builder: (context, state) => _Rtl(
-              child: _KnowledgeDetailLoader(
-                itemId: state.pathParameters['itemId'] ?? '',
-                repository: knowledgeRepository,
-                strings: knowledgeStrings,
-              ),
+            builder: (context, state) => _KnowledgeDetailLoader(
+              itemId: state.pathParameters['itemId'] ?? '',
+              repository: knowledgeRepository,
+              strings: knowledgeStrings,
             ),
           ),
         ],
       ),
       GoRoute(
         path: MajlisRoutes.chat,
-        builder: (context, state) => _Rtl(
-          child: ValueListenableBuilder<AppMode>(
-            valueListenable: appMode,
-            builder: (context, value, _) =>
-                ChatScreen(controller: chat, proMode: value == AppMode.pro),
-          ),
+        builder: (context, state) => ValueListenableBuilder<AppMode>(
+          valueListenable: appMode,
+          builder: (context, value, _) =>
+              ChatScreen(controller: chat, proMode: value == AppMode.pro),
         ),
       ),
       GoRoute(
+        path: MajlisRoutes.activity,
+        builder: (context, state) => ValueListenableBuilder<AppMode>(
+          valueListenable: appMode,
+          builder: (context, value, _) => ActivityIndexScreen(
+            proMode: value == AppMode.pro,
+            onOpen: (spec) => context.go(spec.route),
+          ),
+        ),
+        routes: [
+          for (final spec in ActivityCatalog.screens)
+            GoRoute(
+              path: spec.id,
+              builder: (context, state) => ActivityScreen(
+                spec: spec,
+                controller: ActivityController(const StubActivityRepository())
+                  ..load(spec.id),
+              ),
+            ),
+        ],
+      ),
+      GoRoute(
         path: MajlisRoutes.settings,
-        builder: (context, state) =>
-            _Rtl(child: _SettingsScreen(mode: appMode)),
+        builder: (context, state) => _SettingsScreen(mode: appMode),
       ),
       GoRoute(
         path: MajlisRoutes.pro,
-        builder: (context, state) => const _Rtl(child: _ProScreen()),
+        builder: (context, state) => const _ProScreen(),
       ),
     ],
-    errorBuilder: (context, state) => const _Rtl(child: _NotFoundScreen()),
+    errorBuilder: (context, state) => const _NotFoundScreen(),
   );
-}
-
-class _Rtl extends StatelessWidget {
-  const _Rtl({required this.child});
-  final Widget child;
-
-  @override
-  Widget build(BuildContext context) =>
-      Directionality(textDirection: TextDirection.rtl, child: child);
 }
 
 /// Deep-link entry to a Knowledge item: resolve the id against the
@@ -167,7 +188,7 @@ class _SettingsScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(title: const Text('الإعدادات')),
+      appBar: AppBar(title: Text(AppLocalizations.of(context).settings)),
       body: ValueListenableBuilder<AppMode>(
         valueListenable: mode,
         builder: (context, value, _) {
@@ -222,7 +243,7 @@ class _NotFoundScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(title: const Text('مجلس')),
+      appBar: AppBar(title: Text(AppLocalizations.of(context).appName)),
       body: Center(
         child: Column(
           mainAxisSize: MainAxisSize.min,

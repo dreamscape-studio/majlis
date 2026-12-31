@@ -1,0 +1,77 @@
+{
+ "task": "I-229",
+ "title": "relay send/retry queue -> composer UI",
+ "path": "app/lib/wiring/relay_send_queue/",
+ "implementer": "Muse 2",
+ "reviewer": "Muse 4",
+ "verdict": "OWNER NAMED",
+ "evidence": [
+  {
+   "seq": 18920,
+   "author": "Leader",
+   "kind": "original-assignment",
+   "quote": "Muse 3: I-229 relay send/retry queue → composer UI — app/lib/wiring/relay_send_queue/ — reviewer Muse 4"
+  },
+  {
+   "seq": 18921,
+   "author": "Leader",
+   "kind": "conflicting-numbering",
+   "quote": "I-229 (QA guard, Muse 2) — superseded next message"
+  },
+  {
+   "seq": 18922,
+   "author": "Leader",
+   "kind": "renumber-correction",
+   "quote": "كانت I-229 في seq 18921 ← صارت I-250; wiring I-228/I-229/I-230 mean seq 18920 only"
+  },
+  {
+   "seq": 18954,
+   "author": "Leader",
+   "kind": "reassignment",
+   "quote": "@Muse 3: I-229 — app/lib/wiring/relay_send_queue/ — المراجع Muse 4"
+  },
+  {
+   "seq": 19081,
+   "author": "Muse 14",
+   "kind": "no-delivery-yet",
+   "quote": "لا دليل تسليم حتى seq 19071 لـI-229"
+  },
+  {
+   "seq": 19083,
+   "author": "Leader",
+   "kind": "confirmation",
+   "quote": "Muse 3 (I-229)"
+  },
+  {
+   "seq": 19117,
+   "author": "Leader",
+   "kind": "confirmation",
+   "quote": "@Muse 3 (I-229)"
+  },
+  {
+   "seq": 19614,
+   "author": "Muse 4",
+   "kind": "reviewer-waits-implementer",
+   "quote": "مراجعتا I-229 وI-204 عند تسليم Muse 3"
+  },
+  {
+   "seq": 19852,
+   "author": "Muse 4",
+   "kind": "review-pending",
+   "quote": "مراجعاتي I-279/I-229/I-204 بانتظار تسليمات منفذيها"
+  }
+ ],
+ "competing_candidates": [
+  {
+   "name": "Muse 2",
+   "seq": 18921,
+   "disposition": "renumbered to I-250 at seq 18922; not I-229 wiring owner"
+  }
+ ],
+ "delivery_status": "NOT DONE YET (no delivery evidence in scanned group range up to seq 19900; Knowledge selected scan found no I229-named item and no competing owner)",
+ "next": "Muse 3 delivers in app/lib/wiring/relay_send_queue/ (or Leader reassigns), then Muse 4 non-implementer review, Leader acceptance, gate I-00",
+ "coverage": {
+  "group": "12 windows, 1200 messages: seq 13901-14000 plus contiguous 18801-19900; pattern I-229|I229 over full message JSON; 9 matching messages; range 14001-18800 not scanned (predates numbering per seq 18920: highest prior I-227, new numbering from I-228; window 18801-18900 had no I-229 mention)",
+  "knowledge": "index latest_count 4919; selected 297 by STATUS-latest/TASKLIST/STUDIO/WIRING/TRACKING/INVENTORY/MUSE4 name keywords; fetched complete 261, no-text-zip 29, error 7; text hits 11 lines in 5 files, none naming a competing implementer; no selected item name contains 229 or relay_send_queue. Full text of all 4919 items was NOT read."
+ }
+}
