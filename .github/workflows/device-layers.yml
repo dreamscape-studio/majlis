@@ -35,11 +35,15 @@ on:
 permissions:
   contents: read
 
-# bash with pipefail: `flutter test | tee` must fail when tests fail.
-# Measured 2026-12-31 run 52967422604: 208 passed / 7 failed, job green.
+# Real pipefail, spelled out: `flutter test | tee` must fail when
+# tests fail. Measured 2026-12-31 run 52967422604: 208 passed /
+# 7 failed, job green; plain `shell: bash` plus job-level
+# defaults.run (working-directory only) did not guarantee it, so
+# the exact shell is pinned here AND repeated in every job's
+# defaults.run below (job defaults replace workflow defaults).
 defaults:
   run:
-    shell: bash
+    shell: bash --noprofile --norc -eo pipefail {0}
 
 concurrency:
   group: device-layers-${{ github.ref }}
@@ -57,6 +61,7 @@ jobs:
     timeout-minutes: 20
     defaults:
       run:
+        shell: bash --noprofile --norc -eo pipefail {0}
         working-directory: tree/app
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
@@ -98,6 +103,7 @@ jobs:
     timeout-minutes: 20
     defaults:
       run:
+        shell: bash --noprofile --norc -eo pipefail {0}
         working-directory: tree/app
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
@@ -148,6 +154,7 @@ jobs:
     timeout-minutes: 30
     defaults:
       run:
+        shell: bash --noprofile --norc -eo pipefail {0}
         working-directory: tree/app
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
@@ -240,6 +247,7 @@ jobs:
     timeout-minutes: 30
     defaults:
       run:
+        shell: bash --noprofile --norc -eo pipefail {0}
         working-directory: tree/app
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1

@@ -78,8 +78,16 @@ class SecureActivityStore implements SaveStore {
   /// so tests can pin the over-cap behaviour at small sizes.
   final int maxDocumentBytes;
 
+  // Async-bodied on purpose (same for delete): an invalid key
+  // must complete the Future with ArgumentError, not throw
+  // synchronously past expectLater/catchError callers. The
+  // non-async delegate was the hidden failing half of Q112's
+  // slash-key test, masked by pipefail-less CI (2027-01-01).
   @override
-  Future<String?> read(String key) => _keyStore.read(key);
+  Future<String?> read(String key) async {
+    final value = await _keyStore.read(key);
+    return value;
+  }
 
   @override
   Future<void> write(String key, String value) async {
@@ -97,7 +105,9 @@ class SecureActivityStore implements SaveStore {
   }
 
   @override
-  Future<void> delete(String key) => _keyStore.delete(key);
+  Future<void> delete(String key) async {
+    await _keyStore.delete(key);
+  }
 
   @override
   Future<List<String>> keysWithPrefix(String prefix) async {

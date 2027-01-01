@@ -96,6 +96,33 @@ void main() {
       expect(backend.writes, 0);
     });
 
+    // Planted false-green probe (2027-01-01): read/delete used to
+    // be non-async delegates, so an invalid key threw
+    // synchronously out of the call -- before expectLater could
+    // even receive the Future. That made the slash-key test above
+    // fail for real while pipefail-less CI reported green. Every
+    // invalid-key error must arrive through the returned Future:
+    // merely obtaining the Future must not throw. Reverting read
+    // or delete to a non-async delegate fails this test at the
+    // assignment line, which is exactly the point.
+    test('invalid key errors arrive via the Future, never as a '
+        'synchronous throw', () async {
+      final backend = _FakeKeyStore();
+      final keys = NamespacedKeyStore(backend);
+      final store = SecureActivityStore(keys);
+      const bad = 'activity/v1';
+      final Future<String?> pendingRead = store.read(bad);
+      final Future<void> pendingDelete = store.delete(bad);
+      final Future<void> pendingWrite = store.write(bad, '{}');
+      final Future<bool> pendingContains = keys.contains(bad);
+      await expectLater(pendingRead, throwsArgumentError);
+      await expectLater(pendingDelete, throwsArgumentError);
+      await expectLater(pendingWrite, throwsArgumentError);
+      await expectLater(pendingContains, throwsArgumentError);
+      expect(backend.values, isEmpty);
+      expect(backend.writes, 0);
+    });
+
     test('delete delegates to the key store', () async {
       final backend = _FakeKeyStore();
       final store = SecureActivityStore(NamespacedKeyStore(backend));

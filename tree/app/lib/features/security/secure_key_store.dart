@@ -40,22 +40,36 @@ class NamespacedKeyStore implements KeyStore {
     return '$namespace.$key';
   }
 
+  // Every method is async-bodied on purpose: validation failures
+  // must complete the returned Future with an error, never throw
+  // synchronously out of a Future-returning call. A sync throw
+  // escapes expectLater/.catchError/unawaited callers entirely --
+  // it made the Q112 slash-key read test fail in a way pipefail-
+  // less CI then reported green (false-green, 2027-01-01).
   @override
-  Future<void> write(String key, String value) {
+  Future<void> write(String key, String value) async {
     if (value.isEmpty) {
       throw ArgumentError.value(value, 'value', 'secret must not be empty');
     }
-    return _backend.write(_scoped(key), value);
+    await _backend.write(_scoped(key), value);
   }
 
   @override
-  Future<String?> read(String key) => _backend.read(_scoped(key));
+  Future<String?> read(String key) async {
+    final value = await _backend.read(_scoped(key));
+    return value;
+  }
 
   @override
-  Future<void> delete(String key) => _backend.delete(_scoped(key));
+  Future<void> delete(String key) async {
+    await _backend.delete(_scoped(key));
+  }
 
   @override
-  Future<bool> contains(String key) => _backend.contains(_scoped(key));
+  Future<bool> contains(String key) async {
+    final present = await _backend.contains(_scoped(key));
+    return present;
+  }
 }
 
 /// Production backend backed by the OS credential store via
@@ -84,18 +98,29 @@ class PlatformKeyStore implements KeyStore {
 
   final FlutterSecureStorage _storage;
 
+  // Async-bodied like NamespacedKeyStore: a synchronous plugin
+  // throw must surface as a Future error, not escape the call.
   @override
-  Future<void> write(String key, String value) =>
-      _storage.write(key: key, value: value);
+  Future<void> write(String key, String value) async {
+    await _storage.write(key: key, value: value);
+  }
 
   @override
-  Future<String?> read(String key) => _storage.read(key: key);
+  Future<String?> read(String key) async {
+    final value = await _storage.read(key: key);
+    return value;
+  }
 
   @override
-  Future<void> delete(String key) => _storage.delete(key: key);
+  Future<void> delete(String key) async {
+    await _storage.delete(key: key);
+  }
 
   @override
-  Future<bool> contains(String key) => _storage.containsKey(key: key);
+  Future<bool> contains(String key) async {
+    final present = await _storage.containsKey(key: key);
+    return present;
+  }
 }
 
 /// The store the app should use: namespaced rules over the OS backend.
