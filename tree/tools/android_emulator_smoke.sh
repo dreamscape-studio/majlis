@@ -79,17 +79,24 @@ case "$MODE" in
     adb install -r "$APK"
     adb logcat -c || true
     launch_and_assert "$ARTIFACTS/android-launch.txt"
-    sleep 5
+    sleep 2
     shot_ok=0
-    for attempt in 1 2 3; do
-      if timeout 30 adb shell screencap -p /sdcard/majlis-home.png \
-          && timeout 30 adb pull /sdcard/majlis-home.png \
+    # Measured 2027-01-01 run 53074453302 attempts 1-3: emulator
+    # died ~35s after launch during a 30s-timeout screencap
+    # (error: closed, then connection refused). Short timeouts +
+    # adb reconnect between attempts keep retries inside the
+    # emulator's alive window instead of hanging on a dead one.
+    for attempt in 1 2 3 4 5; do
+      if timeout 10 adb shell screencap -p /sdcard/majlis-home.png \
+          && timeout 15 adb pull /sdcard/majlis-home.png \
                "$ARTIFACTS/android-home.png"; then
         shot_ok=1
         break
       fi
       echo "screencap attempt $attempt failed, retrying"
-      sleep 3
+      adb reconnect offline >/dev/null 2>&1 || true
+      timeout 10 adb wait-for-device || true
+      sleep 2
     done
     [ "$shot_ok" = 1 ]
     python3 ../tools/check_screenshot.py "$ARTIFACTS/android-home.png"
