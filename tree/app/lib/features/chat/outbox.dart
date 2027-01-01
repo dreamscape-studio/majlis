@@ -4,6 +4,10 @@
 // Tested: test/features/chat/replay_outbox_test.dart.
 import 'dart:convert';
 
+import 'dead_letter_policy.dart';
+
+export 'dead_letter_policy.dart' show DeadLetterPolicy;
+
 typedef OutboxStore = ({
   List<String> Function() read,
   void Function(String) append
@@ -19,11 +23,16 @@ class OutboxEntry {
 }
 
 class DurableOutbox {
-  DurableOutbox(this._store, {this.maxAttempts = 5}) {
+  DurableOutbox(this._store, {int maxAttempts = 5, DeadLetterPolicy? policy})
+    : policy = policy ?? DeadLetterPolicy(maxAttempts: maxAttempts) {
     _load();
   }
   final OutboxStore _store;
-  final int maxAttempts;
+
+  /// Dead-letter/retry policy seam; explicit [policy] wins over the
+  /// legacy [maxAttempts] shorthand.
+  final DeadLetterPolicy policy;
+  int get maxAttempts => policy.maxAttempts;
   final Map<String, OutboxEntry> pending = {};
   final Map<String, OutboxEntry> dead = {};
   final Set<String> _doneKeys = {};
@@ -94,7 +103,7 @@ class DurableOutbox {
       } else {
         e.attempts++;
         _append({'kind': 'attempt', 'key': key, 'attempts': e.attempts});
-        if (e.attempts >= maxAttempts) {
+        if (policy.shouldDeadLetter(e.attempts)) {
           _append({'kind': 'dead', 'key': key});
           dead[key] = pending.remove(key)!;
           deadCount++;
@@ -106,8 +115,9 @@ class DurableOutbox {
     return (sent, retried, deadCount);
   }
 
-  static int backoffMs(int attempt, {int base = 1000, int cap = 60000}) {
-    final v = base << (attempt - 1).clamp(0, 30);
-    return v > cap ? cap : v;
-  }
+  static int backoffMs(int attempt, {int base = 1000, int cap = 60000}) =>
+      DeadLetterPolicy(
+        backoffBaseMs: base,
+        backoffCapMs: cap,
+      ).backoffMs(attempt);
 }
