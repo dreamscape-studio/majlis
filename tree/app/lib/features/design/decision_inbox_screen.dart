@@ -21,9 +21,10 @@
 // since Q54; a resolve-capable repository exists since Q61
 // (DecisionActivityRepository) and, when injected, auto-supplies
 // the router's approve/reject resolvers since Q69. The shipped
-// default is still the load-only stub, so its resolvers report
-// false and decisions stay queued until a real source is wired
-// as default — never a fake resolution.
+// default is the durable secure-backed repository (Q112), so
+// approve/reject persist before reporting true; with the
+// load-only stub (tests/previews) resolvers report false and
+// decisions stay queued — never a fake resolution.
 //
 // Data surface: pending approvals are ActivityEvents of kind
 // approval on the Activity approvals screen (catalog id

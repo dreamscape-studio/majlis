@@ -6,6 +6,9 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:go_router/go_router.dart';
 import 'package:majlis_app/features/activity/activity_models.dart';
 import 'package:majlis_app/features/activity/activity_repository.dart';
+import 'package:majlis_app/features/activity/durable_activity_repository.dart';
+import 'package:majlis_app/features/activity/secure_activity_store.dart';
+import 'package:majlis_app/features/security/secure_key_store.dart';
 import 'package:majlis_app/features/activity/activity_screen.dart';
 import 'package:majlis_app/features/design/decision_inbox_screen.dart';
 import 'package:majlis_app/features/knowledge/knowledge_models.dart';
@@ -144,9 +147,11 @@ void main() {
     expect(find.text('أدوات المحترفين'), findsOneWidget);
   });
 
-  // Q54: /activity/approvals is the decision inbox. The shipped
-  // stub emits kind=system only, so the default routed screen is
-  // the localized empty state — never invented decisions.
+  // Q54: /activity/approvals is the decision inbox. With no
+  // repository injected the stub emits kind=system only, so the
+  // routed screen is the localized empty state — never invented
+  // decisions. (The shipped app injects the durable repository,
+  // Q112; it likewise starts honestly empty until ingest.)
   testWidgets('approvals route renders DecisionInboxScreen empty state',
       (tester) async {
     await _pump(tester, initialLocation: '/activity/approvals');
@@ -232,6 +237,42 @@ void main() {
     expect(find.text('اعتماد خطة الدمج'), findsNothing);
     expect(find.text('كل شيء منجز'), findsOneWidget);
     expect(repository.outcomeOf('a1'), DecisionOutcome.rejected);
+  });
+
+  // Q112: the shipped-default shape — DurableActivityRepository
+  // over SecureActivityStore over the (namespaced) key store,
+  // dotted key — auto-resolves through the router, and the
+  // settlement survives a restart-reopen over the same store.
+  testWidgets(
+      'durable secure-backed repository auto-resolves approve and '
+      'the outcome survives reopen', (tester) async {
+    final backend = _FakeKeyStore();
+    DurableActivityRepository durableRepo() => DurableActivityRepository(
+          SecureActivityStore(NamespacedKeyStore(backend)),
+          storageKey: SecureActivityStore.storageKey,
+        );
+    final repository = durableRepo();
+    for (final event in approvalsEvents()) {
+      expect(await repository.record(event), isTrue);
+    }
+    await _pump(
+      tester,
+      initialLocation: '/activity/approvals',
+      activityRepository: repository,
+    );
+    await tester.tap(find.byKey(const ValueKey('decision-approve-a1')));
+    await tester.pumpAndSettle();
+    expect(find.text('اعتماد خطة الدمج'), findsNothing);
+    expect(find.text('كل شيء منجز'), findsOneWidget);
+    expect(repository.outcomeOf('a1'), DecisionOutcome.approved);
+    // Restart-reopen: a fresh repository over the same secure
+    // store still sees the outcome and the settled absence.
+    final reopened = durableRepo();
+    await reopened.open();
+    expect(reopened.outcomeOf('a1'), DecisionOutcome.approved);
+    final remaining = await reopened.load('approvals');
+    expect(remaining.map((event) => event.id), ['s1']);
+    expect(backend.values.keys, ['majlis.activity.v1']);
   });
 
   testWidgets(
@@ -376,4 +417,22 @@ class _FakeDecisionActivityRepository
 
   @override
   DecisionOutcome? outcomeOf(String decisionId) => null;
+}
+
+/// Raw KeyStore double behind the real NamespacedKeyStore rules,
+/// for the Q112 durable-default router test.
+class _FakeKeyStore implements KeyStore {
+  final Map<String, String> values = {};
+
+  @override
+  Future<void> write(String key, String value) async => values[key] = value;
+
+  @override
+  Future<String?> read(String key) async => values[key];
+
+  @override
+  Future<void> delete(String key) async => values.remove(key);
+
+  @override
+  Future<bool> contains(String key) async => values.containsKey(key);
 }

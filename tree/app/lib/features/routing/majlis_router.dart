@@ -58,14 +58,16 @@ GoRouter createMajlisRouter({
   KnowledgeStrings? knowledgeStrings,
   ValueNotifier<AppMode>? mode,
   ChatController? chatController,
-  // Null (the app default) uses the labelled StubActivityRepository
-  // below; tests may inject a fixed ActivityRepository.
+  // Null uses the labelled StubActivityRepository below (tests/
+  // previews); the shipped app injects the durable secure-backed
+  // repository from main.dart (Q112).
   ActivityRepository? activityRepository,
   // Decision resolvers for the approvals inbox. An explicit
   // resolver wins; otherwise (Q69) an injected
   // DecisionActivityRepository auto-supplies one that settles the
-  // decision in that repository. With neither — the shipped
-  // load-only stub default — resolution reports false and the
+  // decision in that repository — the shipped durable default
+  // does, so approve/reject persist before reporting true. With
+  // neither (load-only stub), resolution reports false and the
   // decision stays queued: the inbox never claims a decision was
   // handled when it was not.
   DecisionResolver? onApproveDecision,
@@ -173,9 +175,11 @@ GoRouter createMajlisRouter({
                 // Q54: approvals is the decision inbox, not the
                 // generic event list. Copy resolves from the
                 // 14-locale catalog; pending decisions are the
-                // approval-kind Activity events (the stub emits
-                // kind=system, so the shipped default is the honest
-                // empty state until a real source lands).
+                // approval-kind Activity events. The shipped
+                // durable default (Q112) starts honestly empty
+                // until relay/agent ingest records real approvals;
+                // the stub fallback (tests/previews) emits
+                // kind=system only.
                 if (spec.id == 'approvals') {
                   return _ApprovalsInboxLoader(
                     repository: repository,

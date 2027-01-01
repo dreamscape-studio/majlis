@@ -1,14 +1,14 @@
 {
   "SPDXID": "SPDXRef-DOCUMENT",
-  "comment": "Shipped-only, from final tree at git HEAD 5915ddfc3e9006da610841eb88d78bb2afbb29e2; source-file sha256 values are in sbom-manifest.json.",
+  "comment": "Shipped-only, from final tree at git HEAD a62ac7b8f45a96af97be1ea5365f65a679078d72; source-file sha256 values are in sbom-manifest.json.",
   "creationInfo": {
-    "created": "2026-12-31T17:03:24Z",
+    "created": "2026-12-31T17:17:49Z",
     "creators": [
       "Tool: tree/tools/generate_sbom.py-1"
     ]
   },
   "dataLicense": "CC0-1.0",
-  "documentNamespace": "https://dreamscape-studio.invalid/majlis/sbom/a3882adc-f680-5581-9324-d5d0162240cb",
+  "documentNamespace": "https://dreamscape-studio.invalid/majlis/sbom/4716c1f2-6269-58af-b165-6047beb91c26",
   "hasExtractedLicensingInfos": [],
   "name": "Majlis shipped SBOM",
   "packages": [

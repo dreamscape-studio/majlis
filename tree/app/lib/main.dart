@@ -2,12 +2,15 @@ import 'package:flutter/material.dart';
 import 'package:flutter_localizations/flutter_localizations.dart';
 import 'package:go_router/go_router.dart';
 
+import 'features/activity/durable_activity_repository.dart';
+import 'features/activity/secure_activity_store.dart';
 import 'features/design/liquid_glass.dart';
 import 'l10n/generated/app_localizations.dart';
 import 'l10n/l10n_catalog.dart' as catalog;
 import 'features/knowledge/knowledge_models.dart';
 import 'features/knowledge/knowledge_repository.dart';
 import 'features/routing/majlis_router.dart';
+import 'features/security/secure_key_store.dart';
 
 export 'features/home/team_home_screen.dart';
 
@@ -26,9 +29,25 @@ class MajlisApp extends StatefulWidget {
 }
 
 class _MajlisAppState extends State<MajlisApp> {
+  // Shipped activity source (Q112, Q108 packet option A): the
+  // durable repository over the device secure store, one instance
+  // for the app's lifetime. The dotted storage key is required —
+  // the repository's `activity/v1` default is rejected by the key
+  // store's key rules. No startup blocking and no silent stub
+  // fallback: the first load surfaces any store failure in the
+  // approvals loader's localized error state, and an absent key
+  // is an honest empty inbox until relay/agent ingest exists
+  // (sample approvals are never seeded).
+  late final DurableActivityRepository _activityRepository =
+      DurableActivityRepository(
+        SecureActivityStore(createKeyStore()),
+        storageKey: SecureActivityStore.storageKey,
+      );
+
   // One router for the app's lifetime; the Knowledge repository is
   // in-memory until the sync slice wires the real store.
   late final GoRouter _router = createMajlisRouter(
+    activityRepository: _activityRepository,
     knowledgeRepository: InMemoryKnowledgeRepository(
       KnowledgeSnapshot(
         items: const [],

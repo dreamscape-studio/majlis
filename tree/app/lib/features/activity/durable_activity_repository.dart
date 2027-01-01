@@ -5,12 +5,12 @@ import 'activity_models.dart';
 import 'activity_repository.dart';
 
 /// Durable [DecisionActivityRepository] (Q97, Q90 packet step 2)
-/// over an injected [SaveStore]-shaped async KV. The backend
-/// itself is a Leader choice still open (Q90 step 3: secure
-/// storage vs file store vs SaveManager HMAC layer); this slice
-/// only fixes the repository semantics over whichever backend is
-/// injected, and does not swap the shipped router default — the
-/// labelled load-only stub remains the default until that lands.
+/// over an injected [SaveStore]-shaped async KV. The shipped
+/// backend is the device secure store via SecureActivityStore
+/// (Q112, Q108 packet option A), wired as the router default in
+/// main.dart with the dotted `activity.v1` key; this class fixes
+/// the repository semantics over whichever backend is injected,
+/// so a later file-store/SaveManager backend stays a swap.
 ///
 /// Semantics, each pinned by a test in
 /// test/features/activity/durable_activity_repository_test.dart:

@@ -1,8 +1,10 @@
 import 'activity_models.dart';
 
-/// Source of Activity events. Production wiring (relay/store) lands
-/// behind this interface; the stub below is the labelled local
-/// stand-in, never presented as real data.
+/// Source of Activity events. The shipped source is
+/// DurableActivityRepository over the device secure store
+/// (main.dart, Q112), honestly empty until relay/agent ingest
+/// records real events; the stub below is the labelled local
+/// stand-in for tests/previews, never presented as real data.
 abstract interface class ActivityRepository {
   Future<List<ActivityEvent>> load(String screenId);
 }
@@ -36,8 +38,9 @@ abstract interface class DecisionActivityRepository
 /// In-memory [DecisionActivityRepository]: resolution is a real
 /// state change in this instance (the event leaves [load] results
 /// and the outcome is recorded), but it is not durable storage —
-/// production relay/store wiring lands behind the same interface
-/// and must persist before reporting true.
+/// tests/previews only, never the shipped default (that is
+/// DurableActivityRepository over the secure store, Q112, which
+/// persists before reporting true).
 class InMemoryActivityRepository implements DecisionActivityRepository {
   InMemoryActivityRepository(Map<String, List<ActivityEvent>> byScreen)
       : _byScreen = {

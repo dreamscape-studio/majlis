@@ -11,8 +11,8 @@ import 'package:majlis_app/features/saves/save_manager.dart';
 // instead of faking an empty inbox, and a write failure keeps
 // the decision queued. The backend here is InMemorySaveStore
 // (test double for the KV shape, not durable itself); the
-// shipped backend choice and router-default swap are Q90
-// steps 3-4, still Leader decisions.
+// shipped backend (secure store) and router-default swap landed
+// in Q112; see secure_activity_store_test.dart for that stack.
 
 ActivityEvent _event(
   String id, {
