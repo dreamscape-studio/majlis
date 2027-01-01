@@ -104,6 +104,45 @@ class DurableActivityRepository implements DecisionActivityRepository {
     });
   }
 
+  /// Batch ingest (relay/agent seam): records every new event
+  /// in [events] with ONE document write, returning how many
+  /// were recorded. Duplicates within the batch, ids already
+  /// queued on their screen, and already-resolved ids are
+  /// skipped (same dedupe rule as [record]); an invalid event
+  /// throws before anything is written, and a write failure
+  /// throws with nothing recorded — never a partial batch.
+  Future<int> recordAll(List<ActivityEvent> events) {
+    return _serialized(() async {
+      for (final event in events) {
+        if (event.id.isEmpty || event.screenId.isEmpty) {
+          throw ArgumentError(
+            'activity event id/screenId must not be empty',
+          );
+        }
+      }
+      await _ensureLoaded();
+      final next = _copyOf(_byScreen!);
+      final seenInBatch = <String>{};
+      var recorded = 0;
+      for (final event in events) {
+        if (!seenInBatch.add('${event.screenId}\u0000${event.id}')) {
+          continue;
+        }
+        if (_resolved.containsKey(event.id)) continue;
+        final existing = next[event.screenId] ?? const [];
+        if (existing.any((candidate) => candidate.id == event.id)) {
+          continue;
+        }
+        next.putIfAbsent(event.screenId, () => []).add(event);
+        recorded++;
+      }
+      if (recorded == 0) return 0;
+      await _persist(next, _resolved);
+      _byScreen = next;
+      return recorded;
+    });
+  }
+
   @override
   Future<bool> resolveDecision({
     required String screenId,

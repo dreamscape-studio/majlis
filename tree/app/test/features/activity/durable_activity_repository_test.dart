@@ -313,5 +313,53 @@ void main() {
         throwsArgumentError,
       );
     });
+    test('recordAll: one write, dedupe batch/existing/resolved', () async {
+      final store = _TestStore(InMemorySaveStore());
+      final repo = DurableActivityRepository(store);
+      await repo.record(_event('old'));
+      await repo.record(_event('done'));
+      await repo.resolveDecision(
+        screenId: 'approvals',
+        decisionId: 'done',
+        outcome: DecisionOutcome.approved,
+      );
+      final writesBefore = store.writes;
+      final recorded = await repo.recordAll([
+        _event('a'),
+        _event('a'),
+        _event('old'),
+        _event('done'),
+        _event('b', screenId: 'activity'),
+      ]);
+      expect(recorded, 2);
+      expect(store.writes, writesBefore + 1);
+      expect(
+        (await repo.load('approvals')).map((e) => e.id),
+        ['old', 'a'],
+      );
+      expect((await repo.load('activity')).map((e) => e.id), ['b']);
+      expect(await repo.recordAll([_event('a')]), 0);
+      expect(store.writes, writesBefore + 1);
+    });
+
+    test('recordAll: invalid event or write failure records nothing',
+        () async {
+      final store = _TestStore(InMemorySaveStore());
+      final repo = DurableActivityRepository(store);
+      await expectLater(
+        repo.recordAll([_event('a'), _event('')]),
+        throwsArgumentError,
+      );
+      expect(await repo.load('approvals'), isEmpty);
+      expect(store.writes, 0);
+      store.failWrites = true;
+      await expectLater(
+        repo.recordAll([_event('a'), _event('b')]),
+        throwsStateError,
+      );
+      store.failWrites = false;
+      expect(await repo.load('approvals'), isEmpty);
+    });
+
   });
 }
