@@ -58,6 +58,12 @@ class DurableOutbox {
         case 'dead':
           final e = pending.remove(key);
           if (e != null) dead[key] = e;
+        case 'requeue':
+          final e = dead.remove(key);
+          if (e != null) {
+            e.attempts = 0;
+            pending[key] = e;
+          }
         default:
           throw FormatException('unknown kind ${r['kind']}');
       }
@@ -81,6 +87,20 @@ class DurableOutbox {
       'payload': payload
     });
     pending[idempotencyKey] = OutboxEntry(queue, payload, 0);
+    return true;
+  }
+
+  /// Move a dead-lettered entry back to pending with a fresh attempt
+  /// budget. Journal-persisted before the in-memory move, so a failed
+  /// append leaves the entry dead. Unknown, pending, or done keys are
+  /// a no-op (false) with no journal write.
+  bool requeue(String idempotencyKey) {
+    final e = dead[idempotencyKey];
+    if (e == null) return false;
+    _append({'kind': 'requeue', 'key': idempotencyKey});
+    dead.remove(idempotencyKey);
+    e.attempts = 0;
+    pending[idempotencyKey] = e;
     return true;
   }
 
