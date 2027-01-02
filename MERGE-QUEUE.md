@@ -6,6 +6,8 @@ BATCH I DONE, full disposition in archive/I00-DISPOSITION-2026-12-30.md.
 NOT TESTED; m070-run ui_components needs own acceptance+manifest).
 Recoverable archive archive/i00-candidates-2026-12-30.tar.gz 475 files
 sha256 40cf4bcc...b1be6 + fingerprints json; nothing deleted.
+Archive held in the local tree only, not in the public repo
+(Nero approved hold-local 2027-01-02); fingerprints in repo.
 Accepted-not-merged census 195: MERGED 27 slices (census core 22 incl
 I-566 FileSnapshotStore+17 tests into core-rust + I-223/I-229/I-369/
 I-379/I-391) into tree/tools/qa (167 -> 193 dirs), ALREADY_IN_TREE 2

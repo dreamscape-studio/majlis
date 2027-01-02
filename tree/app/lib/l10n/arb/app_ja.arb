@@ -17,9 +17,27 @@
   "chatComposeHint": "メッセージを書く…",
   "chatSend": "送信",
   "chatRefresh": "更新",
+  "chatRefreshFailed": "更新できませんでした。もう一度お試しください。",
   "chatSendFailed": "送信できませんでした",
+  "chatMessageTooLarge": "メッセージが大きすぎて送信できません。短くして再度お試しください。",
+  "identityLoadFailed": "このデバイスの ID を読み込めませんでした。もう一度お試しください。",
+  "chatStorageLoadFailed": "このデバイスに保存されたチャットデータを読み込めませんでした。もう一度お試しください。",
   "chatFailedToOpen": "開けなかったメッセージ",
   "chatProEnvelope": "封印された封筒",
+  "chatDeadLetterCount": "{count, plural, =0{送信できなかったメッセージはありません} =1{1 件のメッセージを送信できませんでした} other{{count} 件のメッセージを送信できませんでした}}",
+  "@chatDeadLetterCount": {
+    "description": "Dead-lettered outgoing messages awaiting manual retry",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "chatDeadLetterRetryFailed": "まだ送信できませんでした",
+  "chatDeadLetterPermanent": "このメッセージはこのままでは送信できません。再試行しても解決しません。破棄できます。",
+  "chatDeadLetterAbandon": "破棄",
+  "chatDeadLetterAbandonBody": "このメッセージを完全に破棄しますか？送信されません。",
+  "chatDeadLetterAbandonFailed": "破棄できませんでした。再試行してください。",
   "activityTitle": "アクティビティ",
   "activityEmpty": "ここにはまだアクティビティがありません",
   "activityError": "エラーが発生しました：{error}",
@@ -389,5 +407,33 @@
         "type": "int"
       }
     }
-  }
+  },
+  "relayConfigTitle": "リレー設定",
+  "relayEndpoint": "リレーエンドポイント (https)",
+  "relayEnqueueToken": "送信トークン",
+  "relayPollToken": "受信トークン",
+  "relayAckToken": "確認トークン",
+  "relaySave": "リレーを保存",
+  "relayClear": "リレーを消去",
+  "relayClearConfirmBody": "保存されたリレーのエンドポイントとトークンをこのデバイスから削除しますか？リレーを使うには再度入力が必要です。",
+  "relaySaved": "リレーを保存しました。アプリの再起動時に使用されます。",
+  "relayCleared": "リレーを消去しました。アプリの再起動時にローカルループバックが使用されます。",
+  "relayInvalid": "エンドポイントとトークンを確認してください。httpsエンドポイントと3つのトークンすべてが必要です。",
+  "relayLoadFailed": "このデバイスでリレー設定を読み書きできませんでした。",
+  "relayRestartNote": "このデバイスの安全なストアにのみ保存されます。変更はアプリの再起動時に適用されます。",
+  "chatRelayNotice": "あなたのリレーチャット：メッセージはこのデバイスで封印され、設定したリレー経由で送信されます",
+  "peerPairingTitle": "相手とのペアリング",
+  "peerYourCode": "あなたのペアリングコード（共有しても安全です）",
+  "peerYourFingerprint": "あなたのフィンガープリント",
+  "peerCodeLabel": "相手のペアリングコード",
+  "peerSave": "相手とペアリング",
+  "peerClear": "ペアリングを解除",
+  "peerClearConfirmBody": "保存されたペアリングをこのデバイスから削除しますか？ペアリングには相手のペアリングコードが再度必要です。",
+  "peerSaved": "相手とペアリングしました。アプリの再起動時に、リレーが設定されていれば相手とのチャットが使われます。",
+  "peerCleared": "ペアリングを解除しました。アプリの再起動時に自分とのチャットが使われます。",
+  "peerInvalid": "ペアリングコードを確認してください。あなたのものではなく、相手の端末の完全なコードが必要です。",
+  "peerLoadFailed": "この端末でペアリングを読み取るか保存できませんでした。",
+  "peerRestartNote": "この端末の安全な保管庫にのみ保存されます。変更はアプリの再起動時に適用され、相手とのチャットには設定済みリレーも必要です。信頼できる経路で相手とフィンガープリントを照合してください。両方の端末で同じリレーを使う必要があります。",
+  "peerPairedFingerprint": "ペアリング済み相手のフィンガープリント",
+  "chatPeerNotice": "相手とのチャット：メッセージはこの端末でペアリング済みの相手向けに封印され、設定済みリレーを通じて送信されます"
 }

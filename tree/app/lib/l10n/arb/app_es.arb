@@ -17,9 +17,27 @@
   "chatComposeHint": "Escribe un mensaje…",
   "chatSend": "Enviar",
   "chatRefresh": "Actualizar",
+  "chatRefreshFailed": "No se pudo actualizar. Inténtalo de nuevo.",
   "chatSendFailed": "No se pudo enviar",
+  "chatMessageTooLarge": "Mensaje demasiado grande para enviar. Acórtalo e inténtalo de nuevo.",
+  "identityLoadFailed": "No se pudo cargar la identidad de este dispositivo. Inténtalo de nuevo.",
+  "chatStorageLoadFailed": "No se pudieron cargar los datos de chat guardados de este dispositivo. Inténtalo de nuevo.",
   "chatFailedToOpen": "Mensajes que no se pudieron abrir",
   "chatProEnvelope": "Sobre sellado",
+  "chatDeadLetterCount": "{count, plural, =0{Ningún mensaje no se pudo enviar} =1{1 mensaje no se pudo enviar} one{1 mensaje no se pudo enviar} many{{count} mensajes no se pudieron enviar} other{{count} mensajes no se pudieron enviar}}",
+  "@chatDeadLetterCount": {
+    "description": "Dead-lettered outgoing messages awaiting manual retry",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "chatDeadLetterRetryFailed": "Sigue sin poder enviarse",
+  "chatDeadLetterPermanent": "Este mensaje no se puede enviar tal como está. Reintentar no ayudará; puedes descartarlo.",
+  "chatDeadLetterAbandon": "Descartar",
+  "chatDeadLetterAbandonBody": "¿Descartar este mensaje para siempre? No se enviará.",
+  "chatDeadLetterAbandonFailed": "No se pudo descartar. Inténtalo de nuevo.",
   "activityTitle": "Actividad",
   "activityEmpty": "Aún no hay actividad aquí",
   "activityError": "Se produjo un error: {error}",
@@ -389,5 +407,33 @@
         "type": "int"
       }
     }
-  }
+  },
+  "relayConfigTitle": "Ajustes del relé",
+  "relayEndpoint": "Endpoint del relé (https)",
+  "relayEnqueueToken": "Token de envío",
+  "relayPollToken": "Token de recepción",
+  "relayAckToken": "Token de confirmación",
+  "relaySave": "Guardar relé",
+  "relayClear": "Borrar relé",
+  "relayClearConfirmBody": "¿Quitar de este dispositivo el extremo y los tokens del relé guardados? Tendrás que introducirlos de nuevo para usar un relé.",
+  "relaySaved": "Relé guardado. Se usará al reiniciar la app.",
+  "relayCleared": "Relé borrado. Al reiniciar la app se usará el bucle local.",
+  "relayInvalid": "Revisa el endpoint y los tokens: se requiere un endpoint https y los tres tokens.",
+  "relayLoadFailed": "No se pudieron leer ni guardar los ajustes del relé en este dispositivo.",
+  "relayRestartNote": "Guardado solo en el almacén seguro de este dispositivo. Los cambios se aplican al reiniciar la app.",
+  "chatRelayNotice": "Tu chat por relé: los mensajes se sellan en este dispositivo y se envían por tu relé configurado",
+  "peerPairingTitle": "Emparejamiento del par",
+  "peerYourCode": "Tu código de emparejamiento (seguro de compartir)",
+  "peerYourFingerprint": "Tu huella",
+  "peerCodeLabel": "Código de emparejamiento del par",
+  "peerSave": "Emparejar par",
+  "peerClear": "Quitar emparejamiento",
+  "peerClearConfirmBody": "¿Quitar de este dispositivo el emparejamiento guardado? Necesitarás de nuevo el código de emparejamiento del otro dispositivo.",
+  "peerSaved": "Par emparejado. Al reiniciar la aplicación, el chat con el par se usará si tu relé está configurado.",
+  "peerCleared": "Emparejamiento quitado. El chat contigo mismo se usará al reiniciar la aplicación.",
+  "peerInvalid": "Comprueba el código de emparejamiento: debe ser el código completo del dispositivo del par, no el tuyo.",
+  "peerLoadFailed": "No se pudo leer ni guardar el emparejamiento en este dispositivo.",
+  "peerRestartNote": "Guardado solo en el almacén seguro de este dispositivo. Los cambios se aplican al reiniciar la aplicación, y el chat con el par también necesita tu relé configurado. Compara las huellas con tu par por un canal de confianza. Ambos dispositivos deben usar el mismo relé.",
+  "peerPairedFingerprint": "Huella del par emparejado",
+  "chatPeerNotice": "Chat con el par: los mensajes se sellan en este dispositivo para tu par emparejado y se envían por tu relé configurado"
 }

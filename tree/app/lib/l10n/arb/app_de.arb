@@ -17,9 +17,27 @@
   "chatComposeHint": "Nachricht schreiben…",
   "chatSend": "Senden",
   "chatRefresh": "Aktualisieren",
+  "chatRefreshFailed": "Aktualisieren fehlgeschlagen. Bitte erneut versuchen.",
   "chatSendFailed": "Senden fehlgeschlagen",
+  "chatMessageTooLarge": "Nachricht zu groß zum Senden. Kürze sie und versuche es erneut.",
+  "identityLoadFailed": "Die Identität dieses Geräts konnte nicht geladen werden. Bitte erneut versuchen.",
+  "chatStorageLoadFailed": "Die gespeicherten Chatdaten dieses Geräts konnten nicht geladen werden. Versuchen Sie es erneut.",
   "chatFailedToOpen": "Nachrichten, die nicht geöffnet werden konnten",
   "chatProEnvelope": "Versiegelter Umschlag",
+  "chatDeadLetterCount": "{count, plural, =0{Keine fehlgeschlagenen Nachrichten} =1{1 Nachricht konnte nicht gesendet werden} one{1 Nachricht konnte nicht gesendet werden} other{{count} Nachrichten konnten nicht gesendet werden}}",
+  "@chatDeadLetterCount": {
+    "description": "Dead-lettered outgoing messages awaiting manual retry",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "chatDeadLetterRetryFailed": "Senden weiterhin fehlgeschlagen",
+  "chatDeadLetterPermanent": "Diese Nachricht kann so nicht gesendet werden. Erneutes Versuchen hilft nicht; du kannst sie verwerfen.",
+  "chatDeadLetterAbandon": "Verwerfen",
+  "chatDeadLetterAbandonBody": "Diese Nachricht endgültig verwerfen? Sie wird nicht gesendet.",
+  "chatDeadLetterAbandonFailed": "Verwerfen fehlgeschlagen. Bitte erneut versuchen.",
   "activityTitle": "Aktivität",
   "activityEmpty": "Hier ist noch keine Aktivität",
   "activityError": "Ein Fehler ist aufgetreten: {error}",
@@ -389,5 +407,33 @@
         "type": "int"
       }
     }
-  }
+  },
+  "relayConfigTitle": "Relay-Einstellungen",
+  "relayEndpoint": "Relay-Endpunkt (https)",
+  "relayEnqueueToken": "Enqueue-Token",
+  "relayPollToken": "Poll-Token",
+  "relayAckToken": "Ack-Token",
+  "relaySave": "Relay speichern",
+  "relayClear": "Relay löschen",
+  "relayClearConfirmBody": "Gespeicherten Relay-Endpunkt und Tokens von diesem Gerät entfernen? Sie müssen sie erneut eingeben, um ein Relay zu nutzen.",
+  "relaySaved": "Relay gespeichert. Es wird beim Neustart der App verwendet.",
+  "relayCleared": "Relay gelöscht. Beim Neustart der App wird der lokale Loopback verwendet.",
+  "relayInvalid": "Prüfe Endpunkt und Tokens: Ein https-Endpunkt und alle drei Tokens sind erforderlich.",
+  "relayLoadFailed": "Die Relay-Einstellungen konnten auf diesem Gerät nicht gelesen oder gespeichert werden.",
+  "relayRestartNote": "Nur im sicheren Speicher dieses Geräts abgelegt. Änderungen gelten ab dem Neustart der App.",
+  "chatRelayNotice": "Dein Relay-Chat: Nachrichten werden auf diesem Gerät versiegelt und über dein konfiguriertes Relay gesendet",
+  "peerPairingTitle": "Peer-Kopplung",
+  "peerYourCode": "Dein Kopplungscode (sicher zu teilen)",
+  "peerYourFingerprint": "Dein Fingerabdruck",
+  "peerCodeLabel": "Kopplungscode des Peers",
+  "peerSave": "Peer koppeln",
+  "peerClear": "Kopplung entfernen",
+  "peerClearConfirmBody": "Gespeicherte Kopplung von diesem Gerät entfernen? Sie benötigen den Kopplungscode des Gegenübers erneut, um sich zu koppeln.",
+  "peerSaved": "Peer gekoppelt. Beim Neustart der App wird der Peer-Chat verwendet, wenn dein Relay konfiguriert ist.",
+  "peerCleared": "Kopplung entfernt. Der Selbst-Chat wird beim Neustart der App verwendet.",
+  "peerInvalid": "Prüfe den Kopplungscode: Es muss der vollständige Code vom Gerät des Peers sein, nicht deiner.",
+  "peerLoadFailed": "Die Kopplung konnte auf diesem Gerät nicht gelesen oder gespeichert werden.",
+  "peerRestartNote": "Nur im sicheren Speicher dieses Geräts abgelegt. Änderungen gelten ab dem Neustart der App, und der Peer-Chat braucht auch dein konfiguriertes Relay. Vergleiche die Fingerabdrücke mit deinem Peer über einen vertrauenswürdigen Kanal. Beide Geräte müssen dasselbe Relay verwenden.",
+  "peerPairedFingerprint": "Fingerabdruck des gekoppelten Peers",
+  "chatPeerNotice": "Peer-Chat: Nachrichten werden auf diesem Gerät für deinen gekoppelten Peer versiegelt und über dein konfiguriertes Relay gesendet"
 }

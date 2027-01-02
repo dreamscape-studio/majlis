@@ -3,10 +3,11 @@
 // with a separately scoped Bearer token per operation
 // (enqueue / poll / ack, M-010 section 8).
 //
-// This is the transport for the user's own relay endpoint. It is NOT
-// the shipped default yet: the app still runs the labelled local
-// loopback until peer pairing and relay configuration (endpoint +
-// scoped tokens from the secure key store) are wired in the UI.
+// This is the transport for the user's own relay endpoint.
+// Startup selects it over the labelled local loopback when a
+// valid relay config (endpoint + scoped tokens from the secure
+// key store, Settings UI) is stored; peer pairing is still
+// missing, so chat remains self-addressed until it lands.
 // Nothing here hardcodes an endpoint or a token, and no account or
 // provider is involved.
 //
@@ -84,7 +85,7 @@ class HttpRelayTransport implements RelayTransport {
     required this.tokens,
     required this._sender,
     int Function()? nowMs,
-    this.maxPayloadBytes = 256 * 1024,
+    this.maxPayloadBytes = relayMaxPayloadBytes,
   }) : _nowMs = nowMs ?? (() => DateTime.now().millisecondsSinceEpoch),
        baseUri = _validateBaseUri(baseUri);
 
@@ -117,10 +118,15 @@ class HttpRelayTransport implements RelayTransport {
             'with no userinfo, query or fragment',
       );
     }
-    // Normalize a trailing slash so path joining is unambiguous.
-    final path = uri.path.endsWith('/')
-        ? uri.path.substring(0, uri.path.length - 1)
-        : uri.path;
+    // Normalize trailing slashes so path joining is unambiguous
+    // and normalization is idempotent: stripping exactly one
+    // left 'prefix//' -> 'prefix/', which a stored relay config
+    // then failed its own canonical-form check against at
+    // restart (review 2027-01-01).
+    var path = uri.path;
+    while (path.endsWith('/')) {
+      path = path.substring(0, path.length - 1);
+    }
     return uri.replace(path: path);
   }
 

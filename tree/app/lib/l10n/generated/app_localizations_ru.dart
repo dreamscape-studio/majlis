@@ -62,13 +62,60 @@ class AppLocalizationsRu extends AppLocalizations {
   String get chatRefresh => 'Обновить';
 
   @override
+  String get chatRefreshFailed => 'Не удалось обновить. Попробуйте ещё раз.';
+
+  @override
   String get chatSendFailed => 'Не удалось отправить';
+
+  @override
+  String get chatMessageTooLarge =>
+      'Сообщение слишком большое для отправки. Сократите его и попробуйте снова.';
+
+  @override
+  String get identityLoadFailed =>
+      'Не удалось загрузить идентификатор этого устройства. Попробуйте ещё раз.';
+
+  @override
+  String get chatStorageLoadFailed =>
+      'Не удалось загрузить сохранённые данные чата этого устройства. Попробуйте ещё раз.';
 
   @override
   String get chatFailedToOpen => 'Сообщения, которые не удалось открыть';
 
   @override
   String get chatProEnvelope => 'Запечатанный конверт';
+
+  @override
+  String chatDeadLetterCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count сообщений не удалось отправить',
+      many: '$count сообщений не удалось отправить',
+      few: '$count сообщения не удалось отправить',
+      one: '$count сообщение не удалось отправить',
+      zero: 'Нет неотправленных сообщений',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get chatDeadLetterRetryFailed => 'Всё ещё не удалось отправить';
+
+  @override
+  String get chatDeadLetterPermanent =>
+      'Это сообщение нельзя отправить в таком виде. Повтор не поможет; его можно удалить.';
+
+  @override
+  String get chatDeadLetterAbandon => 'Удалить';
+
+  @override
+  String get chatDeadLetterAbandonBody =>
+      'Удалить это сообщение навсегда? Оно не будет отправлено.';
+
+  @override
+  String get chatDeadLetterAbandonFailed =>
+      'Не удалось удалить. Попробуйте ещё раз.';
 
   @override
   String get activityTitle => 'Активность';
@@ -702,4 +749,102 @@ class AppLocalizationsRu extends AppLocalizations {
     );
     return '$_temp0';
   }
+
+  @override
+  String get relayConfigTitle => 'Настройки реле';
+
+  @override
+  String get relayEndpoint => 'Конечная точка реле (https)';
+
+  @override
+  String get relayEnqueueToken => 'Токен отправки';
+
+  @override
+  String get relayPollToken => 'Токен получения';
+
+  @override
+  String get relayAckToken => 'Токен подтверждения';
+
+  @override
+  String get relaySave => 'Сохранить реле';
+
+  @override
+  String get relayClear => 'Очистить реле';
+
+  @override
+  String get relayClearConfirmBody =>
+      'Удалить с этого устройства сохранённые адрес реле и токены? Чтобы пользоваться реле, их придётся ввести снова.';
+
+  @override
+  String get relaySaved =>
+      'Реле сохранено. Оно будет использоваться при перезапуске приложения.';
+
+  @override
+  String get relayCleared =>
+      'Реле очищено. При перезапуске приложения будет использоваться локальный контур.';
+
+  @override
+  String get relayInvalid =>
+      'Проверьте конечную точку и токены: нужны https-адрес и все три токена.';
+
+  @override
+  String get relayLoadFailed =>
+      'Не удалось прочитать или сохранить настройки реле на этом устройстве.';
+
+  @override
+  String get relayRestartNote =>
+      'Хранится только в защищённом хранилище этого устройства. Изменения применяются при перезапуске приложения.';
+
+  @override
+  String get chatRelayNotice =>
+      'Ваш чат через реле: сообщения запечатываются на этом устройстве и отправляются через ваше настроенное реле';
+
+  @override
+  String get peerPairingTitle => 'Сопряжение собеседника';
+
+  @override
+  String get peerYourCode => 'Ваш код сопряжения (безопасно делиться)';
+
+  @override
+  String get peerYourFingerprint => 'Ваш отпечаток';
+
+  @override
+  String get peerCodeLabel => 'Код сопряжения собеседника';
+
+  @override
+  String get peerSave => 'Сопрячь собеседника';
+
+  @override
+  String get peerClear => 'Удалить сопряжение';
+
+  @override
+  String get peerClearConfirmBody =>
+      'Удалить с этого устройства сохранённое сопряжение? Чтобы сопрячься снова, понадобится код сопряжения собеседника.';
+
+  @override
+  String get peerSaved =>
+      'Собеседник сопряжён. После перезапуска приложения чат с собеседником будет использоваться, если ваше реле настроено.';
+
+  @override
+  String get peerCleared =>
+      'Сопряжение удалено. Чат с самим собой будет использоваться после перезапуска приложения.';
+
+  @override
+  String get peerInvalid =>
+      'Проверьте код сопряжения: это должен быть полный код с устройства собеседника, а не ваш.';
+
+  @override
+  String get peerLoadFailed =>
+      'Не удалось прочитать или сохранить сопряжение на этом устройстве.';
+
+  @override
+  String get peerRestartNote =>
+      'Хранится только в защищённом хранилище этого устройства. Изменения применяются после перезапуска приложения, а чату с собеседником также нужно ваше настроенное реле. Сравните отпечатки с собеседником по доверенному каналу. Оба устройства должны использовать одно и то же реле.';
+
+  @override
+  String get peerPairedFingerprint => 'Отпечаток сопряжённого собеседника';
+
+  @override
+  String get chatPeerNotice =>
+      'Чат с собеседником: сообщения запечатываются на этом устройстве для вашего сопряжённого собеседника и отправляются через ваше настроенное реле';
 }

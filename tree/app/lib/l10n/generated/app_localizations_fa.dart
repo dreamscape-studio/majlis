@@ -62,13 +62,57 @@ class AppLocalizationsFa extends AppLocalizations {
   String get chatRefresh => 'تازه‌سازی';
 
   @override
+  String get chatRefreshFailed => 'به‌روزرسانی نشد. دوباره تلاش کنید.';
+
+  @override
   String get chatSendFailed => 'ارسال نشد';
+
+  @override
+  String get chatMessageTooLarge =>
+      'پیام برای ارسال خیلی بزرگ است. آن را کوتاه کنید و دوباره تلاش کنید.';
+
+  @override
+  String get identityLoadFailed =>
+      'هویت این دستگاه بارگذاری نشد. دوباره تلاش کنید.';
+
+  @override
+  String get chatStorageLoadFailed =>
+      'داده‌های گفتگوی ذخیره‌شده این دستگاه بارگذاری نشد. دوباره تلاش کنید.';
 
   @override
   String get chatFailedToOpen => 'پیام‌هایی که باز نشدند';
 
   @override
   String get chatProEnvelope => 'پاکت مهرشده';
+
+  @override
+  String chatDeadLetterCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count پیام ارسال نشد',
+      one: '1 پیام ارسال نشد',
+      zero: 'پیام ارسال‌نشده‌ای نیست',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get chatDeadLetterRetryFailed => 'هنوز ارسال نشد';
+
+  @override
+  String get chatDeadLetterPermanent =>
+      'این پیام به این شکل قابل ارسال نیست. تلاش دوباره کمکی نمی‌کند؛ می‌توانید آن را حذف کنید.';
+
+  @override
+  String get chatDeadLetterAbandon => 'حذف';
+
+  @override
+  String get chatDeadLetterAbandonBody =>
+      'این پیام برای همیشه حذف شود؟ ارسال نخواهد شد.';
+
+  @override
+  String get chatDeadLetterAbandonFailed => 'حذف انجام نشد. دوباره تلاش کنید.';
 
   @override
   String get activityTitle => 'فعالیت';
@@ -686,4 +730,102 @@ class AppLocalizationsFa extends AppLocalizations {
     );
     return '$_temp0';
   }
+
+  @override
+  String get relayConfigTitle => 'تنظیمات رله';
+
+  @override
+  String get relayEndpoint => 'نشانی رله (https)';
+
+  @override
+  String get relayEnqueueToken => 'توکن ارسال';
+
+  @override
+  String get relayPollToken => 'توکن دریافت';
+
+  @override
+  String get relayAckToken => 'توکن تأیید';
+
+  @override
+  String get relaySave => 'ذخیره رله';
+
+  @override
+  String get relayClear => 'پاک کردن رله';
+
+  @override
+  String get relayClearConfirmBody =>
+      'نشانی و توکن‌های ذخیره‌شده رله از این دستگاه حذف شود؟ برای استفاده از رله باید آن‌ها را دوباره وارد کنید.';
+
+  @override
+  String get relaySaved =>
+      'رله ذخیره شد. هنگام راه‌اندازی دوباره برنامه استفاده می‌شود.';
+
+  @override
+  String get relayCleared =>
+      'رله پاک شد. هنگام راه‌اندازی دوباره برنامه از گفت‌وگوی محلی استفاده می‌شود.';
+
+  @override
+  String get relayInvalid =>
+      'نشانی و توکن‌ها را بررسی کنید: نشانی https و هر سه توکن لازم است.';
+
+  @override
+  String get relayLoadFailed =>
+      'خواندن یا ذخیره تنظیمات رله در این دستگاه ممکن نشد.';
+
+  @override
+  String get relayRestartNote =>
+      'فقط در مخزن امن این دستگاه ذخیره می‌شود. تغییرات هنگام راه‌اندازی دوباره برنامه اعمال می‌شود.';
+
+  @override
+  String get chatRelayNotice =>
+      'گفت‌وگوی رله شما: پیام‌ها در این دستگاه مهر و از رله پیکربندی‌شده شما فرستاده می‌شوند';
+
+  @override
+  String get peerPairingTitle => 'جفت‌سازی همتا';
+
+  @override
+  String get peerYourCode => 'کد جفت‌سازی شما (اشتراک‌گذاری آن امن است)';
+
+  @override
+  String get peerYourFingerprint => 'اثر انگشت شما';
+
+  @override
+  String get peerCodeLabel => 'کد جفت‌سازی همتا';
+
+  @override
+  String get peerSave => 'جفت‌سازی همتا';
+
+  @override
+  String get peerClear => 'حذف جفت‌سازی';
+
+  @override
+  String get peerClearConfirmBody =>
+      'جفت‌سازی ذخیره‌شده از این دستگاه حذف شود؟ برای جفت‌سازی دوباره به کد جفت‌سازی طرف مقابل نیاز دارید.';
+
+  @override
+  String get peerSaved =>
+      'همتا جفت شد. هنگام راه‌اندازی دوباره برنامه، اگر رله شما پیکربندی شده باشد، گفت‌وگوی همتا استفاده می‌شود.';
+
+  @override
+  String get peerCleared =>
+      'جفت‌سازی حذف شد. هنگام راه‌اندازی دوباره برنامه، گفت‌وگو با خودتان استفاده می‌شود.';
+
+  @override
+  String get peerInvalid =>
+      'کد جفت‌سازی را بررسی کنید: باید کد کامل دستگاه همتا باشد، نه کد شما.';
+
+  @override
+  String get peerLoadFailed =>
+      'خواندن یا ذخیره جفت‌سازی در این دستگاه ممکن نشد.';
+
+  @override
+  String get peerRestartNote =>
+      'فقط در مخزن امن این دستگاه ذخیره می‌شود. تغییرات هنگام راه‌اندازی دوباره برنامه اعمال می‌شوند و گفت‌وگوی همتا به رله پیکربندی‌شده شما نیز نیاز دارد. اثر انگشت‌ها را از کانالی مورد اعتماد با همتای خود مقایسه کنید. هر دو دستگاه باید از یک رله استفاده کنند.';
+
+  @override
+  String get peerPairedFingerprint => 'اثر انگشت همتای جفت‌شده';
+
+  @override
+  String get chatPeerNotice =>
+      'گفت‌وگوی همتا: پیام‌ها در این دستگاه برای همتای جفت‌شده شما مهر و موم و از طریق رله پیکربندی‌شده شما ارسال می‌شوند';
 }

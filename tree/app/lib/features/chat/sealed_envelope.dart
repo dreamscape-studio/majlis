@@ -71,6 +71,15 @@ class DeviceIdentity {
 String fingerprintOf(List<int> rawPublicKey) =>
     sha256(rawPublicKey).map((b) => b.toRadixString(16).padLeft(2, '0')).join();
 
+/// Relay queue a device polls, derived from its fingerprint.
+/// Both sides derive both names from the exchanged public keys,
+/// so no queue negotiation exists to get wrong. 16 hex chars
+/// (64 bits) keeps names short; a collision would need two
+/// paired devices sharing a 64-bit fingerprint prefix, and the
+/// envelope recipient check still rejects wrong-key mail.
+String deviceQueueName(String fingerprint) =>
+    'device-${fingerprint.substring(0, 16)}';
+
 String b64UrlEncode(List<int> bytes) =>
     base64Url.encode(bytes).replaceAll('=', '');
 

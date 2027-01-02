@@ -17,9 +17,27 @@
   "chatComposeHint": "Write a message…",
   "chatSend": "Send",
   "chatRefresh": "Refresh",
+  "chatRefreshFailed": "Could not refresh. Try again.",
   "chatSendFailed": "Could not send",
+  "chatMessageTooLarge": "Message too large to send. Shorten it and try again.",
+  "identityLoadFailed": "Could not load this device's identity. Try again.",
+  "chatStorageLoadFailed": "Could not load this device's saved chat data. Try again.",
   "chatFailedToOpen": "Messages that could not be opened",
   "chatProEnvelope": "Sealed envelope",
+  "chatDeadLetterCount": "{count, plural, =0{No messages failed to send} =1{1 message could not be sent} one{1 message could not be sent} other{{count} messages could not be sent}}",
+  "@chatDeadLetterCount": {
+    "description": "Dead-lettered outgoing messages awaiting manual retry",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "chatDeadLetterRetryFailed": "Still could not send",
+  "chatDeadLetterPermanent": "This message cannot be sent as it is. Retrying will not help; you can discard it.",
+  "chatDeadLetterAbandon": "Discard",
+  "chatDeadLetterAbandonBody": "Discard this message permanently? It will not be sent.",
+  "chatDeadLetterAbandonFailed": "Could not discard. Try again.",
   "activityTitle": "Activity",
   "activityEmpty": "No activity here yet",
   "activityError": "An error occurred: {error}",
@@ -389,5 +407,33 @@
         "type": "int"
       }
     }
-  }
+  },
+  "relayConfigTitle": "Relay settings",
+  "relayEndpoint": "Relay endpoint (https)",
+  "relayEnqueueToken": "Enqueue token",
+  "relayPollToken": "Poll token",
+  "relayAckToken": "Ack token",
+  "relaySave": "Save relay",
+  "relayClear": "Clear relay",
+  "relayClearConfirmBody": "Remove the stored relay endpoint and tokens from this device? You will need to enter them again to use a relay.",
+  "relaySaved": "Relay saved. It will be used when the app restarts.",
+  "relayCleared": "Relay cleared. The local loopback will be used when the app restarts.",
+  "relayInvalid": "Check the endpoint and tokens: an https endpoint and all three tokens are required.",
+  "relayLoadFailed": "Could not read or save the relay settings on this device.",
+  "relayRestartNote": "Stored only in this device's secure store. Changes apply when the app restarts.",
+  "chatRelayNotice": "Your relay chat: messages are sealed on this device and sent through your configured relay",
+  "peerPairingTitle": "Peer pairing",
+  "peerYourCode": "Your pairing code (safe to share)",
+  "peerYourFingerprint": "Your fingerprint",
+  "peerCodeLabel": "Peer's pairing code",
+  "peerSave": "Pair peer",
+  "peerClear": "Remove pairing",
+  "peerClearConfirmBody": "Remove the stored pairing from this device? You will need the peer's pairing code again to pair.",
+  "peerSaved": "Peer paired. When the app restarts, peer chat will be used if your relay is configured.",
+  "peerCleared": "Pairing removed. The self-chat will be used when the app restarts.",
+  "peerInvalid": "Check the pairing code: it must be the full code from the peer's device, not your own.",
+  "peerLoadFailed": "Could not read or save the pairing on this device.",
+  "peerRestartNote": "Stored only in this device's secure store. Changes apply when the app restarts, and peer chat also needs your configured relay. Compare fingerprints with your peer through a channel you trust. Both devices must use the same relay.",
+  "peerPairedFingerprint": "Paired peer fingerprint",
+  "chatPeerNotice": "Peer chat: messages are sealed on this device for your paired peer and sent through your configured relay"
 }

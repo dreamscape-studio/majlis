@@ -62,13 +62,59 @@ class AppLocalizationsFr extends AppLocalizations {
   String get chatRefresh => 'Actualiser';
 
   @override
+  String get chatRefreshFailed => 'Impossible d\'actualiser. Réessayez.';
+
+  @override
   String get chatSendFailed => 'Échec de l\'envoi';
+
+  @override
+  String get chatMessageTooLarge =>
+      'Message trop volumineux pour être envoyé. Raccourcissez-le et réessayez.';
+
+  @override
+  String get identityLoadFailed =>
+      'Impossible de charger l\'identité de cet appareil. Réessayez.';
+
+  @override
+  String get chatStorageLoadFailed =>
+      'Impossible de charger les données de discussion enregistrées de cet appareil. Réessayez.';
 
   @override
   String get chatFailedToOpen => 'Messages impossibles à ouvrir';
 
   @override
   String get chatProEnvelope => 'Enveloppe scellée';
+
+  @override
+  String chatDeadLetterCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count messages n\'ont pas pu être envoyés',
+      many: '$count messages n\'ont pas pu être envoyés',
+      one: '1 message n\'a pas pu être envoyé',
+      zero: 'Aucun message n\'a échoué à l\'envoi',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get chatDeadLetterRetryFailed => 'Échec de l\'envoi persistant';
+
+  @override
+  String get chatDeadLetterPermanent =>
+      'Ce message ne peut pas être envoyé tel quel. Réessayer n\'aidera pas ; vous pouvez le supprimer.';
+
+  @override
+  String get chatDeadLetterAbandon => 'Supprimer';
+
+  @override
+  String get chatDeadLetterAbandonBody =>
+      'Supprimer définitivement ce message ? Il ne sera pas envoyé.';
+
+  @override
+  String get chatDeadLetterAbandonFailed =>
+      'Suppression impossible. Réessayez.';
 
   @override
   String get activityTitle => 'Activité';
@@ -702,4 +748,102 @@ class AppLocalizationsFr extends AppLocalizations {
     );
     return '$_temp0';
   }
+
+  @override
+  String get relayConfigTitle => 'Paramètres du relais';
+
+  @override
+  String get relayEndpoint => 'Point de terminaison du relais (https)';
+
+  @override
+  String get relayEnqueueToken => 'Jeton d\'envoi';
+
+  @override
+  String get relayPollToken => 'Jeton de réception';
+
+  @override
+  String get relayAckToken => 'Jeton d\'accusé';
+
+  @override
+  String get relaySave => 'Enregistrer le relais';
+
+  @override
+  String get relayClear => 'Effacer le relais';
+
+  @override
+  String get relayClearConfirmBody =>
+      'Retirer de cet appareil le point de terminaison et les jetons du relais enregistrés ? Vous devrez les saisir à nouveau pour utiliser un relais.';
+
+  @override
+  String get relaySaved =>
+      'Relais enregistré. Il sera utilisé au redémarrage de l\'app.';
+
+  @override
+  String get relayCleared =>
+      'Relais effacé. La boucle locale sera utilisée au redémarrage de l\'app.';
+
+  @override
+  String get relayInvalid =>
+      'Vérifiez le point de terminaison et les jetons : un point https et les trois jetons sont requis.';
+
+  @override
+  String get relayLoadFailed =>
+      'Impossible de lire ou d\'enregistrer les paramètres du relais sur cet appareil.';
+
+  @override
+  String get relayRestartNote =>
+      'Stocké uniquement dans le coffre sécurisé de cet appareil. Les changements s\'appliquent au redémarrage de l\'app.';
+
+  @override
+  String get chatRelayNotice =>
+      'Votre chat via relais : les messages sont scellés sur cet appareil et envoyés par votre relais configuré';
+
+  @override
+  String get peerPairingTitle => 'Appairage du pair';
+
+  @override
+  String get peerYourCode => 'Votre code d\'appairage (sans risque à partager)';
+
+  @override
+  String get peerYourFingerprint => 'Votre empreinte';
+
+  @override
+  String get peerCodeLabel => 'Code d\'appairage du pair';
+
+  @override
+  String get peerSave => 'Appairer le pair';
+
+  @override
+  String get peerClear => 'Retirer l\'appairage';
+
+  @override
+  String get peerClearConfirmBody =>
+      'Retirer de cet appareil l\'appairage enregistré ? Vous aurez à nouveau besoin du code d\'appairage de l\'autre appareil.';
+
+  @override
+  String get peerSaved =>
+      'Pair appairé. Au redémarrage de l\'application, la discussion avec le pair sera utilisée si votre relais est configuré.';
+
+  @override
+  String get peerCleared =>
+      'Appairage retiré. La discussion avec soi-même sera utilisée au redémarrage de l\'application.';
+
+  @override
+  String get peerInvalid =>
+      'Vérifiez le code d\'appairage : ce doit être le code complet de l\'appareil du pair, pas le vôtre.';
+
+  @override
+  String get peerLoadFailed =>
+      'Impossible de lire ou d\'enregistrer l\'appairage sur cet appareil.';
+
+  @override
+  String get peerRestartNote =>
+      'Stocké uniquement dans le coffre sécurisé de cet appareil. Les changements s\'appliquent au redémarrage, et la discussion avec le pair exige aussi votre relais configuré. Comparez les empreintes avec votre pair par un canal de confiance. Les deux appareils doivent utiliser le même relais.';
+
+  @override
+  String get peerPairedFingerprint => 'Empreinte du pair appairé';
+
+  @override
+  String get chatPeerNotice =>
+      'Discussion avec le pair : les messages sont scellés sur cet appareil pour votre pair appairé et envoyés via votre relais configuré';
 }

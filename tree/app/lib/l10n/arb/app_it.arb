@@ -17,9 +17,27 @@
   "chatComposeHint": "Scrivi un messaggio…",
   "chatSend": "Invia",
   "chatRefresh": "Aggiorna",
+  "chatRefreshFailed": "Impossibile aggiornare. Riprova.",
   "chatSendFailed": "Invio non riuscito",
+  "chatMessageTooLarge": "Messaggio troppo grande da inviare. Accorcialo e riprova.",
+  "identityLoadFailed": "Impossibile caricare l'identità di questo dispositivo. Riprova.",
+  "chatStorageLoadFailed": "Impossibile caricare i dati di chat salvati di questo dispositivo. Riprova.",
   "chatFailedToOpen": "Messaggi che non è stato possibile aprire",
   "chatProEnvelope": "Busta sigillata",
+  "chatDeadLetterCount": "{count, plural, =0{Nessun messaggio non inviato} =1{1 messaggio non è stato inviato} one{1 messaggio non è stato inviato} many{{count} messaggi non sono stati inviati} other{{count} messaggi non sono stati inviati}}",
+  "@chatDeadLetterCount": {
+    "description": "Dead-lettered outgoing messages awaiting manual retry",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "chatDeadLetterRetryFailed": "Invio ancora non riuscito",
+  "chatDeadLetterPermanent": "Questo messaggio non può essere inviato così com'è. Riprovare non aiuterà; puoi eliminarlo.",
+  "chatDeadLetterAbandon": "Elimina",
+  "chatDeadLetterAbandonBody": "Eliminare definitivamente questo messaggio? Non verrà inviato.",
+  "chatDeadLetterAbandonFailed": "Impossibile eliminare. Riprova.",
   "activityTitle": "Attività",
   "activityEmpty": "Nessuna attività qui per ora",
   "activityError": "Si è verificato un errore: {error}",
@@ -389,5 +407,33 @@
         "type": "int"
       }
     }
-  }
+  },
+  "relayConfigTitle": "Impostazioni relay",
+  "relayEndpoint": "Endpoint relay (https)",
+  "relayEnqueueToken": "Token di invio",
+  "relayPollToken": "Token di ricezione",
+  "relayAckToken": "Token di conferma",
+  "relaySave": "Salva relay",
+  "relayClear": "Cancella relay",
+  "relayClearConfirmBody": "Rimuovere da questo dispositivo endpoint e token del relay salvati? Dovrai inserirli di nuovo per usare un relay.",
+  "relaySaved": "Relay salvato. Verrà usato al riavvio dell'app.",
+  "relayCleared": "Relay cancellato. Al riavvio dell'app verrà usato il loopback locale.",
+  "relayInvalid": "Controlla endpoint e token: servono un endpoint https e tutti e tre i token.",
+  "relayLoadFailed": "Impossibile leggere o salvare le impostazioni relay su questo dispositivo.",
+  "relayRestartNote": "Conservato solo nell'archivio sicuro di questo dispositivo. Le modifiche valgono dal riavvio dell'app.",
+  "chatRelayNotice": "La tua chat via relay: i messaggi sono sigillati su questo dispositivo e inviati tramite il tuo relay configurato",
+  "peerPairingTitle": "Associazione del peer",
+  "peerYourCode": "Il tuo codice di associazione (sicuro da condividere)",
+  "peerYourFingerprint": "La tua impronta",
+  "peerCodeLabel": "Codice di associazione del peer",
+  "peerSave": "Associa peer",
+  "peerClear": "Rimuovi associazione",
+  "peerClearConfirmBody": "Rimuovere da questo dispositivo l'abbinamento salvato? Ti servirà di nuovo il codice di abbinamento dell'altro dispositivo.",
+  "peerSaved": "Peer associato. Al riavvio dell'app, la chat con il peer sarà usata se il tuo relay è configurato.",
+  "peerCleared": "Associazione rimossa. La chat con te stesso sarà usata al riavvio dell'app.",
+  "peerInvalid": "Controlla il codice di associazione: deve essere il codice completo dal dispositivo del peer, non il tuo.",
+  "peerLoadFailed": "Impossibile leggere o salvare l'associazione su questo dispositivo.",
+  "peerRestartNote": "Conservato solo nell'archivio sicuro di questo dispositivo. Le modifiche si applicano al riavvio dell'app e la chat con il peer richiede anche il tuo relay configurato. Confronta le impronte con il tuo peer tramite un canale fidato. Entrambi i dispositivi devono usare lo stesso relay.",
+  "peerPairedFingerprint": "Impronta del peer associato",
+  "chatPeerNotice": "Chat con il peer: i messaggi sono sigillati su questo dispositivo per il tuo peer associato e inviati tramite il tuo relay configurato"
 }

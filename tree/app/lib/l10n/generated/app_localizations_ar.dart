@@ -62,13 +62,59 @@ class AppLocalizationsAr extends AppLocalizations {
   String get chatRefresh => 'تحديث';
 
   @override
+  String get chatRefreshFailed => 'تعذر التحديث. حاول مرة أخرى.';
+
+  @override
   String get chatSendFailed => 'تعذر الإرسال';
+
+  @override
+  String get chatMessageTooLarge =>
+      'الرسالة كبيرة جدا على الإرسال. اختصرها وحاول مرة أخرى.';
+
+  @override
+  String get identityLoadFailed => 'تعذر تحميل هوية هذا الجهاز. حاول مرة أخرى.';
+
+  @override
+  String get chatStorageLoadFailed =>
+      'تعذر تحميل بيانات المحادثة المحفوظة على هذا الجهاز. حاول مرة أخرى.';
 
   @override
   String get chatFailedToOpen => 'رسائل تعذر فتحها';
 
   @override
   String get chatProEnvelope => 'المغلّف المختوم';
+
+  @override
+  String chatDeadLetterCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count رسالة تعذر إرسالها',
+      many: '$count رسالة تعذر إرسالها',
+      few: '$count رسائل تعذر إرسالها',
+      two: 'رسالتان تعذر إرسالهما',
+      one: 'رسالة واحدة تعذر إرسالها',
+      zero: 'لا رسائل تعذر إرسالها',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get chatDeadLetterRetryFailed => 'ما زال تعذر الإرسال';
+
+  @override
+  String get chatDeadLetterPermanent =>
+      'لا يمكن إرسال هذه الرسالة كما هي. إعادة المحاولة لن تفيد؛ يمكنك حذفها.';
+
+  @override
+  String get chatDeadLetterAbandon => 'حذف';
+
+  @override
+  String get chatDeadLetterAbandonBody =>
+      'حذف هذه الرسالة نهائيًا؟ لن يتم إرسالها.';
+
+  @override
+  String get chatDeadLetterAbandonFailed => 'تعذر الحذف. حاول مرة أخرى.';
 
   @override
   String get activityTitle => 'النشاط';
@@ -697,4 +743,100 @@ class AppLocalizationsAr extends AppLocalizations {
     );
     return '$_temp0';
   }
+
+  @override
+  String get relayConfigTitle => 'إعدادات المرحّل';
+
+  @override
+  String get relayEndpoint => 'عنوان المرحّل (https)';
+
+  @override
+  String get relayEnqueueToken => 'رمز الإرسال';
+
+  @override
+  String get relayPollToken => 'رمز الاستلام';
+
+  @override
+  String get relayAckToken => 'رمز التأكيد';
+
+  @override
+  String get relaySave => 'حفظ المرحّل';
+
+  @override
+  String get relayClear => 'مسح المرحّل';
+
+  @override
+  String get relayClearConfirmBody =>
+      'حذف عنوان المرحّل والرموز المخزنة من هذا الجهاز؟ ستحتاج إلى إدخالها مرة أخرى لاستخدام مرحّل.';
+
+  @override
+  String get relaySaved => 'تم حفظ المرحّل. سيُستخدم عند إعادة تشغيل التطبيق.';
+
+  @override
+  String get relayCleared =>
+      'تم مسح المرحّل. ستُستخدم المحادثة المحلية عند إعادة تشغيل التطبيق.';
+
+  @override
+  String get relayInvalid =>
+      'تحقق من العنوان والرموز: يلزم عنوان https والرموز الثلاثة كلها.';
+
+  @override
+  String get relayLoadFailed =>
+      'تعذّرت قراءة إعدادات المرحّل أو حفظها على هذا الجهاز.';
+
+  @override
+  String get relayRestartNote =>
+      'يُحفظ فقط في مخزن هذا الجهاز الآمن. تُطبق التغييرات عند إعادة تشغيل التطبيق.';
+
+  @override
+  String get chatRelayNotice =>
+      'محادثة المرحّل الخاصة بك: تُختم الرسائل على هذا الجهاز وتُرسل عبر مرحّلك المُعدّ';
+
+  @override
+  String get peerPairingTitle => 'اقتران الطرف الآخر';
+
+  @override
+  String get peerYourCode => 'رمز الاقتران الخاص بك (آمن للمشاركة)';
+
+  @override
+  String get peerYourFingerprint => 'بصمتك';
+
+  @override
+  String get peerCodeLabel => 'رمز اقتران الطرف الآخر';
+
+  @override
+  String get peerSave => 'اقتران الطرف الآخر';
+
+  @override
+  String get peerClear => 'إزالة الاقتران';
+
+  @override
+  String get peerClearConfirmBody =>
+      'حذف الاقتران المخزن من هذا الجهاز؟ ستحتاج إلى رمز اقتران الطرف الآخر مرة أخرى للاقتران.';
+
+  @override
+  String get peerSaved =>
+      'تم الاقتران. عند إعادة تشغيل التطبيق، ستُستخدم محادثة الطرف الآخر إذا كان مرحّلك مُعدًّا.';
+
+  @override
+  String get peerCleared =>
+      'أُزيل الاقتران. ستُستخدم المحادثة الذاتية عند إعادة تشغيل التطبيق.';
+
+  @override
+  String get peerInvalid =>
+      'تحقق من رمز الاقتران: يجب أن يكون الرمز الكامل من جهاز الطرف الآخر، لا رمزك أنت.';
+
+  @override
+  String get peerLoadFailed => 'تعذّرت قراءة الاقتران أو حفظه على هذا الجهاز.';
+
+  @override
+  String get peerRestartNote =>
+      'يُحفظ فقط في مخزن هذا الجهاز الآمن. تُطبق التغييرات عند إعادة تشغيل التطبيق، وتحتاج محادثة الطرف الآخر أيضًا إلى مرحّلك المُعدّ. قارن البصمات مع الطرف الآخر عبر قناة تثق بها. يجب أن يستخدم الجهازان المرحّل نفسه.';
+
+  @override
+  String get peerPairedFingerprint => 'بصمة الطرف الآخر المقترن';
+
+  @override
+  String get chatPeerNotice =>
+      'محادثة الطرف الآخر: تُختم الرسائل على هذا الجهاز للطرف الآخر المقترن وتُرسل عبر مرحّلك المُعدّ';
 }

@@ -62,7 +62,23 @@ class AppLocalizationsDe extends AppLocalizations {
   String get chatRefresh => 'Aktualisieren';
 
   @override
+  String get chatRefreshFailed =>
+      'Aktualisieren fehlgeschlagen. Bitte erneut versuchen.';
+
+  @override
   String get chatSendFailed => 'Senden fehlgeschlagen';
+
+  @override
+  String get chatMessageTooLarge =>
+      'Nachricht zu groß zum Senden. Kürze sie und versuche es erneut.';
+
+  @override
+  String get identityLoadFailed =>
+      'Die Identität dieses Geräts konnte nicht geladen werden. Bitte erneut versuchen.';
+
+  @override
+  String get chatStorageLoadFailed =>
+      'Die gespeicherten Chatdaten dieses Geräts konnten nicht geladen werden. Versuchen Sie es erneut.';
 
   @override
   String get chatFailedToOpen =>
@@ -70,6 +86,36 @@ class AppLocalizationsDe extends AppLocalizations {
 
   @override
   String get chatProEnvelope => 'Versiegelter Umschlag';
+
+  @override
+  String chatDeadLetterCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count Nachrichten konnten nicht gesendet werden',
+      one: '1 Nachricht konnte nicht gesendet werden',
+      zero: 'Keine fehlgeschlagenen Nachrichten',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get chatDeadLetterRetryFailed => 'Senden weiterhin fehlgeschlagen';
+
+  @override
+  String get chatDeadLetterPermanent =>
+      'Diese Nachricht kann so nicht gesendet werden. Erneutes Versuchen hilft nicht; du kannst sie verwerfen.';
+
+  @override
+  String get chatDeadLetterAbandon => 'Verwerfen';
+
+  @override
+  String get chatDeadLetterAbandonBody =>
+      'Diese Nachricht endgültig verwerfen? Sie wird nicht gesendet.';
+
+  @override
+  String get chatDeadLetterAbandonFailed =>
+      'Verwerfen fehlgeschlagen. Bitte erneut versuchen.';
 
   @override
   String get activityTitle => 'Aktivität';
@@ -693,4 +739,102 @@ class AppLocalizationsDe extends AppLocalizations {
     );
     return '$_temp0';
   }
+
+  @override
+  String get relayConfigTitle => 'Relay-Einstellungen';
+
+  @override
+  String get relayEndpoint => 'Relay-Endpunkt (https)';
+
+  @override
+  String get relayEnqueueToken => 'Enqueue-Token';
+
+  @override
+  String get relayPollToken => 'Poll-Token';
+
+  @override
+  String get relayAckToken => 'Ack-Token';
+
+  @override
+  String get relaySave => 'Relay speichern';
+
+  @override
+  String get relayClear => 'Relay löschen';
+
+  @override
+  String get relayClearConfirmBody =>
+      'Gespeicherten Relay-Endpunkt und Tokens von diesem Gerät entfernen? Sie müssen sie erneut eingeben, um ein Relay zu nutzen.';
+
+  @override
+  String get relaySaved =>
+      'Relay gespeichert. Es wird beim Neustart der App verwendet.';
+
+  @override
+  String get relayCleared =>
+      'Relay gelöscht. Beim Neustart der App wird der lokale Loopback verwendet.';
+
+  @override
+  String get relayInvalid =>
+      'Prüfe Endpunkt und Tokens: Ein https-Endpunkt und alle drei Tokens sind erforderlich.';
+
+  @override
+  String get relayLoadFailed =>
+      'Die Relay-Einstellungen konnten auf diesem Gerät nicht gelesen oder gespeichert werden.';
+
+  @override
+  String get relayRestartNote =>
+      'Nur im sicheren Speicher dieses Geräts abgelegt. Änderungen gelten ab dem Neustart der App.';
+
+  @override
+  String get chatRelayNotice =>
+      'Dein Relay-Chat: Nachrichten werden auf diesem Gerät versiegelt und über dein konfiguriertes Relay gesendet';
+
+  @override
+  String get peerPairingTitle => 'Peer-Kopplung';
+
+  @override
+  String get peerYourCode => 'Dein Kopplungscode (sicher zu teilen)';
+
+  @override
+  String get peerYourFingerprint => 'Dein Fingerabdruck';
+
+  @override
+  String get peerCodeLabel => 'Kopplungscode des Peers';
+
+  @override
+  String get peerSave => 'Peer koppeln';
+
+  @override
+  String get peerClear => 'Kopplung entfernen';
+
+  @override
+  String get peerClearConfirmBody =>
+      'Gespeicherte Kopplung von diesem Gerät entfernen? Sie benötigen den Kopplungscode des Gegenübers erneut, um sich zu koppeln.';
+
+  @override
+  String get peerSaved =>
+      'Peer gekoppelt. Beim Neustart der App wird der Peer-Chat verwendet, wenn dein Relay konfiguriert ist.';
+
+  @override
+  String get peerCleared =>
+      'Kopplung entfernt. Der Selbst-Chat wird beim Neustart der App verwendet.';
+
+  @override
+  String get peerInvalid =>
+      'Prüfe den Kopplungscode: Es muss der vollständige Code vom Gerät des Peers sein, nicht deiner.';
+
+  @override
+  String get peerLoadFailed =>
+      'Die Kopplung konnte auf diesem Gerät nicht gelesen oder gespeichert werden.';
+
+  @override
+  String get peerRestartNote =>
+      'Nur im sicheren Speicher dieses Geräts abgelegt. Änderungen gelten ab dem Neustart der App, und der Peer-Chat braucht auch dein konfiguriertes Relay. Vergleiche die Fingerabdrücke mit deinem Peer über einen vertrauenswürdigen Kanal. Beide Geräte müssen dasselbe Relay verwenden.';
+
+  @override
+  String get peerPairedFingerprint => 'Fingerabdruck des gekoppelten Peers';
+
+  @override
+  String get chatPeerNotice =>
+      'Peer-Chat: Nachrichten werden auf diesem Gerät für deinen gekoppelten Peer versiegelt und über dein konfiguriertes Relay gesendet';
 }

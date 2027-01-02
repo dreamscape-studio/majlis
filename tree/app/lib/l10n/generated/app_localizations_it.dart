@@ -62,13 +62,58 @@ class AppLocalizationsIt extends AppLocalizations {
   String get chatRefresh => 'Aggiorna';
 
   @override
+  String get chatRefreshFailed => 'Impossibile aggiornare. Riprova.';
+
+  @override
   String get chatSendFailed => 'Invio non riuscito';
+
+  @override
+  String get chatMessageTooLarge =>
+      'Messaggio troppo grande da inviare. Accorcialo e riprova.';
+
+  @override
+  String get identityLoadFailed =>
+      'Impossibile caricare l\'identità di questo dispositivo. Riprova.';
+
+  @override
+  String get chatStorageLoadFailed =>
+      'Impossibile caricare i dati di chat salvati di questo dispositivo. Riprova.';
 
   @override
   String get chatFailedToOpen => 'Messaggi che non è stato possibile aprire';
 
   @override
   String get chatProEnvelope => 'Busta sigillata';
+
+  @override
+  String chatDeadLetterCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count messaggi non sono stati inviati',
+      many: '$count messaggi non sono stati inviati',
+      one: '1 messaggio non è stato inviato',
+      zero: 'Nessun messaggio non inviato',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get chatDeadLetterRetryFailed => 'Invio ancora non riuscito';
+
+  @override
+  String get chatDeadLetterPermanent =>
+      'Questo messaggio non può essere inviato così com\'è. Riprovare non aiuterà; puoi eliminarlo.';
+
+  @override
+  String get chatDeadLetterAbandon => 'Elimina';
+
+  @override
+  String get chatDeadLetterAbandonBody =>
+      'Eliminare definitivamente questo messaggio? Non verrà inviato.';
+
+  @override
+  String get chatDeadLetterAbandonFailed => 'Impossibile eliminare. Riprova.';
 
   @override
   String get activityTitle => 'Attività';
@@ -703,4 +748,102 @@ class AppLocalizationsIt extends AppLocalizations {
     );
     return '$_temp0';
   }
+
+  @override
+  String get relayConfigTitle => 'Impostazioni relay';
+
+  @override
+  String get relayEndpoint => 'Endpoint relay (https)';
+
+  @override
+  String get relayEnqueueToken => 'Token di invio';
+
+  @override
+  String get relayPollToken => 'Token di ricezione';
+
+  @override
+  String get relayAckToken => 'Token di conferma';
+
+  @override
+  String get relaySave => 'Salva relay';
+
+  @override
+  String get relayClear => 'Cancella relay';
+
+  @override
+  String get relayClearConfirmBody =>
+      'Rimuovere da questo dispositivo endpoint e token del relay salvati? Dovrai inserirli di nuovo per usare un relay.';
+
+  @override
+  String get relaySaved => 'Relay salvato. Verrà usato al riavvio dell\'app.';
+
+  @override
+  String get relayCleared =>
+      'Relay cancellato. Al riavvio dell\'app verrà usato il loopback locale.';
+
+  @override
+  String get relayInvalid =>
+      'Controlla endpoint e token: servono un endpoint https e tutti e tre i token.';
+
+  @override
+  String get relayLoadFailed =>
+      'Impossibile leggere o salvare le impostazioni relay su questo dispositivo.';
+
+  @override
+  String get relayRestartNote =>
+      'Conservato solo nell\'archivio sicuro di questo dispositivo. Le modifiche valgono dal riavvio dell\'app.';
+
+  @override
+  String get chatRelayNotice =>
+      'La tua chat via relay: i messaggi sono sigillati su questo dispositivo e inviati tramite il tuo relay configurato';
+
+  @override
+  String get peerPairingTitle => 'Associazione del peer';
+
+  @override
+  String get peerYourCode =>
+      'Il tuo codice di associazione (sicuro da condividere)';
+
+  @override
+  String get peerYourFingerprint => 'La tua impronta';
+
+  @override
+  String get peerCodeLabel => 'Codice di associazione del peer';
+
+  @override
+  String get peerSave => 'Associa peer';
+
+  @override
+  String get peerClear => 'Rimuovi associazione';
+
+  @override
+  String get peerClearConfirmBody =>
+      'Rimuovere da questo dispositivo l\'abbinamento salvato? Ti servirà di nuovo il codice di abbinamento dell\'altro dispositivo.';
+
+  @override
+  String get peerSaved =>
+      'Peer associato. Al riavvio dell\'app, la chat con il peer sarà usata se il tuo relay è configurato.';
+
+  @override
+  String get peerCleared =>
+      'Associazione rimossa. La chat con te stesso sarà usata al riavvio dell\'app.';
+
+  @override
+  String get peerInvalid =>
+      'Controlla il codice di associazione: deve essere il codice completo dal dispositivo del peer, non il tuo.';
+
+  @override
+  String get peerLoadFailed =>
+      'Impossibile leggere o salvare l\'associazione su questo dispositivo.';
+
+  @override
+  String get peerRestartNote =>
+      'Conservato solo nell\'archivio sicuro di questo dispositivo. Le modifiche si applicano al riavvio dell\'app e la chat con il peer richiede anche il tuo relay configurato. Confronta le impronte con il tuo peer tramite un canale fidato. Entrambi i dispositivi devono usare lo stesso relay.';
+
+  @override
+  String get peerPairedFingerprint => 'Impronta del peer associato';
+
+  @override
+  String get chatPeerNotice =>
+      'Chat con il peer: i messaggi sono sigillati su questo dispositivo per il tuo peer associato e inviati tramite il tuo relay configurato';
 }

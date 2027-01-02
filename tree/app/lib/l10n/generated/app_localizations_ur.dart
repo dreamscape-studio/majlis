@@ -62,13 +62,58 @@ class AppLocalizationsUr extends AppLocalizations {
   String get chatRefresh => 'تازہ کریں';
 
   @override
+  String get chatRefreshFailed => 'تازہ کاری نہیں ہو سکی۔ دوبارہ کوشش کریں۔';
+
+  @override
   String get chatSendFailed => 'بھیجا نہیں جا سکا';
+
+  @override
+  String get chatMessageTooLarge =>
+      'پیغام بھیجنے کے لیے بہت بڑا ہے۔ اسے مختصر کر کے دوبارہ کوشش کریں۔';
+
+  @override
+  String get identityLoadFailed =>
+      'اس آلے کی شناخت لوڈ نہیں ہو سکی۔ دوبارہ کوشش کریں۔';
+
+  @override
+  String get chatStorageLoadFailed =>
+      'اس ڈیوائس کا محفوظ چیٹ ڈیٹا لوڈ نہیں ہو سکا۔ دوبارہ کوشش کریں۔';
 
   @override
   String get chatFailedToOpen => 'وہ پیغامات جو کھل نہیں سکے';
 
   @override
   String get chatProEnvelope => 'مہر بند لفافہ';
+
+  @override
+  String chatDeadLetterCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count پیغامات نہیں بھیجے جا سکے',
+      one: '1 پیغام نہیں بھیجا جا سکا',
+      zero: 'کوئی پیغام نہیں بھیجا جا سکا',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get chatDeadLetterRetryFailed => 'اب بھی نہیں بھیجا جا سکا';
+
+  @override
+  String get chatDeadLetterPermanent =>
+      'یہ پیغام اسی حالت میں نہیں بھیجا جا سکتا۔ دوبارہ کوشش سے فائدہ نہیں ہوگا؛ آپ اسے حذف کر سکتے ہیں۔';
+
+  @override
+  String get chatDeadLetterAbandon => 'حذف کریں';
+
+  @override
+  String get chatDeadLetterAbandonBody =>
+      'کیا اس پیغام کو ہمیشہ کے لیے حذف کر دیا جائے؟ یہ نہیں بھیجا جائے گا۔';
+
+  @override
+  String get chatDeadLetterAbandonFailed =>
+      'حذف نہیں ہو سکا۔ دوبارہ کوشش کریں۔';
 
   @override
   String get activityTitle => 'سرگرمی';
@@ -686,4 +731,101 @@ class AppLocalizationsUr extends AppLocalizations {
     );
     return '$_temp0';
   }
+
+  @override
+  String get relayConfigTitle => 'ریلے ترتیبات';
+
+  @override
+  String get relayEndpoint => 'ریلے اینڈ پوائنٹ (https)';
+
+  @override
+  String get relayEnqueueToken => 'بھیجنے کا ٹوکن';
+
+  @override
+  String get relayPollToken => 'وصولی کا ٹوکن';
+
+  @override
+  String get relayAckToken => 'تصدیق کا ٹوکن';
+
+  @override
+  String get relaySave => 'ریلے محفوظ کریں';
+
+  @override
+  String get relayClear => 'ریلے صاف کریں';
+
+  @override
+  String get relayClearConfirmBody =>
+      'اس ڈیوائس سے محفوظ ریلے اینڈ پوائنٹ اور ٹوکن ہٹا دیں؟ ریلے استعمال کرنے کے لیے آپ کو وہ دوبارہ درج کرنا ہوں گے۔';
+
+  @override
+  String get relaySaved =>
+      'ریلے محفوظ ہو گیا۔ ایپ دوبارہ شروع ہونے پر استعمال ہوگا۔';
+
+  @override
+  String get relayCleared =>
+      'ریلے صاف ہو گیا۔ ایپ دوبارہ شروع ہونے پر مقامی لوپ بیک استعمال ہوگا۔';
+
+  @override
+  String get relayInvalid =>
+      'اینڈ پوائنٹ اور ٹوکن جانچیں: https اینڈ پوائنٹ اور تینوں ٹوکن ضروری ہیں۔';
+
+  @override
+  String get relayLoadFailed =>
+      'اس آلے پر ریلے ترتیبات پڑھی یا محفوظ نہیں ہو سکیں۔';
+
+  @override
+  String get relayRestartNote =>
+      'صرف اس آلے کے محفوظ اسٹور میں رکھا جاتا ہے۔ تبدیلیاں ایپ دوبارہ شروع ہونے پر لاگو ہوتی ہیں۔';
+
+  @override
+  String get chatRelayNotice =>
+      'آپ کی ریلے چیٹ: پیغامات اس آلے پر مہر بند ہو کر آپ کے ترتیب دیے ریلے سے بھیجے جاتے ہیں';
+
+  @override
+  String get peerPairingTitle => 'ساتھی جوڑنا';
+
+  @override
+  String get peerYourCode => 'آپ کا جوڑنے کا کوڈ (بانٹنا محفوظ ہے)';
+
+  @override
+  String get peerYourFingerprint => 'آپ کا فنگر پرنٹ';
+
+  @override
+  String get peerCodeLabel => 'ساتھی کا جوڑنے کا کوڈ';
+
+  @override
+  String get peerSave => 'ساتھی جوڑیں';
+
+  @override
+  String get peerClear => 'جوڑ ختم کریں';
+
+  @override
+  String get peerClearConfirmBody =>
+      'اس ڈیوائس سے محفوظ جوڑی ہٹا دیں؟ جوڑی بنانے کے لیے آپ کو دوسرے ڈیوائس کا جوڑی کوڈ دوبارہ درکار ہوگا۔';
+
+  @override
+  String get peerSaved =>
+      'ساتھی جڑ گیا۔ ایپ دوبارہ شروع ہونے پر، اگر آپ کا ریلے ترتیب شدہ ہے تو ساتھی چیٹ استعمال ہوگی۔';
+
+  @override
+  String get peerCleared =>
+      'جوڑ ختم ہو گیا۔ ایپ دوبارہ شروع ہونے پر خود سے چیٹ استعمال ہوگی۔';
+
+  @override
+  String get peerInvalid =>
+      'جوڑنے کا کوڈ جانچیں: یہ ساتھی کے آلے کا مکمل کوڈ ہونا چاہیے، آپ کا نہیں۔';
+
+  @override
+  String get peerLoadFailed => 'اس آلے پر جوڑ پڑھا یا محفوظ نہیں ہو سکا۔';
+
+  @override
+  String get peerRestartNote =>
+      'صرف اس آلے کے محفوظ ذخیرے میں رکھا جاتا ہے۔ تبدیلیاں ایپ دوبارہ شروع ہونے پر لاگو ہوتی ہیں، اور ساتھی چیٹ کو آپ کے ترتیب شدہ ریلے کی بھی ضرورت ہے۔ قابلِ اعتماد ذریعے سے ساتھی کے ساتھ فنگر پرنٹ ملائیں۔ دونوں آلے ایک ہی ریلے استعمال کریں۔';
+
+  @override
+  String get peerPairedFingerprint => 'جڑے ہوئے ساتھی کا فنگر پرنٹ';
+
+  @override
+  String get chatPeerNotice =>
+      'ساتھی چیٹ: پیغامات اس آلے پر آپ کے جڑے ہوئے ساتھی کے لیے سیل ہو کر آپ کے ترتیب شدہ ریلے سے بھیجے جاتے ہیں';
 }

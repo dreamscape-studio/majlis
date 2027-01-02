@@ -62,13 +62,60 @@ class AppLocalizationsPt extends AppLocalizations {
   String get chatRefresh => 'Atualizar';
 
   @override
+  String get chatRefreshFailed =>
+      'Não foi possível atualizar. Tente novamente.';
+
+  @override
   String get chatSendFailed => 'Não foi possível enviar';
+
+  @override
+  String get chatMessageTooLarge =>
+      'Mensagem demasiado grande para enviar. Encurte-a e tente novamente.';
+
+  @override
+  String get identityLoadFailed =>
+      'Não foi possível carregar a identidade deste dispositivo. Tente novamente.';
+
+  @override
+  String get chatStorageLoadFailed =>
+      'Não foi possível carregar os dados de conversa guardados deste dispositivo. Tente novamente.';
 
   @override
   String get chatFailedToOpen => 'Mensagens que não puderam ser abertas';
 
   @override
   String get chatProEnvelope => 'Envelope selado';
+
+  @override
+  String chatDeadLetterCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count mensagens não puderam ser enviadas',
+      many: '$count mensagens não puderam ser enviadas',
+      one: '1 mensagem não pôde ser enviada',
+      zero: 'Nenhuma mensagem não pôde ser enviada',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get chatDeadLetterRetryFailed => 'Ainda não foi possível enviar';
+
+  @override
+  String get chatDeadLetterPermanent =>
+      'Esta mensagem não pode ser enviada como está. Tentar novamente não ajudará; você pode descartá-la.';
+
+  @override
+  String get chatDeadLetterAbandon => 'Descartar';
+
+  @override
+  String get chatDeadLetterAbandonBody =>
+      'Descartar esta mensagem para sempre? Ela não será enviada.';
+
+  @override
+  String get chatDeadLetterAbandonFailed =>
+      'Não foi possível descartar. Tente novamente.';
 
   @override
   String get activityTitle => 'Atividade';
@@ -699,4 +746,102 @@ class AppLocalizationsPt extends AppLocalizations {
     );
     return '$_temp0';
   }
+
+  @override
+  String get relayConfigTitle => 'Definições do relé';
+
+  @override
+  String get relayEndpoint => 'Endpoint do relé (https)';
+
+  @override
+  String get relayEnqueueToken => 'Token de envio';
+
+  @override
+  String get relayPollToken => 'Token de receção';
+
+  @override
+  String get relayAckToken => 'Token de confirmação';
+
+  @override
+  String get relaySave => 'Guardar relé';
+
+  @override
+  String get relayClear => 'Limpar relé';
+
+  @override
+  String get relayClearConfirmBody =>
+      'Remover deste dispositivo o endpoint e os tokens do relé guardados? Terá de os introduzir novamente para usar um relé.';
+
+  @override
+  String get relaySaved => 'Relé guardado. Será usado ao reiniciar a app.';
+
+  @override
+  String get relayCleared =>
+      'Relé limpo. Ao reiniciar a app será usado o loopback local.';
+
+  @override
+  String get relayInvalid =>
+      'Verifique o endpoint e os tokens: é necessário um endpoint https e os três tokens.';
+
+  @override
+  String get relayLoadFailed =>
+      'Não foi possível ler nem guardar as definições do relé neste dispositivo.';
+
+  @override
+  String get relayRestartNote =>
+      'Guardado apenas no cofre seguro deste dispositivo. As alterações aplicam-se ao reiniciar a app.';
+
+  @override
+  String get chatRelayNotice =>
+      'O seu chat por relé: as mensagens são seladas neste dispositivo e enviadas pelo seu relé configurado';
+
+  @override
+  String get peerPairingTitle => 'Emparelhamento do par';
+
+  @override
+  String get peerYourCode =>
+      'O seu código de emparelhamento (seguro para partilhar)';
+
+  @override
+  String get peerYourFingerprint => 'A sua impressão digital';
+
+  @override
+  String get peerCodeLabel => 'Código de emparelhamento do par';
+
+  @override
+  String get peerSave => 'Emparelhar par';
+
+  @override
+  String get peerClear => 'Remover emparelhamento';
+
+  @override
+  String get peerClearConfirmBody =>
+      'Remover deste dispositivo o emparelhamento guardado? Precisará novamente do código de emparelhamento do outro dispositivo.';
+
+  @override
+  String get peerSaved =>
+      'Par emparelhado. Ao reiniciar a aplicação, a conversa com o par será usada se o seu relé estiver configurado.';
+
+  @override
+  String get peerCleared =>
+      'Emparelhamento removido. A conversa consigo mesmo será usada ao reiniciar a aplicação.';
+
+  @override
+  String get peerInvalid =>
+      'Verifique o código de emparelhamento: deve ser o código completo do dispositivo do par, não o seu.';
+
+  @override
+  String get peerLoadFailed =>
+      'Não foi possível ler nem guardar o emparelhamento neste dispositivo.';
+
+  @override
+  String get peerRestartNote =>
+      'Guardado apenas no cofre seguro deste dispositivo. As alterações aplicam-se ao reiniciar a aplicação, e a conversa com o par também precisa do seu relé configurado. Compare as impressões digitais com o seu par por um canal de confiança. Ambos os dispositivos devem usar o mesmo relé.';
+
+  @override
+  String get peerPairedFingerprint => 'Impressão digital do par emparelhado';
+
+  @override
+  String get chatPeerNotice =>
+      'Conversa com o par: as mensagens são seladas neste dispositivo para o seu par emparelhado e enviadas pelo seu relé configurado';
 }

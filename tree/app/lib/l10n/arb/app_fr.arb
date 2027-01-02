@@ -17,9 +17,27 @@
   "chatComposeHint": "Écrire un message…",
   "chatSend": "Envoyer",
   "chatRefresh": "Actualiser",
+  "chatRefreshFailed": "Impossible d'actualiser. Réessayez.",
   "chatSendFailed": "Échec de l'envoi",
+  "chatMessageTooLarge": "Message trop volumineux pour être envoyé. Raccourcissez-le et réessayez.",
+  "identityLoadFailed": "Impossible de charger l'identité de cet appareil. Réessayez.",
+  "chatStorageLoadFailed": "Impossible de charger les données de discussion enregistrées de cet appareil. Réessayez.",
   "chatFailedToOpen": "Messages impossibles à ouvrir",
   "chatProEnvelope": "Enveloppe scellée",
+  "chatDeadLetterCount": "{count, plural, =0{Aucun message n'a échoué à l'envoi} =1{1 message n'a pas pu être envoyé} one{1 message n'a pas pu être envoyé} many{{count} messages n'ont pas pu être envoyés} other{{count} messages n'ont pas pu être envoyés}}",
+  "@chatDeadLetterCount": {
+    "description": "Dead-lettered outgoing messages awaiting manual retry",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "chatDeadLetterRetryFailed": "Échec de l'envoi persistant",
+  "chatDeadLetterPermanent": "Ce message ne peut pas être envoyé tel quel. Réessayer n'aidera pas ; vous pouvez le supprimer.",
+  "chatDeadLetterAbandon": "Supprimer",
+  "chatDeadLetterAbandonBody": "Supprimer définitivement ce message ? Il ne sera pas envoyé.",
+  "chatDeadLetterAbandonFailed": "Suppression impossible. Réessayez.",
   "activityTitle": "Activité",
   "activityEmpty": "Aucune activité ici pour le moment",
   "activityError": "Une erreur s'est produite : {error}",
@@ -389,5 +407,33 @@
         "type": "int"
       }
     }
-  }
+  },
+  "relayConfigTitle": "Paramètres du relais",
+  "relayEndpoint": "Point de terminaison du relais (https)",
+  "relayEnqueueToken": "Jeton d'envoi",
+  "relayPollToken": "Jeton de réception",
+  "relayAckToken": "Jeton d'accusé",
+  "relaySave": "Enregistrer le relais",
+  "relayClear": "Effacer le relais",
+  "relayClearConfirmBody": "Retirer de cet appareil le point de terminaison et les jetons du relais enregistrés ? Vous devrez les saisir à nouveau pour utiliser un relais.",
+  "relaySaved": "Relais enregistré. Il sera utilisé au redémarrage de l'app.",
+  "relayCleared": "Relais effacé. La boucle locale sera utilisée au redémarrage de l'app.",
+  "relayInvalid": "Vérifiez le point de terminaison et les jetons : un point https et les trois jetons sont requis.",
+  "relayLoadFailed": "Impossible de lire ou d'enregistrer les paramètres du relais sur cet appareil.",
+  "relayRestartNote": "Stocké uniquement dans le coffre sécurisé de cet appareil. Les changements s'appliquent au redémarrage de l'app.",
+  "chatRelayNotice": "Votre chat via relais : les messages sont scellés sur cet appareil et envoyés par votre relais configuré",
+  "peerPairingTitle": "Appairage du pair",
+  "peerYourCode": "Votre code d'appairage (sans risque à partager)",
+  "peerYourFingerprint": "Votre empreinte",
+  "peerCodeLabel": "Code d'appairage du pair",
+  "peerSave": "Appairer le pair",
+  "peerClear": "Retirer l'appairage",
+  "peerClearConfirmBody": "Retirer de cet appareil l'appairage enregistré ? Vous aurez à nouveau besoin du code d'appairage de l'autre appareil.",
+  "peerSaved": "Pair appairé. Au redémarrage de l'application, la discussion avec le pair sera utilisée si votre relais est configuré.",
+  "peerCleared": "Appairage retiré. La discussion avec soi-même sera utilisée au redémarrage de l'application.",
+  "peerInvalid": "Vérifiez le code d'appairage : ce doit être le code complet de l'appareil du pair, pas le vôtre.",
+  "peerLoadFailed": "Impossible de lire ou d'enregistrer l'appairage sur cet appareil.",
+  "peerRestartNote": "Stocké uniquement dans le coffre sécurisé de cet appareil. Les changements s'appliquent au redémarrage, et la discussion avec le pair exige aussi votre relais configuré. Comparez les empreintes avec votre pair par un canal de confiance. Les deux appareils doivent utiliser le même relais.",
+  "peerPairedFingerprint": "Empreinte du pair appairé",
+  "chatPeerNotice": "Discussion avec le pair : les messages sont scellés sur cet appareil pour votre pair appairé et envoyés via votre relais configuré"
 }

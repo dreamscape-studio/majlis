@@ -31,6 +31,9 @@ verified 0 bad. No push, no publishing, no accounts, no spend.
   3,342,756 B, 475 files, sha256
   40cf4bcc4786242978065409566f1310b7a06b361d741925e82590d5c51b1be6;
   per-file fingerprints `archive/i00-candidates-2026-12-30.fingerprints.json`.
+  Archive held in the local tree only, not in the public repo
+  (Nero approved hold-local 2027-01-02); sha256 pinned above,
+  per-file fingerprints in repo.
   Candidate dirs left in place (no deletion).
 
 ## Accepted-not-merged census 195 — decision each

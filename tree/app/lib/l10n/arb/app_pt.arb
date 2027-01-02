@@ -17,9 +17,27 @@
   "chatComposeHint": "Escreva uma mensagem…",
   "chatSend": "Enviar",
   "chatRefresh": "Atualizar",
+  "chatRefreshFailed": "Não foi possível atualizar. Tente novamente.",
   "chatSendFailed": "Não foi possível enviar",
+  "chatMessageTooLarge": "Mensagem demasiado grande para enviar. Encurte-a e tente novamente.",
+  "identityLoadFailed": "Não foi possível carregar a identidade deste dispositivo. Tente novamente.",
+  "chatStorageLoadFailed": "Não foi possível carregar os dados de conversa guardados deste dispositivo. Tente novamente.",
   "chatFailedToOpen": "Mensagens que não puderam ser abertas",
   "chatProEnvelope": "Envelope selado",
+  "chatDeadLetterCount": "{count, plural, =0{Nenhuma mensagem não pôde ser enviada} =1{1 mensagem não pôde ser enviada} one{1 mensagem não pôde ser enviada} many{{count} mensagens não puderam ser enviadas} other{{count} mensagens não puderam ser enviadas}}",
+  "@chatDeadLetterCount": {
+    "description": "Dead-lettered outgoing messages awaiting manual retry",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "chatDeadLetterRetryFailed": "Ainda não foi possível enviar",
+  "chatDeadLetterPermanent": "Esta mensagem não pode ser enviada como está. Tentar novamente não ajudará; você pode descartá-la.",
+  "chatDeadLetterAbandon": "Descartar",
+  "chatDeadLetterAbandonBody": "Descartar esta mensagem para sempre? Ela não será enviada.",
+  "chatDeadLetterAbandonFailed": "Não foi possível descartar. Tente novamente.",
   "activityTitle": "Atividade",
   "activityEmpty": "Ainda não há atividade aqui",
   "activityError": "Ocorreu um erro: {error}",
@@ -389,5 +407,33 @@
         "type": "int"
       }
     }
-  }
+  },
+  "relayConfigTitle": "Definições do relé",
+  "relayEndpoint": "Endpoint do relé (https)",
+  "relayEnqueueToken": "Token de envio",
+  "relayPollToken": "Token de receção",
+  "relayAckToken": "Token de confirmação",
+  "relaySave": "Guardar relé",
+  "relayClear": "Limpar relé",
+  "relayClearConfirmBody": "Remover deste dispositivo o endpoint e os tokens do relé guardados? Terá de os introduzir novamente para usar um relé.",
+  "relaySaved": "Relé guardado. Será usado ao reiniciar a app.",
+  "relayCleared": "Relé limpo. Ao reiniciar a app será usado o loopback local.",
+  "relayInvalid": "Verifique o endpoint e os tokens: é necessário um endpoint https e os três tokens.",
+  "relayLoadFailed": "Não foi possível ler nem guardar as definições do relé neste dispositivo.",
+  "relayRestartNote": "Guardado apenas no cofre seguro deste dispositivo. As alterações aplicam-se ao reiniciar a app.",
+  "chatRelayNotice": "O seu chat por relé: as mensagens são seladas neste dispositivo e enviadas pelo seu relé configurado",
+  "peerPairingTitle": "Emparelhamento do par",
+  "peerYourCode": "O seu código de emparelhamento (seguro para partilhar)",
+  "peerYourFingerprint": "A sua impressão digital",
+  "peerCodeLabel": "Código de emparelhamento do par",
+  "peerSave": "Emparelhar par",
+  "peerClear": "Remover emparelhamento",
+  "peerClearConfirmBody": "Remover deste dispositivo o emparelhamento guardado? Precisará novamente do código de emparelhamento do outro dispositivo.",
+  "peerSaved": "Par emparelhado. Ao reiniciar a aplicação, a conversa com o par será usada se o seu relé estiver configurado.",
+  "peerCleared": "Emparelhamento removido. A conversa consigo mesmo será usada ao reiniciar a aplicação.",
+  "peerInvalid": "Verifique o código de emparelhamento: deve ser o código completo do dispositivo do par, não o seu.",
+  "peerLoadFailed": "Não foi possível ler nem guardar o emparelhamento neste dispositivo.",
+  "peerRestartNote": "Guardado apenas no cofre seguro deste dispositivo. As alterações aplicam-se ao reiniciar a aplicação, e a conversa com o par também precisa do seu relé configurado. Compare as impressões digitais com o seu par por um canal de confiança. Ambos os dispositivos devem usar o mesmo relé.",
+  "peerPairedFingerprint": "Impressão digital do par emparelhado",
+  "chatPeerNotice": "Conversa com o par: as mensagens são seladas neste dispositivo para o seu par emparelhado e enviadas pelo seu relé configurado"
 }

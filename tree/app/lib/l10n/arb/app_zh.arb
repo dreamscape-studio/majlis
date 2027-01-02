@@ -17,9 +17,27 @@
   "chatComposeHint": "写消息…",
   "chatSend": "发送",
   "chatRefresh": "刷新",
+  "chatRefreshFailed": "无法刷新，请重试。",
   "chatSendFailed": "发送失败",
+  "chatMessageTooLarge": "消息过大，无法发送。请缩短后重试。",
+  "identityLoadFailed": "无法加载此设备的身份。请重试。",
+  "chatStorageLoadFailed": "无法加载此设备保存的聊天数据。请重试。",
   "chatFailedToOpen": "无法打开的消息",
   "chatProEnvelope": "密封信封",
+  "chatDeadLetterCount": "{count, plural, =0{没有发送失败的消息} =1{1 条消息发送失败} other{{count} 条消息发送失败}}",
+  "@chatDeadLetterCount": {
+    "description": "Dead-lettered outgoing messages awaiting manual retry",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "chatDeadLetterRetryFailed": "仍然发送失败",
+  "chatDeadLetterPermanent": "此消息无法按现状发送。重试也无济于事；您可以将其丢弃。",
+  "chatDeadLetterAbandon": "丢弃",
+  "chatDeadLetterAbandonBody": "永久丢弃此消息吗？它将不会被发送。",
+  "chatDeadLetterAbandonFailed": "无法丢弃。请重试。",
   "activityTitle": "活动",
   "activityEmpty": "这里暂无活动",
   "activityError": "发生错误：{error}",
@@ -389,5 +407,33 @@
         "type": "int"
       }
     }
-  }
+  },
+  "relayConfigTitle": "中继设置",
+  "relayEndpoint": "中继端点 (https)",
+  "relayEnqueueToken": "发送令牌",
+  "relayPollToken": "接收令牌",
+  "relayAckToken": "确认令牌",
+  "relaySave": "保存中继",
+  "relayClear": "清除中继",
+  "relayClearConfirmBody": "从此设备移除已保存的中继端点和令牌吗？使用中继时需要重新输入。",
+  "relaySaved": "中继已保存。应用重启时将使用它。",
+  "relayCleared": "中继已清除。应用重启时将使用本地回环。",
+  "relayInvalid": "请检查端点和令牌：需要 https 端点和全部三个令牌。",
+  "relayLoadFailed": "无法在此设备上读取或保存中继设置。",
+  "relayRestartNote": "仅存储在此设备的安全存储中。更改在应用重启时生效。",
+  "chatRelayNotice": "你的中继聊天：消息在此设备上密封，并通过你配置的中继发送",
+  "peerPairingTitle": "配对对方",
+  "peerYourCode": "您的配对码（可安全分享）",
+  "peerYourFingerprint": "您的指纹",
+  "peerCodeLabel": "对方的配对码",
+  "peerSave": "配对对方",
+  "peerClear": "移除配对",
+  "peerClearConfirmBody": "从此设备移除已保存的配对吗？重新配对需要对方的配对码。",
+  "peerSaved": "已配对对方。应用重新启动时，如果您已配置中继，将使用对方聊天。",
+  "peerCleared": "已移除配对。应用重新启动时将使用与自己的聊天。",
+  "peerInvalid": "请检查配对码：必须是对方设备上的完整配对码，而不是您自己的。",
+  "peerLoadFailed": "无法在此设备上读取或保存配对。",
+  "peerRestartNote": "仅存储在此设备的安全存储中。更改在应用重新启动时生效，对方聊天还需要您配置的中继。请通过您信任的渠道与对方核对指纹。两台设备必须使用同一个中继。",
+  "peerPairedFingerprint": "已配对对方的指纹",
+  "chatPeerNotice": "对方聊天：消息在此设备上为您已配对的对方密封，并通过您配置的中继发送"
 }

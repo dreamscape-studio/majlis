@@ -18,6 +18,12 @@
 // only; it is not evidence about a deployed relay.
 import 'dart:convert';
 
+/// Relay payload cap (tree/relay DEFAULT_CONFIG): the serialized
+/// sealed envelope must fit in this many UTF-8 bytes. One shared
+/// constant so the transports' refusal and the controller's
+/// pre-enqueue guard can never drift apart.
+const int relayMaxPayloadBytes = 256 * 1024;
+
 /// One stored relay message (subset of relay StoredMessage the app uses).
 class RelayMessage {
   const RelayMessage({
@@ -94,7 +100,7 @@ class _Stored {
 class LoopbackRelayTransport implements RelayTransport {
   LoopbackRelayTransport({
     int Function()? nowMs,
-    this.maxPayloadBytes = 256 * 1024,
+    this.maxPayloadBytes = relayMaxPayloadBytes,
     this.maxMessagesPerQueue = 1000,
     this.visibilityTimeoutMs = 30000,
   }) : _nowMs = nowMs ?? (() => DateTime.now().millisecondsSinceEpoch);

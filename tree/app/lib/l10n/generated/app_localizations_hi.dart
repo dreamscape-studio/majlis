@@ -62,13 +62,58 @@ class AppLocalizationsHi extends AppLocalizations {
   String get chatRefresh => 'ताज़ा करें';
 
   @override
+  String get chatRefreshFailed => 'रिफ़्रेश नहीं हो सका। फिर से कोशिश करें।';
+
+  @override
   String get chatSendFailed => 'भेजा नहीं जा सका';
+
+  @override
+  String get chatMessageTooLarge =>
+      'संदेश भेजने के लिए बहुत बड़ा है। इसे छोटा करके फिर कोशिश करें।';
+
+  @override
+  String get identityLoadFailed =>
+      'इस डिवाइस की पहचान लोड नहीं हो सकी। फिर से प्रयास करें।';
+
+  @override
+  String get chatStorageLoadFailed =>
+      'इस डिवाइस का सहेजा गया चैट डेटा लोड नहीं हो सका। फिर से कोशिश करें।';
 
   @override
   String get chatFailedToOpen => 'जो संदेश खोले नहीं जा सके';
 
   @override
   String get chatProEnvelope => 'सीलबंद लिफ़ाफ़ा';
+
+  @override
+  String chatDeadLetterCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count संदेश नहीं भेजे जा सके',
+      one: '1 संदेश नहीं भेजा जा सका',
+      zero: 'कोई संदेश नहीं भेजा जा सका',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get chatDeadLetterRetryFailed => 'फिर भी नहीं भेजा जा सका';
+
+  @override
+  String get chatDeadLetterPermanent =>
+      'यह संदेश इस रूप में नहीं भेजा जा सकता। फिर कोशिश करने से मदद नहीं मिलेगी; आप इसे हटा सकते हैं।';
+
+  @override
+  String get chatDeadLetterAbandon => 'हटाएं';
+
+  @override
+  String get chatDeadLetterAbandonBody =>
+      'क्या इस संदेश को हमेशा के लिए हटा दें? यह नहीं भेजा जाएगा।';
+
+  @override
+  String get chatDeadLetterAbandonFailed =>
+      'हटाया नहीं जा सका। फिर कोशिश करें।';
 
   @override
   String get activityTitle => 'गतिविधि';
@@ -688,4 +733,101 @@ class AppLocalizationsHi extends AppLocalizations {
     );
     return '$_temp0';
   }
+
+  @override
+  String get relayConfigTitle => 'रिले सेटिंग';
+
+  @override
+  String get relayEndpoint => 'रिले एंडपॉइंट (https)';
+
+  @override
+  String get relayEnqueueToken => 'भेजने का टोकन';
+
+  @override
+  String get relayPollToken => 'प्राप्ति टोकन';
+
+  @override
+  String get relayAckToken => 'पुष्टि टोकन';
+
+  @override
+  String get relaySave => 'रिले सहेजें';
+
+  @override
+  String get relayClear => 'रिले साफ़ करें';
+
+  @override
+  String get relayClearConfirmBody =>
+      'इस डिवाइस से सहेजा गया रिले एंडपॉइंट और टोकन हटाएँ? रिले उपयोग करने के लिए आपको उन्हें फिर से दर्ज करना होगा।';
+
+  @override
+  String get relaySaved =>
+      'रिले सहेजा गया। ऐप फिर शुरू होने पर इसका उपयोग होगा।';
+
+  @override
+  String get relayCleared =>
+      'रिले साफ़ किया गया। ऐप फिर शुरू होने पर स्थानीय लूपबैक उपयोग होगा।';
+
+  @override
+  String get relayInvalid =>
+      'एंडपॉइंट और टोकन जाँचें: https एंडपॉइंट और तीनों टोकन आवश्यक हैं।';
+
+  @override
+  String get relayLoadFailed =>
+      'इस डिवाइस पर रिले सेटिंग पढ़ी या सहेजी नहीं जा सकी।';
+
+  @override
+  String get relayRestartNote =>
+      'केवल इस डिवाइस के सुरक्षित स्टोर में रखा जाता है। बदलाव ऐप फिर शुरू होने पर लागू होते हैं।';
+
+  @override
+  String get chatRelayNotice =>
+      'आपकी रिले चैट: संदेश इस डिवाइस पर सील होकर आपके कॉन्फ़िगर किए रिले से भेजे जाते हैं';
+
+  @override
+  String get peerPairingTitle => 'साथी जोड़ना';
+
+  @override
+  String get peerYourCode => 'आपका जोड़ने का कोड (साझा करना सुरक्षित है)';
+
+  @override
+  String get peerYourFingerprint => 'आपका फ़िंगरप्रिंट';
+
+  @override
+  String get peerCodeLabel => 'साथी का जोड़ने का कोड';
+
+  @override
+  String get peerSave => 'साथी जोड़ें';
+
+  @override
+  String get peerClear => 'जोड़ हटाएँ';
+
+  @override
+  String get peerClearConfirmBody =>
+      'इस डिवाइस से सहेजी गई पेयरिंग हटाएँ? पेयर करने के लिए आपको दूसरे डिवाइस का पेयरिंग कोड फिर से चाहिए होगा।';
+
+  @override
+  String get peerSaved =>
+      'साथी जुड़ गया। ऐप फिर से शुरू होने पर, यदि आपका रिले कॉन्फ़िगर है तो साथी चैट इस्तेमाल होगी।';
+
+  @override
+  String get peerCleared =>
+      'जोड़ हटा दिया गया। ऐप फिर से शुरू होने पर खुद से चैट इस्तेमाल होगी।';
+
+  @override
+  String get peerInvalid =>
+      'जोड़ने का कोड जाँचें: यह साथी के डिवाइस का पूरा कोड होना चाहिए, आपका नहीं।';
+
+  @override
+  String get peerLoadFailed => 'इस डिवाइस पर जोड़ पढ़ा या सहेजा नहीं जा सका।';
+
+  @override
+  String get peerRestartNote =>
+      'केवल इस डिवाइस के सुरक्षित भंडार में रखा जाता है। बदलाव ऐप फिर से शुरू होने पर लागू होते हैं, और साथी चैट को आपके कॉन्फ़िगर किए गए रिले की भी ज़रूरत है। भरोसेमंद माध्यम से साथी के साथ फ़िंगरप्रिंट मिलाएँ। दोनों डिवाइसों को एक ही रिले इस्तेमाल करना होगा।';
+
+  @override
+  String get peerPairedFingerprint => 'जुड़े साथी का फ़िंगरप्रिंट';
+
+  @override
+  String get chatPeerNotice =>
+      'साथी चैट: संदेश इस डिवाइस पर आपके जुड़े साथी के लिए सील होकर आपके कॉन्फ़िगर किए गए रिले से भेजे जाते हैं';
 }

@@ -61,13 +61,52 @@ class AppLocalizationsZh extends AppLocalizations {
   String get chatRefresh => '刷新';
 
   @override
+  String get chatRefreshFailed => '无法刷新，请重试。';
+
+  @override
   String get chatSendFailed => '发送失败';
+
+  @override
+  String get chatMessageTooLarge => '消息过大，无法发送。请缩短后重试。';
+
+  @override
+  String get identityLoadFailed => '无法加载此设备的身份。请重试。';
+
+  @override
+  String get chatStorageLoadFailed => '无法加载此设备保存的聊天数据。请重试。';
 
   @override
   String get chatFailedToOpen => '无法打开的消息';
 
   @override
   String get chatProEnvelope => '密封信封';
+
+  @override
+  String chatDeadLetterCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count 条消息发送失败',
+      one: '1 条消息发送失败',
+      zero: '没有发送失败的消息',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get chatDeadLetterRetryFailed => '仍然发送失败';
+
+  @override
+  String get chatDeadLetterPermanent => '此消息无法按现状发送。重试也无济于事；您可以将其丢弃。';
+
+  @override
+  String get chatDeadLetterAbandon => '丢弃';
+
+  @override
+  String get chatDeadLetterAbandonBody => '永久丢弃此消息吗？它将不会被发送。';
+
+  @override
+  String get chatDeadLetterAbandonFailed => '无法丢弃。请重试。';
 
   @override
   String get activityTitle => '活动';
@@ -660,4 +699,89 @@ class AppLocalizationsZh extends AppLocalizations {
     );
     return '$_temp0';
   }
+
+  @override
+  String get relayConfigTitle => '中继设置';
+
+  @override
+  String get relayEndpoint => '中继端点 (https)';
+
+  @override
+  String get relayEnqueueToken => '发送令牌';
+
+  @override
+  String get relayPollToken => '接收令牌';
+
+  @override
+  String get relayAckToken => '确认令牌';
+
+  @override
+  String get relaySave => '保存中继';
+
+  @override
+  String get relayClear => '清除中继';
+
+  @override
+  String get relayClearConfirmBody => '从此设备移除已保存的中继端点和令牌吗？使用中继时需要重新输入。';
+
+  @override
+  String get relaySaved => '中继已保存。应用重启时将使用它。';
+
+  @override
+  String get relayCleared => '中继已清除。应用重启时将使用本地回环。';
+
+  @override
+  String get relayInvalid => '请检查端点和令牌：需要 https 端点和全部三个令牌。';
+
+  @override
+  String get relayLoadFailed => '无法在此设备上读取或保存中继设置。';
+
+  @override
+  String get relayRestartNote => '仅存储在此设备的安全存储中。更改在应用重启时生效。';
+
+  @override
+  String get chatRelayNotice => '你的中继聊天：消息在此设备上密封，并通过你配置的中继发送';
+
+  @override
+  String get peerPairingTitle => '配对对方';
+
+  @override
+  String get peerYourCode => '您的配对码（可安全分享）';
+
+  @override
+  String get peerYourFingerprint => '您的指纹';
+
+  @override
+  String get peerCodeLabel => '对方的配对码';
+
+  @override
+  String get peerSave => '配对对方';
+
+  @override
+  String get peerClear => '移除配对';
+
+  @override
+  String get peerClearConfirmBody => '从此设备移除已保存的配对吗？重新配对需要对方的配对码。';
+
+  @override
+  String get peerSaved => '已配对对方。应用重新启动时，如果您已配置中继，将使用对方聊天。';
+
+  @override
+  String get peerCleared => '已移除配对。应用重新启动时将使用与自己的聊天。';
+
+  @override
+  String get peerInvalid => '请检查配对码：必须是对方设备上的完整配对码，而不是您自己的。';
+
+  @override
+  String get peerLoadFailed => '无法在此设备上读取或保存配对。';
+
+  @override
+  String get peerRestartNote =>
+      '仅存储在此设备的安全存储中。更改在应用重新启动时生效，对方聊天还需要您配置的中继。请通过您信任的渠道与对方核对指纹。两台设备必须使用同一个中继。';
+
+  @override
+  String get peerPairedFingerprint => '已配对对方的指纹';
+
+  @override
+  String get chatPeerNotice => '对方聊天：消息在此设备上为您已配对的对方密封，并通过您配置的中继发送';
 }

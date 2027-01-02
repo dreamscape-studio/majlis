@@ -18,6 +18,10 @@ import '../activity/activity_repository.dart';
 import '../activity/activity_screen.dart';
 import '../chat/chat_controller.dart';
 import '../chat/chat_screen.dart';
+import '../chat/peer_pairing_screen.dart';
+import '../chat/relay_config_screen.dart';
+import '../chat/secure_peer_pairing_store.dart';
+import '../chat/secure_relay_config_store.dart';
 import '../design/decision_inbox.dart';
 import '../design/decision_inbox_screen.dart';
 import '../home/team_home_screen.dart';
@@ -36,6 +40,8 @@ abstract final class MajlisRoutes {
   static const String knowledge = '/knowledge';
   static const String chat = '/chat';
   static const String settings = '/settings';
+  static const String relaySettings = '/settings/relay';
+  static const String peerSettings = '/settings/peer';
   static const String activity = '/activity';
 
   /// Pro-only diagnostics surface; guarded by [AppMode].
@@ -58,6 +64,25 @@ GoRouter createMajlisRouter({
   KnowledgeStrings? knowledgeStrings,
   ValueNotifier<AppMode>? mode,
   ChatController? chatController,
+  // Relay config store for Settings; null (tests/previews)
+  // hides the relay settings entry. relayConfigured selects
+  // the relay notice over the loopback one in chat;
+  // relayConfigError surfaces a corrupt/unreadable stored
+  // config in Settings instead of silently looping back.
+  SecureRelayConfigStore? relayConfigStore,
+  bool relayConfigured = false,
+  bool relayConfigError = false,
+  // Peer pairing store + this device's public identity for
+  // Settings; null store or null identity (tests/previews)
+  // hides the pairing entry. peerConfigured (paired peer AND
+  // configured relay at startup) selects the peer notice in
+  // chat; peerPairingError surfaces a corrupt/unreadable
+  // stored pairing in Settings instead of silently unpairing.
+  SecurePeerPairingStore? peerPairingStore,
+  String? ownPublicKeyB64,
+  String? ownFingerprint,
+  bool peerConfigured = false,
+  bool peerPairingError = false,
   // Null uses the labelled StubActivityRepository below (tests/
   // previews); the shipped app injects the durable secure-backed
   // repository from main.dart (Q112).
@@ -95,8 +120,10 @@ GoRouter createMajlisRouter({
   final rejectDecision = onRejectDecision ??
       autoResolver(DecisionOutcome.rejected) ??
       unresolved;
-  // Shipped chat is the labelled local loopback until peer pairing and
-  // a real relay endpoint land; tests inject their own controller.
+  // Shipped chat is the labelled local loopback unless a valid
+  // stored relay config selected the HTTP transport at startup
+  // (peer chat when a pairing is stored too); tests inject
+  // their own controller.
   final chat = chatController ?? ChatController.loopbackSelf();
   final appMode = mode ?? ValueNotifier<AppMode>(AppMode.simple);
   return GoRouter(
@@ -148,7 +175,13 @@ GoRouter createMajlisRouter({
         builder: (context, state) => ValueListenableBuilder<AppMode>(
           valueListenable: appMode,
           builder: (context, value, _) =>
-              ChatScreen(controller: chat, proMode: value == AppMode.pro),
+              ChatScreen(
+                controller: chat,
+                proMode: value == AppMode.pro,
+                showLoopbackNotice: !relayConfigured && !peerConfigured,
+                showRelayNotice: relayConfigured && !peerConfigured,
+                showPeerNotice: peerConfigured,
+              ),
         ),
       ),
       GoRoute(
@@ -197,7 +230,35 @@ GoRouter createMajlisRouter({
       ),
       GoRoute(
         path: MajlisRoutes.settings,
-        builder: (context, state) => _SettingsScreen(mode: appMode),
+        builder: (context, state) => _SettingsScreen(
+          mode: appMode,
+          relayConfigStore: relayConfigStore,
+          relayConfigError: relayConfigError,
+          showPeerPairing:
+              peerPairingStore != null &&
+              ownPublicKeyB64 != null &&
+              ownFingerprint != null,
+          peerPairingError: peerPairingError,
+        ),
+        routes: [
+          if (relayConfigStore != null)
+            GoRoute(
+              path: 'relay',
+              builder: (context, state) =>
+                  RelayConfigScreen(store: relayConfigStore),
+            ),
+          if (peerPairingStore != null &&
+              ownPublicKeyB64 != null &&
+              ownFingerprint != null)
+            GoRoute(
+              path: 'peer',
+              builder: (context, state) => PeerPairingScreen(
+                store: peerPairingStore,
+                ownPublicKeyB64: ownPublicKeyB64,
+                ownFingerprint: ownFingerprint,
+              ),
+            ),
+        ],
       ),
       GoRoute(
         path: MajlisRoutes.pro,
@@ -320,8 +381,18 @@ class _KnowledgeDetailLoader extends StatelessWidget {
 }
 
 class _SettingsScreen extends StatelessWidget {
-  const _SettingsScreen({required this.mode});
+  const _SettingsScreen({
+    required this.mode,
+    this.relayConfigStore,
+    this.relayConfigError = false,
+    this.showPeerPairing = false,
+    this.peerPairingError = false,
+  });
   final ValueNotifier<AppMode> mode;
+  final SecureRelayConfigStore? relayConfigStore;
+  final bool relayConfigError;
+  final bool showPeerPairing;
+  final bool peerPairingError;
 
   @override
   Widget build(BuildContext context) {
@@ -360,6 +431,34 @@ class _SettingsScreen extends StatelessWidget {
                   ),
                 ),
               ),
+              if (relayConfigStore != null) ...[
+                const SizedBox(height: 16),
+                Card(
+                  child: ListTile(
+                    leading: const Icon(Icons.dns_outlined),
+                    title: Text(l10n.relayConfigTitle),
+                    subtitle: relayConfigError
+                        ? Text(l10n.relayLoadFailed)
+                        : null,
+                    trailing: const Icon(Icons.chevron_right),
+                    onTap: () => context.go(MajlisRoutes.relaySettings),
+                  ),
+                ),
+              ],
+              if (showPeerPairing) ...[
+                const SizedBox(height: 16),
+                Card(
+                  child: ListTile(
+                    leading: const Icon(Icons.link_outlined),
+                    title: Text(l10n.peerPairingTitle),
+                    subtitle: peerPairingError
+                        ? Text(l10n.peerLoadFailed)
+                        : null,
+                    trailing: const Icon(Icons.chevron_right),
+                    onTap: () => context.go(MajlisRoutes.peerSettings),
+                  ),
+                ),
+              ],
               if (isPro) ...[
                 const SizedBox(height: 16),
                 FilledButton.icon(

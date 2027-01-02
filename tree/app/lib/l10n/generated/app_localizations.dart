@@ -221,11 +221,35 @@ abstract class AppLocalizations {
   /// **'Refresh'**
   String get chatRefresh;
 
+  /// No description provided for @chatRefreshFailed.
+  ///
+  /// In en, this message translates to:
+  /// **'Could not refresh. Try again.'**
+  String get chatRefreshFailed;
+
   /// No description provided for @chatSendFailed.
   ///
   /// In en, this message translates to:
   /// **'Could not send'**
   String get chatSendFailed;
+
+  /// No description provided for @chatMessageTooLarge.
+  ///
+  /// In en, this message translates to:
+  /// **'Message too large to send. Shorten it and try again.'**
+  String get chatMessageTooLarge;
+
+  /// No description provided for @identityLoadFailed.
+  ///
+  /// In en, this message translates to:
+  /// **'Could not load this device\'s identity. Try again.'**
+  String get identityLoadFailed;
+
+  /// No description provided for @chatStorageLoadFailed.
+  ///
+  /// In en, this message translates to:
+  /// **'Could not load this device\'s saved chat data. Try again.'**
+  String get chatStorageLoadFailed;
 
   /// No description provided for @chatFailedToOpen.
   ///
@@ -238,6 +262,42 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Sealed envelope'**
   String get chatProEnvelope;
+
+  /// Dead-lettered outgoing messages awaiting manual retry
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, =0{No messages failed to send} =1{1 message could not be sent} one{1 message could not be sent} other{{count} messages could not be sent}}'**
+  String chatDeadLetterCount(int count);
+
+  /// No description provided for @chatDeadLetterRetryFailed.
+  ///
+  /// In en, this message translates to:
+  /// **'Still could not send'**
+  String get chatDeadLetterRetryFailed;
+
+  /// No description provided for @chatDeadLetterPermanent.
+  ///
+  /// In en, this message translates to:
+  /// **'This message cannot be sent as it is. Retrying will not help; you can discard it.'**
+  String get chatDeadLetterPermanent;
+
+  /// No description provided for @chatDeadLetterAbandon.
+  ///
+  /// In en, this message translates to:
+  /// **'Discard'**
+  String get chatDeadLetterAbandon;
+
+  /// No description provided for @chatDeadLetterAbandonBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Discard this message permanently? It will not be sent.'**
+  String get chatDeadLetterAbandonBody;
+
+  /// No description provided for @chatDeadLetterAbandonFailed.
+  ///
+  /// In en, this message translates to:
+  /// **'Could not discard. Try again.'**
+  String get chatDeadLetterAbandonFailed;
 
   /// No description provided for @activityTitle.
   ///
@@ -1246,6 +1306,174 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'{count, plural, =0{0 waiting for a decision} =1{1 waiting for a decision} one{1 waiting for a decision} other{{count} waiting for a decision}}'**
   String decisionInboxPendingCount(int count);
+
+  /// No description provided for @relayConfigTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Relay settings'**
+  String get relayConfigTitle;
+
+  /// No description provided for @relayEndpoint.
+  ///
+  /// In en, this message translates to:
+  /// **'Relay endpoint (https)'**
+  String get relayEndpoint;
+
+  /// No description provided for @relayEnqueueToken.
+  ///
+  /// In en, this message translates to:
+  /// **'Enqueue token'**
+  String get relayEnqueueToken;
+
+  /// No description provided for @relayPollToken.
+  ///
+  /// In en, this message translates to:
+  /// **'Poll token'**
+  String get relayPollToken;
+
+  /// No description provided for @relayAckToken.
+  ///
+  /// In en, this message translates to:
+  /// **'Ack token'**
+  String get relayAckToken;
+
+  /// No description provided for @relaySave.
+  ///
+  /// In en, this message translates to:
+  /// **'Save relay'**
+  String get relaySave;
+
+  /// No description provided for @relayClear.
+  ///
+  /// In en, this message translates to:
+  /// **'Clear relay'**
+  String get relayClear;
+
+  /// No description provided for @relayClearConfirmBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Remove the stored relay endpoint and tokens from this device? You will need to enter them again to use a relay.'**
+  String get relayClearConfirmBody;
+
+  /// No description provided for @relaySaved.
+  ///
+  /// In en, this message translates to:
+  /// **'Relay saved. It will be used when the app restarts.'**
+  String get relaySaved;
+
+  /// No description provided for @relayCleared.
+  ///
+  /// In en, this message translates to:
+  /// **'Relay cleared. The local loopback will be used when the app restarts.'**
+  String get relayCleared;
+
+  /// No description provided for @relayInvalid.
+  ///
+  /// In en, this message translates to:
+  /// **'Check the endpoint and tokens: an https endpoint and all three tokens are required.'**
+  String get relayInvalid;
+
+  /// No description provided for @relayLoadFailed.
+  ///
+  /// In en, this message translates to:
+  /// **'Could not read or save the relay settings on this device.'**
+  String get relayLoadFailed;
+
+  /// No description provided for @relayRestartNote.
+  ///
+  /// In en, this message translates to:
+  /// **'Stored only in this device\'s secure store. Changes apply when the app restarts.'**
+  String get relayRestartNote;
+
+  /// No description provided for @chatRelayNotice.
+  ///
+  /// In en, this message translates to:
+  /// **'Your relay chat: messages are sealed on this device and sent through your configured relay'**
+  String get chatRelayNotice;
+
+  /// No description provided for @peerPairingTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Peer pairing'**
+  String get peerPairingTitle;
+
+  /// No description provided for @peerYourCode.
+  ///
+  /// In en, this message translates to:
+  /// **'Your pairing code (safe to share)'**
+  String get peerYourCode;
+
+  /// No description provided for @peerYourFingerprint.
+  ///
+  /// In en, this message translates to:
+  /// **'Your fingerprint'**
+  String get peerYourFingerprint;
+
+  /// No description provided for @peerCodeLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Peer\'s pairing code'**
+  String get peerCodeLabel;
+
+  /// No description provided for @peerSave.
+  ///
+  /// In en, this message translates to:
+  /// **'Pair peer'**
+  String get peerSave;
+
+  /// No description provided for @peerClear.
+  ///
+  /// In en, this message translates to:
+  /// **'Remove pairing'**
+  String get peerClear;
+
+  /// No description provided for @peerClearConfirmBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Remove the stored pairing from this device? You will need the peer\'s pairing code again to pair.'**
+  String get peerClearConfirmBody;
+
+  /// No description provided for @peerSaved.
+  ///
+  /// In en, this message translates to:
+  /// **'Peer paired. When the app restarts, peer chat will be used if your relay is configured.'**
+  String get peerSaved;
+
+  /// No description provided for @peerCleared.
+  ///
+  /// In en, this message translates to:
+  /// **'Pairing removed. The self-chat will be used when the app restarts.'**
+  String get peerCleared;
+
+  /// No description provided for @peerInvalid.
+  ///
+  /// In en, this message translates to:
+  /// **'Check the pairing code: it must be the full code from the peer\'s device, not your own.'**
+  String get peerInvalid;
+
+  /// No description provided for @peerLoadFailed.
+  ///
+  /// In en, this message translates to:
+  /// **'Could not read or save the pairing on this device.'**
+  String get peerLoadFailed;
+
+  /// No description provided for @peerRestartNote.
+  ///
+  /// In en, this message translates to:
+  /// **'Stored only in this device\'s secure store. Changes apply when the app restarts, and peer chat also needs your configured relay. Compare fingerprints with your peer through a channel you trust. Both devices must use the same relay.'**
+  String get peerRestartNote;
+
+  /// No description provided for @peerPairedFingerprint.
+  ///
+  /// In en, this message translates to:
+  /// **'Paired peer fingerprint'**
+  String get peerPairedFingerprint;
+
+  /// No description provided for @chatPeerNotice.
+  ///
+  /// In en, this message translates to:
+  /// **'Peer chat: messages are sealed on this device for your paired peer and sent through your configured relay'**
+  String get chatPeerNotice;
 }
 
 class _AppLocalizationsDelegate

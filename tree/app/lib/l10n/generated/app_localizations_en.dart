@@ -62,13 +62,57 @@ class AppLocalizationsEn extends AppLocalizations {
   String get chatRefresh => 'Refresh';
 
   @override
+  String get chatRefreshFailed => 'Could not refresh. Try again.';
+
+  @override
   String get chatSendFailed => 'Could not send';
+
+  @override
+  String get chatMessageTooLarge =>
+      'Message too large to send. Shorten it and try again.';
+
+  @override
+  String get identityLoadFailed =>
+      'Could not load this device\'s identity. Try again.';
+
+  @override
+  String get chatStorageLoadFailed =>
+      'Could not load this device\'s saved chat data. Try again.';
 
   @override
   String get chatFailedToOpen => 'Messages that could not be opened';
 
   @override
   String get chatProEnvelope => 'Sealed envelope';
+
+  @override
+  String chatDeadLetterCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count messages could not be sent',
+      one: '1 message could not be sent',
+      zero: 'No messages failed to send',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get chatDeadLetterRetryFailed => 'Still could not send';
+
+  @override
+  String get chatDeadLetterPermanent =>
+      'This message cannot be sent as it is. Retrying will not help; you can discard it.';
+
+  @override
+  String get chatDeadLetterAbandon => 'Discard';
+
+  @override
+  String get chatDeadLetterAbandonBody =>
+      'Discard this message permanently? It will not be sent.';
+
+  @override
+  String get chatDeadLetterAbandonFailed => 'Could not discard. Try again.';
 
   @override
   String get activityTitle => 'Activity';
@@ -686,4 +730,102 @@ class AppLocalizationsEn extends AppLocalizations {
     );
     return '$_temp0';
   }
+
+  @override
+  String get relayConfigTitle => 'Relay settings';
+
+  @override
+  String get relayEndpoint => 'Relay endpoint (https)';
+
+  @override
+  String get relayEnqueueToken => 'Enqueue token';
+
+  @override
+  String get relayPollToken => 'Poll token';
+
+  @override
+  String get relayAckToken => 'Ack token';
+
+  @override
+  String get relaySave => 'Save relay';
+
+  @override
+  String get relayClear => 'Clear relay';
+
+  @override
+  String get relayClearConfirmBody =>
+      'Remove the stored relay endpoint and tokens from this device? You will need to enter them again to use a relay.';
+
+  @override
+  String get relaySaved =>
+      'Relay saved. It will be used when the app restarts.';
+
+  @override
+  String get relayCleared =>
+      'Relay cleared. The local loopback will be used when the app restarts.';
+
+  @override
+  String get relayInvalid =>
+      'Check the endpoint and tokens: an https endpoint and all three tokens are required.';
+
+  @override
+  String get relayLoadFailed =>
+      'Could not read or save the relay settings on this device.';
+
+  @override
+  String get relayRestartNote =>
+      'Stored only in this device\'s secure store. Changes apply when the app restarts.';
+
+  @override
+  String get chatRelayNotice =>
+      'Your relay chat: messages are sealed on this device and sent through your configured relay';
+
+  @override
+  String get peerPairingTitle => 'Peer pairing';
+
+  @override
+  String get peerYourCode => 'Your pairing code (safe to share)';
+
+  @override
+  String get peerYourFingerprint => 'Your fingerprint';
+
+  @override
+  String get peerCodeLabel => 'Peer\'s pairing code';
+
+  @override
+  String get peerSave => 'Pair peer';
+
+  @override
+  String get peerClear => 'Remove pairing';
+
+  @override
+  String get peerClearConfirmBody =>
+      'Remove the stored pairing from this device? You will need the peer\'s pairing code again to pair.';
+
+  @override
+  String get peerSaved =>
+      'Peer paired. When the app restarts, peer chat will be used if your relay is configured.';
+
+  @override
+  String get peerCleared =>
+      'Pairing removed. The self-chat will be used when the app restarts.';
+
+  @override
+  String get peerInvalid =>
+      'Check the pairing code: it must be the full code from the peer\'s device, not your own.';
+
+  @override
+  String get peerLoadFailed =>
+      'Could not read or save the pairing on this device.';
+
+  @override
+  String get peerRestartNote =>
+      'Stored only in this device\'s secure store. Changes apply when the app restarts, and peer chat also needs your configured relay. Compare fingerprints with your peer through a channel you trust. Both devices must use the same relay.';
+
+  @override
+  String get peerPairedFingerprint => 'Paired peer fingerprint';
+
+  @override
+  String get chatPeerNotice =>
+      'Peer chat: messages are sealed on this device for your paired peer and sent through your configured relay';
 }

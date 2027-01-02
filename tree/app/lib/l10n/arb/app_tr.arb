@@ -17,9 +17,27 @@
   "chatComposeHint": "Mesaj yazın…",
   "chatSend": "Gönder",
   "chatRefresh": "Yenile",
+  "chatRefreshFailed": "Yenilenemedi. Tekrar deneyin.",
   "chatSendFailed": "Gönderilemedi",
+  "chatMessageTooLarge": "Mesaj göndermek için çok büyük. Kısaltıp tekrar deneyin.",
+  "identityLoadFailed": "Bu cihazın kimliği yüklenemedi. Tekrar deneyin.",
+  "chatStorageLoadFailed": "Bu cihazın kayıtlı sohbet verileri yüklenemedi. Tekrar deneyin.",
   "chatFailedToOpen": "Açılamayan mesajlar",
   "chatProEnvelope": "Mühürlü zarf",
+  "chatDeadLetterCount": "{count, plural, =0{Gönderilemeyen mesaj yok} =1{1 mesaj gönderilemedi} one{1 mesaj gönderilemedi} other{{count} mesaj gönderilemedi}}",
+  "@chatDeadLetterCount": {
+    "description": "Dead-lettered outgoing messages awaiting manual retry",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "chatDeadLetterRetryFailed": "Hâlâ gönderilemedi",
+  "chatDeadLetterPermanent": "Bu mesaj olduğu gibi gönderilemez. Yeniden denemek işe yaramaz; silebilirsiniz.",
+  "chatDeadLetterAbandon": "Sil",
+  "chatDeadLetterAbandonBody": "Bu mesaj kalıcı olarak silinsin mi? Gönderilmeyecek.",
+  "chatDeadLetterAbandonFailed": "Silinemedi. Tekrar deneyin.",
   "activityTitle": "Etkinlik",
   "activityEmpty": "Burada henüz etkinlik yok",
   "activityError": "Bir hata oluştu: {error}",
@@ -389,5 +407,33 @@
         "type": "int"
       }
     }
-  }
+  },
+  "relayConfigTitle": "Röle ayarları",
+  "relayEndpoint": "Röle uç noktası (https)",
+  "relayEnqueueToken": "Gönderme belirteci",
+  "relayPollToken": "Alma belirteci",
+  "relayAckToken": "Onay belirteci",
+  "relaySave": "Röleyi kaydet",
+  "relayClear": "Röleyi temizle",
+  "relayClearConfirmBody": "Kayıtlı röle uç noktası ve belirteçleri bu cihazdan kaldırılsın mı? Röle kullanmak için yeniden girmeniz gerekir.",
+  "relaySaved": "Röle kaydedildi. Uygulama yeniden başladığında kullanılacak.",
+  "relayCleared": "Röle temizlendi. Uygulama yeniden başladığında yerel döngü kullanılacak.",
+  "relayInvalid": "Uç noktasını ve belirteçleri kontrol edin: https uç noktası ve üç belirtecin tamamı gerekli.",
+  "relayLoadFailed": "Röle ayarları bu cihazda okunamadı veya kaydedilemedi.",
+  "relayRestartNote": "Yalnızca bu cihazın güvenli deposunda saklanır. Değişiklikler uygulama yeniden başladığında uygulanır.",
+  "chatRelayNotice": "Röle sohbetiniz: mesajlar bu cihazda mühürlenir ve yapılandırdığınız röle üzerinden gönderilir",
+  "peerPairingTitle": "Eş eşleştirme",
+  "peerYourCode": "Eşleştirme kodunuz (paylaşmak güvenli)",
+  "peerYourFingerprint": "Parmak iziniz",
+  "peerCodeLabel": "Eşin eşleştirme kodu",
+  "peerSave": "Eşi eşleştir",
+  "peerClear": "Eşleştirmeyi kaldır",
+  "peerClearConfirmBody": "Kayıtlı eşleştirme bu cihazdan kaldırılsın mı? Eşleştirmek için karşı tarafın eşleştirme koduna yeniden ihtiyacınız olur.",
+  "peerSaved": "Eş eşleştirildi. Uygulama yeniden başlatıldığında, röleniz yapılandırılmışsa eş sohbeti kullanılacak.",
+  "peerCleared": "Eşleştirme kaldırıldı. Uygulama yeniden başlatıldığında kendi kendine sohbet kullanılacak.",
+  "peerInvalid": "Eşleştirme kodunu kontrol edin: eşin cihazındaki tam kod olmalı, sizinki değil.",
+  "peerLoadFailed": "Eşleştirme bu cihazda okunamadı veya kaydedilemedi.",
+  "peerRestartNote": "Yalnızca bu cihazın güvenli kasasında saklanır. Değişiklikler uygulama yeniden başlatıldığında uygulanır ve eş sohbeti yapılandırılmış rölenizi de gerektirir. Parmak izlerini eşinizle güvendiğiniz bir kanaldan karşılaştırın. İki cihaz da aynı röleyi kullanmalıdır.",
+  "peerPairedFingerprint": "Eşleştirilmiş eşin parmak izi",
+  "chatPeerNotice": "Eş sohbeti: mesajlar bu cihazda eşleştirilmiş eşiniz için mühürlenir ve yapılandırılmış röleniz üzerinden gönderilir"
 }

@@ -62,13 +62,54 @@ class AppLocalizationsJa extends AppLocalizations {
   String get chatRefresh => '更新';
 
   @override
+  String get chatRefreshFailed => '更新できませんでした。もう一度お試しください。';
+
+  @override
   String get chatSendFailed => '送信できませんでした';
+
+  @override
+  String get chatMessageTooLarge => 'メッセージが大きすぎて送信できません。短くして再度お試しください。';
+
+  @override
+  String get identityLoadFailed => 'このデバイスの ID を読み込めませんでした。もう一度お試しください。';
+
+  @override
+  String get chatStorageLoadFailed =>
+      'このデバイスに保存されたチャットデータを読み込めませんでした。もう一度お試しください。';
 
   @override
   String get chatFailedToOpen => '開けなかったメッセージ';
 
   @override
   String get chatProEnvelope => '封印された封筒';
+
+  @override
+  String chatDeadLetterCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count 件のメッセージを送信できませんでした',
+      one: '1 件のメッセージを送信できませんでした',
+      zero: '送信できなかったメッセージはありません',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get chatDeadLetterRetryFailed => 'まだ送信できませんでした';
+
+  @override
+  String get chatDeadLetterPermanent =>
+      'このメッセージはこのままでは送信できません。再試行しても解決しません。破棄できます。';
+
+  @override
+  String get chatDeadLetterAbandon => '破棄';
+
+  @override
+  String get chatDeadLetterAbandonBody => 'このメッセージを完全に破棄しますか？送信されません。';
+
+  @override
+  String get chatDeadLetterAbandonFailed => '破棄できませんでした。再試行してください。';
 
   @override
   String get activityTitle => 'アクティビティ';
@@ -664,4 +705,94 @@ class AppLocalizationsJa extends AppLocalizations {
     );
     return '$_temp0';
   }
+
+  @override
+  String get relayConfigTitle => 'リレー設定';
+
+  @override
+  String get relayEndpoint => 'リレーエンドポイント (https)';
+
+  @override
+  String get relayEnqueueToken => '送信トークン';
+
+  @override
+  String get relayPollToken => '受信トークン';
+
+  @override
+  String get relayAckToken => '確認トークン';
+
+  @override
+  String get relaySave => 'リレーを保存';
+
+  @override
+  String get relayClear => 'リレーを消去';
+
+  @override
+  String get relayClearConfirmBody =>
+      '保存されたリレーのエンドポイントとトークンをこのデバイスから削除しますか？リレーを使うには再度入力が必要です。';
+
+  @override
+  String get relaySaved => 'リレーを保存しました。アプリの再起動時に使用されます。';
+
+  @override
+  String get relayCleared => 'リレーを消去しました。アプリの再起動時にローカルループバックが使用されます。';
+
+  @override
+  String get relayInvalid =>
+      'エンドポイントとトークンを確認してください。httpsエンドポイントと3つのトークンすべてが必要です。';
+
+  @override
+  String get relayLoadFailed => 'このデバイスでリレー設定を読み書きできませんでした。';
+
+  @override
+  String get relayRestartNote => 'このデバイスの安全なストアにのみ保存されます。変更はアプリの再起動時に適用されます。';
+
+  @override
+  String get chatRelayNotice =>
+      'あなたのリレーチャット：メッセージはこのデバイスで封印され、設定したリレー経由で送信されます';
+
+  @override
+  String get peerPairingTitle => '相手とのペアリング';
+
+  @override
+  String get peerYourCode => 'あなたのペアリングコード（共有しても安全です）';
+
+  @override
+  String get peerYourFingerprint => 'あなたのフィンガープリント';
+
+  @override
+  String get peerCodeLabel => '相手のペアリングコード';
+
+  @override
+  String get peerSave => '相手とペアリング';
+
+  @override
+  String get peerClear => 'ペアリングを解除';
+
+  @override
+  String get peerClearConfirmBody =>
+      '保存されたペアリングをこのデバイスから削除しますか？ペアリングには相手のペアリングコードが再度必要です。';
+
+  @override
+  String get peerSaved => '相手とペアリングしました。アプリの再起動時に、リレーが設定されていれば相手とのチャットが使われます。';
+
+  @override
+  String get peerCleared => 'ペアリングを解除しました。アプリの再起動時に自分とのチャットが使われます。';
+
+  @override
+  String get peerInvalid => 'ペアリングコードを確認してください。あなたのものではなく、相手の端末の完全なコードが必要です。';
+
+  @override
+  String get peerLoadFailed => 'この端末でペアリングを読み取るか保存できませんでした。';
+
+  @override
+  String get peerRestartNote =>
+      'この端末の安全な保管庫にのみ保存されます。変更はアプリの再起動時に適用され、相手とのチャットには設定済みリレーも必要です。信頼できる経路で相手とフィンガープリントを照合してください。両方の端末で同じリレーを使う必要があります。';
+
+  @override
+  String get peerPairedFingerprint => 'ペアリング済み相手のフィンガープリント';
+
+  @override
+  String get chatPeerNotice =>
+      '相手とのチャット：メッセージはこの端末でペアリング済みの相手向けに封印され、設定済みリレーを通じて送信されます';
 }

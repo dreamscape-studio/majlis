@@ -62,13 +62,57 @@ class AppLocalizationsTr extends AppLocalizations {
   String get chatRefresh => 'Yenile';
 
   @override
+  String get chatRefreshFailed => 'Yenilenemedi. Tekrar deneyin.';
+
+  @override
   String get chatSendFailed => 'Gönderilemedi';
+
+  @override
+  String get chatMessageTooLarge =>
+      'Mesaj göndermek için çok büyük. Kısaltıp tekrar deneyin.';
+
+  @override
+  String get identityLoadFailed =>
+      'Bu cihazın kimliği yüklenemedi. Tekrar deneyin.';
+
+  @override
+  String get chatStorageLoadFailed =>
+      'Bu cihazın kayıtlı sohbet verileri yüklenemedi. Tekrar deneyin.';
 
   @override
   String get chatFailedToOpen => 'Açılamayan mesajlar';
 
   @override
   String get chatProEnvelope => 'Mühürlü zarf';
+
+  @override
+  String chatDeadLetterCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count mesaj gönderilemedi',
+      one: '1 mesaj gönderilemedi',
+      zero: 'Gönderilemeyen mesaj yok',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get chatDeadLetterRetryFailed => 'Hâlâ gönderilemedi';
+
+  @override
+  String get chatDeadLetterPermanent =>
+      'Bu mesaj olduğu gibi gönderilemez. Yeniden denemek işe yaramaz; silebilirsiniz.';
+
+  @override
+  String get chatDeadLetterAbandon => 'Sil';
+
+  @override
+  String get chatDeadLetterAbandonBody =>
+      'Bu mesaj kalıcı olarak silinsin mi? Gönderilmeyecek.';
+
+  @override
+  String get chatDeadLetterAbandonFailed => 'Silinemedi. Tekrar deneyin.';
 
   @override
   String get activityTitle => 'Etkinlik';
@@ -691,4 +735,102 @@ class AppLocalizationsTr extends AppLocalizations {
     );
     return '$_temp0';
   }
+
+  @override
+  String get relayConfigTitle => 'Röle ayarları';
+
+  @override
+  String get relayEndpoint => 'Röle uç noktası (https)';
+
+  @override
+  String get relayEnqueueToken => 'Gönderme belirteci';
+
+  @override
+  String get relayPollToken => 'Alma belirteci';
+
+  @override
+  String get relayAckToken => 'Onay belirteci';
+
+  @override
+  String get relaySave => 'Röleyi kaydet';
+
+  @override
+  String get relayClear => 'Röleyi temizle';
+
+  @override
+  String get relayClearConfirmBody =>
+      'Kayıtlı röle uç noktası ve belirteçleri bu cihazdan kaldırılsın mı? Röle kullanmak için yeniden girmeniz gerekir.';
+
+  @override
+  String get relaySaved =>
+      'Röle kaydedildi. Uygulama yeniden başladığında kullanılacak.';
+
+  @override
+  String get relayCleared =>
+      'Röle temizlendi. Uygulama yeniden başladığında yerel döngü kullanılacak.';
+
+  @override
+  String get relayInvalid =>
+      'Uç noktasını ve belirteçleri kontrol edin: https uç noktası ve üç belirtecin tamamı gerekli.';
+
+  @override
+  String get relayLoadFailed =>
+      'Röle ayarları bu cihazda okunamadı veya kaydedilemedi.';
+
+  @override
+  String get relayRestartNote =>
+      'Yalnızca bu cihazın güvenli deposunda saklanır. Değişiklikler uygulama yeniden başladığında uygulanır.';
+
+  @override
+  String get chatRelayNotice =>
+      'Röle sohbetiniz: mesajlar bu cihazda mühürlenir ve yapılandırdığınız röle üzerinden gönderilir';
+
+  @override
+  String get peerPairingTitle => 'Eş eşleştirme';
+
+  @override
+  String get peerYourCode => 'Eşleştirme kodunuz (paylaşmak güvenli)';
+
+  @override
+  String get peerYourFingerprint => 'Parmak iziniz';
+
+  @override
+  String get peerCodeLabel => 'Eşin eşleştirme kodu';
+
+  @override
+  String get peerSave => 'Eşi eşleştir';
+
+  @override
+  String get peerClear => 'Eşleştirmeyi kaldır';
+
+  @override
+  String get peerClearConfirmBody =>
+      'Kayıtlı eşleştirme bu cihazdan kaldırılsın mı? Eşleştirmek için karşı tarafın eşleştirme koduna yeniden ihtiyacınız olur.';
+
+  @override
+  String get peerSaved =>
+      'Eş eşleştirildi. Uygulama yeniden başlatıldığında, röleniz yapılandırılmışsa eş sohbeti kullanılacak.';
+
+  @override
+  String get peerCleared =>
+      'Eşleştirme kaldırıldı. Uygulama yeniden başlatıldığında kendi kendine sohbet kullanılacak.';
+
+  @override
+  String get peerInvalid =>
+      'Eşleştirme kodunu kontrol edin: eşin cihazındaki tam kod olmalı, sizinki değil.';
+
+  @override
+  String get peerLoadFailed =>
+      'Eşleştirme bu cihazda okunamadı veya kaydedilemedi.';
+
+  @override
+  String get peerRestartNote =>
+      'Yalnızca bu cihazın güvenli kasasında saklanır. Değişiklikler uygulama yeniden başlatıldığında uygulanır ve eş sohbeti yapılandırılmış rölenizi de gerektirir. Parmak izlerini eşinizle güvendiğiniz bir kanaldan karşılaştırın. İki cihaz da aynı röleyi kullanmalıdır.';
+
+  @override
+  String get peerPairedFingerprint => 'Eşleştirilmiş eşin parmak izi';
+
+  @override
+  String get chatPeerNotice =>
+      'Eş sohbeti: mesajlar bu cihazda eşleştirilmiş eşiniz için mühürlenir ve yapılandırılmış röleniz üzerinden gönderilir';
 }
